@@ -30,7 +30,7 @@ const outros = (await getCollection('videos')).filter((o) => o.id !== item.id)
   </article>
   {outros.length > 0 && (
     <section class="qp-secao">
-      <header><h2>Mais vídeos</h2><a href="/videos">Todos os vídeos</a></header>
+      <header><h2>Mais em Pedido de vista</h2><a href="/vista">Todos os vídeos</a></header>
       <div class="qp-grade">{outros.map((o) => <CartaoVideo video={o} />)}</div>
     </section>
   )}
