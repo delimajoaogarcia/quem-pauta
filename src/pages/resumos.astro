@@ -1,0 +1,21 @@
+---
+import Base from '../layouts/Base.astro';
+import { getCollection } from 'astro:content';
+import { dataBR } from '../lib';
+const resumos = (await getCollection('resumos')).sort((a, b) => b.data.data.valueOf() - a.data.data.valueOf());
+---
+<Base titulo="Resumos em PDF" descricao="O conteúdo de cada vídeo em poucas páginas, para ler e compartilhar.">
+  <section class="qp-abre">
+    <div class="qp-chapeu">Para baixar</div>
+    <h1>Resumos em <span class="qp-pauta">PDF</span></h1>
+    <p class="qp-texto">Cada vídeo em poucas páginas, com as fontes. Livre para imprimir e compartilhar.</p>
+  </section>
+  <ul class="qp-lista">
+    {resumos.map((r) => (
+      <li>
+        <div><h3 style="margin:0">{r.data.titulo}</h3><small class="qp-fonte">{dataBR(r.data.data)}{r.data.paginas && ` · ${r.data.paginas} páginas`}</small></div>
+        <a class="qp-btn qp-btn--linha" href={r.data.pdf} download>Baixar PDF</a>
+      </li>
+    ))}
+  </ul>
+</Base>

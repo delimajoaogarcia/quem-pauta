@@ -1,0 +1,15 @@
+---
+import { dataBR } from '../lib';
+const { video } = Astro.props;
+const v = video.data;
+const capa = v.capa ?? `https://i.ytimg.com/vi/${v.youtube}/hqdefault.jpg`;
+const href = v.youtube === 'a-definir' ? '/videos' : `https://www.youtube.com/watch?v=${v.youtube}`;
+---
+<article class="qp-card">
+  <a href={href}>
+    <span class="qp-video-capa" style={`background-image:url(${capa})`} role="img" aria-label={`Capa do vídeo ${v.titulo}`}></span>
+    <small>Vídeo{v.duracao && ` · ${v.duracao}`}</small>
+    <h3>{v.titulo}</h3>
+  </a>
+  <p>{dataBR(v.data)}</p>
+</article>

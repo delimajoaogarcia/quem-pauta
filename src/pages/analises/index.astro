@@ -1,0 +1,14 @@
+---
+import Base from '../../layouts/Base.astro';
+import CartaoAnalise from '../../components/CartaoAnalise.astro';
+import { getCollection } from 'astro:content';
+const analises = (await getCollection('analises', (e) => !e.data.rascunho)).sort((a, b) => b.data.data.valueOf() - a.data.data.valueOf());
+---
+<Base titulo="Análises" descricao="Análises e explicações sobre quem define a agenda do país.">
+  <section class="qp-abre">
+    <div class="qp-chapeu">Texto</div>
+    <h1>Análises</h1>
+    <p class="qp-texto">O que está em pauta, quem colocou e o que fica de fora. Cada texto lista as suas fontes no fim.</p>
+  </section>
+  <div class="qp-grade">{analises.map((a) => <CartaoAnalise item={a} />)}</div>
+</Base>

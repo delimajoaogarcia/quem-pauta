@@ -1,0 +1,21 @@
+---
+import Base from '../layouts/Base.astro';
+import { SITE } from '../lib';
+---
+<Base titulo="Sobre" descricao={SITE.descricao}>
+  <article class="qp-artigo">
+    <div class="qp-chapeu">{SITE.assinatura}</div>
+    <h1>Quem <span class="qp-pauta">pauta</span> o país?</h1>
+    <p class="qp-texto" style="font-size:19px">O Quem pauta explica como um tema entra na agenda, quem decide o que é votado e quem tem a última palavra. Sem torcida: o foco é o caminho, não o lado.</p>
+    <div class="qp-poderes">
+      <div><h3>Fluxos</h3><p>Por onde uma proposta passa, do gabinete ao Diário Oficial.</p></div>
+      <div><h3>Ritos</h3><p>As regras de cada Casa e de cada Poder, e quem controla o calendário.</p></div>
+      <div><h3>Crivos</h3><p>Os filtros que podem barrar, mudar ou derrubar uma decisão.</p></div>
+    </div>
+    <h2>Apartidário</h2>
+    <p>O canal não apoia partido, candidato nem governo. A mesma régua vale para Executivo, Legislativo e Judiciário, seja quem for que esteja no poder.</p>
+    <h2 id="correcoes">Fontes e correções</h2>
+    <p>Todo número vem com a fonte. Se encontrar um erro, avise: corrigimos o texto, marcamos a data da atualização e dizemos o que mudou.</p>
+    <p class="qp-aviso">Contato: a definir</p>
+  </article>
+</Base>

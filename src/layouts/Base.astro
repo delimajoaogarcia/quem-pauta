@@ -1,0 +1,58 @@
+---
+import { SITE } from '../lib';
+interface Props { titulo?: string; descricao?: string; imagem?: string }
+const { titulo, descricao = SITE.descricao, imagem = '/marca/banner-2560x1440.png' } = Astro.props;
+const tituloPagina = titulo ? `${titulo} · ${SITE.nome}` : `${SITE.nome}: ${SITE.assinatura}`;
+const atual = Astro.url.pathname.replace(/\/$/, '') || '/';
+const menu = [
+  ['/videos', 'Vídeos'], ['/analises', 'Análises'], ['/dados', 'Dados'],
+  ['/resumos', 'Resumos em PDF'], ['/sobre', 'Sobre'],
+];
+const canonical = new URL(Astro.url.pathname, Astro.site);
+---
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>{tituloPagina}</title>
+  <meta name="description" content={descricao} />
+  <link rel="canonical" href={canonical} />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="/marca/avatar-800.png" />
+  <meta property="og:site_name" content={SITE.nome} />
+  <meta property="og:title" content={titulo ?? SITE.nome} />
+  <meta property="og:description" content={descricao} />
+  <meta property="og:image" content={new URL(imagem, Astro.site)} />
+  <meta property="og:locale" content="pt_BR" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,800;9..144,900&family=Inter:wght@400;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/quem-pauta.css" />
+  <link rel="stylesheet" href="/site.css" />
+  <link rel="alternate" type="application/rss+xml" title="Quem pauta: análises" href="/rss.xml" />
+</head>
+<body>
+  <a class="qp-pular" href="#conteudo">Pular para o conteúdo</a>
+  <div class="qp-wrap">
+    <header class="qp-topo">
+      <a class="qp-logo" href="/">Quem <u>pauta</u></a>
+      <nav class="qp-menu" aria-label="Principal">
+        {menu.map(([href, nome]) => (
+          <a href={href} aria-current={atual.startsWith(href) ? 'page' : undefined}>{nome}</a>
+        ))}
+      </nav>
+    </header>
+    <main id="conteudo"><slot /></main>
+    <footer class="qp-rodape">
+      <div>
+        <a class="qp-logo" href="/">Quem <u>pauta</u></a>
+        <p class="qp-chapeu" style="margin-top:12px">{SITE.assinatura}</p>
+      </div>
+      <p class="qp-texto">Canal apartidário sobre quem define a agenda do país. Toda afirmação vem com a fonte. Achou um erro? <a href="/sobre#correcoes">Veja como corrigimos</a>.</p>
+      <nav aria-label="Rodapé"><a href={SITE.youtube}>YouTube</a> · <a href="/rss.xml">RSS</a> · <a href="/sobre">Sobre</a></nav>
+    </footer>
+  </div>
+</body>
+</html>

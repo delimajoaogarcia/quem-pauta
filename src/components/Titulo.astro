@@ -1,0 +1,10 @@
+---
+// Título com a expressão-chave sobre a linha de pauta
+interface Props { texto: string; destaque?: string; nivel?: 'h1' | 'h2' | 'h3' }
+const { texto, destaque, nivel = 'h1' } = Astro.props;
+const Tag = nivel;
+const i = destaque ? texto.lastIndexOf(destaque) : -1;
+---
+{i >= 0
+  ? <Tag>{texto.slice(0, i)}<span class="qp-pauta">{destaque}</span>{texto.slice(i + destaque!.length)}</Tag>
+  : <Tag>{texto}</Tag>}

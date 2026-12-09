@@ -1,0 +1,45 @@
+---
+import Base from '../layouts/Base.astro';
+import Titulo from '../components/Titulo.astro';
+import CartaoVideo from '../components/CartaoVideo.astro';
+import CartaoAnalise from '../components/CartaoAnalise.astro';
+import { getCollection } from 'astro:content';
+const porData = (a: any, b: any) => b.data.data.valueOf() - a.data.data.valueOf();
+const videos = (await getCollection('videos')).sort(porData);
+const analises = (await getCollection('analises', (e) => !e.data.rascunho)).sort(porData);
+const [novo, ...outros] = videos;
+---
+<Base>
+  {novo && (
+    <section class="qp-abre">
+      <div class="qp-chapeu">Vídeo novo{novo.data.duracao && ` · ${novo.data.duracao}`}</div>
+      <Titulo texto={novo.data.titulo} destaque={novo.data.titulo.split(' ').slice(-2).join(' ')} />
+      {novo.data.resumo && <p class="qp-texto">{novo.data.resumo}</p>}
+      <div class="qp-acoes">
+        <a class="qp-btn" href={novo.data.youtube === 'a-definir' ? '/videos' : `https://www.youtube.com/watch?v=${novo.data.youtube}`}>Assistir</a>
+        <a class="qp-btn qp-btn--linha" href="/resumos">Baixar o resumo em PDF</a>
+      </div>
+    </section>
+  )}
+
+  <section class="qp-secao">
+    <header><h2>Análises</h2><a href="/analises">Todas as análises</a></header>
+    <div class="qp-grade">{analises.slice(0, 3).map((a) => <CartaoAnalise item={a} />)}</div>
+  </section>
+
+  <blockquote class="qp-citacao">“Quem controla a pauta controla o que nem chega a ser votado.”</blockquote>
+
+  <section class="qp-secao">
+    <header><h2>Vídeos</h2><a href="/videos">Todos os vídeos</a></header>
+    <div class="qp-grade">{outros.slice(0, 3).map((v) => <CartaoVideo video={v} />)}</div>
+  </section>
+
+  <section class="qp-dados">
+    <div class="qp-chapeu">Dado da semana</div><h3>Emendas por área, Orçamento 2027</h3>
+    <div class="qp-barra"><span>Saúde</span><i style="width:100%;background:var(--qp-dado-1)"></i><span>23 bi</span></div>
+    <div class="qp-barra"><span>Obras</span><i style="width:57%;background:var(--qp-dado-2)"></i><span>13 bi</span></div>
+    <div class="qp-barra"><span>Agricultura</span><i style="width:30%;background:var(--qp-dado-3)"></i><span>7 bi</span></div>
+    <div class="qp-barra"><span>Outros</span><i style="width:43%;background:var(--qp-dado-4)"></i><span>10 bi</span></div>
+    <div class="qp-fonte">Fonte: valores de exemplo</div>
+  </section>
+</Base>
