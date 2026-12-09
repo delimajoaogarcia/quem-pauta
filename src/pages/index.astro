@@ -17,7 +17,6 @@ const [novo, ...outros] = videos;
       {novo.data.resumo && <p class="qp-texto">{novo.data.resumo}</p>}
       <div class="qp-acoes">
         <a class="qp-btn" href={`/videos/${novo.id}`}>Assistir</a>
-        <a class="qp-btn qp-btn--linha" href="/resumos">Baixar o resumo em PDF</a>
       </div>
     </section>
   )}

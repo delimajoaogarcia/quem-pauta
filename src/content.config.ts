@@ -28,14 +28,5 @@ const videos = defineCollection({
   }),
 });
 
-const resumos = defineCollection({
-  loader: glob({ pattern: '**/*.md', base: './src/content/resumos' }),
-  schema: z.object({
-    titulo: z.string(),
-    pdf: z.string(), // caminho em /public/pdf
-    paginas: z.number().optional(),
-    data: z.coerce.date(),
-  }),
-});
 
-export const collections = { analises, videos, resumos };
+export const collections = { analises, videos };

@@ -6,7 +6,7 @@ const tituloPagina = titulo ? `${titulo} · ${SITE.nome}` : `${SITE.nome}: ${SIT
 const atual = Astro.url.pathname.replace(/\/$/, '') || '/';
 const menu = [
   ['/videos', 'Vídeos'], ['/analises', 'Análises'], ['/dados', 'Dados'],
-  ['/resumos', 'Resumos em PDF'], ['/sobre', 'Sobre'],
+  ['/sobre', 'Sobre'],
 ];
 const canonical = new URL(Astro.url.pathname, Astro.site);
 ---

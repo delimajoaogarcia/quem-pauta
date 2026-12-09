@@ -18,7 +18,6 @@ Cada item é um arquivo Markdown. Ao salvar no GitHub, o site se atualiza sozinh
 |---|---|---|
 | Análise | `src/content/analises/` | `titulo`, `destaque` (trecho com a linha de pauta), `resumo`, `editoria`, `data`, `fontes` |
 | Vídeo | `src/content/videos/` | `titulo`, `dailymotion` (id do vídeo: em dailymotion.com/video/x9abcde é `x9abcde`), `duracao`, `data`, `resumo`, `capa` |
-| Resumo em PDF | `src/content/resumos/` | `titulo`, `pdf` (arquivo em `public/pdf/`), `paginas`, `data` |
 
 Use `rascunho: true` numa análise para ela não aparecer no site. Copie um arquivo existente como modelo.
 
