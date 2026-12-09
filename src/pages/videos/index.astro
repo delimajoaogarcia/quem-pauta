@@ -7,9 +7,9 @@ const videos = (await getCollection('videos')).sort((a, b) => b.data.data.valueO
 ---
 <Base titulo="Vídeos" descricao="Todos os vídeos do Quem pauta.">
   <section class="qp-abre">
-    <div class="qp-chapeu">YouTube</div>
+    <div class="qp-chapeu">Dailymotion</div>
     <h1>Vídeos</h1>
-    <p class="qp-texto">Um tema por vídeo, com as fontes na descrição.{SITE.youtube && <> <a href={SITE.youtube}>Inscreva-se no canal</a>.</>}</p>
+    <p class="qp-texto">Um tema por vídeo, com as fontes na descrição. <a href={SITE.dailymotion}>Siga no Dailymotion</a>.{SITE.youtube && <> <a href={SITE.youtube}>Inscreva-se no canal</a>.</>}</p>
   </section>
   <div class="qp-grade">{videos.map((v) => <CartaoVideo video={v} />)}</div>
 </Base>

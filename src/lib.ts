@@ -5,6 +5,7 @@ export const SITE = {
   descricao: 'Quem define a agenda entre Executivo, Legislativo e Judiciário. Canal apartidário, com a fonte de cada número.',
   // Link do canal: deixar vazio até o canal estar em uso
   youtube: '',
+  dailymotion: 'https://www.dailymotion.com/quempauta',
 };
 
 type Video = { dailymotion?: string; youtube?: string; capa?: string };
