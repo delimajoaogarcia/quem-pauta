@@ -29,3 +29,5 @@ Use `rascunho: true` numa análise para ela não aparecer no site. Copie um arqu
 ## Hospedagem (Cloudflare Pages)
 
 Build command `npm run build`, output `dist`. Domínio `quempauta.com.br` apontado pelo painel da Cloudflare.
+
+Na tela nova do Cloudflare (Workers & Pages › Create application › From Git repository) o projeto vira um Worker com arquivos estáticos: build `npm run build`, deploy `npx wrangler deploy` (lê o `wrangler.jsonc`).
