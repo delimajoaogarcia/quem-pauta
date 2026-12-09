@@ -26,7 +26,7 @@ Use `rascunho: true` num texto para ele não aparecer no site. Copie um arquivo 
 Em vez de editar os arquivos à mão, dá para usar o painel em [app.pagescms.org](https://app.pagescms.org), que funciona também no celular:
 
 1. Entre com a conta do GitHub e autorize o Pages CMS a acessar o repositório `quem-pauta` (só na primeira vez).
-2. Escolha **Distribuído em avulso** (ou **Pedido de vista**, para vídeos) e clique em **Add an entry**.
+2. Escolha **Distribuído em avulso** (ou **Pedido de vista**, para vídeos) e clique em **New entry**.
 3. Preencha o formulário e clique em **Save**. O painel grava o arquivo Markdown na pasta certa e o site se atualiza sozinho.
 
 O nome do arquivo vira o endereço da página (`/avulsos/nome-do-arquivo`) e é sugerido a partir do título. Imagens inseridas nos textos ficam em `public/imagens/`. Os campos do painel estão definidos em `.pages.yml`.
