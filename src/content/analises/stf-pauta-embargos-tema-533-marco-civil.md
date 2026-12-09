@@ -9,7 +9,6 @@ resumo: >-
   relator é Luiz Fux. O Tema 987, irmão do caso, já transitou em julgado.
 editoria: Análise
 data: 2026-12-09
-atualizado: 2026-12-09
 fontes:
   - nome: STF, acompanhamento processual do RE 1057258 (Tema 533)
     url: https://portal.stf.jus.br/processos/detalhe.asp?incidente=5217273
