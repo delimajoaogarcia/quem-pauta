@@ -21,7 +21,7 @@ fontes:
     url: https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=987
   - nome: STF Notícias, destaques da pauta do Plenário para dezembro
     url: https://noticias.stf.jus.br/postsnoticias/confira-os-destaques-da-pauta-do-plenario-do-stf-para-dezembro/
-rascunho: true
+rascunho: false
 ---
 O Supremo Tribunal Federal (STF) volta a discutir a responsabilidade das plataformas digitais pelo que os usuários publicam. A sessão de 16 de dezembro de 2026 não reúne os dois temas sobre o assunto: pelos registros oficiais, só o **Tema 533** está na pauta.
 
