@@ -1,0 +1,132 @@
+# Painel de edição do site (Pages CMS: https://app.pagescms.org)
+# Cada item salvo no painel vira um arquivo Markdown nas pastas abaixo,
+# no mesmo formato descrito no README.
+
+media:
+  - name: imagens
+    label: Imagens dos textos
+    input: public/imagens
+    output: /imagens
+    extensions: [jpg, jpeg, png, webp, gif, svg]
+  - name: thumbs
+    label: Capas dos vídeos
+    input: public/thumbs
+    output: /thumbs
+    extensions: [jpg, jpeg, png, webp]
+
+content:
+  - name: avulsos
+    label: Distribuído em avulso
+    type: collection
+    path: src/content/analises
+    format: yaml-frontmatter
+    filename:
+      template: '{primary}.md'
+      field: create
+    view:
+      primary: titulo
+      fields: [titulo, editoria, data, rascunho]
+      sort: [data, titulo]
+      default:
+        sort: data
+        order: desc
+    fields:
+      - name: titulo
+        label: Título
+        type: string
+        required: true
+      - name: destaque
+        label: Destaque
+        description: Trecho do título que ganha a linha de pauta. Copie exatamente como está no título.
+        type: string
+      - name: resumo
+        label: Resumo
+        description: Aparece nos cartões da página inicial e da seção.
+        type: text
+        required: true
+      - name: editoria
+        label: Editoria
+        type: select
+        default: Análise
+        options:
+          values: [Análise, Explica]
+      - name: data
+        label: Data
+        type: date
+        required: true
+        options:
+          format: yyyy-MM-dd
+      - name: atualizado
+        label: Atualizado em
+        description: Só preencha se o texto for corrigido ou atualizado depois de publicado.
+        type: date
+        options:
+          format: yyyy-MM-dd
+      - name: fontes
+        label: Fontes
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{nome}'
+        fields:
+          - name: nome
+            label: Nome da fonte
+            type: string
+            required: true
+          - name: url
+            label: Link
+            type: string
+      - name: rascunho
+        label: Rascunho (não aparece no site)
+        type: boolean
+        default: false
+      - name: body
+        label: Texto
+        type: rich-text
+        options:
+          media: imagens
+
+  - name: videos
+    label: Pedido de vista
+    type: collection
+    path: src/content/videos
+    format: yaml-frontmatter
+    filename:
+      template: '{primary}.md'
+      field: create
+    view:
+      primary: titulo
+      fields: [titulo, data, duracao]
+      sort: [data, titulo]
+      default:
+        sort: data
+        order: desc
+    fields:
+      - name: titulo
+        label: Título
+        type: string
+        required: true
+      - name: dailymotion
+        label: Id do vídeo no Dailymotion
+        description: Em dailymotion.com/video/x9abcde, o id é x9abcde. Deixe vazio até o vídeo sair.
+        type: string
+      - name: duracao
+        label: Duração
+        description: Exemplo, 22 min
+        type: string
+      - name: capa
+        label: Capa
+        description: Se ficar vazio, usa a imagem do Dailymotion.
+        type: image
+        options:
+          media: thumbs
+      - name: data
+        label: Data
+        type: date
+        required: true
+        options:
+          format: yyyy-MM-dd
+      - name: resumo
+        label: Resumo
+        type: text

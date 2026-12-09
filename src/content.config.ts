@@ -1,16 +1,19 @@
 import { defineCollection, z } from 'astro:content';
 import { glob } from 'astro/loaders';
 
+// O painel (Pages CMS) pode gravar campos opcionais vazios como "" ou null: tratamos como ausentes
+const vazio = <T extends z.ZodTypeAny>(t: T) => z.preprocess((v) => (v === '' || v === null ? undefined : v), t);
+
 const analises = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/analises' }),
   schema: z.object({
     titulo: z.string(),
-    destaque: z.string().optional(), // trecho do título que ganha a linha de pauta
+    destaque: vazio(z.string().optional()), // trecho do título que ganha a linha de pauta
     resumo: z.string(),
     editoria: z.string().default('Análise'),
     data: z.coerce.date(),
-    atualizado: z.coerce.date().optional(),
-    fontes: z.array(z.object({ nome: z.string(), url: z.string().url().optional() })).default([]),
+    atualizado: vazio(z.coerce.date().optional()),
+    fontes: vazio(z.array(z.object({ nome: z.string(), url: vazio(z.string().url().optional()) })).default([])),
     rascunho: z.boolean().default(false),
   }),
 });
@@ -21,10 +24,10 @@ const videos = defineCollection({
     titulo: z.string(),
     dailymotion: z.string().optional(), // id do vídeo no Dailymotion, ex.: x9abcde (o que vem depois de /video/ no link)
     youtube: z.string().optional(), // alternativa: id do vídeo no YouTube
-    duracao: z.string().optional(),
-    capa: z.string().optional(), // imagem em /public/thumbs; se vazio usa a da plataforma
+    duracao: vazio(z.string().optional()),
+    capa: vazio(z.string().optional()), // imagem em /public/thumbs; se vazio usa a da plataforma
     data: z.coerce.date(),
-    resumo: z.string().optional(),
+    resumo: vazio(z.string().optional()),
   }),
 });
 
