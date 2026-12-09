@@ -25,15 +25,11 @@ O Supremo Tribunal Federal (STF) volta a discutir a responsabilidade das platafo
 
 ## Quem pautou
 
-No acompanhamento processual do RE 1057258, o andamento de 27 de novembro de 2026 registra: "Incluído no calendário de julgamento pelo Presidente", com data de julgamento em 16/12/2026. O calendário foi publicado no Diário da Justiça eletrônico (DJe) de 30 de novembro. Calendários do STF podem mudar até o dia da sessão.
-
 Quem pautou foi a Presidência do Tribunal, que define o calendário do Plenário. O relator é o ministro **Luiz Fux**. O RE 1057258 é o processo-paradigma (*leading case*) do Tema 533, que discute o dever de quem hospeda um site de fiscalizar o conteúdo publicado e retirá-lo do ar quando considerado ofensivo, sem ordem judicial.
-
-A **repercussão geral** é o mecanismo que faz a tese fixada pelo STF valer para todos os processos sobre o mesmo assunto no país.
 
 ## O que está em discussão
 
-O que será julgado são **embargos de declaração**: o recurso usado para pedir que o tribunal esclareça pontos obscuros, resolva contradições ou supra omissões de uma decisão. Em regra, eles não reabrem o mérito.
+O que será julgado são **embargos de declaração**: o recurso usado para pedir que o tribunal esclareça pontos obscuros, resolva contradições ou supra omissões de uma decisão. Em regra, eles não reabrem o mérito, mas podem modular os efeitos de uma decisão anterior.
 
 Há quatro embargos no processo, apresentados pelo Núcleo de Informação e Coordenação do Ponto BR (NIC.br), pelo Google, pelo Facebook e pela organização Artigo 19 Brasil. Segundo notícia do STF, o Google pede que o Tribunal defina expressamente os requisitos mínimos das notificações extrajudiciais de remoção, isto é, os pedidos de retirada feitos diretamente à plataforma, sem passar pela Justiça.
 
