@@ -11,6 +11,7 @@ const analises = defineCollection({
     destaque: vazio(z.string().optional()), // trecho do título que ganha a linha de pauta
     resumo: z.string(),
     editoria: z.string().default('Análise'),
+    poder: vazio(z.enum(['Executivo', 'Legislativo', 'Judiciário']).optional()), // Poder central do texto
     data: z.coerce.date(),
     atualizado: vazio(z.coerce.date().optional()),
     fontes: vazio(z.array(z.object({ nome: z.string(), url: vazio(z.string().url().optional()) })).default([])),

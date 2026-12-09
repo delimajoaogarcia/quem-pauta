@@ -25,7 +25,7 @@ content:
       field: create
     view:
       primary: titulo
-      fields: [titulo, editoria, data, rascunho]
+      fields: [titulo, poder, editoria, data, rascunho]
       sort: [data, titulo]
       default:
         sort: data
@@ -50,6 +50,12 @@ content:
         default: Análise
         options:
           values: [Análise, Explica]
+      - name: poder
+        label: Poder
+        description: O Poder no centro do texto.
+        type: select
+        options:
+          values: [Executivo, Legislativo, Judiciário]
       - name: data
         label: Data
         type: date

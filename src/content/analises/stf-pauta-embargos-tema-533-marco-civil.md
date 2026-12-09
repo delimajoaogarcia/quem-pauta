@@ -6,6 +6,7 @@ resumo: >-
   que trata da responsabilidade das plataformas por conteúdo de usuários. O
   relator é Luiz Fux. O Tema 987, irmão do caso, já transitou em julgado.
 editoria: Análise
+poder: Judiciário
 data: 2026-12-09
 atualizado: 2026-12-09
 fontes:
