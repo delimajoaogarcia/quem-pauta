@@ -31,6 +31,14 @@ Em vez de editar os arquivos à mão, dá para usar o painel em [app.pagescms.or
 
 O nome do arquivo vira o endereço da página (`/avulsos/nome-do-arquivo`) e é sugerido a partir do título. Imagens inseridas nos textos ficam em `public/imagens/`. Os campos do painel estão definidos em `.pages.yml`.
 
+### Fluxo editorial do Distribuído em avulso
+
+1. **Rascunho no Claude Console (Playground).** Modelo `claude-opus-5-5`, com busca na web (máx. 8 usos) e obtenção de conteúdo (máx. 5 usos, 20.000 tokens por página), ambas restritas a domínios oficiais: `gov.br`, `leg.br`, `jus.br`, `mp.br`, `def.br`, `mil.br`. O prompt de sistema pede a resposta nos campos TÍTULO, DESTAQUE, RESUMO, EDITORIA, FONTES e TEXTO. Orçamento: até US$ 30 por mês para a seção (cerca de US$ 1 por texto).
+2. **Acabamento com o Claude do projeto.** A resposta do Playground é colada na conversa. O Claude revisa o tom, confere se cada fonte existe e sustenta o que o texto afirma, ajusta título e destaque, e grava o arquivo em `src/content/analises/` com `rascunho: true`, direto no `main`. Ele só cria ou altera arquivos de texto dessa pasta.
+3. **Revisão e publicação no painel.** O texto aparece em **Distribuído em avulso** no Pages CMS. Depois de revisar, desmarque **Rascunho** e salve. O site se atualiza em cerca de um minuto.
+
+Pequenas correções são mais baratas no painel do que numa nova rodada no Console.
+
 ## Identidade
 
 `public/quem-pauta.css` vem do kit de identidade (tokens de cor, fontes e componentes). Ajustes próprios do site ficam em `public/site.css`. Logos e símbolo em `public/marca/`.
