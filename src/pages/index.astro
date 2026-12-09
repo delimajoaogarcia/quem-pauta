@@ -32,13 +32,4 @@ const [novo, ...outros] = videos;
     <header><h2>Pedido de vista</h2><a href="/vista">Todos os vídeos</a></header>
     <div class="qp-grade">{outros.slice(0, 3).map((v) => <CartaoVideo video={v} />)}</div>
   </section>
-
-  <section class="qp-dados">
-    <div class="qp-chapeu">Dado da semana</div><h3>Emendas por área, Orçamento 2027</h3>
-    <div class="qp-barra"><span>Saúde</span><i style="width:100%;background:var(--qp-dado-1)"></i><span>23 bi</span></div>
-    <div class="qp-barra"><span>Obras</span><i style="width:57%;background:var(--qp-dado-2)"></i><span>13 bi</span></div>
-    <div class="qp-barra"><span>Agricultura</span><i style="width:30%;background:var(--qp-dado-3)"></i><span>7 bi</span></div>
-    <div class="qp-barra"><span>Outros</span><i style="width:43%;background:var(--qp-dado-4)"></i><span>10 bi</span></div>
-    <div class="qp-fonte">Fonte: valores de exemplo</div>
-  </section>
 </Base>
