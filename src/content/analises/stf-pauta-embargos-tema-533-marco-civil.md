@@ -1,9 +1,15 @@
 ---
-titulo: Presidente do STF pauta embargos do Tema 533 do Marco Civil para 16 de dezembro
+titulo: >-
+  Presidente do STF pauta embargos do Tema 533 do Marco Civil para 16 de
+  dezembro
 destaque: Presidente do STF pauta
-resumo: O STF marcou para 16 de dezembro de 2026 a retomada dos embargos no Tema 533, que trata da responsabilidade das plataformas por conteúdo de usuários. O relator é Luiz Fux. O Tema 987, irmão do caso, já transitou em julgado.
+resumo: >-
+  O STF marcou para 16 de dezembro de 2026 a retomada dos embargos no Tema 533,
+  que trata da responsabilidade das plataformas por conteúdo de usuários. O
+  relator é Luiz Fux. O Tema 987, irmão do caso, já transitou em julgado.
 editoria: Análise
 data: 2026-12-09
+atualizado: 2026-12-09
 fontes:
   - nome: STF, acompanhamento processual do RE 1057258 (Tema 533)
     url: https://portal.stf.jus.br/processos/detalhe.asp?incidente=5217273
@@ -17,14 +23,13 @@ fontes:
     url: https://noticias.stf.jus.br/postsnoticias/confira-os-destaques-da-pauta-do-plenario-do-stf-para-dezembro/
 rascunho: true
 ---
-
 O Supremo Tribunal Federal (STF) volta a discutir a responsabilidade das plataformas digitais pelo que os usuários publicam. A sessão de 16 de dezembro de 2026 não reúne os dois temas sobre o assunto: pelos registros oficiais, só o **Tema 533** está na pauta.
 
-## O que está marcado e quem marcou
+## Quem pautou
 
 No acompanhamento processual do RE 1057258, o andamento de 27 de novembro de 2026 registra: "Incluído no calendário de julgamento pelo Presidente", com data de julgamento em 16/12/2026. O calendário foi publicado no Diário da Justiça eletrônico (DJe) de 30 de novembro. Calendários do STF podem mudar até o dia da sessão.
 
-Quem pautou foi a Presidência do Tribunal, que define o calendário do Plenário. O relator é o ministro **Luiz Fux**. O RE 1057258 é o processo-paradigma (leading case) do Tema 533, que discute o dever de quem hospeda um site de fiscalizar o conteúdo publicado e retirá-lo do ar quando considerado ofensivo, sem ordem judicial.
+Quem pautou foi a Presidência do Tribunal, que define o calendário do Plenário. O relator é o ministro **Luiz Fux**. O RE 1057258 é o processo-paradigma (*leading case*) do Tema 533, que discute o dever de quem hospeda um site de fiscalizar o conteúdo publicado e retirá-lo do ar quando considerado ofensivo, sem ordem judicial.
 
 A **repercussão geral** é o mecanismo que faz a tese fixada pelo STF valer para todos os processos sobre o mesmo assunto no país.
 
