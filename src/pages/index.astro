@@ -16,7 +16,7 @@ const [novo, ...outros] = videos;
       <Titulo texto={novo.data.titulo} destaque={novo.data.titulo.split(' ').slice(-2).join(' ')} />
       {novo.data.resumo && <p class="qp-texto">{novo.data.resumo}</p>}
       <div class="qp-acoes">
-        <a class="qp-btn" href={`/videos/${novo.id}`}>Assistir</a>
+        <a class="qp-btn" href={`/vista/${novo.id}`}>Assistir</a>
       </div>
     </section>
   )}
@@ -29,7 +29,7 @@ const [novo, ...outros] = videos;
   <blockquote class="qp-citacao">“Quem controla a pauta controla o que nem chega a ser votado.”</blockquote>
 
   <section class="qp-secao">
-    <header><h2>Vídeos</h2><a href="/videos">Todos os vídeos</a></header>
+    <header><h2>Pedido de vista</h2><a href="/vista">Todos os vídeos</a></header>
     <div class="qp-grade">{outros.slice(0, 3).map((v) => <CartaoVideo video={v} />)}</div>
   </section>
 

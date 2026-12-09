@@ -5,7 +5,7 @@ const { titulo, descricao = SITE.descricao, imagem = '/marca/banner-2560x1440.pn
 const tituloPagina = titulo ? `${titulo} · ${SITE.nome}` : `${SITE.nome}: ${SITE.assinatura}`;
 const atual = Astro.url.pathname.replace(/\/$/, '') || '/';
 const menu = [
-  ['/videos', 'Vídeos'], ['/avulsos', 'Distribuído em avulso'], ['/dados', 'Dados'],
+  ['/vista', 'Pedido de vista'], ['/avulsos', 'Distribuído em avulso'], ['/dados', 'Dados'],
   ['/sobre', 'Sobre'],
 ];
 const canonical = new URL(Astro.url.pathname, Astro.site);

@@ -4,7 +4,7 @@ const { video } = Astro.props;
 const v = video.data;
 ---
 <article class="qp-card">
-  <a href={`/videos/${video.id}`}>
+  <a href={`/vista/${video.id}`}>
     <span class="qp-video-capa" style={`background-image:url(${capaDe(v)})`} role="img" aria-label={`Capa do vídeo ${v.titulo}`}></span>
     <small>Vídeo{v.duracao && ` · ${v.duracao}`}</small>
     <h3>{v.titulo}</h3>
