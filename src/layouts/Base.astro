@@ -38,11 +38,14 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
   <div class="qp-wrap">
     <header class="qp-topo">
       <a class="qp-logo" href="/">Quem <u>pauta</u></a>
-      <nav class="qp-menu" aria-label="Principal">
-        {menu.map(([href, nome]) => (
-          <a href={href} aria-current={atual.startsWith(href) ? 'page' : undefined}>{nome}</a>
-        ))}
-      </nav>
+      <details class="qp-gaveta">
+        <summary><span class="qp-gaveta-rotulo">Menu</span><span class="qp-gaveta-icone" aria-hidden="true"></span></summary>
+        <nav class="qp-menu" aria-label="Principal">
+          {menu.map(([href, nome]) => (
+            <a href={href} aria-current={atual.startsWith(href) ? 'page' : undefined}>{nome}</a>
+          ))}
+        </nav>
+      </details>
     </header>
     <main id="conteudo"><slot /></main>
     <footer class="qp-rodape">
@@ -54,5 +57,14 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
       <nav aria-label="Rodapé"><a href={SITE.dailymotion}>Dailymotion</a> · {SITE.youtube && <><a href={SITE.youtube}>YouTube</a> · </>}<a href="/rss.xml">RSS</a> · <a href="/sobre">Sobre</a></nav>
     </footer>
   </div>
+  <script is:inline>
+    // fecha o menu ao clicar fora ou apertar Esc
+    (() => {
+      const g = document.querySelector('.qp-gaveta');
+      if (!g) return;
+      document.addEventListener('click', (e) => { if (g.open && !g.contains(e.target)) g.open = false; });
+      document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && g.open) { g.open = false; g.querySelector('summary').focus(); } });
+    })();
+  </script>
 </body>
 </html>
