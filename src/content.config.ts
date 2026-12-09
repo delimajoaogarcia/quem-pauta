@@ -15,7 +15,8 @@ const analises = defineCollection({
     atualizado: vazio(z.coerce.date().optional()),
     fontes: vazio(z.array(z.object({ nome: z.string(), url: vazio(z.string().url().optional()) })).default([])),
     rascunho: z.boolean().default(false),
-  }),
+  // O painel preenche "Atualizado em" com a data do dia: só vale se for depois da publicação
+  }).transform((a) => ({ ...a, atualizado: a.atualizado && a.atualizado > a.data ? a.atualizado : undefined })),
 });
 
 const videos = defineCollection({
