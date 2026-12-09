@@ -1,7 +1,5 @@
 ---
-titulo: >-
-  Presidente do STF pauta embargos do Tema 533 do Marco Civil para 16 de
-  dezembro
+titulo: Presidente do STF pauta embargos do Tema 533 do Marco Civil da Internet
 destaque: Presidente do STF pauta
 resumo: >-
   O STF marcou para 16 de dezembro de 2026 a retomada dos embargos no Tema 533,
@@ -9,6 +7,7 @@ resumo: >-
   relator é Luiz Fux. O Tema 987, irmão do caso, já transitou em julgado.
 editoria: Análise
 data: 2026-12-09
+atualizado: 2026-12-09
 fontes:
   - nome: STF, acompanhamento processual do RE 1057258 (Tema 533)
     url: https://portal.stf.jus.br/processos/detalhe.asp?incidente=5217273
@@ -22,7 +21,7 @@ fontes:
     url: https://noticias.stf.jus.br/postsnoticias/confira-os-destaques-da-pauta-do-plenario-do-stf-para-dezembro/
 rascunho: false
 ---
-O Supremo Tribunal Federal (STF) volta a discutir a responsabilidade das plataformas digitais pelo que os usuários publicam. A sessão de 16 de dezembro de 2026 não reúne os dois temas sobre o assunto: pelos registros oficiais, só o **Tema 533** está na pauta.
+O Supremo Tribunal Federal (STF) volta a discutir a responsabilidade das plataformas digitais pelo que os usuários publicam. Mas a sessão de 16 de dezembro de 2026 não reúne os dois temas sobre o assunto: pelos registros oficiais, só o **Tema 533** está na pauta.
 
 ## Quem pautou
 
