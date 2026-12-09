@@ -1,0 +1,16 @@
+---
+import Base from '../../../layouts/Base.astro';
+import ListaAvulsos from '../../../components/ListaAvulsos.astro';
+import { getCollection } from 'astro:content';
+import { PODERES } from '../../../lib';
+export function getStaticPaths() {
+  return PODERES.map((p) => ({ params: { poder: p.slug }, props: { nome: p.nome } }));
+}
+const { nome } = Astro.props;
+const { poder } = Astro.params;
+const itens = (await getCollection('analises', (e) => !e.data.rascunho && (e.data as any).poder === nome))
+  .sort((a, b) => b.data.data.valueOf() - a.data.data.valueOf());
+---
+<Base titulo={`Distribuído em avulso: ${nome}`} descricao={`Textos do Quem pauta sobre o ${nome}.`}>
+  <ListaAvulsos itens={itens} atual={poder} />
+</Base>

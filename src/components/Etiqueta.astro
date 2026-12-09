@@ -1,0 +1,9 @@
+---
+// Chapéu do texto: Poder (com link para o filtro) · editoria
+import { slugDoPoder } from '../lib';
+const { poder, editoria, link = true } = Astro.props;
+const slug = slugDoPoder(poder);
+---
+<span class="qp-etiqueta">{slug && (link
+  ? <a class="qp-poder" href={`/avulsos/poder/${slug}`}>{poder}</a>
+  : <span class="qp-poder">{poder}</span>)}{slug && editoria && ' · '}{editoria}</span>

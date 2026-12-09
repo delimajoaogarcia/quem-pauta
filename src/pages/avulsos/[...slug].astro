@@ -1,6 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
 import Titulo from '../../components/Titulo.astro';
+import Etiqueta from '../../components/Etiqueta.astro';
 import { getCollection, render } from 'astro:content';
 import { dataBR } from '../../lib';
 export async function getStaticPaths() {
@@ -13,7 +14,7 @@ const { Content } = await render(item);
 ---
 <Base titulo={a.titulo} descricao={a.resumo}>
   <article class="qp-artigo">
-    <div class="qp-chapeu">{a.editoria}</div>
+    <div class="qp-chapeu"><Etiqueta poder={a.poder} editoria={a.editoria} /></div>
     <Titulo texto={a.titulo} destaque={a.destaque} />
     <p class="qp-texto" style="font-size:19px">{a.resumo}</p>
     <div class="qp-meta">Publicado em {dataBR(a.data)}{a.atualizado && ` · atualizado em ${dataBR(a.atualizado)}`}</div>

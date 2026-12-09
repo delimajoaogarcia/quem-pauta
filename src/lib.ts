@@ -17,3 +17,11 @@ export const playerDe = (v: Video) =>
 export const capaDe = (v: Video) =>
   v.capa ?? (v.dailymotion ? `https://www.dailymotion.com/thumbnail/video/${v.dailymotion}`
   : v.youtube ? `https://i.ytimg.com/vi/${v.youtube}/hqdefault.jpg` : '/marca/banner-2560x1440.png');
+
+// Os três Poderes: etiqueta e filtro do Distribuído em avulso
+export const PODERES = [
+  { nome: 'Executivo', slug: 'executivo' },
+  { nome: 'Legislativo', slug: 'legislativo' },
+  { nome: 'Judiciário', slug: 'judiciario' },
+] as const;
+export const slugDoPoder = (nome?: string) => PODERES.find((p) => p.nome === nome)?.slug;

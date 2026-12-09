@@ -38,3 +38,10 @@
 .qp-gaveta .qp-menu{position:absolute;right:0;top:calc(100% + 13px);z-index:10;min-width:240px;background:var(--bg);border:2px solid var(--ink);border-top:3px solid var(--accent);padding:var(--s4) var(--s5);flex-direction:column;align-items:flex-end;gap:12px;text-align:right;font-size:16px}
 .qp-gaveta .qp-menu a{padding:2px 0}
 .qp-marca .qp-chapeu{margin:10px 0 0}
+/* etiqueta do Poder e filtro */
+.qp-etiqueta .qp-poder{color:var(--accent);text-decoration:none}
+.qp-etiqueta a.qp-poder:hover{text-decoration:underline}
+.qp-filtro{display:flex;flex-wrap:wrap;gap:8px;margin-top:var(--s5)}
+.qp-filtro a{font:700 12px/1 var(--f-mono);text-transform:uppercase;letter-spacing:.02em;text-decoration:none;padding:9px 12px;border:1.5px solid var(--ink);border-radius:var(--raio)}
+.qp-filtro a[aria-current]{background:var(--ink);color:var(--bg)}
+.qp-filtro a:not([aria-current]):hover{box-shadow:inset 0 -3px 0 var(--accent)}
