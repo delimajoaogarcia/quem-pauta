@@ -58,7 +58,7 @@ content:
           format: yyyy-MM-dd
       - name: atualizado
         label: Atualizado em
-        description: Só preencha se o texto for corrigido ou atualizado depois de publicado.
+        description: Se o texto não foi corrigido depois de publicado, pode deixar igual à data acima ou apagar; o site ignora.
         type: date
         options:
           format: yyyy-MM-dd
