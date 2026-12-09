@@ -1,0 +1,14 @@
+---
+import Base from '../../layouts/Base.astro';
+import CartaoAnalise from '../../components/CartaoAnalise.astro';
+import { getCollection } from 'astro:content';
+const analises = (await getCollection('analises', (e) => !e.data.rascunho)).sort((a, b) => b.data.data.valueOf() - a.data.data.valueOf());
+---
+<Base titulo="Distribuído em avulso" descricao="Textos do Quem pauta sobre quem define a agenda do país.">
+  <section class="qp-abre">
+    <div class="qp-chapeu">Textos</div>
+    <h1>Distribuído em <span class="qp-pauta">avulso</span></h1>
+    <p class="qp-texto">No Congresso, o avulso é a cópia de uma proposta distribuída para quem vai votar. Aqui são os nossos textos: o que está em pauta, quem colocou e o que fica de fora, com as fontes no fim.</p>
+  </section>
+  <div class="qp-grade">{analises.map((a) => <CartaoAnalise item={a} />)}</div>
+</Base>

@@ -5,7 +5,7 @@ const { titulo, descricao = SITE.descricao, imagem = '/marca/banner-2560x1440.pn
 const tituloPagina = titulo ? `${titulo} · ${SITE.nome}` : `${SITE.nome}: ${SITE.assinatura}`;
 const atual = Astro.url.pathname.replace(/\/$/, '') || '/';
 const menu = [
-  ['/videos', 'Vídeos'], ['/analises', 'Análises'], ['/dados', 'Dados'],
+  ['/videos', 'Vídeos'], ['/avulsos', 'Distribuído em avulso'], ['/dados', 'Dados'],
   ['/sobre', 'Sobre'],
 ];
 const canonical = new URL(Astro.url.pathname, Astro.site);
@@ -31,7 +31,7 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,800;9..144,900&family=Inter:wght@400;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="/quem-pauta.css" />
   <link rel="stylesheet" href="/site.css" />
-  <link rel="alternate" type="application/rss+xml" title="Quem pauta: análises" href="/rss.xml" />
+  <link rel="alternate" type="application/rss+xml" title="Quem pauta: distribuído em avulso" href="/rss.xml" />
 </head>
 <body>
   <a class="qp-pular" href="#conteudo">Pular para o conteúdo</a>
