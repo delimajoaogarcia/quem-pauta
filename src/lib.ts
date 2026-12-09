@@ -6,3 +6,13 @@ export const SITE = {
   // Link do canal: deixar vazio até o canal estar em uso
   youtube: '',
 };
+
+type Video = { dailymotion?: string; youtube?: string; capa?: string };
+// Endereço do player para o <iframe>, ou null se o vídeo ainda não foi publicado
+export const playerDe = (v: Video) =>
+  v.dailymotion ? `https://geo.dailymotion.com/player.html?video=${v.dailymotion}`
+  : v.youtube ? `https://www.youtube-nocookie.com/embed/${v.youtube}`
+  : null;
+export const capaDe = (v: Video) =>
+  v.capa ?? (v.dailymotion ? `https://www.dailymotion.com/thumbnail/video/${v.dailymotion}`
+  : v.youtube ? `https://i.ytimg.com/vi/${v.youtube}/hqdefault.jpg` : '/marca/banner-2560x1440.png');

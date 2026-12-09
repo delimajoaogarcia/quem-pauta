@@ -19,9 +19,10 @@ const videos = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/videos' }),
   schema: z.object({
     titulo: z.string(),
-    youtube: z.string(), // id do vídeo, ex.: dQw4w9WgXcQ
+    dailymotion: z.string().optional(), // id do vídeo no Dailymotion, ex.: x9abcde (o que vem depois de /video/ no link)
+    youtube: z.string().optional(), // alternativa: id do vídeo no YouTube
     duracao: z.string().optional(),
-    capa: z.string().optional(), // imagem em /public/thumbs; se vazio usa a do YouTube
+    capa: z.string().optional(), // imagem em /public/thumbs; se vazio usa a da plataforma
     data: z.coerce.date(),
     resumo: z.string().optional(),
   }),

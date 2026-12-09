@@ -1,6 +1,6 @@
 ---
 titulo: Quem decide o que o governo manda votar?
-youtube: a-definir
+dailymotion: ""  # cole aqui o id do vídeo
 duracao: 18 min
 capa: /thumbs/thumb-quem-decide-o-que-o-governo-manda-votar.png
 data: 2026-11-21

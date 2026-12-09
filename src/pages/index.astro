@@ -16,7 +16,7 @@ const [novo, ...outros] = videos;
       <Titulo texto={novo.data.titulo} destaque={novo.data.titulo.split(' ').slice(-2).join(' ')} />
       {novo.data.resumo && <p class="qp-texto">{novo.data.resumo}</p>}
       <div class="qp-acoes">
-        <a class="qp-btn" href={novo.data.youtube === 'a-definir' ? '/videos' : `https://www.youtube.com/watch?v=${novo.data.youtube}`}>Assistir</a>
+        <a class="qp-btn" href={`/videos/${novo.id}`}>Assistir</a>
         <a class="qp-btn qp-btn--linha" href="/resumos">Baixar o resumo em PDF</a>
       </div>
     </section>

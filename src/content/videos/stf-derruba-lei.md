@@ -1,6 +1,6 @@
 ---
 titulo: O STF pode derrubar uma lei do Congresso?
-youtube: a-definir
+dailymotion: ""  # cole aqui o id do vídeo
 duracao: 15 min
 capa: /thumbs/thumb-o-stf-pode-derrubar-uma-lei-do-congresso.png
 data: 2026-11-28

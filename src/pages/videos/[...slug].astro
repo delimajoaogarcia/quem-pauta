@@ -1,0 +1,37 @@
+---
+import Base from '../../layouts/Base.astro';
+import Titulo from '../../components/Titulo.astro';
+import CartaoVideo from '../../components/CartaoVideo.astro';
+import { getCollection, render } from 'astro:content';
+import { dataBR, playerDe, capaDe } from '../../lib';
+export async function getStaticPaths() {
+  const videos = await getCollection('videos');
+  return videos.map((item) => ({ params: { slug: item.id }, props: { item } }));
+}
+const { item } = Astro.props;
+const v = item.data;
+const player = playerDe(v);
+const { Content } = await render(item);
+const outros = (await getCollection('videos')).filter((o) => o.id !== item.id)
+  .sort((a, b) => b.data.data.valueOf() - a.data.data.valueOf()).slice(0, 3);
+---
+<Base titulo={v.titulo} descricao={v.resumo} imagem={capaDe(v)}>
+  <article style="margin:var(--s7) 0">
+    <div class="qp-chapeu">Vídeo{v.duracao && ` · ${v.duracao}`}</div>
+    <Titulo texto={v.titulo} destaque={v.titulo.split(' ').slice(-2).join(' ')} />
+    {player
+      ? <iframe class="qp-video" src={player} title={v.titulo} allow="autoplay; fullscreen; picture-in-picture; web-share" allowfullscreen referrerpolicy="no-referrer-when-downgrade" loading="lazy"></iframe>
+      : <div class="qp-video-capa" style={`background-image:url(${capaDe(v)})`} role="img" aria-label="Vídeo em breve"></div>}
+    <div class="qp-artigo" style="margin-top:var(--s5)">
+      {v.resumo && <p class="qp-texto" style="font-size:19px">{v.resumo}</p>}
+      <div class="qp-meta">Publicado em {dataBR(v.data)}{!player && ' · em breve'}</div>
+      <Content />
+    </div>
+  </article>
+  {outros.length > 0 && (
+    <section class="qp-secao">
+      <header><h2>Mais vídeos</h2><a href="/videos">Todos os vídeos</a></header>
+      <div class="qp-grade">{outros.map((o) => <CartaoVideo video={o} />)}</div>
+    </section>
+  )}
+</Base>
