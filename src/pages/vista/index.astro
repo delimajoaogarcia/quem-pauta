@@ -5,11 +5,11 @@ import { getCollection } from 'astro:content';
 import { SITE } from '../../lib';
 const videos = (await getCollection('videos')).sort((a, b) => b.data.data.valueOf() - a.data.data.valueOf());
 ---
-<Base titulo="Pedido de vista" descricao="Os vídeos do Quem pauta: um tema por vez, olhado de perto.">
+<Base titulo="Pedido de vista" descricao="Os vídeos do Quem pauta: um tema por vez, examinado de perto.">
   <section class="qp-abre">
     <div class="qp-chapeu">Dailymotion</div>
     <h1>Pedido de <span class="qp-pauta">vista</span></h1>
-    <p class="qp-texto">No Judiciário e no Congresso, pedir vista é pedir mais tempo para examinar um caso antes de votar. Aqui são os nossos vídeos: um tema por vez, olhado de perto, com as fontes na descrição. <a href={SITE.dailymotion}>Siga no Dailymotion</a>.{SITE.youtube && <> <a href={SITE.youtube}>Inscreva-se no canal</a>.</>}</p>
+    <p class="qp-texto">No Judiciário e no Congresso, pedir vista é pedir mais tempo para examinar um caso antes de votar. Aqui são os nossos vídeos: um tema por vez, examinado de perto, com as fontes na descrição. <a href={SITE.dailymotion}>Siga no Dailymotion</a>.{SITE.youtube && <> <a href={SITE.youtube}>Inscreva-se no canal</a>.</>}</p>
   </section>
   <div class="qp-grade">{videos.map((v) => <CartaoVideo video={v} />)}</div>
 </Base>
