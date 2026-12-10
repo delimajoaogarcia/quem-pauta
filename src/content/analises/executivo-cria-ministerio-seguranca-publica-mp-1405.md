@@ -1,5 +1,7 @@
 ---
-titulo: Por que o Executivo criou o Ministério da Segurança Pública por medida provisória?
+titulo: >-
+  Por que o Executivo criou o Ministério da Segurança Pública por medida
+  provisória?
 destaque: o Executivo
 resumo: >-
   O governo dividiu o Ministério da Justiça e Segurança Pública no mesmo dia em
@@ -9,6 +11,7 @@ resumo: >-
 editoria: Análise
 poder: Executivo
 data: 2026-12-10
+atualizado: 2026-12-10
 fontes:
   - nome: Planalto, Medida Provisória nº 1.405/2026
     url: https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/mpv/mpv1405.htm
@@ -26,7 +29,7 @@ fontes:
     url: https://www12.senado.leg.br/noticias/materias/2026/12/03/promulgada-emenda-da-seguranca-publica-lula-cria-ministerio-para-a-area
   - nome: Agência Câmara, medida provisória recria o Ministério da Segurança Pública
     url: https://www.camara.leg.br/noticias/1326663-medida-provisoria-recria-ministerio-da-seguranca-publica
-rascunho: true
+rascunho: false
 ---
 ## Quem pautou
 
