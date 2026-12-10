@@ -15,7 +15,7 @@ Nada entra no texto que não esteja no próprio ato. Não explique a motivação
   - De 2 a 4 frases sobre o que o ato muda, com as palavras do ato. Cite artigos quando ajudar ("o art. 3º passa a exigir...").
   - Quando o ato disser, uma frase sobre vigência ("Entra em vigor na data da publicação", "produz efeitos a partir de 1º de março de 2027").
   - Se for medida provisória, diga que tem força de lei desde a publicação e depende de votação no Congresso. Se for lei com veto, diga quais dispositivos foram vetados se o texto recebido trouxer a mensagem de veto; se não trouxer, ponha em LACUNAS.
-- Não escreva a lista dos demais atos do dia: ela é acrescentada automaticamente depois do seu texto.
+- Não escreva a lista dos demais atos do dia: a lista "Também no DOU do dia" é acrescentada automaticamente depois do seu texto.
 
 ## Regras de redação
 

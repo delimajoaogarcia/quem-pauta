@@ -4,9 +4,6 @@
 name: Iura Novit Curia
 
 on:
-  push:  # TEMPORÁRIO: primeiro rascunho de teste (DOU de 09/12/2026)
-    branches: [claude/project-thread-jvqff7]
-    paths: [automacao/iura-novit-curia/**, .github/workflows/iura-novit-curia.yml]
   schedule:
     - cron: '0 23 * * 1-5'   # 20h em Brasília, dias úteis
   workflow_dispatch:
@@ -47,7 +44,7 @@ jobs:
           INLABS_EMAIL: ${{ secrets.INLABS_EMAIL }}
           INLABS_SENHA: ${{ secrets.INLABS_SENHA }}
           MODO: ${{ inputs.modo || 'gerar' }}
-          DATA: ${{ github.event_name == 'push' && '2026-12-09' || inputs.data }}
+          DATA: ${{ inputs.data }}
         run: node gerar.mjs
       - name: Gravar rascunho no repositório
         if: ${{ (inputs.modo || 'gerar') == 'gerar' }}

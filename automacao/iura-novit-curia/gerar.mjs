@@ -12,7 +12,7 @@
 //     decreto legislativo) e atos normativos de agências e órgãos reguladores.
 //  2. Triagem com IA: escolhe, para cada espécie que saiu no dia, pelo menos o ato mais relevante,
 //     com o filtro de direito público do Sistema e o destaque nos portais oficiais.
-//  3. Redação com IA dos atos escolhidos. A lista "Também no DOU de hoje" é montada pelo código,
+//  3. Redação com IA dos atos escolhidos. A lista "Também no DOU do dia" é montada pelo código,
 //     com número, ementa e link de todo o resto que passou pela etapa 1.
 
 import fs from 'node:fs/promises';
@@ -194,7 +194,7 @@ if (!atos.length) { console.log(`Sem DOU Seção 1 em ${DATA_BR}.`); process.exi
 
 const candidatos = atos
   .map((a) => ({ ...a, especie: especieDe(a) }))
-  .filter((a) => a.especie && !ROTINA.test(`${a.identifica} ${a.ementa}`) && !ROTINA_TIPO.test(`${a.tipo} ${a.identifica}`));
+  .filter((a) => a.especie && /\bn[º°o.]/i.test(a.identifica) && !ROTINA.test(`${a.identifica} ${a.ementa}`) && !ROTINA_TIPO.test(`${a.tipo} ${a.identifica}`));
 console.log(`DOU de ${DATA_BR}: ${atos.length} atos na Seção 1, ${candidatos.length} passaram pelo filtro de tipo.`);
 const porEspecie = Object.groupBy(candidatos, (a) => a.especie);
 for (const [e, l] of Object.entries(porEspecie)) console.log(`   ${e}: ${l.length}`);
@@ -232,10 +232,10 @@ const r = await chamar(client, sistema,
 // Links fora da lista permitida saem do texto (fica só o texto do link)
 const texto = r.texto.replace(/\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/g, (m, t, u) => (links.has(u) ? m : t));
 
-// "Também no DOU de hoje": o resto do filtro de tipo, montado pelo código
+// "Também no DOU do dia": o resto do filtro de tipo, montado pelo código
 const resto = candidatos.filter((a) => !selecionados.includes(a) && !selecionados.some((s) => s.id === a.id));
 const lista = resto.length
-  ? `\n\n## Também no DOU de hoje\n\n${resto.map((a) => `- [${a.identifica}](${a.link})${a.ementa ? `: ${a.ementa.replace(/\s+/g, ' ')}` : ''}`).join('\n')}`
+  ? `\n\n## Também no DOU do dia\n\n${resto.map((a) => `- [${a.identifica}](${a.link}) (${a.orgao.split('/').pop().trim()})${a.ementa ? `: ${a.ementa.replace(/\s+/g, ' ')}` : ''}`).join('\n')}`
   : '';
 
 const yaml = (v) => JSON.stringify(v);

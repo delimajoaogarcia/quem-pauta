@@ -66,6 +66,6 @@ Revisão: o rascunho aparece em **Stare decisis** no Pages CMS. Um comentário `
 Seção de atualização normativa, em `src/content/iura/`, com página em `/iura-novit-curia`. Um rascunho por dia útil com publicação relevante na Seção 1 do DOU:
 
 - `.github/workflows/iura-novit-curia.yml` roda de segunda a sexta às 20h (Brasília) e também pela aba **Actions › Iura Novit Curia › Run workflow** (dá para escolher o dia; o modo `verificar` só lista os atos que passaram no filtro, sem gastar nada).
-- `automacao/iura-novit-curia/gerar.mjs` entra no INLABS da Imprensa Nacional (segredos `INLABS_EMAIL` e `INLABS_SENHA`), baixa o XML da Seção 1 (e da edição extra), filtra por espécie de ato sem IA, faz a triagem com a API (`triagem.md`) e redige o texto (`sistema.md`). A lista "Também no DOU de hoje" é montada pelo código, com número, ementa e link.
+- `automacao/iura-novit-curia/gerar.mjs` entra no INLABS da Imprensa Nacional (segredos `INLABS_EMAIL` e `INLABS_SENHA`), baixa o XML da Seção 1 (e da edição extra), filtra por espécie de ato sem IA, faz a triagem com a API (`triagem.md`) e redige o texto (`sistema.md`). A lista "Também no DOU do dia" é montada pelo código, com número, ementa e link.
 
 Revisão: igual ao *Stare decisis*, na coleção **Iura Novit Curia** do Pages CMS.
