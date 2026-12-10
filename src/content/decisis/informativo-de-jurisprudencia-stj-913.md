@@ -16,7 +16,7 @@ atualizado: 2026-12-10
 fontes:
   - nome: STJ, Informativo de Jurisprudência nº 913
     url: https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0913.cod.
-rascunho: false
+rascunho: true
 ---
 O Informativo de Jurisprudência nº 913 do Superior Tribunal de Justiça (STJ), publicado em 9 de dezembro de 2026, traz dez julgados. Este texto trata dos quatro de direito público: tributário, constitucional e a fiscalização do consumo pelo poder público.
 
