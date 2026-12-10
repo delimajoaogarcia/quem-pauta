@@ -12,6 +12,7 @@ const ativa = publicadosV.length >= MINIMO_VIDEOS;
 const videos = publicadosV.filter((e) => e.id !== atual).sort(recentes).slice(0, 3);
 const textos = [
   ...(await getCollection('analises', publicados)).map((e) => ({ e, href: `/avulsos/${e.id}`, secao: 'Avulso' })),
+  ...(await getCollection('obiter', publicados)).map((e) => ({ e, href: `/obiter-dictum/${e.id}`, secao: 'Obiter dictum' })),
   ...(await getCollection('notas', publicados)).map((e) => ({ e, href: `/notas-verbais/${e.id}`, secao: 'Nota verbal' })),
 ].sort((a, b) => recentes(a.e, b.e)).slice(0, 5);
 ---

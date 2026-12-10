@@ -327,6 +327,57 @@ content:
         label: Texto
         type: rich-text
 
+  - name: obiter
+    label: Obiter dictum
+    type: collection
+    path: src/content/obiter
+    format: yaml-frontmatter
+    filename:
+      template: '{primary}.md'
+      field: create
+    view:
+      primary: titulo
+      fields: [titulo, data, rascunho]
+      sort: [data, titulo]
+      default:
+        sort: data
+        order: desc
+    fields:
+      - name: titulo
+        label: Título
+        type: string
+        required: true
+      - name: destaque
+        label: Destaque
+        description: Trecho do título que ganha a linha de pauta. Copie exatamente como está no título.
+        type: string
+      - name: resumo
+        label: Resumo
+        description: Aparece nos cartões da página inicial e da seção.
+        type: text
+        required: true
+      - name: data
+        label: Data
+        type: date
+        required: true
+        options:
+          format: yyyy-MM-dd
+      - name: atualizado
+        label: Atualizado em
+        description: Se o texto não foi alterado depois de publicado, pode deixar igual à data acima ou apagar; o site ignora.
+        type: date
+        options:
+          format: yyyy-MM-dd
+      - name: rascunho
+        label: Rascunho (não aparece no site)
+        type: boolean
+        default: false
+      - name: body
+        label: Texto
+        type: rich-text
+        options:
+          media: imagens
+
   - name: videos
     label: Pedido de vista
     type: collection

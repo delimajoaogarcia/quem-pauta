@@ -73,6 +73,19 @@ const iura = defineCollection({
   }).transform((a) => ({ ...a, atualizado: a.atualizado && a.atualizado > a.data ? a.atualizado : undefined })),
 });
 
+// Obiter dictum: coluna de textos autorais de João Garcia de Lima, de tom reflexivo; sem fontes obrigatórias
+const obiter = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: './src/content/obiter' }),
+  schema: z.object({
+    titulo: z.string(),
+    destaque: vazio(z.string().optional()),
+    resumo: z.string(),
+    data: z.coerce.date(),
+    atualizado: vazio(z.coerce.date().optional()),
+    rascunho: z.boolean().default(false),
+  }).transform((a) => ({ ...a, atualizado: a.atualizado && a.atualizado > a.data ? a.atualizado : undefined })),
+});
+
 const videos = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/videos' }),
   schema: z.object({
@@ -87,4 +100,4 @@ const videos = defineCollection({
 });
 
 
-export const collections = { analises, notas, decisis, iura, videos };
+export const collections = { analises, notas, decisis, iura, obiter, videos };

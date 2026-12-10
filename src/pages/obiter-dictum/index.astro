@@ -1,0 +1,21 @@
+---
+import Base from '../../layouts/Base.astro';
+import { getCollection } from 'astro:content';
+import { dataBR } from '../../lib';
+const itens = (await getCollection('obiter', (e) => !e.data.rascunho)).sort((a, b) => b.data.data.valueOf() - a.data.data.valueOf());
+---
+<Base titulo="Obiter dictum" descricao="Coluna de João Garcia de Lima: textos autorais, de tom reflexivo, sobre política, direito e o país.">
+  <section class="qp-abre">
+    <div class="qp-chapeu">Coluna · João Garcia de Lima</div>
+    <h1><em>Obiter <span class="qp-pauta">dictum</span></em></h1>
+  </section>
+  {itens.length
+    ? <div class="qp-grade">{itens.map((item) => (
+        <article class="qp-card">
+          <a href={`/obiter-dictum/${item.id}`}><h3>{item.data.titulo}</h3></a>
+          <p>{item.data.resumo}</p>
+          <p>{item.data.atualizado ? `Atualizado em ${dataBR(item.data.atualizado)}` : dataBR(item.data.data)}</p>
+        </article>
+      ))}</div>
+    : <p class="qp-aviso">Os primeiros textos estão a caminho.</p>}
+</Base>

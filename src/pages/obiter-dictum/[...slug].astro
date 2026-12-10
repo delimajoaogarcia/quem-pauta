@@ -1,0 +1,26 @@
+---
+import Base from '../../layouts/Base.astro';
+import Titulo from '../../components/Titulo.astro';
+import Recomendacoes from '../../components/Recomendacoes.astro';
+import { getCollection, render } from 'astro:content';
+import { dataBR } from '../../lib';
+export async function getStaticPaths() {
+  const itens = await getCollection('obiter', (e) => !e.data.rascunho);
+  return itens.map((item) => ({ params: { slug: item.id }, props: { item } }));
+}
+const { item } = Astro.props;
+const a = item.data;
+const { Content } = await render(item);
+---
+<Base titulo={a.titulo} descricao={a.resumo}>
+  <div class="qp-com-coluna">
+  <article class="qp-artigo">
+    <div class="qp-chapeu"><a href="/obiter-dictum"><em>Obiter dictum</em></a></div>
+    <Titulo texto={a.titulo} destaque={a.destaque} />
+    <p class="qp-texto" style="font-size:19px">{a.resumo}</p>
+    <div class="qp-meta">Por João Garcia de Lima · {dataBR(a.data)}{a.atualizado && ` · atualizado em ${dataBR(a.atualizado)}`}</div>
+    <Content />
+  </article>
+  <Recomendacoes atual={item.id} />
+  </div>
+</Base>

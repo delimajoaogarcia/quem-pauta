@@ -11,6 +11,7 @@ const analises = (await getCollection('analises', (e) => !e.data.rascunho)).sort
 const notas = (await getCollection('notas', (e) => !e.data.rascunho)).sort(porData);
 const decisis = ordenarDecisis(await getCollection('decisis', (e) => !e.data.rascunho));
 const iura = (await getCollection('iura', (e) => !e.data.rascunho)).sort(porData);
+const obiter = (await getCollection('obiter', (e) => !e.data.rascunho)).sort(porData);
 const [novo, ...outros] = videos;
 ---
 <Base>
@@ -57,6 +58,19 @@ const [novo, ...outros] = videos;
         <article class="qp-card">
           <small><span class="qp-etiqueta">{item.data.edicao ?? 'DOU'}</span></small>
           <a href={`/iura-novit-curia/${item.id}`}><h3>{item.data.titulo}</h3></a>
+          <p>{item.data.atualizado ? `Atualizado em ${dataBR(item.data.atualizado)}` : dataBR(item.data.data)}</p>
+        </article>
+      ))}</div>
+    </section>
+  )}
+
+  {obiter.length > 0 && (
+    <section class="qp-secao">
+      <header><h2><em>Obiter dictum</em></h2><a href="/obiter-dictum">Todos os textos</a></header>
+      <div class="qp-grade">{obiter.slice(0, 3).map((item) => (
+        <article class="qp-card">
+          <small><span class="qp-etiqueta">João Garcia de Lima</span></small>
+          <a href={`/obiter-dictum/${item.id}`}><h3>{item.data.titulo}</h3></a>
           <p>{item.data.atualizado ? `Atualizado em ${dataBR(item.data.atualizado)}` : dataBR(item.data.data)}</p>
         </article>
       ))}</div>
