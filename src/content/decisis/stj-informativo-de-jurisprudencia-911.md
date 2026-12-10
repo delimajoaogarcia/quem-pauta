@@ -1,19 +1,22 @@
 ---
-titulo: "STJ impede Judiciário de reduzir multa do Banco Central e traz mais 3 julgados"
-resumo: "O Superior Tribunal de Justiça decidiu que a Justiça não pode reduzir uma multa do Banco Central aplicada dentro dos limites da lei. Também decidiu que dano a imóvel tombado gera dano moral coletivo sem prova de abalo à coletividade, e aceitou analisar dois temas sobre contribuição previdenciária."
+titulo: STJ impede Judiciário de reduzir multa do Banco Central e traz mais 3 julgados
+resumo: >-
+  O Superior Tribunal de Justiça decidiu que a Justiça não pode reduzir uma
+  multa do Banco Central aplicada dentro dos limites da lei. Também decidiu que
+  dano a imóvel tombado gera dano moral coletivo sem prova de abalo à
+  coletividade, e aceitou analisar dois temas sobre contribuição previdenciária.
 tribunal: STJ
-publicacao: "Informativo de Jurisprudência"
+publicacao: Informativo de Jurisprudência
 edicao: "911"
-periodo: ""
 data: 2026-12-10
+atualizado: 2026-12-10
 fontes:
-  - nome: "STJ, Informativo de Jurisprudência nº 911"
-    url: "https://ww2.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0911.cod.&from=feed"
-  - nome: "Documento da edição (PDF)"
-    url: "https://scon.stj.jus.br/SCON/GetPDFINFJ?edicao=0911"
-rascunho: true
+  - nome: STJ, Informativo de Jurisprudência nº 911
+    url: https://ww2.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0911.cod.&from=feed
+  - nome: Documento da edição (PDF)
+    url: https://scon.stj.jus.br/SCON/GetPDFINFJ?edicao=0911
+rascunho: false
 ---
-
 <!-- LACUNAS para o revisor (não aparece no site):
 O informativo não indica período de cobertura, apenas a data de 24 de novembro de 2026. Por isso o campo período ficou vazio. Os dois temas de relevância (1486 e 1487) só registram a admissão da controvérsia, sem decisão de mérito. O Tema repetitivo 929 (Corte Especial, por maioria) foi excluído por ser classificado como direito do consumidor. O caso concreto envolve descontos de banco nos proventos de um aposentado, uma disputa entre particulares; vale conferir a exclusão. A explicação do regime de relevância da questão federal ficou restrita ao que o informativo diz (uniformizar o entendimento). As manchetes do portal oficial estavam indisponíveis.
 -->
