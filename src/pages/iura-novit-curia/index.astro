@@ -4,7 +4,7 @@ import { getCollection } from 'astro:content';
 import { dataBR } from '../../lib';
 const itens = (await getCollection('iura', (e) => !e.data.rascunho)).sort((a, b) => b.data.data.valueOf() - a.data.data.valueOf());
 ---
-<Base titulo="Iura Novit Curia" descricao="Atualização normativa: leis, medidas provisórias, decretos e atos de agências reguladoras publicados no Diário Oficial da União, em português direto e com link para o ato.">
+<Base titulo="Iura Novit Curia" descricao="Atualização normativa: leis, medidas provisórias, decretos e atos de agências reguladoras publicados no Diário Oficial da União, em linguagem objetiva e com link para o ato.">
   <section class="qp-abre">
     <div class="qp-chapeu">Atualização normativa · Diário Oficial da União</div>
     <h1><em>Iura Novit <span class="qp-pauta">Curia</span></em></h1>

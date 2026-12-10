@@ -5,6 +5,6 @@ import { getCollection } from 'astro:content';
 import { ordenarDecisis } from '../../lib';
 const itens = ordenarDecisis(await getCollection('decisis', (e) => !e.data.rascunho));
 ---
-<Base titulo="Stare decisis" descricao="Informativos de jurisprudência do STF, STJ, TSE, TCU, CJF, CNJ e CNMP, em português direto e com link para o documento oficial.">
+<Base titulo="Stare decisis" descricao="Informativos de jurisprudência do STF, STJ, TSE, TCU, CJF, CNJ e CNMP, em linguagem objetiva e com link para o documento oficial.">
   <ListaDecisis itens={itens} />
 </Base>
