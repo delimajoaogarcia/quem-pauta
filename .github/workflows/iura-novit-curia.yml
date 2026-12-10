@@ -42,7 +42,7 @@ jobs:
       - name: Ler o DOU e gerar o rascunho
         working-directory: automacao/iura-novit-curia
         env:
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY_IURA || secrets.ANTHROPIC_API_KEY }}  # chave própria da seção, se existir
           INLABS_EMAIL: ${{ secrets.INLABS_EMAIL }}
           INLABS_SENHA: ${{ secrets.INLABS_SENHA }}
           MODO: ${{ inputs.modo || 'gerar' }}

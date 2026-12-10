@@ -60,6 +60,8 @@ async function baixarSecao(sessao, secao) {
   if (r.status === 404) return null;
   if (!r.ok) throw new Error(`${r.status} ao baixar ${secao}`);
   const bytes = new Uint8Array(await r.arrayBuffer());
+  // Sem edição extra no dia, o INLABS devolve uma página HTML em vez de 404
+  if (!(bytes[0] === 0x50 && bytes[1] === 0x4b) && secao === 'DO1E') return null;
   if (!(bytes[0] === 0x50 && bytes[1] === 0x4b)) throw new Error(`${secao}: o INLABS devolveu uma página em vez do zip (sessão expirada?)`);
   return unzipSync(bytes);
 }
