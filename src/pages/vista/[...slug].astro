@@ -17,14 +17,14 @@ const outros = (await getCollection('videos')).filter((o) => o.id !== item.id)
 ---
 <Base titulo={v.titulo} descricao={v.resumo} imagem={capaDe(v)}>
   <article style="margin:var(--s7) 0">
-    <div class="qp-chapeu">Vídeo{v.duracao && ` · ${v.duracao}`}</div>
+    <div class="qp-chapeu">{player ? <>Vídeo{v.duracao && ` · ${v.duracao}`}</> : 'Em breve'}</div>
     <Titulo texto={v.titulo} destaque={v.titulo.split(' ').slice(-2).join(' ')} />
     {player
       ? <iframe class="qp-video" src={player} title={v.titulo} allow="autoplay; fullscreen; picture-in-picture; web-share" allowfullscreen referrerpolicy="no-referrer-when-downgrade" loading="lazy"></iframe>
       : <div class="qp-video-capa" style={`background-image:url(${capaDe(v)})`} role="img" aria-label="Vídeo em breve"></div>}
     <div class="qp-artigo" style="margin-top:var(--s5)">
       {v.resumo && <p class="qp-texto" style="font-size:19px">{v.resumo}</p>}
-      <div class="qp-meta">Publicado em {dataBR(v.data)}{!player && ' · em breve'}</div>
+      {player && <div class="qp-meta">Publicado em {dataBR(v.data)}</div>}
       <Content />
     </div>
   </article>

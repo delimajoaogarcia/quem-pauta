@@ -1,13 +1,13 @@
 ---
-import { dataBR, capaDe } from '../lib';
+import { dataBR, capaDe, playerDe } from '../lib';
 const { video } = Astro.props;
 const v = video.data;
 ---
 <article class="qp-card">
   <a href={`/vista/${video.id}`}>
     <span class="qp-video-capa" style={`background-image:url(${capaDe(v)})`} role="img" aria-label={`Capa do vídeo ${v.titulo}`}></span>
-    <small>Vídeo{v.duracao && ` · ${v.duracao}`}</small>
+    <small>{playerDe(v) ? <>Vídeo{v.duracao && ` · ${v.duracao}`}</> : 'Em breve'}</small>
     <h3>{v.titulo}</h3>
   </a>
-  <p>{dataBR(v.data)}</p>
+  {playerDe(v) && <p>{dataBR(v.data)}</p>}
 </article>

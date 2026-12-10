@@ -4,6 +4,7 @@ import Titulo from '../components/Titulo.astro';
 import CartaoVideo from '../components/CartaoVideo.astro';
 import CartaoAnalise from '../components/CartaoAnalise.astro';
 import { getCollection } from 'astro:content';
+import { playerDe } from '../lib';
 const porData = (a: any, b: any) => b.data.data.valueOf() - a.data.data.valueOf();
 const videos = (await getCollection('videos')).sort(porData);
 const analises = (await getCollection('analises', (e) => !e.data.rascunho)).sort(porData);
@@ -12,11 +13,11 @@ const [novo, ...outros] = videos;
 <Base>
   {novo && (
     <section class="qp-abre">
-      <div class="qp-chapeu">Vídeo novo{novo.data.duracao && ` · ${novo.data.duracao}`}</div>
+      <div class="qp-chapeu">{playerDe(novo.data) ? <>Vídeo novo{novo.data.duracao && ` · ${novo.data.duracao}`}</> : 'Vídeo em breve'}</div>
       <Titulo texto={novo.data.titulo} destaque={novo.data.titulo.split(' ').slice(-2).join(' ')} />
       {novo.data.resumo && <p class="qp-texto">{novo.data.resumo}</p>}
       <div class="qp-acoes">
-        <a class="qp-btn" href={`/vista/${novo.id}`}>Assistir</a>
+        <a class="qp-btn" href={`/vista/${novo.id}`}>{playerDe(novo.data) ? 'Assistir' : 'Saiba mais'}</a>
       </div>
     </section>
   )}
@@ -28,8 +29,10 @@ const [novo, ...outros] = videos;
 
   <blockquote class="qp-citacao">“Quem controla a pauta controla o que nem chega a ser votado.”</blockquote>
 
-  <section class="qp-secao">
-    <header><h2>Pedido de vista</h2><a href="/vista">Todos os vídeos</a></header>
-    <div class="qp-grade">{outros.slice(0, 3).map((v) => <CartaoVideo video={v} />)}</div>
-  </section>
+  {outros.length > 0 && (
+    <section class="qp-secao">
+      <header><h2>Pedido de vista</h2><a href="/vista">Todos os vídeos</a></header>
+      <div class="qp-grade">{outros.slice(0, 3).map((v) => <CartaoVideo video={v} />)}</div>
+    </section>
+  )}
 </Base>
