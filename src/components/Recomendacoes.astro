@@ -1,0 +1,39 @@
+---
+import { getCollection } from 'astro:content';
+import { dataBR, capaDe, playerDe } from '../lib';
+const { atual } = Astro.props; // id do item aberto, para não recomendá-lo
+const publicados = (e) => !e.data.rascunho && e.id !== atual;
+const recentes = (a, b) => b.data.data.valueOf() - a.data.data.valueOf();
+// só entram vídeos já publicados (com player); o mais recente vai em destaque
+const videos = (await getCollection('videos', (e) => e.id !== atual && playerDe(e.data))).sort(recentes).slice(0, 3);
+const textos = [
+  ...(await getCollection('analises', publicados)).map((e) => ({ e, href: `/avulsos/${e.id}`, secao: 'Avulso' })),
+  ...(await getCollection('notas', publicados)).map((e) => ({ e, href: `/notas-verbais/${e.id}`, secao: 'Nota verbal' })),
+].sort((a, b) => recentes(a.e, b.e)).slice(0, 5);
+---
+<aside class="qp-coluna" aria-label="Recomendações">
+  {videos.length > 0 && (
+    <section>
+      <div class="qp-chapeu">Pedido de vista</div>
+      <ul>
+        {videos.map((v, i) => (
+          <li class={i === 0 ? 'qp-rec-video qp-rec-destaque' : 'qp-rec-video'}><a href={`/vista/${v.id}`}>
+            <span class="qp-rec-capa" style={`background-image:url(${capaDe(v.data)})`}></span>
+            <small>{dataBR(v.data.data)}{i === 0 && v.data.duracao && ` · ${v.data.duracao}`}</small>
+            <strong>{v.data.titulo}</strong>
+          </a></li>
+        ))}
+      </ul>
+    </section>
+  )}
+  {textos.length > 0 && (
+    <section>
+      <div class="qp-chapeu">Outros textos</div>
+      <ul>
+        {textos.map(({ e, href, secao }) => (
+          <li><a href={href}><small>{secao} · {dataBR(e.data.data)}</small><strong>{e.data.titulo}</strong></a></li>
+        ))}
+      </ul>
+    </section>
+  )}
+</aside>
