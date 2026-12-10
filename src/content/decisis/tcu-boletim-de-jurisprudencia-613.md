@@ -1,17 +1,21 @@
 ---
-titulo: "TCU exige motivação para chamamento presencial no Sistema S e mais 5 julgados"
-resumo: "O Boletim de Jurisprudência nº 613 do Tribunal de Contas da União reúne decisões das sessões de 17 e 18 de novembro de 2026. As decisões tratam de licitação no Sistema S, de prescrição ligada a processos criminais, de sanções a responsável falecido e de quem pode participar dos processos do Tribunal."
+titulo: TCU exige motivação para chamamento presencial no Sistema S e mais 5 julgados
+resumo: >-
+  O Boletim de Jurisprudência nº 613 do Tribunal de Contas da União reúne
+  decisões das sessões de 17 e 18 de novembro de 2026. As decisões tratam de
+  licitação no Sistema S, de prescrição ligada a processos criminais, de sanções
+  a responsável falecido e de quem pode participar dos processos do Tribunal.
 tribunal: TCU
-publicacao: "Boletim de Jurisprudência"
+publicacao: Boletim de Jurisprudência
 edicao: "613"
-periodo: "17 e 18 de novembro de 2026"
+periodo: 17 e 18 de novembro de 2026
 data: 2026-12-10
+atualizado: 2026-12-10
 fontes:
-  - nome: "TCU, Boletim de Jurisprudência nº 613"
-    url: "https://contas.tcu.gov.br/egestao/ObterDocumentoSisdoc?codArqCatalogado=34163777"
-rascunho: true
+  - nome: TCU, Boletim de Jurisprudência nº 613
+    url: https://contas.tcu.gov.br/egestao/ObterDocumentoSisdoc?codArqCatalogado=34163777
+rascunho: false
 ---
-
 <!-- LACUNAS para o revisor (não aparece no site):
 O boletim informa apenas as sessões (17 e 18 de novembro de 2026), sem a data exata de cada acórdão, e não diz se as decisões foram unânimes ou por maioria. A contagem usou acórdãos (8) como julgados; a edição tem 10 enunciados, pois os Acórdãos 3156/2026 e 5469/2026 aparecem duas vezes cada. Os enunciados de processo interno do TCU e os que aplicam regras penais ou civis à prescrição e à representação processual foram tratados como direito público por se referirem ao controle externo; o revisor pode conferir. Nenhuma manchete do portal se refere aos julgados desta edição. O próprio boletim avisa que os enunciados não são resumo oficial das decisões.
 -->
