@@ -1,11 +1,11 @@
 ---
 titulo: Congresso pauta a LDO de 2027 fora do prazo e atrás de 28 vetos
-destaque: Congresso pauta
+destaque: Congresso pauta a LDO de 2027
 resumo: >-
-  O projeto da LDO 2027, enviado pelo Executivo e relatado na CMO pelo senador
-  Eduardo Gomes, chega ao Plenário do Congresso em 10 de dezembro de 2026,
-  quase cinco meses depois do prazo constitucional. Na pauta, ele vem depois
-  de 28 vetos que trancam a sessão.
+  Sessão conjunta desta quinta-feira (10/12) analisará o projeto da LDO 2027,
+  enviado pelo Executivo e relatado na CMO pelo senador Eduardo Gomes, e que
+  chega ao Plenário do Congresso quase cinco meses depois do prazo
+  constitucional. Na pauta, ele vem depois de 28 vetos que trancam a sessão.
 editoria: Análise
 poder: Legislativo
 data: 2026-12-10
@@ -15,7 +15,9 @@ fontes:
     url: https://www.congressonacional.leg.br/sessoes/agenda-do-congresso-nacional/-/pauta/607294
   - nome: Agência Senado (texto da Agência Câmara), CMO aprova a LDO de 2027
     url: https://www12.senado.leg.br/noticias/materias/2026/12/09/comissao-mista-de-orcamento-aprova-lei-de-diretrizes-orcamentarias
-  - nome: Agência Senado, Congresso pode votar nesta quinta projeto da LDO e 28 vetos
+  - nome: >-
+      Agência Senado, Congresso pode votar nesta quinta projeto da LDO e 28
+      vetos
     url: https://www12.senado.leg.br/noticias/materias/2026/12/09/congresso-pode-votar-nesta-quinta-projeto-da-ldo-e-28-vetos-presidenciais
   - nome: Congresso Nacional, página da LDO 2027 (PLN 2/2026)
     url: https://www.congressonacional.leg.br/web/orcamento/acompanhe/diretrizes-orcamentarias/-/ldo/2027
