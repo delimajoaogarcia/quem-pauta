@@ -16,6 +16,8 @@
 .qp-artigo blockquote{font:italic 600 24px/1.3 var(--f-titulo);border-left:6px solid var(--accent);padding-left:var(--s4);margin:var(--s6) 0}
 .qp-fontes{border-top:2px solid var(--ink);margin-top:var(--s7);padding-top:var(--s3)}
 .qp-fontes ol{font-size:var(--t-peq);color:var(--mute);padding-left:20px}
+.qp-nota-atualizacao{border-left:4px solid var(--accent);margin-top:var(--s6);padding:var(--s2) var(--s4)}
+.qp-nota-atualizacao .qp-texto{margin:4px 0 0;font-size:var(--t-peq)}
 .qp-lista{list-style:none;padding:0;margin:0}
 .qp-lista li{border-top:1px solid var(--rule);padding:var(--s4) 0;display:flex;justify-content:space-between;gap:var(--s4);align-items:baseline;flex-wrap:wrap}
 .qp-poderes{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:var(--s5);margin:var(--s5) 0}

@@ -21,6 +21,12 @@ const { Content } = await render(item);
     <p class="qp-texto" style="font-size:19px">{a.resumo}</p>
     <div class="qp-meta">Publicado em {dataBR(a.data)}{a.atualizado && ` · atualizado em ${dataBR(a.atualizado)}`}</div>
     <Content />
+    {a.nota && (
+      <aside class="qp-nota-atualizacao">
+        <div class="qp-chapeu">Nota de atualização</div>
+        <p class="qp-texto">{a.nota}</p>
+      </aside>
+    )}
     {a.fontes.length > 0 && (
       <section class="qp-fontes">
         <div class="qp-chapeu">Fontes</div>

@@ -68,6 +68,10 @@ content:
         type: date
         options:
           format: yyyy-MM-dd
+      - name: nota
+        label: Nota de atualização
+        description: Se mudar o conteúdo de um texto já publicado, diga aqui o que mudou e quando (ex.: "Atualizado em 10/12, 8h: incluída a justificativa oficial dos vetos."). Aparece no fim do texto.
+        type: text
       - name: fontes
         label: Fontes
         type: object

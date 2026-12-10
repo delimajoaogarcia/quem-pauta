@@ -14,6 +14,7 @@ const analises = defineCollection({
     poder: vazio(z.enum(['Executivo', 'Legislativo', 'Judiciário']).optional()), // Poder central do texto
     data: z.coerce.date(),
     atualizado: vazio(z.coerce.date().optional()),
+    nota: vazio(z.string().optional()), // nota de atualização visível ao leitor: o que mudou e quando
     fontes: vazio(z.array(z.object({ nome: z.string(), url: vazio(z.string().url().optional()) })).default([])),
     rascunho: z.boolean().default(false),
   // O painel preenche "Atualizado em" com a data do dia: só vale se for depois da publicação
