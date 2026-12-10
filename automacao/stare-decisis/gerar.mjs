@@ -1,0 +1,306 @@
+// Stare decisis: verifica os informativos oficiais e grava um rascunho por edição nova.
+//
+// Uso:  node gerar.mjs            verifica e gera (precisa de ANTHROPIC_API_KEY)
+//       MODO=verificar node gerar.mjs   só lista o que encontraria, sem chamar a API nem gravar nada
+//
+// Na primeira vez (estado vazio), pega só a edição mais recente de cada fonte.
+// Depois, gera as edições que ainda não estão em estado.json (no máximo 3 por fonte por rodada).
+
+import fs from 'node:fs/promises';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+import Anthropic from '@anthropic-ai/sdk';
+import { parse } from 'node-html-parser';
+import { extractText, getDocumentProxy } from 'unpdf';
+
+const AQUI = path.dirname(fileURLToPath(import.meta.url));
+const RAIZ = path.resolve(AQUI, '../..');
+const PASTA_TEXTOS = path.join(RAIZ, 'src/content/decisis');
+const ARQ_ESTADO = path.join(AQUI, 'estado.json');
+const MODO = process.env.MODO ?? 'gerar';
+const MAX_POR_FONTE = 3;
+const MODELO = 'claude-opus-5-5';
+const UA = 'Mozilla/5.0 (compatible; QuemPautaBot/1.0; +https://quempauta.com.br/sobre)';
+
+// ---------- utilidades ----------
+
+async function baixar(url) {
+  const r = await fetch(url, { headers: { 'user-agent': UA, accept: '*/*' }, redirect: 'follow' });
+  if (!r.ok) throw new Error(`${r.status} em ${url}`);
+  const tipo = r.headers.get('content-type') ?? '';
+  const bytes = new Uint8Array(await r.arrayBuffer());
+  return { tipo, bytes, url: r.url };
+}
+
+// Decodifica HTML respeitando o charset (páginas antigas do STF usam windows-1252)
+function decodificar({ tipo, bytes }) {
+  let charset = /charset=([\w-]+)/i.exec(tipo)?.[1];
+  if (!charset) {
+    const cabeca = new TextDecoder('latin1').decode(bytes.slice(0, 2048));
+    charset = /charset=["']?([\w-]+)/i.exec(cabeca)?.[1];
+  }
+  try { return new TextDecoder(charset ?? 'utf-8').decode(bytes); }
+  catch { return new TextDecoder('utf-8').decode(bytes); }
+}
+
+const ehPdf = (d) => d.tipo.includes('pdf') || (d.bytes[0] === 0x25 && d.bytes[1] === 0x50 && d.bytes[2] === 0x44 && d.bytes[3] === 0x46);
+const absoluto = (href, base) => { try { return new URL(href, base).href; } catch { return null; } };
+const slugify = (s) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+const hojeBR = () => new Date(Date.now() - 3 * 3600e3).toISOString().slice(0, 10);
+
+// Extrai texto e links de um documento baixado
+async function conteudo(doc) {
+  if (ehPdf(doc)) {
+    const pdf = await getDocumentProxy(doc.bytes);
+    const { text } = await extractText(pdf, { mergePages: true });
+    const links = [...new Set(text.match(/https?:\/\/[^\s)>\]"]+/g) ?? [])];
+    return { texto: text, links, pdf: doc.bytes };
+  }
+  const html = parse(decodificar(doc));
+  const links = [...new Set(html.querySelectorAll('a').map((a) => absoluto(a.getAttribute('href') ?? '', doc.url)).filter((u) => u && u.startsWith('http')))];
+  html.querySelectorAll('script,style,nav,header,footer').forEach((n) => n.remove());
+  return { texto: html.structuredText, links };
+}
+
+
+// Lista de PDFs numa página de listagem: devolve da edição mais recente para a mais antiga.
+// A ordem vem do ano e do número lidos no texto do link ou no endereço; sem número, vale a ordem da página.
+async function listaDePdfs(pagina, filtro, { tribunal, publicacao }) {
+  const d = await baixar(pagina);
+  const html = parse(decodificar(d));
+  const vistos = new Set();
+  const lista = [];
+  html.querySelectorAll('a').forEach((a, pos) => {
+    const href = absoluto(a.getAttribute('href') ?? '', d.url);
+    if (!href || !filtro.test(href) || vistos.has(href)) return;
+    vistos.add(href);
+    const texto = `${a.text} ${a.getAttribute('title') ?? ''} ${decodeURIComponent(href.split('/').pop())}`;
+    const num = /n[º°o.]*\s*-?\s*(\d{1,4})/i.exec(texto)?.[1] ?? /(?:edi[cç][aã]o|boletim|informativo)[^\d]{0,12}(\d{1,4})/i.exec(texto)?.[1] ?? '';
+    const ano = /(20\d\d)/.exec(texto)?.[1] ?? '';
+    lista.push({ id: href, tribunal, publicacao, edicao: num ? String(Number(num)) : '', url: href, pagina: href, chave: Number(ano || 0) * 1e4 + Number(num || 0), pos });
+  });
+  const ordenavel = lista.every((x) => x.chave > 0);
+  return ordenavel ? lista.sort((x, y) => y.chave - x.chave) : lista;
+}
+
+// ---------- fontes ----------
+// Cada fonte devolve as edições disponíveis, da mais recente para a mais antiga:
+// { id, tribunal, publicacao, edicao, url (documento a ler), pagina (link para o leitor) }
+
+const FONTES = {
+  // STF: páginas HTML numeradas em sequência; procura a partir da última vista
+  async stf(estado) {
+    const base = (n) => `https://www.stf.jus.br/arquivo/informativo/documento/informativo${n}.htm`;
+    let n = estado.ultimo ?? 1239;
+    const achadas = [];
+    for (let tentativas = 0; tentativas < 6; tentativas++) {
+      const prox = n + 1;
+      try {
+        const d = await baixar(base(prox));
+        if (!/informativo/i.test(decodificar(d))) break;
+        achadas.unshift({ id: String(prox), tribunal: 'STF', publicacao: 'Informativo STF', edicao: String(prox), url: base(prox), pagina: base(prox) });
+        n = prox;
+      } catch { break; }
+    }
+    if (!estado.ultimo && !achadas.length) achadas.push({ id: String(n), tribunal: 'STF', publicacao: 'Informativo STF', edicao: String(n), url: base(n), pagina: base(n) });
+    return achadas;
+  },
+
+  // STJ: feed RSS oficial; o texto vem do PDF da edição
+  async stj() {
+    const d = await baixar('https://processo.stj.jus.br/jurisprudencia/externo/InformativoFeed');
+    const xml = parse(decodificar(d), { lowerCaseTagName: true });
+    return xml.querySelectorAll('item').map((it) => {
+      const titulo = it.querySelector('title')?.text.trim() ?? '';
+      const pagina = (it.querySelector('link')?.text || it.querySelector('guid')?.text || '').trim();
+      const num = /n\.?\s*(\d+)/i.exec(titulo)?.[1];
+      if (!num) return null;
+      const ed = num.padStart(4, '0');
+      return { id: num, tribunal: 'STJ', publicacao: 'Informativo de Jurisprudência', edicao: String(Number(num)),
+        url: `https://scon.stj.jus.br/SCON/GetPDFINFJ?edicao=${ed}`, pagina: pagina || `https://scon.stj.jus.br/SCON/GetPDFINFJ?edicao=${ed}` };
+    }).filter(Boolean);
+  },
+
+  // TSE: página anual com a lista de edições (PDF)
+  async tse() {
+    const ano = new Date().getFullYear();
+    const pag = `https://www.tse.jus.br/jurisprudencia/informativo-tse/informativos-de-jurisprudencia-do-tse-infojur-tse-ano-${ano - 1998}-${ano}`;
+    const d = await baixar(pag);
+    const html = parse(decodificar(d));
+    const itens = html.querySelectorAll('a')
+      .map((a) => ({ href: absoluto(a.getAttribute('href') ?? '', d.url), texto: a.text.trim() }))
+      .filter((a) => a.href && a.href.includes('/informativo-tse/arquivos/'));
+    const vistos = new Set();
+    const lista = [];
+    for (const a of itens) {
+      if (vistos.has(a.href)) continue;
+      vistos.add(a.href);
+      const num = /n[º°o.]*\s*(\d+)/i.exec(a.texto)?.[1] ?? /no?-?(\d+)/i.exec(a.href.split('/').pop())?.[1];
+      lista.push({ id: a.href, tribunal: 'TSE', publicacao: 'Informativo TSE', edicao: num ? String(Number(num)) : '', url: a.href, pagina: a.href });
+    }
+    // a página lista da mais antiga para a mais recente
+    return lista.reverse();
+  },
+
+  // TCU: Boletim de Jurisprudência, listado no portal com links para PDF
+  async tcu() {
+    const d = await baixar('https://portal.tcu.gov.br/jurisprudencia');
+    const html = parse(decodificar(d));
+    const lista = [];
+    const vistos = new Set();
+    for (const a of html.querySelectorAll('a')) {
+      const href = absoluto(a.getAttribute('href') ?? '', d.url);
+      if (!href || !/ObterDocumentoSisdoc\?codArqCatalogado=\d+$/.test(href) || vistos.has(href)) continue;
+      vistos.add(href);
+      // o número da edição fica no texto em volta do link
+      let no = a.parentNode, texto = '';
+      for (let i = 0; i < 4 && no; i++, no = no.parentNode) { texto = no.text; if (/n[º°]\s*\d+/i.test(texto)) break; }
+      if (!/boletim de jurisprud/i.test(texto) && !/boletim de jurisprud/i.test(html.text)) continue;
+      const num = /n[º°]\s*(\d+)/i.exec(texto)?.[1] ?? '';
+      lista.push({ id: href, tribunal: 'TCU', publicacao: 'Boletim de Jurisprudência', edicao: num, url: href, pagina: href });
+    }
+    return lista.sort((x, y) => Number(y.edicao || 0) - Number(x.edicao || 0));
+  },
+
+  // CJF: Boletim da Turma Nacional de Uniformização (TNU), em PDF
+  async cjf() {
+    return listaDePdfs('https://www.cjf.jus.br/cjf/corregedoria-da-justica-federal/turma-nacional-de-uniformizacao/publicacoes-1/boletim-tnu-1',
+      /boletim.*(\.pdf|\/view|\/at_download)/i, { tribunal: 'CJF', publicacao: 'Boletim da TNU' });
+  },
+
+  // CNJ: Informativo de Jurisprudência, lista em atos.cnj.jus.br com links para PDF
+  async cnj() {
+    return listaDePdfs('https://atos.cnj.jus.br/jurisprudencia', /atos\.cnj\.jus\.br\/files\/.+\.pdf$/i,
+      { tribunal: 'CNJ', publicacao: 'Informativo de Jurisprudência do CNJ' });
+  },
+
+  // CNMP: Boletim da Sessão, publicado depois de cada sessão do Plenário (presencial e virtual)
+  async cnmp() {
+    const base = 'https://cnmp.mp.br/portal/institucional/comissoes/comissao-de-acompanhamento-legislativo-e-jurisprudencia/jurisprudenciacalj/';
+    const filtro = /\/images\/CALJ\/.*\.pdf$/i;
+    const [pres, virt] = await Promise.all([
+      listaDePdfs(base + 'boletim-da-sessao', filtro, { tribunal: 'CNMP', publicacao: 'Boletim da Sessão' }),
+      listaDePdfs(base + 'boletim-da-sessao-virtual', filtro, { tribunal: 'CNMP', publicacao: 'Boletim da Sessão Virtual' }).catch(() => []),
+    ]);
+    return [...pres.slice(0, 1), ...virt.slice(0, 1), ...pres.slice(1), ...virt.slice(1)];
+  },
+};
+
+// ---------- geração ----------
+
+const ESQUEMA = {
+  type: 'object',
+  additionalProperties: false,
+  required: ['titulo', 'resumo', 'publicacao', 'edicao', 'periodo', 'texto', 'lacunas'],
+  properties: {
+    titulo: { type: 'string' },
+    resumo: { type: 'string' },
+    publicacao: { type: 'string' },
+    edicao: { type: 'string' },
+    periodo: { type: 'string' },
+    texto: { type: 'string' },
+    lacunas: { type: 'string' },
+  },
+};
+
+async function gerarTexto(client, sistema, edicao, doc) {
+  const pouco = doc.texto.trim().length < 800; // PDF escaneado ou extração falhou: manda o PDF inteiro
+  const cabecalho = `Tribunal: ${edicao.tribunal}\nPublicação: ${edicao.publicacao}\nEdição: ${edicao.edicao || 'ver documento'}\nEndereço oficial: ${edicao.pagina}\n\nLinks que aparecem no documento:\n${[edicao.pagina, ...doc.links].join('\n')}`;
+  const conteudoUsuario = pouco && doc.pdf
+    ? [
+        { type: 'document', source: { type: 'base64', media_type: 'application/pdf', data: Buffer.from(doc.pdf).toString('base64') } },
+        { type: 'text', text: cabecalho },
+      ]
+    : [{ type: 'text', text: `${cabecalho}\n\n--- TEXTO DO INFORMATIVO ---\n${doc.texto}` }];
+
+  const resposta = await client.beta.messages.create({
+    model: MODELO,
+    max_tokens: 16000,
+    betas: ['server-side-fallback-2026-07-01'],
+    fallbacks: 'default',
+    // Sistema fixo com cache: a partir do segundo informativo da rodada, sai a 5% do preço
+    system: [{ type: 'text', text: sistema, cache_control: { type: 'ephemeral' } }],
+    output_config: { effort: 'medium', format: { type: 'json_schema', schema: ESQUEMA } },
+    messages: [{ role: 'user', content: conteudoUsuario }],
+  });
+  if (resposta.stop_reason === 'refusal') throw new Error(`recusa do modelo (${resposta.stop_details?.category ?? 'sem categoria'})`);
+  if (resposta.stop_reason === 'max_tokens') throw new Error('resposta cortada por tamanho');
+  const bloco = resposta.content.find((b) => b.type === 'text');
+  const u = resposta.usage;
+  console.log(`   tokens: entrada ${u.input_tokens}, cache lido ${u.cache_read_input_tokens ?? 0}, cache gravado ${u.cache_creation_input_tokens ?? 0}, saída ${u.output_tokens}`);
+  return JSON.parse(bloco.text);
+}
+
+// Remove links que não estão no documento oficial (o modelo não pode inventar endereço)
+function limparLinks(texto, permitidos) {
+  return texto.replace(/\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/g, (m, rotulo, url) => (permitidos.has(url) ? m : rotulo));
+}
+
+const yaml = (v) => JSON.stringify(v ?? ''); // string JSON é YAML válido
+
+async function gravarRascunho(edicao, r, doc) {
+  const permitidos = new Set([edicao.pagina, edicao.url, ...doc.links]);
+  const num = r.edicao || edicao.edicao;
+  const pub = r.publicacao || edicao.publicacao;
+  const nome = slugify(`${pub.includes(edicao.tribunal) ? pub : `${edicao.tribunal} ${pub}`} ${num || hojeBR()}`);
+  const arquivo = path.join(PASTA_TEXTOS, `${nome}.md`);
+  try { await fs.access(arquivo); console.log(`   já existe ${nome}.md, não sobrescrevo`); return; } catch {}
+  const fontes = [{ nome: `${edicao.tribunal}, ${r.publicacao || edicao.publicacao}${num ? ` nº ${num}` : ''}`, url: edicao.pagina }];
+  if (edicao.url !== edicao.pagina) fontes.push({ nome: 'Documento da edição (PDF)', url: edicao.url });
+  const lacunas = r.lacunas?.trim() ? `\n<!-- LACUNAS para o revisor (não aparece no site):\n${r.lacunas.replace(/-->/g, '—>')}\n-->\n` : '';
+  const md = `---
+titulo: ${yaml(r.titulo)}
+resumo: ${yaml(r.resumo)}
+tribunal: ${edicao.tribunal}
+publicacao: ${yaml(r.publicacao || edicao.publicacao)}
+edicao: ${yaml(num)}
+periodo: ${yaml(r.periodo)}
+data: ${hojeBR()}
+fontes:
+${fontes.map((f) => `  - nome: ${yaml(f.nome)}\n    url: ${yaml(f.url)}`).join('\n')}
+rascunho: true
+---
+${lacunas}
+${limparLinks(r.texto, permitidos).trim()}
+`;
+  await fs.mkdir(PASTA_TEXTOS, { recursive: true });
+  await fs.writeFile(arquivo, md);
+  console.log(`   gravado src/content/decisis/${nome}.md`);
+}
+
+// ---------- rodada ----------
+
+const estado = JSON.parse(await fs.readFile(ARQ_ESTADO, 'utf8').catch(() => '{}'));
+const sistema = await fs.readFile(path.join(AQUI, 'sistema.md'), 'utf8');
+const client = MODO === 'gerar' ? new Anthropic() : null;
+let falhas = 0;
+
+for (const [nome, buscar] of Object.entries(FONTES)) {
+  const est = (estado[nome] ??= { vistos: [] });
+  console.log(`\n== ${nome.toUpperCase()}`);
+  let disponiveis;
+  try { disponiveis = await buscar(est); }
+  catch (e) { console.log(`   não consegui verificar: ${e.message}`); falhas++; continue; }
+  const primeiraVez = est.vistos.length === 0 && !est.ultimo;
+  let novas = disponiveis.filter((d) => !est.vistos.includes(d.id));
+  novas = novas.slice(0, primeiraVez ? 1 : MAX_POR_FONTE);
+  console.log(`   ${disponiveis.length} edições na fonte, ${novas.length} para gerar${novas.length ? ': ' + novas.map((n) => n.edicao || n.id).join(', ') : ''}`);
+  if (MODO !== 'gerar') continue;
+  if (primeiraVez) est.vistos.push(...disponiveis.slice(1).map((d) => d.id)); // não volta ao passado
+  for (const ed of novas.reverse()) {
+    try {
+      const doc = await conteudo(await baixar(ed.url));
+      const r = await gerarTexto(client, sistema, ed, doc);
+      await gravarRascunho(ed, r, doc);
+      est.vistos.push(ed.id);
+      if (nome === 'stf') est.ultimo = Math.max(est.ultimo ?? 0, Number(ed.edicao));
+    } catch (e) {
+      console.log(`   falhou a edição ${ed.edicao || ed.id}: ${e.message}`);
+      falhas++;
+    }
+  }
+  est.vistos = est.vistos.slice(-60);
+}
+
+if (MODO === 'gerar') await fs.writeFile(ARQ_ESTADO, JSON.stringify(estado, null, 2) + '\n');
+console.log(`\nFim. ${falhas} falha(s).`);

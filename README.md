@@ -49,3 +49,14 @@ Pequenas correções são mais baratas no painel do que numa nova rodada no Cons
 Build command `npm run build`, output `dist`. Domínio `quempauta.com.br` apontado pelo painel da Cloudflare.
 
 Na tela nova do Cloudflare (Workers & Pages › Create application › From Git repository) o projeto vira um Worker com arquivos estáticos: build `npm run build`, deploy `npx wrangler deploy` (lê o `wrangler.jsonc`).
+
+## *Stare decisis* (automação)
+
+Seção de informativos de jurisprudência do STF, STJ, TSE, TCU, CJF (TNU), CNJ e CNMP, em `src/content/decisis/`, com página em `/stare-decisis`. Os rascunhos são gerados sozinhos:
+
+- `.github/workflows/stare-decisis.yml` roda todo dia às 7h e às 19h (Brasília) e também pela aba **Actions › Stare decisis › Run workflow** (modo `verificar` só lista o que encontraria, sem gastar nada).
+- `automacao/stare-decisis/gerar.mjs` verifica cada fonte oficial, baixa as edições novas (HTML ou PDF), extrai o texto e chama a API da Anthropic (`claude-opus-5-5`, esforço médio, Sistema com cache). Grava um arquivo por edição com `rascunho: true`. Links que não estão no documento oficial são removidos do texto.
+- `automacao/stare-decisis/sistema.md` é o Sistema (regras de redação da seção). `estado.json` guarda as edições já vistas.
+- A chave fica no secret `ANTHROPIC_API_KEY` do repositório (Settings › Secrets and variables › Actions), de um espaço de trabalho próprio no Console com limite de gasto.
+
+Revisão: o rascunho aparece em **Stare decisis** no Pages CMS. Um comentário `LACUNAS` no topo do texto, quando houver, aponta o que o revisor deve conferir (não aparece no site). Revise, desmarque **Rascunho** e salve.
