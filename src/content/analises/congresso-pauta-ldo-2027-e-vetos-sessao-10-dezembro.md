@@ -37,14 +37,14 @@ O projeto da **Lei de Diretrizes Orçamentárias (LDO)** de 2027, o PLN 2/2026, 
 
 Quem decide agora é o Plenário do Congresso, em sessão conjunta marcada para 10 de dezembro de 2026, às 9h30, no Plenário da Câmara dos Deputados, em formato semipresencial. A pauta tem 35 itens, e 28 deles são vetos presidenciais. Pela Constituição, a Mesa do Congresso é presidida pelo presidente do Senado, hoje o senador Davi Alcolumbre (União-AP). A página oficial da sessão não informa quem a convocou.
 
-Esse é o circuito formal: o Executivo propõe, a CMO e seu relator definem o texto e o Plenário decide. Fora dele, há pressão registrada pelos próprios autores. O Sindicato dos Servidores do Judiciário e do MPU no DF (Sindjus-DF) afirma ter procurado lideranças partidárias, parlamentares e a Secretaria-Geral da Mesa do Congresso para que dois vetos sobre a carreira entrassem nesta pauta.
+Esse é o circuito formal: o Executivo propõe, a CMO e seu relator definem o texto e o Plenário decide. Fora dele, há pressão relatada pelos próprios interessados. O Sindicato dos Servidores do Judiciário e do MPU no DF (Sindjus-DF) afirma ter procurado lideranças partidárias, parlamentares e a Secretaria-Geral da Mesa do Congresso para que dois vetos sobre a carreira entrassem nesta pauta.
 
 ## A quem interessa
 
 - **Executivo:** é autor da LDO e dos 28 vetos. Mantidos os vetos, prevalece a posição do presidente sobre os trechos barrados.
 - **Deputados e senadores:** o texto mexe nas regras das emendas parlamentares, como o prazo para o governo explicar por que uma emenda não pode ser paga e a manutenção da emenda individual com o autor quando o mandato muda de mãos.
 - **Servidores do Judiciário e do MPU:** a Federação Nacional dos Trabalhadores do Judiciário Federal e MPU (Fenajufe) e o Sindjus-DF defendem a derrubada dos vetos 45/2025 e 17/2026. Segundo as entidades, os vetos retiraram as parcelas de reajuste previstas para 2027 e 2028. O Sindjus-DF diz ter feito atos, outdoors e uma ferramenta de envio de e-mails a parlamentares, e as duas entidades informam que acompanham a sessão em Brasília.
-- **Áreas protegidas de bloqueio:** agências reguladoras, Embrapa, defesa agropecuária e seguro rural entraram na lista de despesas que o relator ressalvou do contingenciamento. As fontes consultadas não registram quem pediu cada inclusão.
+- **Áreas poupadas de bloqueio:** agências reguladoras, Embrapa, defesa agropecuária e seguro rural entraram na lista de despesas que o relator ressalvou do contingenciamento. As fontes consultadas não registram quem pediu cada inclusão.
 
 ## A LDO chega em dezembro, com prazo vencido em julho
 
