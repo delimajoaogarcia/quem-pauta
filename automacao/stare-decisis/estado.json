@@ -4,9 +4,6 @@
   },
   "stj": {
     "vistos": [
-      "60",
-      "59",
-      "58",
       "57",
       "56",
       "55",
@@ -63,7 +60,10 @@
       "4",
       "3",
       "1",
-      "913"
+      "913",
+      "910",
+      "911",
+      "912"
     ]
   },
   "tse": {
@@ -109,8 +109,6 @@
   },
   "cnmp": {
     "vistos": [
-      "https://cnmp.mp.br/portal/images/CALJ/Boletim_de_Sessao/Boletim-7a-Sessao-2026-12-05-2026.pdf",
-      "https://cnmp.mp.br/portal/images/CALJ/Boletim_de_Sessao/Boletim-da-6a-Sessao-28-04-2026.pdf",
       "https://cnmp.mp.br/portal/images/CALJ/Boletim_de_Sessao/Edio-n-5-2026-14-04-2026---Cancelada.pdf",
       "https://cnmp.mp.br/portal/images/CALJ/Boletim_de_Sessao/Edio-n4-2026-24-03-2026.pdf",
       "https://cnmp.mp.br/portal/images/CALJ/Boletim_de_Sessao/Edio-n1-2026-27-a-2026-Extraordinria.pdf",
@@ -168,6 +166,8 @@
       "https://cnmp.mp.br/portal/images/CALJ/Boletim_de_Sessao/Edio-n-12.-Ano-2024.-Virtual.pdf",
       "https://cnmp.mp.br/portal/images/CALJ/Boletim_de_Sessao/Edio-n-11.-Ano.-2023.-Virtual.pdf",
       "https://cnmp.mp.br/portal/images/CALJ/Boletim_de_Sessao/Edio-n-10-Ano.-2023.-Virtual.pdf",
+      "https://cnmp.mp.br/portal/images/CALJ/Boletim_de_Sessao/Boletim_10a_Sessao_2026-23-06-2026.pdf",
+      "https://cnmp.mp.br/portal/images/CALJ/Boletim_de_Sessao/Edio-n-21.-Ano-2026.-Virtual.pdf",
       "https://cnmp.mp.br/portal/images/CALJ/Boletim_de_Sessao/Boletim-11a-sesso-06.08.26.pdf"
     ]
   }
