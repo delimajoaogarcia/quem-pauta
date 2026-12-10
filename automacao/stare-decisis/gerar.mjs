@@ -29,6 +29,7 @@ async function baixar(url) {
   if (!r.ok) throw new Error(`${r.status} em ${url}`);
   const tipo = r.headers.get('content-type') ?? '';
   const bytes = new Uint8Array(await r.arrayBuffer());
+  if (process.env.DEPURAR) console.log(`   [${r.status} ${tipo} ${bytes.length} bytes] ${url}\n   ${new TextDecoder('latin1').decode(bytes.slice(0, 600)).replace(/\s+/g, ' ')}`);
   return { tipo, bytes, url: r.url };
 }
 
@@ -281,6 +282,7 @@ for (const [nome, buscar] of Object.entries(FONTES)) {
   let disponiveis;
   try { disponiveis = await buscar(est); }
   catch (e) { console.log(`   não consegui verificar: ${e.message}`); falhas++; continue; }
+  if (process.env.DEPURAR) disponiveis.slice(0, 3).forEach((d) => console.log(`   · ${JSON.stringify({ edicao: d.edicao, url: d.url, pagina: d.pagina })}`));
   const primeiraVez = est.vistos.length === 0 && !est.ultimo;
   let novas = disponiveis.filter((d) => !est.vistos.includes(d.id));
   novas = novas.slice(0, primeiraVez ? 1 : MAX_POR_FONTE);
