@@ -1,62 +1,75 @@
 ---
 titulo: Presidente do STF pauta embargos do Tema 533 do Marco Civil da Internet
-destaque: embargos do Tema 533
+destaque: Presidente do STF
 resumo: >-
-  O STF marcou para 16 de dezembro de 2026 a retomada dos embargos no Tema 533,
-  que trata da responsabilidade das plataformas por conteúdo de usuários. O
-  relator é Luiz Fux. O Tema 987, irmão do caso, já transitou em julgado.
+  O presidente do STF, Edson Fachin, incluiu na sessão de 16 de dezembro de
+  2026 os recursos contra a tese do Tema 533, que define quando uma plataforma
+  responde pelo que os usuários publicam. Segundo o STF, o Plenário deve
+  concluir o julgamento e proclamar o resultado da votação virtual de setembro.
 editoria: Análise
 poder: Judiciário
 data: 2026-12-10
 atualizado: 2026-12-10
+nota: >-
+  Atualizado em 10/12/2026: o texto passou a nomear o presidente do STF, Edson
+  Fachin; a sessão de 16 de dezembro passou a ser descrita como conclusão do
+  julgamento e proclamação do resultado, e não como retomada; saíram detalhes
+  do voto do relator que não constam de documento público; e a seção "A quem
+  interessa" passou a trazer só quem tem pedido documentado.
 fontes:
-  - nome: STF, acompanhamento processual do RE 1057258 (Tema 533)
+  - nome: STF, andamento do RE 1057258 (Tema 533)
     url: https://portal.stf.jus.br/processos/detalhe.asp?incidente=5217273
   - nome: STF, partes do RE 1057258
     url: https://portal.stf.jus.br/processos/abaPartes.asp?incidente=5217273
   - nome: STF, página do Tema 533
     url: https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=533
-  - nome: STF, acompanhamento processual do RE 1037396 (Tema 987)
+  - nome: STF, andamento do RE 1037396 (Tema 987)
     url: https://portal.stf.jus.br/processos/detalhe.asp?incidente=5160549
-  - nome: STF, página do Tema 987
-    url: https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=987
-  - nome: STF Notícias, destaques da pauta do Plenário para dezembro
+  - nome: STF Notícias, destaques da pauta do Plenário para dezembro (1/12/2026)
     url: https://noticias.stf.jus.br/postsnoticias/confira-os-destaques-da-pauta-do-plenario-do-stf-para-dezembro/
+  - nome: STF Notícias, STF vai analisar recursos contra tese do Marco Civil (9/6/2026)
+    url: https://noticias.stf.jus.br/postsnoticias/stf-vai-analisar-recursos-contra-tese-fixada-no-julgamento-do-marco-civil-da-internet/
+  - nome: STF Notícias, STF avança na discussão de ajustes na tese (11/6/2026)
+    url: https://noticias.stf.jus.br/postsnoticias/stf-avanca-na-discussao-de-ajustes-na-tese-do-marco-civil-da-internet/
+  - nome: STF Notícias, Edson Fachin assume a Presidência do STF (gestão 2025/2027)
+    url: https://noticias.stf.jus.br/postsnoticias/posse-gestao-2025-2027-ministro-edson-fachin-assume-presidencia-do-stf-na-segunda-29/
 rascunho: false
 ---
-O Supremo Tribunal Federal (STF) volta a discutir a responsabilidade das plataformas digitais pelo que os usuários publicam. Mas a sessão de 16 de dezembro de 2026 não reúne os dois temas sobre o assunto: pelos registros oficiais, só o **Tema 533** está na pauta.
+O Supremo Tribunal Federal (STF) marcou para 16 de dezembro de 2026 o desfecho dos recursos contra a tese do **Tema 533**, que define quando uma plataforma digital responde pelo que os usuários publicam. Segundo a notícia do STF sobre a pauta de dezembro, o Plenário "deve concluir o julgamento", e o resultado da votação virtual "será proclamado em sessão presencial".
 
 ## Quem pautou
 
-Quem pautou foi a Presidência do Tribunal, que define o calendário do Plenário. O relator é o ministro **Luiz Fux**. O RE 1057258 é o processo-paradigma (*leading case*) do Tema 533, que discute o dever de quem hospeda um site de fiscalizar o conteúdo publicado e retirá-lo do ar quando considerado ofensivo, sem ordem judicial.
+- **Edson Fachin**, presidente do STF (tem poder formal): incluiu o processo no calendário de julgamento em 27 de novembro de 2026, segundo o andamento oficial. Cabe à Presidência montar a pauta do Plenário.
+- **Luiz Fux**, relator do caso (tem voto): é o ministro responsável pelo processo.
+- **Cristiano Zanin** e **Cármen Lúcia** (têm voto): o registro oficial da votação virtual informa que Cármen Lúcia acompanhou o voto de Zanin, sem detalhar o conteúdo desse voto.
+
+Não há registro oficial de pedido de parte ou entidade para levar o caso à pauta de dezembro.
 
 ## A quem interessa
 
-O recurso é do **Google**, que levou o caso ao STF. Do outro lado está Aliandra Cleide Vieira, autora da ação contra a empresa, que aparece no processo como recorrida.
+- **Google**, a empresa que recorreu ao STF: segundo o STF, pede que o tribunal defina os requisitos mínimos dos pedidos de retirada feitos diretamente à plataforma, sem ordem judicial, e que a tese só passe a valer a partir do julgamento destes recursos.
+- **Facebook**, admitido neste processo como *amicus curiae* (entidade que leva argumentos ao tribunal sem ser parte): segundo o STF, pediu, no recurso apresentado no Tema 987, processo paralelo que discutiu a mesma regra e já está encerrado, prazo mínimo de seis meses para as plataformas se adaptarem e que a nova regra valha só para fatos posteriores à decisão.
 
-Participam também como *amici curiae*, entidades admitidas para levar informações e argumentos ao tribunal, o **Facebook**, o **NIC.br** (Núcleo de Informação e Coordenação do Ponto BR, responsável pelo registro de domínios .br) e a **Artigo 19 Brasil**, organização de defesa da liberdade de expressão. Os três apresentaram embargos, assim como o Google. Segundo o STF, o Google pede que o tribunal defina expressamente os requisitos mínimos das notificações extrajudiciais de remoção, isto é, os pedidos de retirada feitos diretamente à plataforma, sem passar pela Justiça.
-
-Constam ainda como interessados no processo a Associação Brasileira de Centros de Inclusão Digital (ABCID) e Flávio Nantes Bolsonaro. Os registros públicos não detalham o que pedem os embargos do Facebook, do NIC.br e da Artigo 19, nem a posição dos interessados.
+Os registros públicos não trazem posição oficial contrária a esses pedidos.
 
 ## O que está em discussão
 
-O que será julgado são **embargos de declaração**: o recurso usado para pedir que o tribunal esclareça pontos obscuros, resolva contradições ou supra omissões de uma decisão. Em regra, eles não reabrem o mérito, mas podem modular os efeitos de uma decisão anterior.
+O que será concluído são **embargos de declaração**, o recurso usado para pedir que o tribunal esclareça pontos obscuros, resolva contradições ou supra omissões de uma decisão. Em regra, eles não reabrem o mérito, mas podem ajustar a redação da tese e definir a partir de quando ela vale.
 
-Os embargos começaram a ser votados no **Plenário Virtual**, em que os ministros votam por sistema eletrônico, na sessão de 4 a 14 de setembro de 2026. Fux votou por acolher os recursos em parte e ajustar a redação da tese. Entre as mudanças propostas estão:
+São quatro embargos neste processo: do Google, do Facebook, do Núcleo de Informação e Coordenação do Ponto BR (NIC.br), entidade responsável pelo registro de domínios .br, e da organização Artigo 19 Brasil, que defende a liberdade de expressão e não se confunde com o artigo 19 da lei. Os pedidos do NIC.br e da Artigo 19 não foram divulgados.
 
-- trocar a expressão "rede artificial de distribuição (chatbot ou robôs)" por uma formulação técnica sobre mecanismos artificiais de disseminação de conteúdo ilícito;
-- deixar claro que a presunção de culpa da plataforma é relativa, ou seja, admite prova em contrário;
-- **modular os efeitos**, limitando no tempo o alcance da decisão para que ela não atinja fatos anteriores à publicação da ata do julgamento de mérito;
-- dar às plataformas um prazo de 60 dias para cumprir as obrigações estruturais da tese.
+A votação virtual terminou em setembro, mas o resultado não foi proclamado: o registro oficial diz que o julgamento foi suspenso "para posterior proclamação do resultado". Segundo o STF, o caso foi julgado em sessão virtual, e o resultado será anunciado na sessão presencial.
 
-O julgamento não terminou. O registro de 24 de setembro diz que, "após o voto da Ministra Cármen Lúcia, que acompanhava o Ministro Cristiano Zanin, o julgamento foi suspenso para posterior proclamação do resultado". Os registros públicos não detalham em que pontos Zanin divergiu do relator. Em 28 de setembro, Fux também concedeu uma decisão liminar no processo; o teor dela não consta do andamento.
+Segundo o STF, em junho o Plenário chegou a consenso sobre dois pontos: as plataformas terão 60 dias, a partir do fim do julgamento, para implementar as mudanças estruturais, e o **dever de cuidado**, a adoção de medidas para reduzir riscos a direitos fundamentais, vale só para plataformas com mais de um milhão de usuários registrados no Brasil. Ficaram para depois a **modulação dos efeitos**, isto é, a partir de quando as novas regras se aplicam, e a redação do trecho sobre crimes graves.
 
 ## O que já foi decidido
 
-O mérito dos dois temas foi julgado em 2025. O STF declarou o artigo 19 do Marco Civil da Internet parcialmente inconstitucional. Esse artigo só permitia responsabilizar a plataforma depois de descumprir uma ordem judicial de remoção. Pela tese, em casos de crime ou de atos ilícitos, a plataforma pode responder **de forma solidária** a partir de notificação, o que permite à vítima cobrar a reparação dela e do autor da publicação. Nos crimes contra a honra, continua valendo a regra do artigo 19, sem impedir a remoção por notificação.
+Em 26 de junho de 2025, o STF declarou parcialmente inconstitucional o artigo 19 do **Marco Civil da Internet** (Lei 12.965/2014), a lei que regula o uso da internet no país. Esse artigo só permitia responsabilizar a plataforma por conteúdo de terceiros se ela descumprisse uma ordem judicial de retirada.
 
-O **Tema 987**, relatado pelo ministro Dias Toffoli, já está encerrado. Os embargos nesse caso foram julgados em junho de 2026, e o andamento do RE 1037396 registra o **trânsito em julgado** em 17 de junho de 2026, ou seja, não cabe mais recurso. Não há registro oficial que inclua esse processo no calendário de 16 de dezembro.
+Pela tese, a plataforma responde se não retirar imediatamente conteúdos que configurem crimes graves, como tentativa de golpe de Estado, terrorismo, racismo e crimes contra mulheres e crianças. Para os demais crimes e atos ilícitos, responde se deixar de remover o conteúdo depois de receber um pedido de retirada, até que o Congresso aprove nova lei. Segundo o STF, essa responsabilidade é **solidária**: a vítima pode cobrar a reparação da plataforma ou do autor da publicação.
+
+O **Tema 987**, relatado pelo ministro Dias Toffoli, já está encerrado. O andamento do RE 1037396 registra o **trânsito em julgado** em 17 de junho de 2026, ou seja, não cabe mais recurso.
 
 ## O que ainda pode mudar
 
-Como o Tema 533 continua aberto, a redação final da tese pode mudar: os termos técnicos, o alcance no tempo, o prazo de adaptação das plataformas e, se o Plenário atender ao pedido do Google, os requisitos de uma notificação válida. Fux também propôs alinhar o texto ao que foi decidido nos embargos do Tema 987, para que as duas teses não se contradigam.
+Na sessão de 16 de dezembro, o resultado proclamado vai fixar a redação final da tese do Tema 533. Estão em aberto, segundo os registros do STF, a partir de quando as regras valem, a redação sobre crimes graves e, se o Plenário atender ao pedido do Google, os requisitos de um pedido de retirada válido.
