@@ -1,0 +1,14 @@
+{
+  "name": "iura-novit-curia-automacao",
+  "private": true,
+  "type": "module",
+  "description": "Gera o rascunho diário da seção Iura Novit Curia a partir do DOU (INLABS)",
+  "scripts": {
+    "gerar": "node gerar.mjs"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.19.0",
+    "fflate": "^0.8.2",
+    "node-html-parser": "^9.0.17"
+  }
+}

@@ -14,6 +14,10 @@ on:
         default: gerar
         type: choice
         options: [gerar, verificar]
+      depurar:
+        description: 'mostrar no log o começo de cada página baixada'
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -39,6 +43,7 @@ jobs:
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           MODO: ${{ inputs.modo || 'gerar' }}
+          DEPURAR: ${{ inputs.depurar && '1' || '' }}
         run: node gerar.mjs
       - name: Gravar rascunhos no repositório
         if: ${{ (inputs.modo || 'gerar') == 'gerar' }}

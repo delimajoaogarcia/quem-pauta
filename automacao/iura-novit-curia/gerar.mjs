@@ -1,0 +1,265 @@
+// Iura Novit Curia: lê a Seção 1 do DOU no INLABS (Imprensa Nacional) e grava um rascunho do dia.
+//
+// Uso:  node gerar.mjs                      DOU de hoje (horário de Brasília)
+//       DATA=2026-12-10 node gerar.mjs      DOU de um dia específico (o INLABS guarda uns 4 meses)
+//       MODO=verificar node gerar.mjs       só baixa, filtra e lista; não chama a API nem grava nada
+//
+// Precisa de INLABS_EMAIL e INLABS_SENHA (cadastro gratuito em inlabs.in.gov.br) e, no modo gerar,
+// de ANTHROPIC_API_KEY.
+//
+// Etapas:
+//  1. Filtro por tipo de ato, sem IA: só passam espécies normativas (EC, LC, lei, MP, decreto,
+//     decreto legislativo) e atos normativos de agências e órgãos reguladores.
+//  2. Triagem com IA: escolhe, para cada espécie que saiu no dia, pelo menos o ato mais relevante,
+//     com o filtro de direito público do Sistema e o destaque nos portais oficiais.
+//  3. Redação com IA dos atos escolhidos. A lista "Também no DOU do dia" é montada pelo código,
+//     com número, ementa e link de todo o resto que passou pela etapa 1.
+
+import fs from 'node:fs/promises';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+import Anthropic from '@anthropic-ai/sdk';
+import { unzipSync, strFromU8 } from 'fflate';
+import { parse } from 'node-html-parser';
+
+const AQUI = path.dirname(fileURLToPath(import.meta.url));
+const RAIZ = path.resolve(AQUI, '../..');
+const PASTA_TEXTOS = path.join(RAIZ, 'src/content/iura');
+const MODO = process.env.MODO ?? 'gerar';
+const MODELO = 'claude-opus-5-5';
+const UA = 'Mozilla/5.0 (compatible; QuemPautaBot/1.0; +https://quempauta.com.br/sobre)';
+const DATA = process.env.DATA || new Date(Date.now() - 3 * 3600e3).toISOString().slice(0, 10);
+const [ANO, MES, DIA] = DATA.split('-');
+const DATA_BR = `${DIA}/${MES}/${ANO}`;
+const LEITURA_DO_DIA = `https://www.in.gov.br/leiturajornal?data=${DIA}-${MES}-${ANO}&secao=do1`;
+
+// ---------- INLABS ----------
+// Protocolo do script oficial da Imprensa Nacional (github.com/Imprensa-Nacional/inlabs):
+// login em logar.php devolve o cookie inlabs_session_cookie; o zip do dia sai em
+// index.php?p=AAAA-MM-DD&dl=AAAA-MM-DD-DO1.zip. 404 = sem edição (domingo, feriado).
+
+async function entrarNoInlabs() {
+  const { INLABS_EMAIL: email, INLABS_SENHA: senha } = process.env;
+  if (!email || !senha) throw new Error('faltam INLABS_EMAIL e INLABS_SENHA');
+  const r = await fetch('https://inlabs.in.gov.br/logar.php', {
+    method: 'POST',
+    headers: { 'content-type': 'application/x-www-form-urlencoded', 'user-agent': UA },
+    body: new URLSearchParams({ email, password: senha }),
+    redirect: 'manual',
+  });
+  const cookies = r.headers.getSetCookie?.() ?? [r.headers.get('set-cookie') ?? ''];
+  const sessao = cookies.map((c) => /inlabs_session_cookie=([^;]+)/.exec(c)?.[1]).find(Boolean);
+  if (!sessao) throw new Error(`login no INLABS falhou (status ${r.status}); confira e-mail e senha nos segredos`);
+  return sessao;
+}
+
+async function baixarSecao(sessao, secao) {
+  const url = `https://inlabs.in.gov.br/index.php?p=${DATA}&dl=${DATA}-${secao}.zip`;
+  const r = await fetch(url, { headers: { cookie: `inlabs_session_cookie=${sessao}`, origem: '736372697074', 'user-agent': UA } });
+  if (r.status === 404) return null;
+  if (!r.ok) throw new Error(`${r.status} ao baixar ${secao}`);
+  const bytes = new Uint8Array(await r.arrayBuffer());
+  if (!(bytes[0] === 0x50 && bytes[1] === 0x4b)) throw new Error(`${secao}: o INLABS devolveu uma página em vez do zip (sessão expirada?)`);
+  return unzipSync(bytes);
+}
+
+const atributo = (xml, nome) => new RegExp(`\\s${nome}="([^"]*)"`).exec(xml)?.[1] ?? '';
+const elemento = (xml, nome) => {
+  const m = new RegExp(`<${nome}>\\s*(?:<!\\[CDATA\\[)?([\\s\\S]*?)(?:\\]\\]>)?\\s*</${nome}>`).exec(xml);
+  return m ? m[1].trim() : '';
+};
+const textoPlano = (html) => parse(html).structuredText.replace(/\n{3,}/g, '\n\n').trim();
+const entidades = (s) => s.replace(/&quot;/g, '"').replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>');
+
+function lerAtos(arquivos) {
+  const atos = [];
+  for (const [nome, bytes] of Object.entries(arquivos)) {
+    if (!nome.toLowerCase().endsWith('.xml')) continue;
+    const xml = strFromU8(bytes);
+    const html = elemento(xml, 'Texto');
+    const texto = textoPlano(html);
+    const identifica = textoPlano(elemento(xml, 'Identifica')) || texto.split('\n')[0];
+    // Ementa: campo próprio; senão o parágrafo marcado como ementa; senão a primeira linha que não repete o título
+    const inicio = identifica.split(/,| DE /)[0].trim();
+    let ementa = textoPlano(elemento(xml, 'Ementa'))
+      || textoPlano(parse(html).querySelector('p.ementa')?.innerHTML ?? '')
+      || texto.split('\n').map((l) => l.trim()).find((l) => l && !l.startsWith(inicio) && !/no uso d[aeo]s? (suas )?(atribui|compet)/i.test(l))?.slice(0, 400) || '';
+    atos.push({
+      id: atributo(xml, 'idMateria') || atributo(xml, 'id') || nome,
+      tipo: entidades(atributo(xml, 'artType')),
+      orgao: entidades(atributo(xml, 'artCategory')),
+      pagina: atributo(xml, 'numberPage'),
+      link: entidades(atributo(xml, 'pdfPage')) || LEITURA_DO_DIA,
+      identifica, ementa, texto,
+    });
+  }
+  return atos;
+}
+
+// ---------- etapa 1: filtro por tipo, sem IA ----------
+
+const ESPECIES = [
+  ['Emenda Constitucional', /emenda constitucional/i],
+  ['Lei Complementar', /^lei complementar/i],
+  ['Medida Provisória', /medida provis[óo]ria/i],
+  ['Lei', /^lei\b/i],
+  ['Decreto Legislativo', /decreto legislativo/i],
+  ['Decreto', /^decreto\b/i],
+];
+// Órgãos com poder regulatório cujos atos normativos interessam à seção
+const REGULADORES = /ag[êe]ncia nacional|ANEEL|ANATEL|ANVISA|ANAC\b|ANTT|ANTAQ|ANCINE|ANPD|Ag[êe]ncia Nacional de Minera|Banco Central|Conselho Monet[áa]rio|Comiss[ãa]o de Valores Mobili[áa]rios|Superintend[êe]ncia de Seguros Privados|Previd[êe]ncia Complementar|Receita Federal|Tesouro Nacional|Conselho Administrativo de Defesa Econ[ôo]mica|Tribunal de Contas da Uni[ãa]o|Conselho Nacional de Justi[çc]a|Conselho Nacional do Minist[ée]rio P[úu]blico|Comit[êe] Gestor do Imposto|CONAMA|Conselho Nacional do Meio Ambiente|CONTRAN/i;
+const TIPOS_NORMATIVOS = /resolu[çc][ãa]o|instru[çc][ãa]o normativa|portaria normativa|delibera[çc][ãa]o|circular|s[úu]mula/i;
+// Rotina de baixo interesse: crédito orçamentário, nomeação, atos individuais
+const ROTINA = /cr[ée]dito (suplementar|especial|extraordin)|abre ao or[çc]amento|nomea|exonera|aposenta|declara de utilidade p[úu]blica|desapropria|concede (a medalha|a ordem)|indulto|transforma cargos|plano de gest[ãa]o anual|autoriza[çc][ãa]o de funcionamento|pesquisa cl[íi]nica/i;
+// Atos individuais de agências (registros, autorizações) e atos internos
+const ROTINA_TIPO = /RESOLU[ÇC][ÃA]O[- ]RE\b|RESOLU[ÇC][ÃA]O INTERNA|ATO DECLARAT[ÓO]RIO EXECUTIVO|DESPACHO/i;
+
+function especieDe(ato) {
+  const base = `${ato.tipo} ${ato.identifica}`;
+  for (const [nome, re] of ESPECIES) if (re.test(ato.tipo) || re.test(ato.identifica)) return nome;
+  if (TIPOS_NORMATIVOS.test(base) && REGULADORES.test(ato.orgao)) return 'Ato de agência ou órgão regulador';
+  return null;
+}
+
+// ---------- destaque nos portais oficiais ----------
+const PORTAIS = [
+  'https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/noticias',
+  'https://www.gov.br/pt-br/noticias',
+];
+
+async function manchetes() {
+  const lista = [];
+  for (const url of PORTAIS) {
+    try {
+      const r = await fetch(url, { headers: { 'user-agent': UA } });
+      if (!r.ok) throw new Error(String(r.status));
+      const raiz = parse(await r.text());
+      for (const a of raiz.querySelectorAll('a')) {
+        const titulo = a.text.replace(/\s+/g, ' ').trim();
+        const href = a.getAttribute('href');
+        if (!href || titulo.length < 40 || lista.some((x) => x.titulo === titulo)) continue;
+        lista.push({ titulo, url: new URL(href, url).href });
+        if (lista.length >= 80) break;
+      }
+    } catch (e) { console.log(`   portal ${url} indisponível (${e.message})`); }
+  }
+  return lista;
+}
+
+// ---------- API ----------
+
+async function chamar(client, sistema, texto, esquema, maxTokens) {
+  const resposta = await client.beta.messages.create({
+    model: MODELO,
+    max_tokens: maxTokens,
+    betas: ['server-side-fallback-2026-07-01'],
+    fallbacks: 'default',
+    system: [{ type: 'text', text: sistema, cache_control: { type: 'ephemeral' } }],
+    output_config: { effort: 'medium', format: { type: 'json_schema', schema: esquema } },
+    messages: [{ role: 'user', content: texto }],
+  });
+  if (resposta.stop_reason === 'refusal') throw new Error(`recusa do modelo (${resposta.stop_details?.category ?? 'sem categoria'})`);
+  if (resposta.stop_reason === 'max_tokens') throw new Error('resposta cortada por tamanho');
+  const u = resposta.usage;
+  console.log(`   tokens: entrada ${u.input_tokens}, cache lido ${u.cache_read_input_tokens ?? 0}, saída ${u.output_tokens}`);
+  return JSON.parse(resposta.content.find((b) => b.type === 'text').text);
+}
+
+const ESQUEMA_TRIAGEM = {
+  type: 'object', additionalProperties: false, required: ['escolhidos'],
+  properties: {
+    escolhidos: {
+      type: 'array',
+      items: { type: 'object', additionalProperties: false, required: ['n', 'motivo'], properties: { n: { type: 'integer' }, motivo: { type: 'string' } } },
+    },
+  },
+};
+const ESQUEMA_TEXTO = {
+  type: 'object', additionalProperties: false, required: ['titulo', 'resumo', 'texto', 'lacunas'],
+  properties: { titulo: { type: 'string' }, resumo: { type: 'string' }, texto: { type: 'string' }, lacunas: { type: 'string' } },
+};
+
+// ---------- rodada ----------
+
+const arquivoFinal = path.join(PASTA_TEXTOS, `${DATA}-dou.md`);
+if (await fs.stat(arquivoFinal).catch(() => null)) { console.log(`Já existe rascunho de ${DATA_BR}; nada a fazer.`); process.exit(0); }
+
+const sessao = await entrarNoInlabs();
+const atos = [];
+for (const secao of ['DO1', 'DO1E']) { // DO1E: edição extra da Seção 1
+  const arquivos = await baixarSecao(sessao, secao);
+  if (arquivos) atos.push(...lerAtos(arquivos));
+}
+if (!atos.length) { console.log(`Sem DOU Seção 1 em ${DATA_BR}.`); process.exit(0); }
+
+const candidatos = atos
+  .map((a) => ({ ...a, especie: especieDe(a) }))
+  .filter((a) => a.especie && /\bn[º°o.]/i.test(a.identifica) && !ROTINA.test(`${a.identifica} ${a.ementa}`) && !ROTINA_TIPO.test(`${a.tipo} ${a.identifica}`));
+console.log(`DOU de ${DATA_BR}: ${atos.length} atos na Seção 1, ${candidatos.length} passaram pelo filtro de tipo.`);
+const porEspecie = Object.groupBy(candidatos, (a) => a.especie);
+for (const [e, l] of Object.entries(porEspecie)) console.log(`   ${e}: ${l.length}`);
+if (MODO !== 'gerar') {
+  const tipos = Object.entries(Object.groupBy(atos, (a) => a.tipo)).map(([t, l]) => [t, l.length]).sort((x, y) => y[1] - x[1]);
+  console.log(`   tipos no dia: ${tipos.map(([t, n]) => `${t} (${n})`).join(', ')}`);
+  candidatos.forEach((a) => console.log(`   · [${a.especie}] ${a.identifica} | ${a.ementa.slice(0, 120)}`)); process.exit(0); }
+if (!candidatos.length) { console.log('Nenhum ato normativo no dia; nenhum rascunho gravado.'); process.exit(0); }
+
+const client = new Anthropic();
+const triagem = await fs.readFile(path.join(AQUI, 'triagem.md'), 'utf8');
+const sistema = await fs.readFile(path.join(AQUI, 'sistema.md'), 'utf8');
+const noticias = await manchetes();
+
+// Etapa 2: triagem
+console.log('Triagem…');
+const listaTriagem = candidatos.map((a, i) => `[${i}] (${a.especie}) ${a.identifica} | Órgão: ${a.orgao} | Ementa: ${a.ementa}`).join('\n');
+const manchetesTexto = noticias.length ? noticias.map((n) => `- ${n.titulo} | ${n.url}`).join('\n') : 'indisponíveis nesta rodada';
+const { escolhidos } = await chamar(client, triagem,
+  `DOU de ${DATA_BR}, Seção 1. Atos que passaram pelo filtro de tipo:\n${listaTriagem}\n\nManchetes recentes nos portais oficiais do governo central:\n${manchetesTexto}`,
+  ESQUEMA_TRIAGEM, 4000);
+const selecionados = escolhidos.filter((e) => candidatos[e.n]).map((e) => ({ ...candidatos[e.n], motivo: e.motivo }));
+if (!selecionados.length) { console.log('A triagem não achou ato de direito público relevante; nenhum rascunho gravado.'); process.exit(0); }
+console.log(`   escolhidos: ${selecionados.map((a) => a.identifica).join('; ')}`);
+
+// Etapa 3: redação dos atos escolhidos
+console.log('Redação…');
+const LIMITE = 20000; // caracteres por ato (anexos longos ficam de fora)
+const integra = selecionados.map((a, i) => `=== ATO ${i + 1} (${a.especie}) ===\nIdentificação: ${a.identifica}\nÓrgão: ${a.orgao}\nLink oficial: ${a.link}\nMotivo da escolha: ${a.motivo}\n\n${a.texto.slice(0, LIMITE)}${a.texto.length > LIMITE ? '\n[texto cortado: o restante é anexo ou continuação]' : ''}`).join('\n\n');
+const links = new Set([LEITURA_DO_DIA, ...selecionados.map((a) => a.link), ...noticias.map((n) => n.url)]);
+const r = await chamar(client, sistema,
+  `DOU de ${DATA_BR}, Seção 1. Leitura do dia: ${LEITURA_DO_DIA}\n\nLinks permitidos:\n${[...links].join('\n')}\n\nManchetes recentes nos portais oficiais:\n${manchetesTexto}\n\n${integra}`,
+  ESQUEMA_TEXTO, 16000);
+
+// Links fora da lista permitida saem do texto (fica só o texto do link)
+const texto = r.texto.replace(/\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/g, (m, t, u) => (links.has(u) ? m : t));
+
+// "Também no DOU do dia": o resto do filtro de tipo, montado pelo código
+const resto = candidatos.filter((a) => !selecionados.includes(a) && !selecionados.some((s) => s.id === a.id));
+const lista = resto.length
+  ? `\n\n## Também no DOU do dia\n\n${resto.map((a) => `- [${a.identifica}](${a.link}) (${a.orgao.split('/').pop().trim()})${a.ementa ? `: ${a.ementa.replace(/\s+/g, ' ')}` : ''}`).join('\n')}`
+  : '';
+
+const yaml = (v) => JSON.stringify(v);
+const fontes = [
+  { nome: `Diário Oficial da União, Seção 1, ${DATA_BR}`, url: LEITURA_DO_DIA },
+  ...selecionados.filter((a) => a.link !== LEITURA_DO_DIA).map((a) => ({ nome: a.identifica, url: a.link })),
+];
+const md = [
+  '---',
+  `titulo: ${yaml(r.titulo)}`,
+  `resumo: ${yaml(r.resumo)}`,
+  `edicao: ${yaml(`DOU de ${DATA_BR}, Seção 1`)}`,
+  'especies:',
+  ...[...new Set(selecionados.map((a) => a.especie))].map((e) => `  - ${yaml(e)}`),
+  `data: ${new Date(Date.now() - 3 * 3600e3).toISOString().slice(0, 10)}`,
+  'fontes:',
+  ...fontes.map((f) => `  - nome: ${yaml(f.nome)}\n    url: ${yaml(f.url)}`),
+  'rascunho: true',
+  '---',
+  '',
+  r.lacunas?.trim() ? `<!--\nLACUNAS (para o revisor; não aparece no site):\n${r.lacunas.trim()}\n-->\n` : '',
+  texto.trim() + lista,
+  '',
+].join('\n');
+await fs.mkdir(PASTA_TEXTOS, { recursive: true });
+await fs.writeFile(arquivoFinal, md);
+console.log(`Gravado src/content/iura/${DATA}-dou.md`);
