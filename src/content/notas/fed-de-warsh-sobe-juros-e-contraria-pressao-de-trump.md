@@ -2,7 +2,7 @@
 titulo: >-
   Fed de Warsh sobe juros por unanimidade e contraria pressão de Trump por
   cortes
-destaque: Fed de Warsh
+destaque: Fed de Warsh sobe juros por unanimidade
 resumo: >-
   O comitê de juros do Fed, o banco central estadunidense, elevou a taxa básica
   para 4% a 4,25% em 9 de dezembro de 2026, por 12 votos a 0, dias depois de a
