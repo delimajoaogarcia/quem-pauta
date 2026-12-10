@@ -2,7 +2,7 @@
 titulo: >-
   Por que o Executivo criou o Ministério da Segurança Pública por medida
   provisória?
-destaque: o Executivo
+destaque: Por que por medida provisória?
 resumo: >-
   O governo dividiu o Ministério da Justiça e Segurança Pública no mesmo dia em
   que a Emenda 142 foi promulgada. Para continuar valendo, a MP 1.405/2026
