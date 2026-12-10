@@ -1,0 +1,9 @@
+---
+import Base from '../../layouts/Base.astro';
+import ListaNotas from '../../components/ListaNotas.astro';
+import { getCollection } from 'astro:content';
+const notas = (await getCollection('notas', (e) => !e.data.rascunho)).sort((a, b) => b.data.data.valueOf() - a.data.data.valueOf());
+---
+<Base titulo="Notas verbais" descricao="O que é uma nota verbal, e notícias de fora que quase não aparecem nos jornais brasileiros, contadas em português. Espaço Oswaldo Aranha.">
+  <ListaNotas itens={notas} />
+</Base>

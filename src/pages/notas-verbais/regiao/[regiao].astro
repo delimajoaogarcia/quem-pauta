@@ -1,0 +1,16 @@
+---
+import Base from '../../../layouts/Base.astro';
+import ListaNotas from '../../../components/ListaNotas.astro';
+import { getCollection } from 'astro:content';
+import { REGIOES } from '../../../lib';
+export function getStaticPaths() {
+  return REGIOES.map((r) => ({ params: { regiao: r.slug }, props: { nome: r.nome } }));
+}
+const { nome } = Astro.props;
+const { regiao } = Astro.params;
+const itens = (await getCollection('notas', (e) => !e.data.rascunho && e.data.regiao === nome))
+  .sort((a, b) => b.data.data.valueOf() - a.data.data.valueOf());
+---
+<Base titulo={`Notas verbais: ${nome}`} descricao={`Notas verbais do Quem pauta: ${nome}.`}>
+  <ListaNotas itens={itens} atual={regiao} />
+</Base>

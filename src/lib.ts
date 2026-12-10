@@ -25,3 +25,15 @@ export const PODERES = [
   { nome: 'Judiciário', slug: 'judiciario' },
 ] as const;
 export const slugDoPoder = (nome?: string) => PODERES.find((p) => p.nome === nome)?.slug;
+
+// Notas verbais (internacional): a região do mundo faz o papel do Poder na etiqueta e no filtro
+export const REGIOES = [
+  { nome: 'América do Sul', slug: 'america-do-sul' },
+  { nome: 'América do Norte e Central', slug: 'america-do-norte-e-central' },
+  { nome: 'Europa', slug: 'europa' },
+  { nome: 'África', slug: 'africa' },
+  { nome: 'Oriente Médio', slug: 'oriente-medio' },
+  { nome: 'Ásia e Oceania', slug: 'asia-e-oceania' },
+  { nome: 'Multilateral', slug: 'multilateral' }, // ONU, OMC, G20, BRICS e outros foros
+] as const;
+export const slugDaRegiao = (nome?: string) => REGIOES.find((r) => r.nome === nome)?.slug;

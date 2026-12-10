@@ -1,11 +1,11 @@
 ---
 import { dataBR } from '../lib';
 import Etiqueta from './Etiqueta.astro';
-const { item } = Astro.props;
+const { item, base = '/avulsos' } = Astro.props; // base: /avulsos ou /notas-verbais
 const a = item.data;
 ---
 <article class="qp-card">
-  <small><Etiqueta poder={a.poder} editoria={a.editoria} /></small>
-  <a href={`/avulsos/${item.id}`}><h3>{a.titulo}</h3></a>
+  <small><Etiqueta poder={a.poder} regiao={a.regiao} editoria={a.editoria} /></small>
+  <a href={`${base}/${item.id}`}><h3>{a.titulo}</h3></a>
   <p>{a.atualizado ? `Atualizado em ${dataBR(a.atualizado)}` : dataBR(a.data)}</p>
 </article>

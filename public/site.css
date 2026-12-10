@@ -48,3 +48,4 @@
 .qp-citacao-bloco{margin:var(--s6) 0}
 .qp-citacao-bloco .qp-citacao{margin:0;max-width:46ch;font-size:clamp(20px,2.2vw,26px)}
 .qp-citacao-bloco figcaption{margin:var(--s3) 0 0 calc(6px + var(--s4))}
+.qp-abre .qp-homenagem{font-size:var(--t-peq);color:var(--mute);margin:calc(-1 * var(--s3)) 0 var(--s5);max-width:60ch}

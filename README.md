@@ -17,6 +17,7 @@ Cada item é um arquivo Markdown. Ao salvar no GitHub, o site se atualiza sozinh
 | O quê | Pasta | Campos principais |
 |---|---|---|
 | Texto (Distribuição de avulsos) | `src/content/analises/` | `titulo`, `destaque` (trecho com a linha de pauta), `resumo`, `editoria`, `data`, `fontes` |
+| Texto (Notas verbais) | `src/content/notas/` | os mesmos de avulsos, com `regiao` no lugar de `poder` |
 | Vídeo | `src/content/videos/` | `titulo`, `dailymotion` (id do vídeo: em dailymotion.com/video/x9abcde é `x9abcde`), `duracao`, `data`, `resumo`, `capa` |
 
 Use `rascunho: true` num texto para ele não aparecer no site. Copie um arquivo existente como modelo.
