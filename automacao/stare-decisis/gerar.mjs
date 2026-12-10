@@ -111,9 +111,11 @@ const FONTES = {
   async stj() {
     const d = await baixar('https://processo.stj.jus.br/jurisprudencia/externo/InformativoFeed');
     const xml = parse(decodificar(d), { lowerCaseTagName: true });
-    return xml.querySelectorAll('item').map((it) => {
+    // o feed é Atom (<entry>, <link href>); aceita também RSS (<item>, <link>texto</link>)
+    return xml.querySelectorAll('entry, item').map((it) => {
       const titulo = it.querySelector('title')?.text.trim() ?? '';
-      const pagina = (it.querySelector('link')?.text || it.querySelector('guid')?.text || '').trim();
+      const link = it.querySelector('link');
+      const pagina = (link?.getAttribute('href') || link?.text || it.querySelector('guid')?.text || '').trim().replace(/&amp;/g, '&');
       const num = /n\.?\s*(\d+)/i.exec(titulo)?.[1];
       if (!num) return null;
       const ed = num.padStart(4, '0');
