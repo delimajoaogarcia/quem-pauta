@@ -1,10 +1,12 @@
 ---
-titulo: Fed de Warsh sobe juros por unanimidade e contraria pressão de Trump por cortes
+titulo: >-
+  Fed de Warsh sobe juros por unanimidade e contraria pressão de Trump por
+  cortes
 destaque: Fed de Warsh
 resumo: >-
-  O comitê de juros do banco central estadunidense elevou a taxa básica para 4% a
-  4,25% em 9 de dezembro de 2026, por 12 votos a 0, dias depois de a Casa
-  Branca mandar e-mail aos dirigentes do Fed pedindo cortes. As projeções
+  O comitê de juros do Fed, o banco central estadunidense, elevou a taxa básica
+  para 4% a 4,25% em 9 de dezembro de 2026, por 12 votos a 0, dias depois de a
+  Casa Branca mandar e-mail aos dirigentes do Fed pedindo cortes. As projeções
   oficiais indicam mais duas altas em 2027.
 editoria: Análise
 regiao: América do Norte e Central
@@ -19,23 +21,36 @@ fontes:
     url: https://www.federalreserve.gov/monetarypolicy/fomc.htm
   - nome: Banco Central do Brasil, página do Copom
     url: https://www.bcb.gov.br/controleinflacao/copom
-  - nome: AP, Federal Reserve lifts key interest rate, signals more hikes to come (9 de dezembro de 2026)
+  - nome: >-
+      AP, Federal Reserve lifts key interest rate, signals more hikes to come (9
+      de dezembro de 2026)
     url: https://apnews.com/article/inflation-federal-reserve-rates-trump-0fc218e17a32a2ec3a4d9d17aee0137b
-  - nome: The Guardian, Fed votes to raise interest rates for second time this year (9 de dezembro de 2026)
+  - nome: >-
+      The Guardian, Fed votes to raise interest rates for second time this year
+      (9 de dezembro de 2026)
     url: https://www.theguardian.com/business/2026/dec/09/fed-interest-rates-inflation
-  - nome: The Guardian, Trump aide Natalie Harp 'emailed Fed officials urging them to cut interest rates' (9 de dezembro de 2026)
+  - nome: >-
+      The Guardian, Trump aide Natalie Harp 'emailed Fed officials urging them
+      to cut interest rates' (9 de dezembro de 2026)
     url: https://www.theguardian.com/business/2026/dec/09/trump-aide-emailed-fed-officials-interest-rates-natalie-harp
-  - nome: Al Jazeera, US Federal Reserve raises interest rates in final meeting of the year (9 de dezembro de 2026)
+  - nome: >-
+      Al Jazeera, US Federal Reserve raises interest rates in final meeting of
+      the year (9 de dezembro de 2026)
     url: https://www.aljazeera.com/economy/2026/12/9/us-federal-reserve-raises-interest-rates-in-final-meeting-of-the-year
-  - nome: Al Jazeera, Trump calls for 'giant' rate cut ahead of Federal Reserve meeting (6 de dezembro de 2026)
+  - nome: >-
+      Al Jazeera, Trump calls for 'giant' rate cut ahead of Federal Reserve
+      meeting (6 de dezembro de 2026)
     url: https://www.aljazeera.com/economy/2026/12/6/trump-calls-for-giant-rate-cut-ahead-of-federal-reserve-meeting
-  - nome: Al Jazeera, US Treasury warns against rate hikes during US-Iran war energy 'shock' (13 de novembro de 2026)
+  - nome: >-
+      Al Jazeera, US Treasury warns against rate hikes during US-Iran war energy
+      'shock' (13 de novembro de 2026)
     url: https://www.aljazeera.com/economy/2026/11/13/us-treasury-warns-against-rate-hikes-during-us-iran-war-energy-shock
-  - nome: Global Times (texto da agência Xinhua), US Fed hikes interest rate to tame persistent inflation (10 de dezembro de 2026)
+  - nome: >-
+      Global Times (texto da agência Xinhua), US Fed hikes interest rate to tame
+      persistent inflation (10 de dezembro de 2026)
     url: https://www.globaltimes.cn/page/202612/1375967.shtml
-rascunho: true
+rascunho: false
 ---
-
 ## Quem pautou
 
 A decisão coube ao Comitê Federal de Mercado Aberto (Federal Open Market Committee, **FOMC**), o órgão do Federal Reserve (Fed), banco central dos Estados Unidos, que define os juros básicos do país. Em comunicado de 9 de dezembro de 2026, aprovado por 12 votos a 0, o comitê subiu em 0,25 ponto percentual a faixa da **taxa dos fed funds**, que passou para 4% a 4,25%. O texto diz que a atividade cresce em ritmo forte e que a inflação continua elevada. Foi a segunda alta do ano, depois da de setembro. Segundo o Guardian, com as duas altas o Fed desfez quase todos os cortes feitos em 2025.
