@@ -113,7 +113,7 @@ const ESPECIES = [
 const REGULADORES = /ag[êe]ncia nacional|ANEEL|ANATEL|ANVISA|ANAC\b|ANTT|ANTAQ|ANCINE|ANPD|Ag[êe]ncia Nacional de Minera|Banco Central|Conselho Monet[áa]rio|Comiss[ãa]o de Valores Mobili[áa]rios|Superintend[êe]ncia de Seguros Privados|Previd[êe]ncia Complementar|Receita Federal|Tesouro Nacional|Conselho Administrativo de Defesa Econ[ôo]mica|Tribunal de Contas da Uni[ãa]o|Conselho Nacional de Justi[çc]a|Conselho Nacional do Minist[ée]rio P[úu]blico|Comit[êe] Gestor do Imposto|CONAMA|Conselho Nacional do Meio Ambiente|CONTRAN/i;
 const TIPOS_NORMATIVOS = /resolu[çc][ãa]o|instru[çc][ãa]o normativa|portaria normativa|delibera[çc][ãa]o|circular|s[úu]mula/i;
 // Rotina de baixo interesse: crédito orçamentário, nomeação, atos individuais
-const ROTINA = /cr[ée]dito (suplementar|especial|extraordin)|abre ao or[çc]amento|nomea|exonera|aposenta|declara de utilidade p[úu]blica|desapropria|concede (a medalha|a ordem)|indulto|transforma cargos|plano de gest[ãa]o anual|autoriza[çc][ãa]o de funcionamento|pesquisa cl[íi]nica/i;
+const ROTINA = /cr[ée]dito (suplementar|especial|extraordin)|abre ao or[çc]amento|nomea|exonera|aposenta|declara de utilidade p[úu]blica|desapropria|concede (a medalha|a ordem)|indulto|transforma cargos|plano de gest[ãa]o anual|autoriza[çc][ãa]o de funcionamento|pesquisa cl[íi]nica|recurso administrativo|conhecer o recurso/i;
 // Atos individuais de agências (registros, autorizações) e atos internos
 const ROTINA_TIPO = /RESOLU[ÇC][ÃA]O[- ]RE\b|RESOLU[ÇC][ÃA]O INTERNA|ATO DECLARAT[ÓO]RIO EXECUTIVO|DESPACHO/i;
 
@@ -235,7 +235,7 @@ console.log(`   escolhidos: ${selecionados.map((a) => a.identifica).join('; ')}`
 
 // Etapa 3: redação dos atos escolhidos
 console.log('Redação…');
-const LIMITE = 20000; // caracteres por ato (anexos longos ficam de fora)
+const LIMITE = 60000; // caracteres por ato (anexos longos ficam de fora)
 const integra = selecionados.map((a, i) => `=== ATO ${i + 1} (${a.especie}) ===\nIdentificação: ${a.identifica}\nÓrgão: ${a.orgao}\nLink oficial: ${a.link}\nMotivo da escolha: ${a.motivo}\n\n${a.texto.slice(0, LIMITE)}${a.texto.length > LIMITE ? '\n[texto cortado: o restante é anexo ou continuação]' : ''}`).join('\n\n');
 const links = new Set([LEITURA_DO_DIA, ...selecionados.map((a) => a.link), ...noticias.map((n) => n.url)]);
 const r = await chamar(client, sistema,
