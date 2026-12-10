@@ -25,7 +25,7 @@ fontes:
     url: https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm
   - nome: Congresso Nacional, Glossário de Termos Orçamentários (PLDO)
     url: https://www.congressonacional.leg.br/legislacao-e-publicacoes/glossario-orcamentario/-/orcamentario/termo/projeto_de_lei_de_diretrizes_orcamentarias_pldo
-rascunho: true
+rascunho: false
 ---
 ## Quem pautou
 
