@@ -2,13 +2,13 @@
 import Base from '../../../layouts/Base.astro';
 import ListaDecisis from '../../../components/ListaDecisis.astro';
 import { getCollection } from 'astro:content';
+import { ordenarDecisis } from '../../../lib';
 import { TRIBUNAIS } from '../../../lib';
 export function getStaticPaths() {
   return TRIBUNAIS.map((t) => ({ params: { tribunal: t.slug }, props: { t } }));
 }
 const { t } = Astro.props;
-const itens = (await getCollection('decisis', (e) => !e.data.rascunho && e.data.tribunal === t.nome))
-  .sort((a, b) => b.data.data.valueOf() - a.data.data.valueOf());
+const itens = ordenarDecisis(await getCollection('decisis', (e) => !e.data.rascunho && e.data.tribunal === t.nome));
 ---
 <Base titulo={`Stare decisis: ${t.nome}`} descricao={`Informativos de jurisprudência do ${t.extenso}.`}>
   <ListaDecisis itens={itens} atual={t.slug} />
