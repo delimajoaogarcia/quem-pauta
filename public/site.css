@@ -13,7 +13,7 @@
 .qp-artigo{max-width:var(--leitura);margin:var(--s7) 0 var(--s8)}
 .qp-artigo h2{font-size:28px;margin-top:var(--s6)}
 .qp-artigo .qp-meta{font:500 13px var(--f-mono);color:var(--mute);margin-bottom:var(--s6)}
-.qp-artigo blockquote{font:italic 800 24px/1.3 var(--f-titulo);border-left:6px solid var(--accent);padding-left:var(--s4);margin:var(--s6) 0}
+.qp-artigo blockquote{font:italic 600 24px/1.3 var(--f-titulo);border-left:6px solid var(--accent);padding-left:var(--s4);margin:var(--s6) 0}
 .qp-fontes{border-top:2px solid var(--ink);margin-top:var(--s7);padding-top:var(--s3)}
 .qp-fontes ol{font-size:var(--t-peq);color:var(--mute);padding-left:20px}
 .qp-lista{list-style:none;padding:0;margin:0}
