@@ -26,6 +26,18 @@ const [novo, ...outros] = videos;
     </section>
   )}
 
+  {obiter[0] && (
+    <section class="qp-obiter">
+      <div class="qp-chapeu"><a href="/obiter-dictum"><em>Obiter dictum</em></a> · Coluna</div>
+      <a class="qp-obiter-link" href={`/obiter-dictum/${obiter[0].id}`}>
+        <Titulo texto={obiter[0].data.titulo} destaque={obiter[0].data.destaque} nivel="h2" />
+      </a>
+      <p class="qp-texto">{obiter[0].data.resumo}</p>
+      <p class="qp-obiter-assina">João Garcia de Lima · {dataBR(obiter[0].data.data)}</p>
+      <a class="qp-obiter-mais" href={`/obiter-dictum/${obiter[0].id}`}>Ler a coluna</a>
+    </section>
+  )}
+
   <section class="qp-secao">
     <header><h2>Distribuição de avulsos</h2><a href="/avulsos">Todos os textos</a></header>
     <div class="qp-grade">{analises.slice(0, 3).map((a) => <CartaoAnalise item={a} />)}</div>
@@ -58,19 +70,6 @@ const [novo, ...outros] = videos;
         <article class="qp-card">
           <small><span class="qp-etiqueta">{item.data.edicao ?? 'DOU'}</span></small>
           <a href={`/iura-novit-curia/${item.id}`}><h3>{item.data.titulo}</h3></a>
-          <p>{item.data.atualizado ? `Atualizado em ${dataBR(item.data.atualizado)}` : dataBR(item.data.data)}</p>
-        </article>
-      ))}</div>
-    </section>
-  )}
-
-  {obiter.length > 0 && (
-    <section class="qp-secao">
-      <header><h2><em>Obiter dictum</em></h2><a href="/obiter-dictum">Todos os textos</a></header>
-      <div class="qp-grade">{obiter.slice(0, 3).map((item) => (
-        <article class="qp-card">
-          <small><span class="qp-etiqueta">João Garcia de Lima</span></small>
-          <a href={`/obiter-dictum/${item.id}`}><h3>{item.data.titulo}</h3></a>
           <p>{item.data.atualizado ? `Atualizado em ${dataBR(item.data.atualizado)}` : dataBR(item.data.data)}</p>
         </article>
       ))}</div>
