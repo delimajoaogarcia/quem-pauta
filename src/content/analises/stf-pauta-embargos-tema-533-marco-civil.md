@@ -1,6 +1,6 @@
 ---
 titulo: Presidente do STF pauta embargos do Tema 533 do Marco Civil da Internet
-destaque: Presidente do STF pauta
+destaque: embargos do Tema 533
 resumo: >-
   O STF marcou para 16 de dezembro de 2026 a retomada dos embargos no Tema 533,
   que trata da responsabilidade das plataformas por conteúdo de usuários. O
