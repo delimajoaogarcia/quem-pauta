@@ -1,17 +1,30 @@
 ---
 titulo: Eisenkot e o novo Knesset começam a desfazer o legado de Netanyahu. Até onde vão?
-destaque: Eisenkot e o novo Knesset
+destaque: Eisenkot
 resumo: >-
   O parlamento de Israel revogou em 9 de dezembro de 2026, por 65 votos a 44,
-  a lei de 2025 que deu aos políticos mais peso na escolha de juízes, segundo o
-  Times of Israel e a Al Jazeera. Analistas ouvidos pela Al Jazeera avaliam que
-  as medidas da era Netanyahu sobre os palestinos dificilmente serão revertidas
-  pelo bloco do ex-general Gadi Eisenkot.
+  a lei de 2025 que deu ao governo poder de veto na escolha de juízes, segundo o
+  Times of Israel e o Jerusalem Post. Analistas ouvidos pela Al Jazeera avaliam
+  que as medidas da era Netanyahu sobre os palestinos dificilmente serão
+  revertidas pelo bloco do ex-general Gadi Eisenkot.
 editoria: Análise
 regiao: Oriente Médio
 data: 2026-12-10
 atualizado: 2026-12-10
 fontes:
+  - nome: >-
+      Times of Israel, In first major win, Eisenkot’s bloc repeals law that
+      overhauled judicial appointments (9 de dezembro de 2026)
+    url: https://www.timesofisrael.com/in-first-major-win-eisenkots-bloc-repeals-law-that-overhauled-judicial-appointments/
+  - nome: >-
+      The Jerusalem Post (via Yahoo News), Knesset repeals Netanyahu
+      government’s judicial selection overhaul as UTJ, Bennett skip vote (9 de
+      dezembro de 2026)
+    url: https://www.yahoo.com/news/politics/articles/knesset-passes-bill-repealing-netanyahu-090602193.html
+  - nome: >-
+      CNN (reproduzida pelo Quartz), Israel's parliament repeals 2025 judicial
+      selection law in 65-44 vote (9 de dezembro de 2026)
+    url: https://qz.com/israel-parliament-repeals-judicial-selection-law-vote-120926
   - nome: >-
       Al Jazeera, Eisenkot’s government takes its first swing at Netanyahu’s
       judicial legacy (10 de dezembro de 2026)
@@ -36,48 +49,39 @@ fontes:
       Al Jazeera, What’s Israel’s death penalty law that only applies to
       Palestinians? (31 de março de 2026)
     url: https://www.aljazeera.com/news/2026/3/31/whats-israels-death-penalty-law-that-only-applies-to-palestinians
-  - nome: >-
-      Times of Israel, In first major win, Eisenkot’s bloc repeals law that
-      overhauled judicial appointments (9 de dezembro de 2026)
-    url: https://www.timesofisrael.com/in-first-major-win-eisenkots-bloc-repeals-law-that-overhauled-judicial-appointments/
-  - nome: >-
-      The Jerusalem Post (via Yahoo News), Knesset repeals Netanyahu
-      government’s judicial selection overhaul as UTJ, Bennett skip vote (9 de
-      dezembro de 2026)
-    url: https://www.yahoo.com/news/politics/articles/knesset-passes-bill-repealing-netanyahu-090602193.html
 rascunho: true
 ---
-O **Knesset**, o parlamento de Israel, com 120 cadeiras, começou a desfazer as reformas de Benjamin Netanyahu antes da posse do novo governo. Em 9 de dezembro de 2026, o plenário aprovou por 65 votos a 44, em votação final, a revogação da lei de 2025 que mudou a composição da **Comissão de Seleção Judicial**, o órgão que escolhe os juízes do país, segundo o Times of Israel e o Jerusalem Post. No Brasil, o presidente indica os ministros do STF e o Senado aprova. Em Israel, a escolha cabe a essa comissão de nove membros, e a lei de 2025 deu aos políticos mais peso nela, com poder de veto às indicações, informou o Times of Israel.
+O **Knesset**, o parlamento de Israel, com 120 cadeiras, eleito em 27 de outubro, começou a desfazer a reforma do Judiciário de Benjamin Netanyahu antes da posse do novo governo. Em 9 de dezembro de 2026, o plenário aprovou por 65 votos a 44, em votação final, a revogação da lei de 2025 que mudou a **Comissão de Seleção Judicial**, o órgão de nove membros que escolhe os juízes do país, segundo o Times of Israel e o Jerusalem Post. A lei aumentou o peso dos políticos na comissão e deu ao governo poder efetivo de veto às nomeações, informou o Times of Israel.
 
 ## Quem pautou
 
-**Com voto ou poder formal.** O principal agente é **Gadi Eisenkot**, ex-chefe do Estado-Maior das Forças Armadas e líder do partido Yashar. Revogar a reforma do Judiciário era uma das suas principais promessas de campanha, segundo a Al Jazeera. A coalizão, de direita, centro e esquerda, soma 54 cadeiras, contra 46 do bloco de Netanyahu, informou a Al Jazeera.
+**Com voto ou poder formal.** A revogação foi aprovada pelo bloco de **Gadi Eisenkot**, ex-chefe do Estado-Maior das Forças Armadas e líder do partido Yashar, segundo o Times of Israel. Revogar a reforma era uma das suas principais promessas de campanha, segundo a Al Jazeera. A autora do projeto é a deputada **Efrat Rayten**, do partido Os Democratas, segundo a CNN. A coalizão, de direita, centro e esquerda, soma 54 cadeiras, incluindo as 7 do partido ultraortodoxo **Judaísmo Unido da Torá** (United Torah Judaism, UTJ), contra 46 do bloco de Netanyahu, informou a Al Jazeera.
 
-O calendário também passou para as mãos do bloco. Em 17 de novembro, o Knesset elegeu presidente da casa **Matan Kahana**, do Yashar, por 66 votos a 52, no lugar de Amir Ohana, aliado de Netanyahu. O presidente define a ordem das votações, segundo a Al Jazeera.
+Em 17 de novembro, o Knesset elegeu presidente da casa **Matan Kahana**, do Yashar, no lugar de Amir Ohana, aliado de Netanyahu, segundo a Al Jazeera. O presidente define o calendário das votações, informou a emissora.
 
-Os dois partidos de maioria árabe, **Ra'am** e **Lista Conjunta**, com 19 cadeiras, não vão integrar o governo, mas votaram com o bloco de Eisenkot na revogação, segundo o Times of Israel. O partido ultraortodoxo **Judaísmo Unido da Torá** (United Torah Judaism, UTJ), que fechou acordo com Eisenkot no mesmo dia, não votou, informou o jornal.
+Os dois partidos de maioria árabe, **Ra'am** e **Lista Conjunta**, com 19 cadeiras, disseram que não necessariamente integrarão o governo, segundo a Al Jazeera, mas votaram com o bloco de Eisenkot na revogação, segundo o Times of Israel. O UTJ fechou acordo com Eisenkot no mesmo dia, segundo a Al Jazeera. Seus deputados e o ex-primeiro-ministro Naftali Bennett não votaram, informou o Times of Israel.
 
-No governo que sai estão Netanyahu, primeiro-ministro interino e líder do Likud, e o ministro da Justiça, **Yariv Levin**, do Likud, condutor da reforma desde 2023.
+No governo que sai estão Netanyahu, primeiro-ministro interino e líder do Likud, partido de direita, e o ministro da Justiça, **Yariv Levin**, do Likud, condutor da reforma desde 2023, segundo a Al Jazeera.
 
-O próximo passo é o **voto de confiança** no governo Eisenkot, marcado para as 17h30 de 10 de dezembro em Israel (12h30 em Brasília), segundo a Al Jazeera. Com a abstenção prometida pelos partidos árabes, os 54 votos bastariam, informou a emissora.
+O voto de confiança no governo proposto por Eisenkot está marcado para as 17h30 de 10 de dezembro em Israel (12h30 em Brasília), segundo a Al Jazeera.
 
 **De fora.** Netanyahu convocou apoiadores a protestar diante do Knesset. Algumas centenas compareceram, entre elas o ministro das Finanças, Bezalel Smotrich, e o da Segurança Nacional, Itamar Ben-Gvir, ambos de extrema direita, segundo a Al Jazeera.
 
 ## A quem interessa
 
-- **Coalizão de Eisenkot**: o deputado Gilad Kariv, do partido Os Democratas, disse no plenário que a revogação não era "vingança política" e que o modelo de 2025 era perigoso, segundo a Al Jazeera, com base na imprensa israelense.
-- **Governo que sai**: Levin afirmou que o sistema anterior de escolha de juízes era antidemocrático e excluía candidatos de linha conservadora, segundo o Times of Israel. Netanyahu disse, sem apresentar provas, que os partidos árabes que apoiam Eisenkot querem um Estado palestino no lugar do Estado judeu, segundo a Al Jazeera. Para muitos analistas, segundo a emissora, Netanyahu teme sobretudo perder mudanças que, para os críticos, o protegiam de processos.
-- **Judaísmo Unido da Torá**: a exigência central do partido, segundo a Al Jazeera, é restabelecer a isenção do serviço militar para homens ultraortodoxos que se dedicam ao estudo religioso, anulada pela Suprema Corte em 2024.
+- **Coalizão de Eisenkot**: o deputado Gilad Kariv, de Os Democratas, disse no plenário: "Vamos revogar as leis do golpe judicial", segundo o Times of Israel.
+- **Governo que sai**: Levin afirmou que o sistema anterior de escolha de juízes era antidemocrático e excluía candidatos de linha conservadora, segundo o Times of Israel. À CNN, ele prometeu que a reforma "voltará por inteiro". Netanyahu disse que os partidos árabes que apoiam Eisenkot querem um Estado palestino no lugar do Estado judeu, segundo a Al Jazeera. Os partidos árabes rejeitaram a caracterização, segundo a emissora.
+- **Judaísmo Unido da Torá**: a exigência central do partido é restabelecer a isenção do serviço militar para homens ultraortodoxos que se dedicam ao estudo religioso, segundo a Al Jazeera. A Suprema Corte anulou a isenção em 2024, por falta de justificativa e por ferir a igualdade, segundo a emissora. Eisenkot havia prometido na campanha acabar com ela.
 - **Partidos árabes**: o líder da Lista Conjunta, Yousef Jabareen, disse que o interesse é substituir o governo atual "o mais rápido possível", segundo a Al Jazeera.
 
 ## O que está na mira
 
-O bloco de Eisenkot deve levar outras revogações ao plenário, entre elas a da lei que enfraqueceu o **procurador-geral**, segundo o Times of Israel. Em Israel, o cargo reúne funções que no Brasil ficam com a AGU e o Ministério Público. Netta Barak-Corren, professora da Universidade Hebraica de Jerusalém, disse à Al Jazeera que também a **Lei das Comunicações**, que dá ao governo mais influência sobre a radiodifusão, deve entrar na lista.
+O bloco deve levar outras revogações ao plenário, entre elas a da lei que enfraqueceu o **procurador-geral**, que uma comissão especial já enviou às votações finais, segundo o Times of Israel. Em Israel, o cargo reúne funções que no Brasil ficam com a AGU e o Ministério Público.
 
-Shaiel Ben-Ephraim, ex-diplomata israelense e analista da consultoria Atlas Global Strategies, disse à Al Jazeera que Eisenkot desfaz a reforma com relativa facilidade, pelo apoio do bloco e dos partidos árabes. Para ele, a comissão de inquérito sobre o ataque de 7 de outubro de 2023, cujo projeto o Knesset já aprovou em leitura preliminar, deve atrair mais atenção. Já o fim da isenção militar dos ultraortodoxos, promessa de campanha de Eisenkot, ficou incerto depois do acordo com o UTJ, segundo a Al Jazeera.
+Shaiel Ben-Ephraim, ex-diplomata israelense e analista da consultoria Atlas Global Strategies, disse à Al Jazeera que Eisenkot desfaz a reforma com relativa facilidade, pelo apoio do bloco e dos partidos árabes. O Knesset já aprovou em leitura preliminar o projeto de uma comissão de inquérito sobre o ataque liderado pelo Hamas em 7 de outubro de 2023, segundo a Al Jazeera. Já o fim da isenção militar dos ultraortodoxos ficou incerto depois do acordo com o UTJ, segundo a emissora.
 
-## Por que os palestinos ficam de fora
+## O que fica fora das revogações, segundo analistas
 
 Mazen Masri, professor de direito na City St George's, da Universidade de Londres, disse à Al Jazeera que a maioria das reversões deve passar sem resistência na coalizão. A exceção seria desmontar a **Administração de Assentamentos**, criada por Smotrich em 2023 dentro do Ministério da Defesa, que tirou dos militares e passou a funcionários ligados a ele amplos poderes civis sobre a Cisjordânia ocupada. As Forças Armadas de Israel querem que o próximo ministro da Defesa desmonte esse órgão, segundo a Al Jazeera.
 
-Masri lembrou que o bloco é sobretudo de direita, como Avigdor Lieberman, líder do Yisrael Beiteinu e cotado para ministro da Defesa, que já defendeu exigir dos cidadãos palestinos de Israel um juramento de lealdade. Por isso, disse ele à Al Jazeera, será difícil, do ponto de vista ideológico, reverter as leis de Smotrich ou a lei aprovada em março que prevê a **pena de morte** para palestinos condenados por matar israelenses na Cisjordânia. Ben-Gvir foi o principal defensor dessa lei, segundo a Al Jazeera.
+Masri lembrou que o bloco é sobretudo de direita, com figuras como Avigdor Lieberman, líder do Yisrael Beiteinu, que deve ser o ministro da Defesa, segundo a Al Jazeera, e que já defendeu exigir dos cidadãos palestinos de Israel um juramento de lealdade como condição para manter a cidadania. Por isso, disse Masri, será difícil, do ponto de vista ideológico, reverter as leis de Smotrich ou a lei aprovada em março que prevê a **pena de morte** apenas para palestinos condenados por matar israelenses na Cisjordânia. Ben-Gvir foi o principal defensor dessa lei, segundo a Al Jazeera.
