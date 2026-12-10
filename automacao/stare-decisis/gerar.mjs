@@ -206,9 +206,49 @@ const ESQUEMA = {
   },
 };
 
+// ---------- destaque nos portais oficiais ----------
+// Páginas de notícias de cada órgão. Um julgado que virou notícia no portal do próprio órgão
+// ganha prioridade na seleção (critério pedido por João). Se a página falhar, a rodada segue sem ela.
+const NOTICIAS = {
+  STF: 'https://noticias.stf.jus.br/',
+  STJ: 'https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Ultimas-noticias.aspx',
+  TSE: 'https://www.tse.jus.br/comunicacao/noticias',
+  TCU: 'https://portal.tcu.gov.br/imprensa/noticias',
+  CJF: 'https://www.cjf.jus.br/cjf/noticias',
+  CNJ: 'https://www.cnj.jus.br/noticias/',
+  CNMP: 'https://www.cnmp.mp.br/portal/todas-as-noticias',
+};
+
+async function manchetes(tribunal) {
+  const url = NOTICIAS[tribunal];
+  if (!url) return [];
+  try {
+    const raiz = parse(decodificar(await baixar(url)));
+    const vistas = new Set();
+    const lista = [];
+    for (const a of raiz.querySelectorAll('a')) {
+      const titulo = a.text.replace(/\s+/g, ' ').trim();
+      const href = a.getAttribute('href');
+      if (!href || titulo.length < 40 || vistas.has(titulo)) continue; // manchete tem frase inteira
+      vistas.add(titulo);
+      lista.push({ titulo, url: new URL(href, url).href });
+      if (lista.length >= 60) break;
+    }
+    return lista;
+  } catch (e) {
+    console.log(`   portal de notícias indisponível (${e.message}); seleção sem esse critério`);
+    return [];
+  }
+}
+
 async function gerarTexto(client, sistema, edicao, doc) {
   const pouco = doc.texto.trim().length < 800; // PDF escaneado ou extração falhou: manda o PDF inteiro
-  const cabecalho = `Tribunal: ${edicao.tribunal}\nPublicação: ${edicao.publicacao}\nEdição: ${edicao.edicao || 'ver documento'}\nEndereço oficial: ${edicao.pagina}\n\nLinks que aparecem no documento:\n${[edicao.pagina, ...doc.links].join('\n')}`;
+  const noticias = await manchetes(edicao.tribunal);
+  doc.links.push(...noticias.map((n) => n.url)); // notícias do portal oficial podem ser citadas como fonte
+  const destaque = noticias.length
+    ? `\n\nManchetes recentes no portal oficial do órgão (${NOTICIAS[edicao.tribunal]}):\n${noticias.map((n) => `- ${n.titulo} | ${n.url}`).join('\n')}`
+    : '\n\nManchetes do portal oficial: indisponíveis nesta rodada.';
+  const cabecalho = `Tribunal: ${edicao.tribunal}\nPublicação: ${edicao.publicacao}\nEdição: ${edicao.edicao || 'ver documento'}\nEndereço oficial: ${edicao.pagina}\n\nLinks que aparecem no documento:\n${[edicao.pagina, ...doc.links].join('\n')}${destaque}`;
   const conteudoUsuario = pouco && doc.pdf
     ? [
         { type: 'document', source: { type: 'base64', media_type: 'application/pdf', data: Buffer.from(doc.pdf).toString('base64') } },
