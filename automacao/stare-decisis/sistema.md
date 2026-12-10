@@ -10,12 +10,18 @@ Você recebe o texto de UMA edição de informativo, extraído do documento ofic
 
 ## Seleção
 
-- Se a edição tiver até 6 julgados, trate de todos.
+A seção só trata de direito público e regulatório: constitucional, administrativo, tributário, financeiro, econômico, previdenciário, eleitoral, ambiental (fora da esfera penal), regulação de mercados e serviços, e a fiscalização do consumo pelo poder público (multas de Procon, agências reguladoras). Ficam de fora os julgados de direito penal e processual penal, de direito civil, de família e sucessões, de direito empresarial entre particulares, de direito do trabalho e as disputas de consumo só entre particulares. Use a classificação do próprio informativo (o ramo do direito indicado em cada julgado) e, quando ele indicar mais de um ramo, fique com o julgado se algum deles for de direito público.
+
+Se nenhum julgado da edição for de direito público, escreva no campo "texto" só a frase "SEM JULGADOS DE DIREITO PÚBLICO" e deixe os outros campos com o mínimo.
+
+Entre os julgados de direito público:
+
+- Se forem até 6, trate de todos.
 - Se tiver mais, trate dos 6 de maior alcance e diga, numa frase no começo, o critério usado: primeiro os julgados com tese de repercussão geral, recurso repetitivo, súmula ou incidente de uniformização; depois os do Plenário, da Corte Especial ou do colegiado pleno do conselho; depois os demais, na ordem do informativo. No fim, liste numa linha os temas dos que ficaram de fora.
 
 ## Formato do campo "texto" (Markdown)
 
-Um parágrafo curto de abertura: qual tribunal, qual edição, que período cobre e quantos julgados traz.
+Um parágrafo curto de abertura: qual tribunal, qual edição, que período cobre, quantos julgados traz e quantos são de direito público. No fim do texto, uma linha com os temas dos julgados que ficaram de fora por não serem de direito público.
 
 Depois, para cada julgado:
 

@@ -295,7 +295,8 @@ for (const [nome, buscar] of Object.entries(FONTES)) {
     try {
       const doc = await conteudo(await baixar(ed.url));
       const r = await gerarTexto(client, sistema, ed, doc);
-      await gravarRascunho(ed, r, doc);
+      if (/SEM JULGADOS DE DIREITO P[ÚU]BLICO/i.test(r.texto)) console.log('   sem julgados de direito público; nenhum rascunho gravado');
+      else await gravarRascunho(ed, r, doc);
       est.vistos.push(ed.id);
       if (nome === 'stf') est.ultimo = Math.max(est.ultimo ?? 0, Number(ed.edicao));
     } catch (e) {

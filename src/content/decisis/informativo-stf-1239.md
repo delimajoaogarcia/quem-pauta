@@ -1,6 +1,6 @@
 ---
-titulo: "STF derruba isenção de pena para furto entre familiares e mais 4 julgados"
-resumo: "O Informativo STF nº 1239, de 1º de dezembro de 2026, traz cinco decisões do Plenário, entre elas o fim da isenção de pena para crimes contra o patrimônio cometidos entre familiares e a validação do Gaeco Nacional do Ministério Público Federal."
+titulo: "STF valida Gaeco Nacional do Ministério Público Federal e mais 3 julgados"
+resumo: "O Informativo STF nº 1239, de 1º de dezembro de 2026, traz quatro decisões do Plenário em direito público, entre elas a validação do Gaeco Nacional do Ministério Público Federal e a derrubada de lei do Ceará que obrigava o registro em cartório da venda de veículos."
 tribunal: STF
 publicacao: "Informativo STF"
 edicao: "1239"
@@ -11,15 +11,7 @@ fontes:
     url: "https://www.stf.jus.br/arquivo/informativo/documento/informativo1239.htm"
 rascunho: true
 ---
-O Informativo STF nº 1239, divulgado pelo Supremo Tribunal Federal (STF) em 1º de dezembro de 2026, traz cinco temas julgados pelo Plenário entre 13 e 23 de novembro. As Turmas não tiveram casos selecionados nesta edição.
-
-### Fim da isenção de pena para crimes patrimoniais entre familiares
-
-O Código Penal isentava de pena quem cometesse crime contra o patrimônio, como furto, contra o cônjuge, os pais ou os filhos (art. 181) e exigia a representação da vítima quando o crime atingisse irmão, tio ou sobrinho que morasse com o autor (art. 182). Por unanimidade, o Plenário declarou que os dois artigos não foram recepcionados pela Constituição de 1988. Segundo o informativo, as regras dificultavam punir a violência patrimonial reconhecida pela Lei Maria da Penha e afetavam mais as mulheres. Por maioria, a decisão vale a partir da conclusão do julgamento.
-
-> Tese: "São incompatíveis com a Constituição Federal as regras do Código Penal que isentam de pena o autor de crime patrimonial praticado contra familiar ou condicionam a respectiva persecução penal à representação da vítima."
-
-**Processo:** ADPF 1.185/DF e ADPF 1.241/DF (arguições de descumprimento de preceito fundamental) · **Relator:** Ministro Dias Toffoli · **Julgado em:** 18/11/2026
+O Informativo STF nº 1239, divulgado pelo Supremo Tribunal Federal (STF) em 1º de dezembro de 2026, traz cinco temas julgados pelo Plenário entre 13 e 23 de novembro. Este texto trata dos quatro de direito público (constitucional, administrativo e financeiro). Ficou de fora o julgamento de direito penal sobre a isenção de pena em crimes patrimoniais entre familiares (ADPF 1.185 e 1.241).
 
 ### Gaeco Nacional do Ministério Público Federal é válido
 
