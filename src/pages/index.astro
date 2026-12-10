@@ -4,11 +4,13 @@ import Titulo from '../components/Titulo.astro';
 import CartaoVideo from '../components/CartaoVideo.astro';
 import CartaoAnalise from '../components/CartaoAnalise.astro';
 import { getCollection } from 'astro:content';
-import { playerDe } from '../lib';
+import { playerDe, dataBR, ordenarDecisis } from '../lib';
 const porData = (a: any, b: any) => b.data.data.valueOf() - a.data.data.valueOf();
 const videos = (await getCollection('videos')).sort(porData);
 const analises = (await getCollection('analises', (e) => !e.data.rascunho)).sort(porData);
 const notas = (await getCollection('notas', (e) => !e.data.rascunho)).sort(porData);
+const decisis = ordenarDecisis(await getCollection('decisis', (e) => !e.data.rascunho));
+const iura = (await getCollection('iura', (e) => !e.data.rascunho)).sort(porData);
 const [novo, ...outros] = videos;
 ---
 <Base>
@@ -35,6 +37,31 @@ const [novo, ...outros] = videos;
     </section>
   )}
 
+  {decisis.length > 0 && (
+    <section class="qp-secao">
+      <header><h2><em>Stare decisis</em></h2><a href="/stare-decisis">Todos os informativos</a></header>
+      <div class="qp-grade">{decisis.slice(0, 3).map((item) => (
+        <article class="qp-card">
+          <small><span class="qp-etiqueta"><a class="qp-poder" href={`/stare-decisis/tribunal/${item.data.tribunal.toLowerCase()}`}>{item.data.tribunal}</a></span></small>
+          <a href={`/stare-decisis/${item.id}`}><h3>{item.data.titulo}</h3></a>
+          <p>{item.data.atualizado ? `Atualizado em ${dataBR(item.data.atualizado)}` : dataBR(item.data.data)}</p>
+        </article>
+      ))}</div>
+    </section>
+  )}
+
+  {iura.length > 0 && (
+    <section class="qp-secao">
+      <header><h2><em>Iura Novit Curia</em></h2><a href="/iura-novit-curia">Todas as edições</a></header>
+      <div class="qp-grade">{iura.slice(0, 3).map((item) => (
+        <article class="qp-card">
+          <small><span class="qp-etiqueta">{item.data.edicao ?? 'DOU'}</span></small>
+          <a href={`/iura-novit-curia/${item.id}`}><h3>{item.data.titulo}</h3></a>
+          <p>{item.data.atualizado ? `Atualizado em ${dataBR(item.data.atualizado)}` : dataBR(item.data.data)}</p>
+        </article>
+      ))}</div>
+    </section>
+  )}
 
   {outros.length > 0 && (
     <section class="qp-secao">
