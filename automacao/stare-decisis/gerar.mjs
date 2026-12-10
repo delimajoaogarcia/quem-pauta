@@ -318,6 +318,15 @@ const sistema = await fs.readFile(path.join(AQUI, 'sistema.md'), 'utf8');
 const client = MODO === 'gerar' ? new Anthropic() : null;
 let falhas = 0;
 
+// Edições que já têm texto em src/content/decisis (lê tribunal e edição do frontmatter de cada arquivo)
+const existentes = [];
+for (const nome of await fs.readdir(PASTA_TEXTOS).catch(() => [])) {
+  if (!nome.endsWith('.md')) continue;
+  const md = await fs.readFile(path.join(PASTA_TEXTOS, nome), 'utf8');
+  const campo = (c) => new RegExp(`^${c}:\\s*"?([^"\\n]*)"?`, 'm').exec(md)?.[1]?.trim();
+  existentes.push({ tribunal: campo('tribunal'), edicao: campo('edicao') });
+}
+
 for (const [nome, buscar] of Object.entries(FONTES)) {
   const est = (estado[nome] ??= { vistos: [] });
   console.log(`\n== ${nome.toUpperCase()}`);
@@ -332,6 +341,12 @@ for (const [nome, buscar] of Object.entries(FONTES)) {
   if (MODO !== 'gerar') continue;
   if (primeiraVez) est.vistos.push(...disponiveis.slice(1).map((d) => d.id)); // não volta ao passado
   for (const ed of novas.reverse()) {
+    // Já existe texto desta edição (inclusive feito à mão, com outro nome de arquivo)? Não gera de novo.
+    if (ed.edicao && existentes.some((x) => x.tribunal === ed.tribunal && x.edicao === String(ed.edicao))) {
+      console.log(`   edição ${ed.edicao} já tem texto no site; pulando`);
+      est.vistos.push(ed.id);
+      continue;
+    }
     try {
       const doc = await conteudo(await baixar(ed.url));
       const r = await gerarTexto(client, sistema, ed, doc);
