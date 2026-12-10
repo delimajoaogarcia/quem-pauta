@@ -1,15 +1,20 @@
 ---
-titulo: "STF valida Gaeco Nacional do Ministério Público Federal e mais 3 julgados"
-resumo: "O Informativo STF nº 1239, de 1º de dezembro de 2026, traz quatro decisões do Plenário em direito público, entre elas a validação do Gaeco Nacional do Ministério Público Federal e a derrubada de lei do Ceará que obrigava o registro em cartório da venda de veículos."
+titulo: STF valida Gaeco Nacional do Ministério Público Federal e mais 3 julgados
+resumo: >-
+  O Informativo STF nº 1239, de 1º de dezembro de 2026, traz quatro decisões do
+  Plenário em direito público, entre elas a validação do Gaeco Nacional do
+  Ministério Público Federal e a derrubada de lei do Ceará que obrigava o
+  registro em cartório da venda de veículos.
 tribunal: STF
-publicacao: "Informativo STF"
+publicacao: Informativo STF
 edicao: "1239"
-periodo: "Divulgado em 1º de dezembro de 2026"
+periodo: Divulgado em 1º de dezembro de 2026
 data: 2026-12-10
+atualizado: 2026-12-10
 fontes:
-  - nome: "STF, Informativo STF nº 1239"
-    url: "https://www.stf.jus.br/arquivo/informativo/documento/informativo1239.htm"
-rascunho: true
+  - nome: STF, Informativo STF nº 1239
+    url: https://www.stf.jus.br/arquivo/informativo/documento/informativo1239.htm
+rascunho: false
 ---
 O Informativo STF nº 1239, divulgado pelo Supremo Tribunal Federal (STF) em 1º de dezembro de 2026, traz cinco temas julgados pelo Plenário entre 13 e 23 de novembro. Este texto trata dos quatro de direito público (constitucional, administrativo e financeiro). Ficou de fora o julgamento de direito penal sobre a isenção de pena em crimes patrimoniais entre familiares (ADPF 1.185 e 1.241).
 
