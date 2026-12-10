@@ -58,3 +58,5 @@ body{overflow-x:clip}
 .qp-epigrafe blockquote{margin:0;max-width:40ch;font:italic 600 clamp(22px,2.8vw,34px)/1.3 var(--f-titulo);font-optical-sizing:auto}
 .qp-epigrafe-fonte{margin:var(--s5) 0 0;font:500 12px/1.5 var(--f-mono);color:#b9b2a4}
 .qp-epigrafe + .qp-rodape{margin-top:0;border-top:0}
+/* textos justificados, com hifenização em português para evitar buracos */
+.qp-artigo p,.qp-artigo li{text-align:justify;hyphens:auto;-webkit-hyphens:auto;hyphenate-limit-chars:6 3 3}
