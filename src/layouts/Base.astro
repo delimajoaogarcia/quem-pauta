@@ -51,6 +51,13 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
       </details>
     </header>
     <main id="conteudo"><slot /></main>
+    <aside class="qp-epigrafe" aria-label="Epígrafe">
+      <div class="qp-epigrafe-miolo">
+        <p class="qp-chapeu">Epígrafe</p>
+        <blockquote>“Os defensores de propostas permanecem à espreita, dentro e ao redor do governo, com suas soluções à mão, aguardando o surgimento de problemas aos quais possam associá-las ou algum acontecimento no fluxo político que possam utilizar em seu favor.”</blockquote>
+        <p class="qp-epigrafe-fonte">John W. Kingdon, <cite>Agendas, Alternatives, and Public Policies</cite> (1984). Tradução nossa.</p>
+      </div>
+    </aside>
     <footer class="qp-rodape">
       <div>
         <a class="qp-logo" href="/">Quem <u>pauta</u></a>
