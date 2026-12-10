@@ -1,0 +1,58 @@
+# Iura Novit Curia: de segunda a sexta às 20h (Brasília) lê a Seção 1 do DOU do dia no INLABS
+# e grava um rascunho em src/content/iura/ (aparece no Pages CMS).
+# Para rodar na hora ou para outro dia: aba Actions › Iura Novit Curia › Run workflow.
+name: Iura Novit Curia
+
+on:
+  schedule:
+    - cron: '0 23 * * 1-5'   # 20h em Brasília, dias úteis
+  workflow_dispatch:
+    inputs:
+      modo:
+        description: 'gerar (chama a API e grava o rascunho) ou verificar (só lista os atos que passaram no filtro)'
+        default: gerar
+        type: choice
+        options: [gerar, verificar]
+      data:
+        description: 'dia do DOU, AAAA-MM-DD (vazio = hoje)'
+        type: string
+        default: ''
+
+permissions:
+  contents: write
+
+concurrency:
+  group: iura-novit-curia
+  cancel-in-progress: false
+
+jobs:
+  gerar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Instalar dependências da automação
+        working-directory: automacao/iura-novit-curia
+        run: npm ci
+      - name: Ler o DOU e gerar o rascunho
+        working-directory: automacao/iura-novit-curia
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          INLABS_EMAIL: ${{ secrets.INLABS_EMAIL }}
+          INLABS_SENHA: ${{ secrets.INLABS_SENHA }}
+          MODO: ${{ inputs.modo || 'gerar' }}
+          DATA: ${{ inputs.data }}
+        run: node gerar.mjs
+      - name: Gravar rascunho no repositório
+        if: ${{ (inputs.modo || 'gerar') == 'gerar' }}
+        run: |
+          git config user.name "Iura Novit Curia (automação)"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add src/content/iura
+          if git diff --cached --quiet; then echo "Nada novo."; exit 0; fi
+          git commit -m "Iura Novit Curia: rascunho do DOU"
+          git pull --rebase origin "${GITHUB_REF_NAME}"
+          git push origin "HEAD:${GITHUB_REF_NAME}"

@@ -1,0 +1,23 @@
+---
+import Base from '../../layouts/Base.astro';
+import { getCollection } from 'astro:content';
+import { dataBR } from '../../lib';
+const itens = (await getCollection('iura', (e) => !e.data.rascunho)).sort((a, b) => b.data.data.valueOf() - a.data.data.valueOf());
+---
+<Base titulo="Iura Novit Curia" descricao="Atualização normativa: leis, medidas provisórias, decretos e atos de agências reguladoras publicados no Diário Oficial da União, em português direto e com link para o ato.">
+  <section class="qp-abre">
+    <div class="qp-chapeu">Atualização normativa · Diário Oficial da União</div>
+    <h1><em>Iura Novit <span class="qp-pauta">Curia</span></em></h1>
+    <p class="qp-texto"><em>Iura novit curia</em> é a expressão latina para "o tribunal conhece o direito": presume-se que quem julga sabe a lei em vigor. Aqui está o que mudou nela. A cada dia com publicação relevante na Seção 1 do Diário Oficial da União (DOU), um texto traz por extenso o ato mais importante de cada espécie (emenda constitucional, lei complementar, lei, medida provisória, decreto e ato de agência reguladora) e lista os demais atos normativos do dia, com o link para cada um.</p>
+    <p class="qp-homenagem">Os resumos são preparados com auxílio de inteligência artificial a partir do texto publicado no DOU e revisados antes de publicar. Não substituem a leitura do ato.</p>
+  </section>
+  {itens.length
+    ? <div class="qp-grade">{itens.map((item) => (
+        <article class="qp-card">
+          <small><span class="qp-etiqueta">{item.data.edicao ?? 'DOU'}</span></small>
+          <a href={`/iura-novit-curia/${item.id}`}><h3>{item.data.titulo}</h3></a>
+          <p>{item.data.atualizado ? `Atualizado em ${dataBR(item.data.atualizado)}` : dataBR(item.data.data)}</p>
+        </article>
+      ))}</div>
+    : <p class="qp-aviso">As primeiras edições estão a caminho.</p>}
+</Base>

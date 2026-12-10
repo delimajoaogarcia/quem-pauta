@@ -255,6 +255,78 @@ content:
         label: Texto
         type: rich-text
 
+  - name: iura
+    label: Iura Novit Curia
+    type: collection
+    path: src/content/iura
+    format: yaml-frontmatter
+    filename:
+      template: '{primary}.md'
+      field: create
+    view:
+      primary: titulo
+      fields: [titulo, edicao, data, rascunho]
+      sort: [data, titulo]
+      default:
+        sort: data
+        order: desc
+    fields:
+      - name: titulo
+        label: Título
+        type: string
+        required: true
+      - name: resumo
+        label: Resumo
+        description: Aparece nos cartões da seção.
+        type: text
+        required: true
+      - name: edicao
+        label: Edição do DOU
+        description: 'Ex.: DOU de 10/12/2026, Seção 1.'
+        type: string
+      - name: especies
+        label: Espécies tratadas por extenso
+        type: string
+        list: true
+      - name: data
+        label: Data
+        description: Dia em que o texto foi ao ar.
+        type: date
+        required: true
+        options:
+          format: yyyy-MM-dd
+      - name: atualizado
+        label: Atualizado em
+        type: date
+        options:
+          format: yyyy-MM-dd
+      - name: nota
+        label: Nota de atualização
+        description: Se mudar o conteúdo de um texto já publicado, diga aqui o que mudou e quando.
+        type: text
+      - name: fontes
+        label: Fontes
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{nome}'
+        fields:
+          - name: nome
+            label: Nome da fonte
+            type: string
+            required: true
+          - name: url
+            label: Link
+            type: string
+      - name: rascunho
+        label: Rascunho (não aparece no site)
+        type: boolean
+        default: false
+      - name: body
+        label: Texto
+        type: rich-text
+
   - name: videos
     label: Pedido de vista
     type: collection

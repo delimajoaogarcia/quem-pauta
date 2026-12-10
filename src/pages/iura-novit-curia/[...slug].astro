@@ -1,0 +1,34 @@
+---
+import Base from '../../layouts/Base.astro';
+import Titulo from '../../components/Titulo.astro';
+import { getCollection, render } from 'astro:content';
+import { dataBR } from '../../lib';
+export async function getStaticPaths() {
+  const itens = await getCollection('iura', (e) => !e.data.rascunho);
+  return itens.map((item) => ({ params: { slug: item.id }, props: { item } }));
+}
+const { item } = Astro.props;
+const a = item.data;
+const { Content } = await render(item);
+---
+<Base titulo={a.titulo} descricao={a.resumo}>
+  <article class="qp-artigo">
+    <div class="qp-chapeu"><a href="/iura-novit-curia"><em>Iura Novit Curia</em></a>{a.edicao && <> · <span class="qp-etiqueta">{a.edicao}</span></>}</div>
+    <Titulo texto={a.titulo} />
+    <p class="qp-texto" style="font-size:19px">{a.resumo}</p>
+    <div class="qp-meta">Publicado em {dataBR(a.data)}{a.atualizado && ` · atualizado em ${dataBR(a.atualizado)}`}</div>
+    <Content />
+    {a.nota && (
+      <aside class="qp-nota-atualizacao">
+        <div class="qp-chapeu">Nota de atualização</div>
+        <p class="qp-texto">{a.nota}</p>
+      </aside>
+    )}
+    {a.fontes.length > 0 && (
+      <section class="qp-fontes">
+        <div class="qp-chapeu">Fontes</div>
+        <ol>{a.fontes.map((f) => <li>{f.url ? <a href={f.url}>{f.nome}</a> : f.nome}</li>)}</ol>
+      </section>
+    )}
+  </article>
+</Base>

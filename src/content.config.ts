@@ -56,6 +56,23 @@ const decisis = defineCollection({
   }).transform((a) => ({ ...a, atualizado: a.atualizado && a.atualizado > a.data ? a.atualizado : undefined })),
 });
 
+// Iura Novit Curia: atualização normativa do DOU, Seção 1 (leis, decretos, MPs, atos de agências).
+// Um rascunho por dia, gerado pela automação em automacao/iura-novit-curia/ e revisado no painel.
+const iura = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: './src/content/iura' }),
+  schema: z.object({
+    titulo: z.string(),
+    resumo: z.string(),
+    edicao: vazio(z.string().optional()), // ex.: DOU de 10/12/2026, Seção 1
+    especies: vazio(z.array(z.string()).default([])), // espécies tratadas por extenso (Lei, Decreto...)
+    data: z.coerce.date(),
+    atualizado: vazio(z.coerce.date().optional()),
+    nota: vazio(z.string().optional()),
+    fontes: vazio(z.array(z.object({ nome: z.string(), url: vazio(z.string().url().optional()) })).default([])),
+    rascunho: z.boolean().default(false),
+  }).transform((a) => ({ ...a, atualizado: a.atualizado && a.atualizado > a.data ? a.atualizado : undefined })),
+});
+
 const videos = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/videos' }),
   schema: z.object({
@@ -70,4 +87,4 @@ const videos = defineCollection({
 });
 
 
-export const collections = { analises, notas, decisis, videos };
+export const collections = { analises, notas, decisis, iura, videos };
