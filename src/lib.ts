@@ -38,13 +38,14 @@ export const REGIOES = [
 ] as const;
 export const slugDaRegiao = (nome?: string) => REGIOES.find((r) => r.nome === nome)?.slug;
 
-// Stare decisis: tribunais com informativo de jurisprudência acompanhado pela seção
+// Stare decisis: tribunais e conselhos cujos informativos de jurisprudência a seção acompanha
 export const TRIBUNAIS = [
   { nome: 'STF', slug: 'stf', extenso: 'Supremo Tribunal Federal' },
   { nome: 'STJ', slug: 'stj', extenso: 'Superior Tribunal de Justiça' },
-  { nome: 'TST', slug: 'tst', extenso: 'Tribunal Superior do Trabalho' },
   { nome: 'TSE', slug: 'tse', extenso: 'Tribunal Superior Eleitoral' },
-  { nome: 'STM', slug: 'stm', extenso: 'Superior Tribunal Militar', semFonte: true }, // sem informativo periódico localizado: só aparece no filtro se houver texto
   { nome: 'TCU', slug: 'tcu', extenso: 'Tribunal de Contas da União' },
+  { nome: 'CJF', slug: 'cjf', extenso: 'Conselho da Justiça Federal' },
+  { nome: 'CNJ', slug: 'cnj', extenso: 'Conselho Nacional de Justiça' },
+  { nome: 'CNMP', slug: 'cnmp', extenso: 'Conselho Nacional do Ministério Público' },
 ] as const;
 export const slugDoTribunal = (nome?: string) => TRIBUNAIS.find((t) => t.nome === nome)?.slug;

@@ -201,10 +201,10 @@ content:
         type: text
         required: true
       - name: tribunal
-        label: Tribunal
+        label: Tribunal ou conselho
         type: select
         options:
-          values: [STF, STJ, TST, TSE, STM, TCU]
+          values: [STF, STJ, TSE, TCU, CJF, CNJ, CNMP]
       - name: publicacao
         label: Publicação
         description: 'Nome do informativo, como o tribunal publica (ex.: Informativo STF, Boletim de Jurisprudência).'

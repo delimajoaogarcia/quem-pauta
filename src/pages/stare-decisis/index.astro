@@ -4,6 +4,6 @@ import ListaDecisis from '../../components/ListaDecisis.astro';
 import { getCollection } from 'astro:content';
 const itens = (await getCollection('decisis', (e) => !e.data.rascunho)).sort((a, b) => b.data.data.valueOf() - a.data.data.valueOf());
 ---
-<Base titulo="Stare decisis" descricao="Informativos de jurisprudência do STF, dos tribunais superiores e do TCU, em português direto e com link para o documento oficial.">
+<Base titulo="Stare decisis" descricao="Informativos de jurisprudência do STF, STJ, TSE, TCU, CJF, CNJ e CNMP, em português direto e com link para o documento oficial.">
   <ListaDecisis itens={itens} />
 </Base>

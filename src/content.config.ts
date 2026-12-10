@@ -37,14 +37,14 @@ const notas = defineCollection({
   }).transform((a) => ({ ...a, atualizado: a.atualizado && a.atualizado > a.data ? a.atualizado : undefined })),
 });
 
-// Stare decisis: informativos de jurisprudência dos tribunais superiores e do TCU.
+// Stare decisis: informativos de jurisprudência do STF, STJ, TSE, TCU e dos conselhos (CJF, CNJ, CNMP).
 // Rascunhos gerados pela automação em automacao/stare-decisis/ e revisados no painel.
 const decisis = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/decisis' }),
   schema: z.object({
     titulo: z.string(),
     resumo: z.string(),
-    tribunal: z.enum(['STF', 'STJ', 'TST', 'TSE', 'STM', 'TCU']),
+    tribunal: z.enum(['STF', 'STJ', 'TSE', 'TCU', 'CJF', 'CNJ', 'CNMP']), // tribunal ou conselho
     publicacao: vazio(z.string().optional()), // ex.: Informativo STF, Boletim de Jurisprudência
     edicao: vazio(z.coerce.string().optional()), // número da edição
     periodo: vazio(z.string().optional()), // período coberto, como está no informativo

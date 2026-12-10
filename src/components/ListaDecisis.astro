@@ -2,16 +2,15 @@
 // Cabeçalho, filtro por tribunal e lista da seção Stare decisis
 import { TRIBUNAIS, dataBR } from '../lib';
 const { itens, atual } = Astro.props; // atual: slug do tribunal ou undefined
-const filtro = TRIBUNAIS.filter((t) => !('semFonte' in t) || atual === t.slug || itens.some((i) => i.data.tribunal === t.nome));
 ---
 <section class="qp-abre">
-  <div class="qp-chapeu">Jurisprudência · Tribunais superiores e TCU</div>
+  <div class="qp-chapeu">Jurisprudência · Tribunais e conselhos</div>
   <h1><em>Stare <span class="qp-pauta">decisis</span></em></h1>
-  <p class="qp-texto"><em>Stare decisis</em> é a expressão latina para a regra de manter o que já foi decidido: casos iguais pedem a mesma solução. Aqui estão os informativos de jurisprudência do Supremo Tribunal Federal, dos tribunais superiores e do Tribunal de Contas da União, em português direto: o que cada tribunal decidiu, a tese quando houver e o link para o documento oficial.</p>
+  <p class="qp-texto"><em>Stare decisis</em> é a expressão latina para a regra de manter o que já foi decidido: casos iguais pedem a mesma solução. Aqui estão os informativos de jurisprudência do Supremo Tribunal Federal (STF), do Superior Tribunal de Justiça (STJ), do Tribunal Superior Eleitoral (TSE), do Tribunal de Contas da União (TCU) e dos conselhos da Justiça Federal (CJF), Nacional de Justiça (CNJ) e Nacional do Ministério Público (CNMP), em português direto: o que cada tribunal decidiu, a tese quando houver e o link para o documento oficial.</p>
   <p class="qp-homenagem">Os resumos são preparados com auxílio de inteligência artificial a partir dos informativos oficiais e revisados antes de publicar. Não substituem a leitura da decisão.</p>
-  <nav class="qp-filtro" aria-label="Filtrar por tribunal">
+  <nav class="qp-filtro" aria-label="Filtrar por tribunal ou conselho">
     <a href="/stare-decisis" aria-current={!atual ? 'page' : undefined}>Todos</a>
-    {filtro.map((t) => <a href={`/stare-decisis/tribunal/${t.slug}`} aria-current={atual === t.slug ? 'page' : undefined}>{t.nome}</a>)}
+    {TRIBUNAIS.map((t) => <a href={`/stare-decisis/tribunal/${t.slug}`} aria-current={atual === t.slug ? 'page' : undefined}>{t.nome}</a>)}
   </nav>
 </section>
 {itens.length
@@ -22,4 +21,4 @@ const filtro = TRIBUNAIS.filter((t) => !('semFonte' in t) || atual === t.slug ||
         <p>{item.data.atualizado ? `Atualizado em ${dataBR(item.data.atualizado)}` : dataBR(item.data.data)}</p>
       </article>
     ))}</div>
-  : <p class="qp-aviso">{atual ? 'Nenhum informativo deste tribunal ainda.' : 'Os primeiros informativos estão a caminho.'}</p>}
+  : <p class="qp-aviso">{atual ? 'Nenhum informativo deste órgão ainda.' : 'Os primeiros informativos estão a caminho.'}</p>}

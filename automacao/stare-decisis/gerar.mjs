@@ -62,6 +62,27 @@ async function conteudo(doc) {
   return { texto: html.structuredText, links };
 }
 
+
+// Lista de PDFs numa página de listagem: devolve da edição mais recente para a mais antiga.
+// A ordem vem do ano e do número lidos no texto do link ou no endereço; sem número, vale a ordem da página.
+async function listaDePdfs(pagina, filtro, { tribunal, publicacao }) {
+  const d = await baixar(pagina);
+  const html = parse(decodificar(d));
+  const vistos = new Set();
+  const lista = [];
+  html.querySelectorAll('a').forEach((a, pos) => {
+    const href = absoluto(a.getAttribute('href') ?? '', d.url);
+    if (!href || !filtro.test(href) || vistos.has(href)) return;
+    vistos.add(href);
+    const texto = `${a.text} ${a.getAttribute('title') ?? ''} ${decodeURIComponent(href.split('/').pop())}`;
+    const num = /n[º°o.]*\s*-?\s*(\d{1,4})/i.exec(texto)?.[1] ?? /(?:edi[cç][aã]o|boletim|informativo)[^\d]{0,12}(\d{1,4})/i.exec(texto)?.[1] ?? '';
+    const ano = /(20\d\d)/.exec(texto)?.[1] ?? '';
+    lista.push({ id: href, tribunal, publicacao, edicao: num ? String(Number(num)) : '', url: href, pagina: href, chave: Number(ano || 0) * 1e4 + Number(num || 0), pos });
+  });
+  const ordenavel = lista.every((x) => x.chave > 0);
+  return ordenavel ? lista.sort((x, y) => y.chave - x.chave) : lista;
+}
+
 // ---------- fontes ----------
 // Cada fonte devolve as edições disponíveis, da mais recente para a mais antiga:
 // { id, tribunal, publicacao, edicao, url (documento a ler), pagina (link para o leitor) }
@@ -121,26 +142,6 @@ const FONTES = {
     return lista.reverse();
   },
 
-  // TST: biblioteca JusLaboris (DSpace), busca pelos itens mais recentes do Informativo TST
-  async tst() {
-    const busca = 'https://juslaboris.tst.jus.br/open-search/discover?query=%22Informativo%20TST%22&sort_by=dc.date.accessioned_dt&order=desc&rpp=5&format=rss';
-    const d = await baixar(busca);
-    const xml = parse(decodificar(d), { lowerCaseTagName: true });
-    const lista = [];
-    for (const it of xml.querySelectorAll('item')) {
-      const titulo = it.querySelector('title')?.text.trim() ?? '';
-      const pagina = (it.querySelector('link')?.text || '').trim();
-      const num = /informativo\s+tst[^\d]*(\d+)/i.exec(titulo)?.[1];
-      if (!num || !pagina) continue;
-      const p = await baixar(pagina);
-      const pdf = parse(decodificar(p)).querySelectorAll('a')
-        .map((a) => absoluto(a.getAttribute('href') ?? '', p.url))
-        .find((u) => u && /\/bitstream\/.+\.pdf/i.test(u));
-      if (pdf) lista.push({ id: num, tribunal: 'TST', publicacao: 'Informativo TST', edicao: num, url: pdf, pagina });
-    }
-    return lista;
-  },
-
   // TCU: Boletim de Jurisprudência, listado no portal com links para PDF
   async tcu() {
     const d = await baixar('https://portal.tcu.gov.br/jurisprudencia');
@@ -159,6 +160,29 @@ const FONTES = {
       lista.push({ id: href, tribunal: 'TCU', publicacao: 'Boletim de Jurisprudência', edicao: num, url: href, pagina: href });
     }
     return lista.sort((x, y) => Number(y.edicao || 0) - Number(x.edicao || 0));
+  },
+
+  // CJF: Boletim da Turma Nacional de Uniformização (TNU), em PDF
+  async cjf() {
+    return listaDePdfs('https://www.cjf.jus.br/cjf/corregedoria-da-justica-federal/turma-nacional-de-uniformizacao/publicacoes-1/boletim-tnu-1',
+      /boletim.*(\.pdf|\/view|\/at_download)/i, { tribunal: 'CJF', publicacao: 'Boletim da TNU' });
+  },
+
+  // CNJ: Informativo de Jurisprudência, lista em atos.cnj.jus.br com links para PDF
+  async cnj() {
+    return listaDePdfs('https://atos.cnj.jus.br/jurisprudencia', /atos\.cnj\.jus\.br\/files\/.+\.pdf$/i,
+      { tribunal: 'CNJ', publicacao: 'Informativo de Jurisprudência do CNJ' });
+  },
+
+  // CNMP: Boletim da Sessão, publicado depois de cada sessão do Plenário (presencial e virtual)
+  async cnmp() {
+    const base = 'https://cnmp.mp.br/portal/institucional/comissoes/comissao-de-acompanhamento-legislativo-e-jurisprudencia/jurisprudenciacalj/';
+    const filtro = /\/images\/CALJ\/.*\.pdf$/i;
+    const [pres, virt] = await Promise.all([
+      listaDePdfs(base + 'boletim-da-sessao', filtro, { tribunal: 'CNMP', publicacao: 'Boletim da Sessão' }),
+      listaDePdfs(base + 'boletim-da-sessao-virtual', filtro, { tribunal: 'CNMP', publicacao: 'Boletim da Sessão Virtual' }).catch(() => []),
+    ]);
+    return [...pres.slice(0, 1), ...virt.slice(0, 1), ...pres.slice(1), ...virt.slice(1)];
   },
 };
 
