@@ -8,6 +8,7 @@ const itens = (await getCollection('obiter', (e) => !e.data.rascunho)).sort((a, 
   <section class="qp-abre">
     <div class="qp-chapeu">Coluna · João Garcia de Lima</div>
     <h1><em>Obiter <span class="qp-pauta">dictum</span></em></h1>
+    <p class="qp-texto"><em>Obiter dictum</em> é o "dito de passagem" de uma decisão: a reflexão que integra o voto sem pretender decidir o caso. Aqui estão os textos autorais de João Garcia de Lima, mais pessoais e menos técnicos que o resto do site.</p>
   </section>
   {itens.length
     ? <div class="qp-grade">{itens.map((item) => (
