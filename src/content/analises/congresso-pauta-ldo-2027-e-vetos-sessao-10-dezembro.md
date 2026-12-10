@@ -1,6 +1,6 @@
 ---
 titulo: Congresso pauta a LDO de 2027 fora do prazo e atrás de 28 vetos
-destaque: Congresso pauta a LDO de 2027
+destaque: LDO de 2027 fora do prazo
 resumo: >-
   Sessão conjunta desta quinta-feira (10/12) analisará o projeto da LDO 2027,
   enviado pelo Executivo e relatado na CMO pelo senador Eduardo Gomes, e que
