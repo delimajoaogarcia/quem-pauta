@@ -1,6 +1,7 @@
 // Iura Novit Curia: lê a Seção 1 do DOU no INLABS (Imprensa Nacional) e grava um rascunho do dia.
 //
-// Uso:  node gerar.mjs                      DOU de hoje (horário de Brasília)
+// Uso:  node gerar.mjs                      DOU de hoje (horário de Brasília); se o texto do dia
+//                                           já existe, só a edição extra
 //       DATA=2026-12-10 node gerar.mjs      DOU de um dia específico (o INLABS guarda uns 4 meses)
 //       MODO=verificar node gerar.mjs       só baixa, filtra e lista; não chama a API nem grava nada
 //
@@ -181,21 +182,31 @@ const ESQUEMA_TEXTO = {
 
 // ---------- rodada ----------
 
-const arquivoFinal = path.join(PASTA_TEXTOS, `${DATA}-dou.md`);
-if (await fs.stat(arquivoFinal).catch(() => null)) { console.log(`Já existe rascunho de ${DATA_BR}; nada a fazer.`); process.exit(0); }
+// Rodada das 10h: Seção 1 do dia (e edição extra, se já saiu) -> AAAA-MM-DD-dou.md.
+// Rodada das 20h: se o texto do dia já existe, lê só a edição extra (DO1E) e grava
+// AAAA-MM-DD-dou-extra.md com os atos extras que ainda não estão no texto da manhã.
+const arquivoDia = path.join(PASTA_TEXTOS, `${DATA}-dou.md`);
+const arquivoExtra = path.join(PASTA_TEXTOS, `${DATA}-dou-extra.md`);
+const textoDoDia = await fs.readFile(arquivoDia, 'utf8').catch(() => null);
+const SO_EXTRA = textoDoDia !== null;
+const arquivoFinal = SO_EXTRA ? arquivoExtra : arquivoDia;
+if (SO_EXTRA && await fs.stat(arquivoExtra).catch(() => null)) { console.log(`Já existem os rascunhos de ${DATA_BR} (dia e edição extra); nada a fazer.`); process.exit(0); }
+const EDICAO = SO_EXTRA ? `DOU de ${DATA_BR}, Seção 1, edição extra` : `DOU de ${DATA_BR}, Seção 1`;
 
 const sessao = await entrarNoInlabs();
 const atos = [];
-for (const secao of ['DO1', 'DO1E']) { // DO1E: edição extra da Seção 1
+for (const secao of SO_EXTRA ? ['DO1E'] : ['DO1', 'DO1E']) { // DO1E: edição extra da Seção 1
   const arquivos = await baixarSecao(sessao, secao);
   if (arquivos) atos.push(...lerAtos(arquivos));
 }
-if (!atos.length) { console.log(`Sem DOU Seção 1 em ${DATA_BR}.`); process.exit(0); }
+// Na rodada da noite, deixa de fora o que o texto da manhã já trouxe
+if (SO_EXTRA) for (let i = atos.length - 1; i >= 0; i--) if (textoDoDia.includes(atos[i].identifica)) atos.splice(i, 1);
+if (!atos.length) { console.log(SO_EXTRA ? `Sem edição extra nova da Seção 1 em ${DATA_BR}.` : `Sem DOU Seção 1 em ${DATA_BR}.`); process.exit(0); }
 
 const candidatos = atos
   .map((a) => ({ ...a, especie: especieDe(a) }))
   .filter((a) => a.especie && /\bn[º°o.]/i.test(a.identifica) && !ROTINA.test(`${a.identifica} ${a.ementa}`) && !ROTINA_TIPO.test(`${a.tipo} ${a.identifica}`));
-console.log(`DOU de ${DATA_BR}: ${atos.length} atos na Seção 1, ${candidatos.length} passaram pelo filtro de tipo.`);
+console.log(`${EDICAO}: ${atos.length} atos, ${candidatos.length} passaram pelo filtro de tipo.`);
 const porEspecie = Object.groupBy(candidatos, (a) => a.especie);
 for (const [e, l] of Object.entries(porEspecie)) console.log(`   ${e}: ${l.length}`);
 if (MODO !== 'gerar') {
@@ -214,7 +225,7 @@ console.log('Triagem…');
 const listaTriagem = candidatos.map((a, i) => `[${i}] (${a.especie}) ${a.identifica} | Órgão: ${a.orgao} | Ementa: ${a.ementa}`).join('\n');
 const manchetesTexto = noticias.length ? noticias.map((n) => `- ${n.titulo} | ${n.url}`).join('\n') : 'indisponíveis nesta rodada';
 const { escolhidos } = await chamar(client, triagem,
-  `DOU de ${DATA_BR}, Seção 1. Atos que passaram pelo filtro de tipo:\n${listaTriagem}\n\nManchetes recentes nos portais oficiais do governo central:\n${manchetesTexto}`,
+  `${EDICAO}. Atos que passaram pelo filtro de tipo:\n${listaTriagem}\n\nManchetes recentes nos portais oficiais do governo central:\n${manchetesTexto}`,
   ESQUEMA_TRIAGEM, 4000);
 const selecionados = escolhidos.filter((e) => candidatos[e.n]).map((e) => ({ ...candidatos[e.n], motivo: e.motivo }));
 if (!selecionados.length) { console.log('A triagem não achou ato de direito público relevante; nenhum rascunho gravado.'); process.exit(0); }
@@ -226,7 +237,7 @@ const LIMITE = 20000; // caracteres por ato (anexos longos ficam de fora)
 const integra = selecionados.map((a, i) => `=== ATO ${i + 1} (${a.especie}) ===\nIdentificação: ${a.identifica}\nÓrgão: ${a.orgao}\nLink oficial: ${a.link}\nMotivo da escolha: ${a.motivo}\n\n${a.texto.slice(0, LIMITE)}${a.texto.length > LIMITE ? '\n[texto cortado: o restante é anexo ou continuação]' : ''}`).join('\n\n');
 const links = new Set([LEITURA_DO_DIA, ...selecionados.map((a) => a.link), ...noticias.map((n) => n.url)]);
 const r = await chamar(client, sistema,
-  `DOU de ${DATA_BR}, Seção 1. Leitura do dia: ${LEITURA_DO_DIA}\n\nLinks permitidos:\n${[...links].join('\n')}\n\nManchetes recentes nos portais oficiais:\n${manchetesTexto}\n\n${integra}`,
+  `${EDICAO}. Leitura do dia: ${LEITURA_DO_DIA}\n\nLinks permitidos:\n${[...links].join('\n')}\n\nManchetes recentes nos portais oficiais:\n${manchetesTexto}\n\n${integra}`,
   ESQUEMA_TEXTO, 16000);
 
 // Links fora da lista permitida saem do texto (fica só o texto do link)
@@ -247,7 +258,7 @@ const md = [
   '---',
   `titulo: ${yaml(r.titulo)}`,
   `resumo: ${yaml(r.resumo)}`,
-  `edicao: ${yaml(`DOU de ${DATA_BR}, Seção 1`)}`,
+  `edicao: ${yaml(EDICAO)}`,
   'especies:',
   ...[...new Set(selecionados.map((a) => a.especie))].map((e) => `  - ${yaml(e)}`),
   `data: ${new Date(Date.now() - 3 * 3600e3).toISOString().slice(0, 10)}`,
@@ -262,4 +273,4 @@ const md = [
 ].join('\n');
 await fs.mkdir(PASTA_TEXTOS, { recursive: true });
 await fs.writeFile(arquivoFinal, md);
-console.log(`Gravado src/content/iura/${DATA}-dou.md`);
+console.log(`Gravado src/content/iura/${path.basename(arquivoFinal)}`);
