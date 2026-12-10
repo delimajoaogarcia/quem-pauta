@@ -27,7 +27,10 @@ const [novo, ...outros] = videos;
     <div class="qp-grade">{analises.slice(0, 3).map((a) => <CartaoAnalise item={a} />)}</div>
   </section>
 
-  <blockquote class="qp-citacao">“Quem controla a pauta controla o que nem chega a ser votado.”</blockquote>
+  <figure class="qp-citacao-bloco">
+    <blockquote class="qp-citacao">“Os defensores ficam à espreita, dentro e em volta do governo, com suas soluções à mão, esperando passarem problemas aos quais possam prender essas soluções, esperando um acontecimento político que possam usar a seu favor.”</blockquote>
+    <figcaption class="qp-fonte">John W. Kingdon, <cite>Agendas, Alternatives, and Public Policies</cite> (1984). Tradução nossa.</figcaption>
+  </figure>
 
   {outros.length > 0 && (
     <section class="qp-secao">
