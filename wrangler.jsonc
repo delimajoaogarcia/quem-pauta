@@ -3,6 +3,12 @@
   "name": "quem-pauta",
   "compatibility_date": "2026-12-01",
   "workers_dev": true,
+  // Domínios ligados ao site (os mesmos do painel)
+  "routes": [
+    { "pattern": "quempauta.com.br", "custom_domain": true },
+    { "pattern": "www.quempauta.com.br", "custom_domain": true },
+    { "pattern": "frc.quempauta.com.br", "custom_domain": true }
+  ],
   "assets": {
     "directory": "./dist",
     "not_found_handling": "404-page",
