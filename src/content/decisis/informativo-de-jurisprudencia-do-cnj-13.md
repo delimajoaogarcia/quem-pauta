@@ -1,17 +1,23 @@
 ---
-titulo: "CNJ pune desembargador por liminar em plantão e barra preferência a juiz-corregedor"
-resumo: "O Conselho Nacional de Justiça aplicou pena de disponibilidade por 2 anos a um desembargador aposentado que trocou a prisão preventiva de um réu por prisão domiciliar durante o plantão sem fazer as verificações necessárias. O Conselho também afastou uma regra do Rio Grande do Sul que dava preferência a juízes-corregedores em remoções por antiguidade."
+titulo: >-
+  CNJ pune desembargador por liminar em plantão e barra preferência a
+  juiz-corregedor
+resumo: >-
+  O Conselho Nacional de Justiça aplicou pena de disponibilidade por 2 anos a um
+  desembargador aposentado que trocou a prisão preventiva de um réu por prisão
+  domiciliar durante o plantão sem fazer as verificações necessárias. O Conselho
+  também afastou uma regra do Rio Grande do Sul que dava preferência a
+  juízes-corregedores em remoções por antiguidade.
 tribunal: CNJ
-publicacao: "Informativo de Jurisprudência do CNJ"
+publicacao: Informativo de Jurisprudência do CNJ
 edicao: "13"
-periodo: ""
 data: 2026-12-10
+atualizado: 2026-12-10
 fontes:
-  - nome: "CNJ, Informativo de Jurisprudência do CNJ nº 13"
-    url: "https://atos.cnj.jus.br/files/original203927202610196ad67fffb0e52.pdf"
-rascunho: true
+  - nome: CNJ, Informativo de Jurisprudência do CNJ nº 13
+    url: https://atos.cnj.jus.br/files/original203927202610196ad67fffb0e52.pdf
+rascunho: false
 ---
-
 <!-- LACUNAS para o revisor (não aparece no site):
 O informativo não indica período coberto, só a data da edição (14 de setembro de 2026); o campo período ficou vazio. Há incoerência de datas: a edição é de 14 de setembro, mas registra esclarecimentos do PCA julgados na 14ª Sessão Virtual em 2 de outubro de 2026; conferir. No PCA, o texto ora fala no § 4º, ora nos §§ 4º, 5º e 6º do art. 43 do código gaúcho como dispositivos afastados; conferir o alcance. Os julgados não trazem tese formal, apenas ementas-resumo, por isso não houve citação de tese. O informativo não informa o nome do desembargador nem o tribunal de origem no PAD. Nenhuma manchete do portal do CNJ corresponde aos julgados da edição.
 -->
