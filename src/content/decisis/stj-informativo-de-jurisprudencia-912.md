@@ -1,19 +1,23 @@
 ---
-titulo: "STJ veta execução fiscal contra herdeiros de devedor morto antes da citação"
-resumo: "O Superior Tribunal de Justiça decidiu, em recurso repetitivo, que a cobrança judicial de tributo só pode passar para o espólio ou os herdeiros se o devedor morreu depois de ser citado no processo. A edição 912 também traz decisões sobre habeas data, créditos de PIS e Cofins na mineração, pensão de ex-combatente e servidores médicos."
+titulo: STJ veta execução fiscal contra herdeiros de devedor morto antes da citação
+resumo: >-
+  O Superior Tribunal de Justiça decidiu, em recurso repetitivo, que a cobrança
+  judicial de tributo só pode passar para o espólio ou os herdeiros se o devedor
+  morreu depois de ser citado no processo. A edição 912 também traz decisões
+  sobre habeas data, créditos de PIS e Cofins na mineração, pensão de
+  ex-combatente e servidores médicos.
 tribunal: STJ
-publicacao: "Informativo de Jurisprudência"
+publicacao: Informativo de Jurisprudência
 edicao: "912"
-periodo: ""
 data: 2026-12-10
+atualizado: 2026-12-10
 fontes:
-  - nome: "STJ, Informativo de Jurisprudência nº 912"
-    url: "https://ww2.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0912.cod.&from=feed"
-  - nome: "Documento da edição (PDF)"
-    url: "https://scon.stj.jus.br/SCON/GetPDFINFJ?edicao=0912"
-rascunho: true
+  - nome: STJ, Informativo de Jurisprudência nº 912
+    url: https://ww2.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0912.cod.&from=feed
+  - nome: Documento da edição (PDF)
+    url: https://scon.stj.jus.br/SCON/GetPDFINFJ?edicao=0912
+rascunho: false
 ---
-
 <!-- LACUNAS para o revisor (não aparece no site):
 O informativo traz só a data de 1/12/2026, sem período coberto; campo periodo deixado vazio. No habeas data (HD 649-DF), o informativo não diz expressamente o desfecho processual (por exemplo, extinção do processo); o texto se limita a dizer quem deve figurar como autoridade. O informativo não expande as siglas PIS e Cofins. O julgado sobre bem de família em embargos à execução fiscal foi excluído porque o informativo o classifica só como direito civil, embora envolva execução fiscal; o julgado sobre medida socioeducativa (direito da criança e do adolescente) também foi excluído; revisor pode reavaliar. O julgado da Segunda Seção sobre competência da Justiça Federal (Tema 1449) cita a Constituição, mas está classificado só como processual civil. O Tema 1489 é apenas a admissão do caso, sem tese.
 -->
