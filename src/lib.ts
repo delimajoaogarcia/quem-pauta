@@ -49,3 +49,18 @@ export const TRIBUNAIS = [
   { nome: 'CNMP', slug: 'cnmp', extenso: 'Conselho Nacional do Ministério Público' },
 ] as const;
 export const slugDoTribunal = (nome?: string) => TRIBUNAIS.find((t) => t.nome === nome)?.slug;
+
+// Ordem da seção Stare decisis: a edição de número maior aparece sempre acima das anteriores da mesma
+// publicação, mesmo que estas tenham sido publicadas no site depois. Cada texto "herda" a data mais
+// recente entre ele e as edições anteriores da mesma série; ordena por essa data e, no empate, pelo número.
+type Decisao = { data: { tribunal: string; publicacao?: string; edicao?: string; data: Date } };
+export function ordenarDecisis<T extends Decisao>(itens: T[]): T[] {
+  const serie = (i: T) => `${i.data.tribunal}|${(i.data.publicacao ?? '').trim().toLowerCase()}`;
+  const num = (i: T) => Number(String(i.data.edicao ?? '').replace(/\D/g, '')) || 0;
+  const efetiva = new Map<T, number>();
+  for (const i of itens) {
+    const irmas = itens.filter((x) => serie(x) === serie(i) && num(x) <= num(i));
+    efetiva.set(i, Math.max(...irmas.map((x) => x.data.data.valueOf())));
+  }
+  return [...itens].sort((a, b) => efetiva.get(b)! - efetiva.get(a)! || num(b) - num(a));
+}
