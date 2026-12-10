@@ -70,7 +70,7 @@ content:
           format: yyyy-MM-dd
       - name: nota
         label: Nota de atualização
-        description: Se mudar o conteúdo de um texto já publicado, diga aqui o que mudou e quando (ex.: "Atualizado em 10/12, 8h: incluída a justificativa oficial dos vetos."). Aparece no fim do texto.
+        description: 'Se mudar o conteúdo de um texto já publicado, diga aqui o que mudou e quando (ex.: "Atualizado em 10/12, 8h: incluída a justificativa oficial dos vetos."). Aparece no fim do texto.'
         type: text
       - name: fontes
         label: Fontes
@@ -174,6 +174,86 @@ content:
         type: rich-text
         options:
           media: imagens
+
+  - name: decisis
+    label: Stare decisis
+    type: collection
+    path: src/content/decisis
+    format: yaml-frontmatter
+    filename:
+      template: '{primary}.md'
+      field: create
+    view:
+      primary: titulo
+      fields: [titulo, tribunal, edicao, data, rascunho]
+      sort: [data, titulo]
+      default:
+        sort: data
+        order: desc
+    fields:
+      - name: titulo
+        label: Título
+        type: string
+        required: true
+      - name: resumo
+        label: Resumo
+        description: Aparece nos cartões da seção.
+        type: text
+        required: true
+      - name: tribunal
+        label: Tribunal
+        type: select
+        options:
+          values: [STF, STJ, TST, TSE, STM, TCU]
+      - name: publicacao
+        label: Publicação
+        description: 'Nome do informativo, como o tribunal publica (ex.: Informativo STF, Boletim de Jurisprudência).'
+        type: string
+      - name: edicao
+        label: Edição
+        type: string
+      - name: periodo
+        label: Período
+        description: Período coberto pela edição, como está no informativo.
+        type: string
+      - name: data
+        label: Data
+        description: Dia em que o texto foi ao ar.
+        type: date
+        required: true
+        options:
+          format: yyyy-MM-dd
+      - name: atualizado
+        label: Atualizado em
+        type: date
+        options:
+          format: yyyy-MM-dd
+      - name: nota
+        label: Nota de atualização
+        description: Se mudar o conteúdo de um texto já publicado, diga aqui o que mudou e quando.
+        type: text
+      - name: fontes
+        label: Fontes
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{nome}'
+        fields:
+          - name: nome
+            label: Nome da fonte
+            type: string
+            required: true
+          - name: url
+            label: Link
+            type: string
+      - name: rascunho
+        label: Rascunho (não aparece no site)
+        type: boolean
+        default: false
+      - name: body
+        label: Texto
+        type: rich-text
 
   - name: videos
     label: Pedido de vista

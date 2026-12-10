@@ -37,3 +37,14 @@ export const REGIOES = [
   { nome: 'Multilateral', slug: 'multilateral' }, // ONU, OMC, G20, BRICS e outros foros
 ] as const;
 export const slugDaRegiao = (nome?: string) => REGIOES.find((r) => r.nome === nome)?.slug;
+
+// Stare decisis: tribunais com informativo de jurisprudência acompanhado pela seção
+export const TRIBUNAIS = [
+  { nome: 'STF', slug: 'stf', extenso: 'Supremo Tribunal Federal' },
+  { nome: 'STJ', slug: 'stj', extenso: 'Superior Tribunal de Justiça' },
+  { nome: 'TST', slug: 'tst', extenso: 'Tribunal Superior do Trabalho' },
+  { nome: 'TSE', slug: 'tse', extenso: 'Tribunal Superior Eleitoral' },
+  { nome: 'STM', slug: 'stm', extenso: 'Superior Tribunal Militar', semFonte: true }, // sem informativo periódico localizado: só aparece no filtro se houver texto
+  { nome: 'TCU', slug: 'tcu', extenso: 'Tribunal de Contas da União' },
+] as const;
+export const slugDoTribunal = (nome?: string) => TRIBUNAIS.find((t) => t.nome === nome)?.slug;

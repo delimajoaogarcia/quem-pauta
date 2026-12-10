@@ -1,0 +1,14 @@
+{
+  "name": "stare-decisis-automacao",
+  "private": true,
+  "type": "module",
+  "description": "Gera rascunhos da seção Stare decisis a partir dos informativos oficiais",
+  "scripts": {
+    "gerar": "node gerar.mjs"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.19.0",
+    "node-html-parser": "^9.0.17",
+    "unpdf": "^3.0.0"
+  }
+}
