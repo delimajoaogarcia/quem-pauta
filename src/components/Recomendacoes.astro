@@ -5,12 +5,17 @@ const { atual } = Astro.props; // id do item aberto, para não recomendá-lo
 const publicados = (e) => !e.data.rascunho && e.id !== atual;
 const recentes = (a, b) => b.data.data.valueOf() - a.data.data.valueOf();
 // só entram vídeos já publicados (com player); o mais recente vai em destaque
-const videos = (await getCollection('videos', (e) => e.id !== atual && playerDe(e.data))).sort(recentes).slice(0, 3);
+const publicadosV = await getCollection('videos', (e) => playerDe(e.data));
+// a coluna inteira só aparece quando houver pelo menos 3 vídeos publicados
+const MINIMO_VIDEOS = 3;
+const ativa = publicadosV.length >= MINIMO_VIDEOS;
+const videos = publicadosV.filter((e) => e.id !== atual).sort(recentes).slice(0, 3);
 const textos = [
   ...(await getCollection('analises', publicados)).map((e) => ({ e, href: `/avulsos/${e.id}`, secao: 'Avulso' })),
   ...(await getCollection('notas', publicados)).map((e) => ({ e, href: `/notas-verbais/${e.id}`, secao: 'Nota verbal' })),
 ].sort((a, b) => recentes(a.e, b.e)).slice(0, 5);
 ---
+{ativa && (
 <aside class="qp-coluna" aria-label="Recomendações">
   {videos.length > 0 && (
     <section>
@@ -37,3 +42,4 @@ const textos = [
     </section>
   )}
 </aside>
+)}

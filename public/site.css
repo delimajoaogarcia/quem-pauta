@@ -77,3 +77,6 @@ body{overflow-x:clip}
 .qp-rec-video:not(.qp-rec-destaque) .qp-rec-capa{grid-row:span 2;margin:0}
 .qp-rec-video:not(.qp-rec-destaque) strong{font-size:15px}
 .qp-rec-destaque strong{font-size:21px}
+/* sem coluna (menos de 3 vídeos publicados), o texto volta à largura de leitura */
+.qp-com-coluna:not(:has(.qp-coluna)){display:block}
+.qp-com-coluna:not(:has(.qp-coluna)) .qp-artigo{max-width:var(--leitura)}
