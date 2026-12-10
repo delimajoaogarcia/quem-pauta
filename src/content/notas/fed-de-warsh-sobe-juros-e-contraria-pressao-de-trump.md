@@ -1,16 +1,15 @@
 ---
-titulo: >-
-  Fed de Warsh sobe juros por unanimidade e contraria pressão de Trump por
-  cortes
-destaque: Fed de Warsh sobe juros por unanimidade
+titulo: Fed sobe juros por 12 a 0 apesar de pressão de Trump por cortes
+destaque: Fed sobe juros por 12 a 0
 resumo: >-
   O comitê de juros do Fed, o banco central estadunidense, elevou a taxa básica
-  para 4% a 4,25% em 9 de dezembro de 2026, por 12 votos a 0, dias depois de a
-  Casa Branca mandar e-mail aos dirigentes do Fed pedindo cortes. As projeções
-  oficiais indicam mais duas altas em 2027.
+  para 4% a 4,25% em 9 de dezembro de 2026, por 12 votos a 0. Dias antes, uma
+  assessora de Trump mandou e-mail a governadores do Fed pedindo cortes,
+  segundo o Guardian e a AP. As projeções oficiais indicam mais duas altas em
+  2027.
 editoria: Análise
 regiao: América do Norte e Central
-data: 2026-12-10
+data: 2026-12-09
 atualizado: 2026-12-10
 fontes:
   - nome: Federal Reserve, comunicado do FOMC de 9 de dezembro de 2026
@@ -21,6 +20,8 @@ fontes:
     url: https://www.federalreserve.gov/monetarypolicy/fomc.htm
   - nome: Banco Central do Brasil, página do Copom
     url: https://www.bcb.gov.br/controleinflacao/copom
+  - nome: Lei Complementar 179, de 24 de fevereiro de 2021 (autonomia do Banco Central)
+    url: https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp179.htm
   - nome: >-
       AP, Federal Reserve lifts key interest rate, signals more hikes to come (9
       de dezembro de 2026)
@@ -53,36 +54,36 @@ rascunho: false
 ---
 ## Quem pautou
 
-A decisão coube ao Comitê Federal de Mercado Aberto (Federal Open Market Committee, **FOMC**), o órgão do Federal Reserve (Fed), banco central dos Estados Unidos, que define os juros básicos do país. Em comunicado de 9 de dezembro de 2026, aprovado por 12 votos a 0, o comitê subiu em 0,25 ponto percentual a faixa da **taxa dos fed funds**, que passou para 4% a 4,25%. O texto diz que a atividade cresce em ritmo forte e que a inflação continua elevada. Foi a segunda alta do ano, depois da de setembro. Segundo o Guardian, com as duas altas o Fed desfez quase todos os cortes feitos em 2025.
+A decisão coube ao Comitê Federal de Mercado Aberto (Federal Open Market Committee, **FOMC**), o órgão do Federal Reserve (Fed), banco central dos Estados Unidos, que define os juros básicos do país, como o Copom faz no Brasil. Em comunicado de 9 de dezembro de 2026, aprovado por 12 votos a 0, o comitê subiu em 0,25 ponto percentual a faixa da **taxa dos fed funds**, que passou para 4% a 4,25%. O texto diz que a atividade cresce em ritmo forte e que a inflação continua elevada. Foi a segunda alta do ano, depois da de setembro.
 
-À frente do comitê está Kevin Warsh, indicado por Donald Trump, que assumiu em maio no lugar de Jerome Powell. Pela lista oficial do Fed, Powell continua no Conselho de Governadores e no FOMC.
+À frente do comitê está Kevin Warsh, indicado por Donald Trump, que assumiu em maio no lugar de Jerome Powell. Powell continua no Conselho de Governadores e no FOMC, segundo o Fed.
 
-A alta também foi pautada de dentro do próprio Fed. Em novembro, o governador Christopher Waller anunciou que apoiaria uma alta de 0,25 ponto em dezembro e que consideraria 0,5 ponto se a inflação de outubro viesse forte, segundo a Al Jazeera. O Guardian registra que Lorie Logan, presidente do Fed de Dallas, defendia ao menos mais duas altas, e que a governadora Lisa Cook dizia que esperar mais poderia deixar o Fed atrasado. Cook está em disputa judicial com o governo Trump, que tenta demiti-la.
+Entre os 12 votantes, ao menos três já haviam defendido a alta em público. Em novembro, o governador Christopher Waller disse que apoiaria uma alta de 0,25 ponto em dezembro e que consideraria 0,5 ponto se a inflação de outubro viesse forte, segundo a Al Jazeera. O Guardian registra que Lorie Logan, presidente do Fed de Dallas, defendia ao menos mais duas altas, e que a governadora Lisa Cook dizia que esperar mais poderia deixar o Fed atrasado. Segundo o Guardian e a AP, o governo Trump tenta demitir Cook sob acusação de fraude hipotecária, que ela nega.
 
-De fora, a pressão foi no sentido oposto. Em 6 de dezembro, Trump pediu nas redes sociais um corte "gigante", relata a Al Jazeera, que também registra a afirmação do presidente de ter falado por telefone com Warsh na semana anterior. No fim de semana anterior à reunião, Natalie Harp, assessora de Trump, mandou e-mail aos membros do Conselho de Governadores com uma mensagem do presidente dizendo que os juros estadunidenses estavam altos demais. O fato foi noticiado pelo New York Times e pela CNBC, segundo o Guardian, e por uma fonte anônima ouvida pela AP. Depois do anúncio, Trump escreveu que, "em vez de subir os juros, eles deveriam baixá-los", segundo a AP.
+De fora, a pressão foi no sentido oposto. Em 6 de dezembro, Trump pediu nas redes sociais um corte "gigante", relata a Al Jazeera. Segundo o Guardian, que cita o New York Times e a CNBC, e a AP, que ouviu uma fonte anônima, Natalie Harp, assessora de Trump, mandou no fim de semana anterior à reunião um e-mail a governadores do Fed com uma mensagem do presidente pedindo juros mais baixos. Depois do anúncio, Trump escreveu que, "em vez de subir os juros, eles deveriam baixá-los", segundo a AP.
 
-Na coletiva, Warsh disse que não recebeu o e-mail e que os outros governadores não o trataram como notícia relevante, já que repetia o que Trump dizia em público, relata o Guardian. Ele afirmou manter boa relação com o presidente e resumiu a posição do Fed dizendo que "independente não significa isolado".
+Na coletiva, Warsh disse que não recebeu o e-mail. Segundo a AP, os outros governadores confirmaram o recebimento; segundo o Guardian, não o trataram como notícia relevante, já que repetia o que Trump dizia em público. Trump indicou ter falado por telefone com Warsh na semana anterior, segundo a Al Jazeera, e Warsh disse ter conversas periódicas com o presidente, relata o Guardian. Ele resumiu a posição do Fed dizendo que "independente não significa isolado".
 
 ## A quem interessa
 
-Trump argumenta que juros altos prejudicam empresas e famílias que dependem de crédito, e afirmou que o mercado imobiliário está "morto" por causa do Fed, segundo a Al Jazeera. O veículo cita dados da Associação Nacional de Corretores de Imóveis (National Association of Realtors): as vendas de casas caíram 5,5% em outubro, para o menor nível desde agosto de 2010. A AP lembra que as altas do Fed tendem a encarecer, com o tempo, o financiamento imobiliário, o de carros e o crédito às empresas.
+Trump argumenta que juros altos prejudicam empresas e famílias que dependem de crédito, e afirmou que o mercado imobiliário está "morto" por causa do Fed, segundo a Al Jazeera. O veículo cita dados da Associação Nacional de Corretores de Imóveis (National Association of Realtors): as vendas de casas caíram 5,5% em outubro, para o menor nível desde agosto de 2010.
 
-O secretário do Tesouro, Scott Bessent, defendeu em novembro que o Fed não subisse juros por causa de um choque de energia, ligado à guerra com o Irã, que ele vê como passageiro, segundo a Al Jazeera.
+O secretário do Tesouro, Scott Bessent, defendeu em novembro que o Fed não subisse juros por causa de um choque de energia ligado à guerra com o Irã, que ele vê como passageiro, segundo a Al Jazeera.
 
-Do outro lado está o combate à inflação, que é o argumento do Fed. Segundo a Xinhua, publicada pelo Global Times, o núcleo do índice de preços de consumo pessoal (**PCE**, na sigla em inglês) chegou a 3,3% em outubro, o maior nível desde novembro de 2023. A meta do Fed é 2%.
+## O FOMC e o Copom
 
-O movimento não é isolado. A Al Jazeera registra que o Banco do Canadá subiu juros no mesmo dia, para 2,75%. O Guardian informa que o Banco Central Europeu e o Banco da Inglaterra também devem subir juros em dezembro.
+Segundo o Fed, o FOMC tem 12 votos: os sete membros do Conselho de Governadores, o presidente do Fed de Nova York e quatro dos outros onze presidentes dos bancos regionais que compõem o sistema, num rodízio anual. Os presidentes sem voto também participam das reuniões, que são oito por ano. A taxa dos fed funds é a que os bancos cobram entre si em empréstimos de um dia para o outro.
 
-## O que é o FOMC e como se compara ao Copom
-
-Segundo o Fed, o FOMC tem 12 votos: os sete membros do Conselho de Governadores, o presidente do Fed de Nova York e quatro dos outros onze presidentes de bancos regionais, que se revezam a cada ano. O comitê faz oito reuniões ordinárias por ano. A taxa dos fed funds é a que os bancos cobram entre si em empréstimos de um dia para o outro. Na primeira reunião de 2027, os presidentes regionais com voto passam a ser os de Chicago, Richmond, Atlanta e São Francisco, além do de Nova York.
-
-No Brasil, o equivalente é o **Copom**, formado pelo presidente e pelos diretores do Banco Central do Brasil, que define a cada 45 dias a Selic, a taxa básica da economia. Há duas diferenças principais. O Fed anuncia uma faixa, e não um número único. E o Fed tem um **mandato duplo**, estabilidade de preços e máximo emprego, enquanto o Copom decide, segundo o Banco Central, para que a inflação medida pelo IPCA fique em linha com a meta fixada pelo Conselho Monetário Nacional.
+O **Copom** é formado pelo presidente e pelos diretores do Banco Central do Brasil e define a cada 45 dias a Selic. O Fed anuncia uma faixa, e não um número único, e tem um **mandato duplo**: estabilidade de preços e máximo emprego. No Brasil, a Lei Complementar 179, de 2021, define a estabilidade de preços como objetivo fundamental do Banco Central, perseguida com a meta de inflação fixada pelo Conselho Monetário Nacional. Sem prejuízo dela, a lei dá ao banco outros objetivos, entre eles suavizar as flutuações da atividade econômica e fomentar o pleno emprego.
 
 ## O que as projeções indicam para 2027
 
-As projeções divulgadas com a decisão apontam mais aperto. A mediana para a taxa no fim de 2027 subiu de 4,1% para 4,6%, o que equivale a mais duas altas de 0,25 ponto. Segundo a Xinhua, dos 18 participantes que enviaram projeções, nove preveem duas altas, oito preveem três e um prevê cortes. A AP observa que, em setembro, as projeções não indicavam nenhuma alta em 2027. Pela tabela do Fed, a mediana volta a cair depois: 4,1% em 2028 e 3,6% em 2029.
+As projeções divulgadas com a decisão apontam mais aperto. A mediana para a taxa no fim de 2027 subiu de 4,1% para 4,6%, o equivalente a mais duas altas de 0,25 ponto. As projeções vêm dos 19 participantes das reuniões, com e sem voto. Warsh não envia a sua, segundo a AP. Dos demais, nove preveem duas altas no próximo ano, oito preveem três e só um vê a taxa terminar abaixo do nível atual, relata o Guardian. Em setembro, as projeções não indicavam nenhuma alta em 2027, segundo a AP.
 
-Para 2027, as medianas preveem crescimento de 2,5% e inflação de 2,4% pelo PCE. O **núcleo**, que exclui alimentos e energia, deve ficar em 2,7%, acima dos 2,5% projetados em setembro. A inflação só volta a 2% nas projeções de 2029. O Fed avisa que as projeções são avaliações individuais, sujeitas a incerteza, e não compromissos.
+O núcleo do índice de preços de consumo pessoal (**PCE**, na sigla em inglês), que exclui alimentos e energia e é o indicador acompanhado pelo Fed, chegou a 3,3% em outubro, o maior nível desde novembro de 2023, segundo dados do Escritório de Análise Econômica (Bureau of Economic Analysis) citados pela Xinhua, publicada pelo Global Times. A meta é 2%. Pela tabela do Fed, o núcleo deve ficar em 2,7% em 2027, acima dos 2,5% projetados em setembro, e a inflação só volta a 2% em 2029.
 
-Warsh não envia projeção própria e indicou que o formato dessas projeções deve mudar no ano que vem, segundo a AP. A próxima reunião do FOMC está marcada para 26 e 27 de janeiro de 2027.
+A próxima reunião do FOMC está marcada para 26 e 27 de janeiro de 2027.
+
+---
+
+*Correção em 10 de dezembro de 2026: o resumo passou a atribuir à imprensa a informação sobre o e-mail da Casa Branca, que, segundo a AP, chegou a governadores do Fed, mas não a Warsh. O texto passou a tratar Waller, Logan e Cook como votantes, completou a comparação com o Copom com a Lei Complementar 179 e corrigiu a data de publicação.*
