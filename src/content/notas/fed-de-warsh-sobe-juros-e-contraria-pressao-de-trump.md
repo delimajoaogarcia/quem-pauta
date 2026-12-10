@@ -2,7 +2,7 @@
 titulo: Fed de Warsh sobe juros por unanimidade e contraria pressão de Trump por cortes
 destaque: Fed de Warsh
 resumo: >-
-  O comitê de juros do banco central dos EUA elevou a taxa básica para 4% a
+  O comitê de juros do banco central estadunidense elevou a taxa básica para 4% a
   4,25% em 9 de dezembro de 2026, por 12 votos a 0, dias depois de a Casa
   Branca mandar e-mail aos dirigentes do Fed pedindo cortes. As projeções
   oficiais indicam mais duas altas em 2027.
@@ -44,7 +44,7 @@ A decisão coube ao Comitê Federal de Mercado Aberto (Federal Open Market Commi
 
 A alta também foi pautada de dentro do próprio Fed. Em novembro, o governador Christopher Waller anunciou que apoiaria uma alta de 0,25 ponto em dezembro e que consideraria 0,5 ponto se a inflação de outubro viesse forte, segundo a Al Jazeera. O Guardian registra que Lorie Logan, presidente do Fed de Dallas, defendia ao menos mais duas altas, e que a governadora Lisa Cook dizia que esperar mais poderia deixar o Fed atrasado. Cook está em disputa judicial com o governo Trump, que tenta demiti-la.
 
-De fora, a pressão foi no sentido oposto. Em 6 de dezembro, Trump pediu nas redes sociais um corte "gigante", relata a Al Jazeera, que também registra a afirmação do presidente de ter falado por telefone com Warsh na semana anterior. No fim de semana anterior à reunião, Natalie Harp, assessora de Trump, mandou e-mail aos membros do Conselho de Governadores com uma mensagem do presidente dizendo que os juros americanos estavam altos demais. O fato foi noticiado pelo New York Times e pela CNBC, segundo o Guardian, e por uma fonte anônima ouvida pela AP. Depois do anúncio, Trump escreveu que, "em vez de subir os juros, eles deveriam baixá-los", segundo a AP.
+De fora, a pressão foi no sentido oposto. Em 6 de dezembro, Trump pediu nas redes sociais um corte "gigante", relata a Al Jazeera, que também registra a afirmação do presidente de ter falado por telefone com Warsh na semana anterior. No fim de semana anterior à reunião, Natalie Harp, assessora de Trump, mandou e-mail aos membros do Conselho de Governadores com uma mensagem do presidente dizendo que os juros estadunidenses estavam altos demais. O fato foi noticiado pelo New York Times e pela CNBC, segundo o Guardian, e por uma fonte anônima ouvida pela AP. Depois do anúncio, Trump escreveu que, "em vez de subir os juros, eles deveriam baixá-los", segundo a AP.
 
 Na coletiva, Warsh disse que não recebeu o e-mail e que os outros governadores não o trataram como notícia relevante, já que repetia o que Trump dizia em público, relata o Guardian. Ele afirmou manter boa relação com o presidente e resumiu a posição do Fed dizendo que "independente não significa isolado".
 
