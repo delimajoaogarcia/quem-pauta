@@ -6,15 +6,49 @@ import { SITE } from '../lib';
   <article class="qp-artigo">
     <div class="qp-chapeu">{SITE.assinatura}</div>
     <h1>Quem <span class="qp-pauta">pauta</span> o país?</h1>
+
+    <div class="qp-autor">
+      <img src="/imagens/sobre/joao-garcia-de-lima.webp" width="720" height="900" alt="João Garcia de Lima, de camisa branca, com os braços cruzados sobre uma mesa de madeira." />
+      <div>
+        <p class="qp-autor-nome">João Garcia de Lima</p>
+        <p class="qp-autor-cargo">Advogado e consultor técnico-legislativo</p>
+        <p class="qp-autor-mote">Jabuti não sobe em árvore...</p>
+        <p class="qp-texto">Aqui se vê o que acontece antes, durante e depois do voto. Pautar é fazer um tema andar, mas também é fazê-lo parar: quem controla o calendário decide o que entra, e quem tem poder de veto decide o que não sai do lugar. O presidente edita medida provisória e veta projeto; o Congresso escolhe o que votar e pode derrubar o veto; no Supremo, um ministro pede vista, concede liminar, e o plenário pode declarar uma lei inconstitucional. Cada Poder tem seus fluxos, seus ritos e seus crivos, e é no encontro entre eles que a agenda do país se define. O Quem Pauta existe para explicar essa dinâmica a quem não vive dentro dela.</p>
+        <p class="qp-texto qp-autor-nota"><a href="https://www.linkedin.com/in/garciadelima">LinkedIn</a></p>
+      </div>
+    </div>
+
     <p class="qp-texto" style="font-size:19px">O Quem pauta explica como um tema entra na agenda, quem decide o que é votado e quem tem a última palavra. Sem torcida: o foco é o caminho, não o lado.</p>
     <div class="qp-poderes">
       <div><h3>Fluxos</h3><p>Por onde uma proposta passa, do gabinete ao Diário Oficial.</p></div>
       <div><h3>Ritos</h3><p>As regras de cada Casa e de cada Poder, e quem controla o calendário.</p></div>
       <div><h3>Crivos</h3><p>Os filtros que podem barrar, mudar ou derrubar uma decisão.</p></div>
     </div>
+
+    <h2>As seções</h2>
+    <p><a href="/avulsos"><strong>Distribuição de avulsos</strong></a>. Textos curtos sobre o que entrou na pauta do Executivo, do Legislativo e do Judiciário. No Congresso, avulso é a cópia de uma proposição distribuída aos parlamentares para que todos leiam o mesmo texto.</p>
+    <p><a href="/vista"><strong>Pedido de vista</strong></a>. Os vídeos do canal, no <a href={SITE.dailymotion}>Dailymotion</a>. Pedir vista é pedir mais tempo para examinar um caso antes de votar; aqui, um tema por vez, examinado de perto.</p>
+    <p><a href="/notas-verbais"><strong>Notas verbais</strong></a>. O espaço internacional, batizado em homenagem a Oswaldo Aranha. Nota verbal é a correspondência formal entre chancelarias; aqui, notícias de fora que quase não aparecem nos jornais brasileiros, contadas em português.</p>
+
+    <h2>Método</h2>
+    <p>O canal se inspira no modelo de múltiplos fluxos de John W. Kingdon (<cite>Agendas, Alternatives, and Public Policies</cite>, 1984): um tema chega à agenda quando um problema reconhecido, uma solução disponível e um momento político favorável se encontram. A pergunta de cada texto e de cada vídeo é quem aproveitou esse encontro, e com que regra.</p>
+    <p>Toda informação vem de fonte oficial, com o link: Diário Oficial, portais da Câmara, do Senado e do Congresso, tribunais e órgãos do governo. O canal não narra a tramitação passo a passo; explica quem decide, quando e por qual rito.</p>
+
     <h2>Apartidário</h2>
     <p>O canal não apoia partido, candidato nem governo. A mesma régua vale para Executivo, Legislativo e Judiciário, seja quem for que esteja no poder.</p>
+
     <h2 id="correcoes">Fontes e correções</h2>
-    <p>Todo número vem com a fonte. Se encontrar um erro, avise: corrigimos o texto, marcamos a data da atualização e dizemos o que mudou.</p>
+    <p>Todo número vem com a fonte. Quando um erro é encontrado, o texto é corrigido, a data da atualização é marcada e a nota diz o que mudou.</p>
   </article>
 </Base>
+
+<style>
+  .qp-autor{display:grid;grid-template-columns:minmax(140px,220px) 1fr;gap:var(--s5);align-items:start;margin:var(--s5) 0 var(--s6)}
+  .qp-autor img{width:100%;height:auto;display:block;border-radius:var(--raio);border-bottom:6px solid var(--accent)}
+  .qp-autor-nome{font:700 24px/1.1 var(--f-titulo);margin:0 0 var(--s2)}
+  .qp-autor .qp-texto{margin:0 0 var(--s3)}
+  .qp-autor-cargo{font:500 13px var(--f-mono);color:var(--mute);text-transform:uppercase;letter-spacing:.02em;margin:0 0 var(--s3)}
+  .qp-autor-mote{font:italic 600 22px/1.25 var(--f-titulo);margin:0 0 var(--s3)}
+  .qp-autor-nota{color:var(--mute);font-size:var(--t-peq)}
+  @media (max-width:560px){.qp-autor{grid-template-columns:1fr}.qp-autor img{max-width:260px}}
+</style>
