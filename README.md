@@ -16,7 +16,7 @@ Cada item é um arquivo Markdown. Ao salvar no GitHub, o site se atualiza sozinh
 
 | O quê | Pasta | Campos principais |
 |---|---|---|
-| Texto (Distribuído em avulso) | `src/content/analises/` | `titulo`, `destaque` (trecho com a linha de pauta), `resumo`, `editoria`, `data`, `fontes` |
+| Texto (Distribuição de avulsos) | `src/content/analises/` | `titulo`, `destaque` (trecho com a linha de pauta), `resumo`, `editoria`, `data`, `fontes` |
 | Vídeo | `src/content/videos/` | `titulo`, `dailymotion` (id do vídeo: em dailymotion.com/video/x9abcde é `x9abcde`), `duracao`, `data`, `resumo`, `capa` |
 
 Use `rascunho: true` num texto para ele não aparecer no site. Copie um arquivo existente como modelo.
@@ -26,16 +26,16 @@ Use `rascunho: true` num texto para ele não aparecer no site. Copie um arquivo 
 Em vez de editar os arquivos à mão, dá para usar o painel em [app.pagescms.org](https://app.pagescms.org), que funciona também no celular:
 
 1. Entre com a conta do GitHub e autorize o Pages CMS a acessar o repositório `quem-pauta` (só na primeira vez).
-2. Escolha **Distribuído em avulso** (ou **Pedido de vista**, para vídeos) e clique em **New entry**.
+2. Escolha **Distribuição de avulsos** (ou **Pedido de vista**, para vídeos) e clique em **New entry**.
 3. Preencha o formulário e clique em **Save**. O painel grava o arquivo Markdown na pasta certa e o site se atualiza sozinho.
 
 O nome do arquivo vira o endereço da página (`/avulsos/nome-do-arquivo`) e é sugerido a partir do título. Imagens inseridas nos textos ficam em `public/imagens/`. Os campos do painel estão definidos em `.pages.yml`.
 
-### Fluxo editorial do Distribuído em avulso
+### Fluxo editorial da Distribuição de avulsos
 
 1. **Rascunho no Claude Console (Playground).** Modelo `claude-opus-5-5`, com busca na web (máx. 8 usos) e obtenção de conteúdo (máx. 5 usos, 20.000 tokens por página), ambas restritas a domínios oficiais: `gov.br`, `leg.br`, `jus.br`, `mp.br`, `def.br`, `mil.br`. O prompt de sistema pede a resposta nos campos TÍTULO, DESTAQUE, RESUMO, EDITORIA, FONTES e TEXTO. Orçamento: até US$ 30 por mês para a seção (cerca de US$ 1 por texto).
 2. **Acabamento com o Claude do projeto.** A resposta do Playground é colada na conversa. O Claude revisa o tom, confere se cada fonte existe e sustenta o que o texto afirma, ajusta título e destaque, e grava o arquivo em `src/content/analises/` com `rascunho: true`, direto no `main`. Ele só cria ou altera arquivos de texto dessa pasta.
-3. **Revisão e publicação no painel.** O texto aparece em **Distribuído em avulso** no Pages CMS. Depois de revisar, desmarque **Rascunho** e salve. O site se atualiza em cerca de um minuto.
+3. **Revisão e publicação no painel.** O texto aparece em **Distribuição de avulsos** no Pages CMS. Depois de revisar, desmarque **Rascunho** e salve. O site se atualiza em cerca de um minuto.
 
 Pequenas correções são mais baratas no painel do que numa nova rodada no Console.
 

@@ -1,12 +1,12 @@
 ---
-// Cabeçalho, filtro por Poder e lista do Distribuído em avulso
+// Cabeçalho, filtro por Poder e lista da Distribuição de avulsos
 import CartaoAnalise from './CartaoAnalise.astro';
 import { PODERES } from '../lib';
 const { itens, atual } = Astro.props; // atual: slug do Poder ou undefined
 ---
 <section class="qp-abre">
   <div class="qp-chapeu">Textos</div>
-  <h1>Distribuído em <span class="qp-pauta">avulso</span></h1>
+  <h1>Distribuição de <span class="qp-pauta">avulsos</span></h1>
   <p class="qp-texto">No Congresso, o avulso é a cópia de uma proposta distribuída para quem vai votar. Aqui são os nossos textos: o que está em pauta, quem colocou e o que fica de fora, com as fontes no fim.</p>
   <nav class="qp-filtro" aria-label="Filtrar por Poder">
     <a href="/avulsos" aria-current={!atual ? 'page' : undefined}>Todos</a>

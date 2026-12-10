@@ -11,6 +11,6 @@ const { poder } = Astro.params;
 const itens = (await getCollection('analises', (e) => !e.data.rascunho && (e.data as any).poder === nome))
   .sort((a, b) => b.data.data.valueOf() - a.data.data.valueOf());
 ---
-<Base titulo={`Distribuído em avulso: ${nome}`} descricao={`Textos do Quem pauta sobre o ${nome}.`}>
+<Base titulo={`Distribuição de avulsos: ${nome}`} descricao={`Textos do Quem pauta sobre o ${nome}.`}>
   <ListaAvulsos itens={itens} atual={poder} />
 </Base>

@@ -18,7 +18,7 @@ export const capaDe = (v: Video) =>
   v.capa ?? (v.dailymotion ? `https://www.dailymotion.com/thumbnail/video/${v.dailymotion}`
   : v.youtube ? `https://i.ytimg.com/vi/${v.youtube}/hqdefault.jpg` : '/marca/banner-2560x1440.png');
 
-// Os três Poderes: etiqueta e filtro do Distribuído em avulso
+// Os três Poderes: etiqueta e filtro da Distribuição de avulsos
 export const PODERES = [
   { nome: 'Executivo', slug: 'executivo' },
   { nome: 'Legislativo', slug: 'legislativo' },

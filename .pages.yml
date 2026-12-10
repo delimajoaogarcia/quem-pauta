@@ -16,7 +16,7 @@ media:
 
 content:
   - name: avulsos
-    label: Distribuído em avulso
+    label: Distribuição de avulsos
     type: collection
     path: src/content/analises
     format: yaml-frontmatter

@@ -4,6 +4,6 @@ import ListaAvulsos from '../../components/ListaAvulsos.astro';
 import { getCollection } from 'astro:content';
 const analises = (await getCollection('analises', (e) => !e.data.rascunho)).sort((a, b) => b.data.data.valueOf() - a.data.data.valueOf());
 ---
-<Base titulo="Distribuído em avulso" descricao="Textos do Quem pauta sobre quem define a agenda do país.">
+<Base titulo="Distribuição de avulsos" descricao="Textos do Quem pauta sobre quem define a agenda do país.">
   <ListaAvulsos itens={analises} />
 </Base>
