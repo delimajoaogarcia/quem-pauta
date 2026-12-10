@@ -1,0 +1,19 @@
+---
+// Cabeçalho, filtro por região e lista das Notas verbais
+import CartaoAnalise from './CartaoAnalise.astro';
+import { REGIOES } from '../lib';
+const { itens, atual } = Astro.props; // atual: slug da região ou undefined
+---
+<section class="qp-abre">
+  <div class="qp-chapeu">Internacional · Espaço Oswaldo Aranha</div>
+  <h1>Notas <span class="qp-pauta">verbais</span></h1>
+  <p class="qp-texto">Na diplomacia, a nota verbal é a comunicação oficial entre um governo e uma embaixada estrangeira: escrita em terceira pessoa, sem assinatura, com o carimbo de quem a envia. Aqui são notícias e fatos de fora que quase não aparecem nos jornais brasileiros, contados em português com as nossas palavras: quem pôs o tema na agenda, o que está em jogo e o crédito de cada veículo, com link.</p>
+  <p class="qp-homenagem">O espaço leva o nome de Oswaldo Aranha (1894-1960), chanceler de 1938 a 1944, que presidiu a Assembleia Geral das Nações Unidas em 1947.</p>
+  <nav class="qp-filtro" aria-label="Filtrar por região">
+    <a href="/notas-verbais" aria-current={!atual ? 'page' : undefined}>Todas</a>
+    {REGIOES.map((r) => <a href={`/notas-verbais/regiao/${r.slug}`} aria-current={atual === r.slug ? 'page' : undefined}>{r.nome}</a>)}
+  </nav>
+</section>
+{itens.length
+  ? <div class="qp-grade">{itens.map((a) => <CartaoAnalise item={a} base="/notas-verbais" />)}</div>
+  : <p class="qp-aviso">{atual ? 'Nenhuma nota desta região ainda.' : 'As primeiras notas estão a caminho.'}</p>}

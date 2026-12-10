@@ -1,9 +1,11 @@
 ---
-// Chapéu do texto: Poder (com link para o filtro) · editoria
-import { slugDoPoder } from '../lib';
-const { poder, editoria, link = true } = Astro.props;
-const slug = slugDoPoder(poder);
+// Chapéu do texto: Poder ou região (com link para o filtro) · editoria
+import { slugDoPoder, slugDaRegiao } from '../lib';
+const { poder, regiao, editoria, link = true } = Astro.props;
+const rotulo = regiao ?? poder;
+const slug = regiao ? slugDaRegiao(regiao) : slugDoPoder(poder);
+const href = regiao ? `/notas-verbais/regiao/${slug}` : `/avulsos/poder/${slug}`;
 ---
 <span class="qp-etiqueta">{slug && (link
-  ? <a class="qp-poder" href={`/avulsos/poder/${slug}`}>{poder}</a>
-  : <span class="qp-poder">{poder}</span>)}{slug && editoria && ' · '}{editoria}</span>
+  ? <a class="qp-poder" href={href}>{rotulo}</a>
+  : <span class="qp-poder">{rotulo}</span>)}{slug && editoria && ' · '}{editoria}</span>

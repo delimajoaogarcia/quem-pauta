@@ -20,6 +20,22 @@ const analises = defineCollection({
   }).transform((a) => ({ ...a, atualizado: a.atualizado && a.atualizado > a.data ? a.atualizado : undefined })),
 });
 
+// Notas verbais: textos sobre o que acontece fora do Brasil e chega até ele
+const notas = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: './src/content/notas' }),
+  schema: z.object({
+    titulo: z.string(),
+    destaque: vazio(z.string().optional()),
+    resumo: z.string(),
+    editoria: z.string().default('Análise'),
+    regiao: vazio(z.enum(['América do Sul', 'América do Norte e Central', 'Europa', 'África', 'Oriente Médio', 'Ásia e Oceania', 'Multilateral']).optional()),
+    data: z.coerce.date(),
+    atualizado: vazio(z.coerce.date().optional()),
+    fontes: vazio(z.array(z.object({ nome: z.string(), url: vazio(z.string().url().optional()) })).default([])),
+    rascunho: z.boolean().default(false),
+  }).transform((a) => ({ ...a, atualizado: a.atualizado && a.atualizado > a.data ? a.atualizado : undefined })),
+});
+
 const videos = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/videos' }),
   schema: z.object({
@@ -34,4 +50,4 @@ const videos = defineCollection({
 });
 
 
-export const collections = { analises, videos };
+export const collections = { analises, notas, videos };

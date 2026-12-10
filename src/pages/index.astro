@@ -8,6 +8,7 @@ import { playerDe } from '../lib';
 const porData = (a: any, b: any) => b.data.data.valueOf() - a.data.data.valueOf();
 const videos = (await getCollection('videos')).sort(porData);
 const analises = (await getCollection('analises', (e) => !e.data.rascunho)).sort(porData);
+const notas = (await getCollection('notas', (e) => !e.data.rascunho)).sort(porData);
 const [novo, ...outros] = videos;
 ---
 <Base>
@@ -26,6 +27,13 @@ const [novo, ...outros] = videos;
     <header><h2>Distribuição de avulsos</h2><a href="/avulsos">Todos os textos</a></header>
     <div class="qp-grade">{analises.slice(0, 3).map((a) => <CartaoAnalise item={a} />)}</div>
   </section>
+
+  {notas.length > 0 && (
+    <section class="qp-secao">
+      <header><h2>Notas verbais</h2><a href="/notas-verbais">Todas as notas</a></header>
+      <div class="qp-grade">{notas.slice(0, 3).map((a) => <CartaoAnalise item={a} base="/notas-verbais" />)}</div>
+    </section>
+  )}
 
   <figure class="qp-citacao-bloco">
     <blockquote class="qp-citacao">“Os defensores de propostas permanecem à espreita, dentro e ao redor do governo, com suas soluções à mão, aguardando o surgimento de problemas aos quais possam associá-las ou algum acontecimento no fluxo político que possam utilizar em seu favor.”</blockquote>
