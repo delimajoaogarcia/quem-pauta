@@ -1,15 +1,22 @@
 ---
-titulo: "STJ decide que publicidade de alimentos para crianças é abusiva e mais 3 julgados"
-resumo: "O Informativo de Jurisprudência nº 913 do STJ, de 9 de dezembro de 2026, traz quatro decisões de direito público, entre elas a validade de multa do Procon por publicidade de alimentos para crianças e uma tese repetitiva sobre a cobrança de tributos em execução de outro credor."
+titulo: >-
+  STJ decide que publicidade de alimentos para crianças é abusiva e mais 3
+  julgados
+resumo: >-
+  O Informativo de Jurisprudência nº 913 do STJ, de 9 de dezembro de 2026, traz
+  quatro decisões de direito público, entre elas a validade de multa do Procon
+  por publicidade de alimentos para crianças e uma tese repetitiva sobre a
+  cobrança de tributos em execução de outro credor.
 tribunal: STJ
-publicacao: "Informativo de Jurisprudência"
+publicacao: Informativo de Jurisprudência
 edicao: "913"
-periodo: "Publicado em 9 de dezembro de 2026"
+periodo: Publicado em 9 de dezembro de 2026
 data: 2026-12-10
+atualizado: 2026-12-10
 fontes:
-  - nome: "STJ, Informativo de Jurisprudência nº 913"
-    url: "https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0913.cod."
-rascunho: true
+  - nome: STJ, Informativo de Jurisprudência nº 913
+    url: https://processo.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0913.cod.
+rascunho: false
 ---
 O Informativo de Jurisprudência nº 913 do Superior Tribunal de Justiça (STJ), publicado em 9 de dezembro de 2026, traz dez julgados. Este texto trata dos quatro de direito público: tributário, constitucional e a fiscalização do consumo pelo poder público.
 
