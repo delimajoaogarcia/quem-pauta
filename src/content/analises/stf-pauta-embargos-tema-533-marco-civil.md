@@ -12,6 +12,8 @@ atualizado: 2026-12-10
 fontes:
   - nome: STF, acompanhamento processual do RE 1057258 (Tema 533)
     url: https://portal.stf.jus.br/processos/detalhe.asp?incidente=5217273
+  - nome: STF, partes do RE 1057258
+    url: https://portal.stf.jus.br/processos/abaPartes.asp?incidente=5217273
   - nome: STF, página do Tema 533
     url: https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=533
   - nome: STF, acompanhamento processual do RE 1037396 (Tema 987)
@@ -28,11 +30,17 @@ O Supremo Tribunal Federal (STF) volta a discutir a responsabilidade das platafo
 
 Quem pautou foi a Presidência do Tribunal, que define o calendário do Plenário. O relator é o ministro **Luiz Fux**. O RE 1057258 é o processo-paradigma (*leading case*) do Tema 533, que discute o dever de quem hospeda um site de fiscalizar o conteúdo publicado e retirá-lo do ar quando considerado ofensivo, sem ordem judicial.
 
+## A quem interessa
+
+O recurso é do **Google**, que levou o caso ao STF. Do outro lado está Aliandra Cleide Vieira, autora da ação contra a empresa, que aparece no processo como recorrida.
+
+Participam também como *amici curiae*, entidades admitidas para levar informações e argumentos ao tribunal, o **Facebook**, o **NIC.br** (Núcleo de Informação e Coordenação do Ponto BR, responsável pelo registro de domínios .br) e a **Artigo 19 Brasil**, organização de defesa da liberdade de expressão. Os três apresentaram embargos, assim como o Google. Segundo o STF, o Google pede que o tribunal defina expressamente os requisitos mínimos das notificações extrajudiciais de remoção, isto é, os pedidos de retirada feitos diretamente à plataforma, sem passar pela Justiça.
+
+Constam ainda como interessados no processo a Associação Brasileira de Centros de Inclusão Digital (ABCID) e Flávio Nantes Bolsonaro. Os registros públicos não detalham o que pedem os embargos do Facebook, do NIC.br e da Artigo 19, nem a posição dos interessados.
+
 ## O que está em discussão
 
 O que será julgado são **embargos de declaração**: o recurso usado para pedir que o tribunal esclareça pontos obscuros, resolva contradições ou supra omissões de uma decisão. Em regra, eles não reabrem o mérito, mas podem modular os efeitos de uma decisão anterior.
-
-Há quatro embargos no processo, apresentados pelo Núcleo de Informação e Coordenação do Ponto BR (NIC.br), pelo Google, pelo Facebook e pela organização Artigo 19 Brasil. Segundo notícia do STF, o Google pede que o Tribunal defina expressamente os requisitos mínimos das notificações extrajudiciais de remoção, isto é, os pedidos de retirada feitos diretamente à plataforma, sem passar pela Justiça.
 
 Os embargos começaram a ser votados no **Plenário Virtual**, em que os ministros votam por sistema eletrônico, na sessão de 4 a 14 de setembro de 2026. Fux votou por acolher os recursos em parte e ajustar a redação da tese. Entre as mudanças propostas estão:
 
