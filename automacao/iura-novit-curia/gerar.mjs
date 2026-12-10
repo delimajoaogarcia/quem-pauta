@@ -83,7 +83,7 @@ function lerAtos(arquivos) {
     const inicio = identifica.split(/,| DE /)[0].trim();
     let ementa = textoPlano(elemento(xml, 'Ementa'))
       || textoPlano(parse(html).querySelector('p.ementa')?.innerHTML ?? '')
-      || texto.split('\n').map((l) => l.trim()).find((l) => l && !l.startsWith(inicio))?.slice(0, 400) || '';
+      || texto.split('\n').map((l) => l.trim()).find((l) => l && !l.startsWith(inicio) && !/no uso d[aeo]s? (suas )?(atribui|compet)/i.test(l))?.slice(0, 400) || '';
     atos.push({
       id: atributo(xml, 'idMateria') || atributo(xml, 'id') || nome,
       tipo: entidades(atributo(xml, 'artType')),
@@ -110,7 +110,9 @@ const ESPECIES = [
 const REGULADORES = /ag[êe]ncia nacional|ANEEL|ANATEL|ANVISA|ANAC\b|ANTT|ANTAQ|ANCINE|ANPD|Ag[êe]ncia Nacional de Minera|Banco Central|Conselho Monet[áa]rio|Comiss[ãa]o de Valores Mobili[áa]rios|Superintend[êe]ncia de Seguros Privados|Previd[êe]ncia Complementar|Receita Federal|Tesouro Nacional|Conselho Administrativo de Defesa Econ[ôo]mica|Tribunal de Contas da Uni[ãa]o|Conselho Nacional de Justi[çc]a|Conselho Nacional do Minist[ée]rio P[úu]blico|Comit[êe] Gestor do Imposto|CONAMA|Conselho Nacional do Meio Ambiente|CONTRAN/i;
 const TIPOS_NORMATIVOS = /resolu[çc][ãa]o|instru[çc][ãa]o normativa|portaria normativa|delibera[çc][ãa]o|circular|s[úu]mula/i;
 // Rotina de baixo interesse: crédito orçamentário, nomeação, atos individuais
-const ROTINA = /cr[ée]dito (suplementar|especial|extraordin)|abre ao or[çc]amento|nomea|exonera|aposenta|declara de utilidade p[úu]blica|desapropria|concede (a medalha|a ordem)|indulto/i;
+const ROTINA = /cr[ée]dito (suplementar|especial|extraordin)|abre ao or[çc]amento|nomea|exonera|aposenta|declara de utilidade p[úu]blica|desapropria|concede (a medalha|a ordem)|indulto|transforma cargos|plano de gest[ãa]o anual|autoriza[çc][ãa]o de funcionamento|pesquisa cl[íi]nica/i;
+// Atos individuais de agências (registros, autorizações) e atos internos
+const ROTINA_TIPO = /RESOLU[ÇC][ÃA]O[- ]RE\b|RESOLU[ÇC][ÃA]O INTERNA|ATO DECLARAT[ÓO]RIO EXECUTIVO|DESPACHO/i;
 
 function especieDe(ato) {
   const base = `${ato.tipo} ${ato.identifica}`;
@@ -192,11 +194,14 @@ if (!atos.length) { console.log(`Sem DOU Seção 1 em ${DATA_BR}.`); process.exi
 
 const candidatos = atos
   .map((a) => ({ ...a, especie: especieDe(a) }))
-  .filter((a) => a.especie && !ROTINA.test(`${a.identifica} ${a.ementa}`));
+  .filter((a) => a.especie && !ROTINA.test(`${a.identifica} ${a.ementa}`) && !ROTINA_TIPO.test(`${a.tipo} ${a.identifica}`));
 console.log(`DOU de ${DATA_BR}: ${atos.length} atos na Seção 1, ${candidatos.length} passaram pelo filtro de tipo.`);
 const porEspecie = Object.groupBy(candidatos, (a) => a.especie);
 for (const [e, l] of Object.entries(porEspecie)) console.log(`   ${e}: ${l.length}`);
-if (MODO !== 'gerar') { candidatos.forEach((a) => console.log(`   · [${a.especie}] ${a.identifica} | ${a.ementa.slice(0, 120)}`)); process.exit(0); }
+if (MODO !== 'gerar') {
+  const tipos = Object.entries(Object.groupBy(atos, (a) => a.tipo)).map(([t, l]) => [t, l.length]).sort((x, y) => y[1] - x[1]);
+  console.log(`   tipos no dia: ${tipos.map(([t, n]) => `${t} (${n})`).join(', ')}`);
+  candidatos.forEach((a) => console.log(`   · [${a.especie}] ${a.identifica} | ${a.ementa.slice(0, 120)}`)); process.exit(0); }
 if (!candidatos.length) { console.log('Nenhum ato normativo no dia; nenhum rascunho gravado.'); process.exit(0); }
 
 const client = new Anthropic();
