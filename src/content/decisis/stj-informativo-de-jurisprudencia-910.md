@@ -1,19 +1,24 @@
 ---
-titulo: "STJ decide que desconto ao varejista não entra no PIS e na Cofins e mais 5 julgados"
-resumo: "O Superior Tribunal de Justiça fixou teses sobre tributos, previdência, servidores, repasses entre governos e FGTS. Entre elas, decidiu que descontos dados pelo fornecedor ao varejista não entram no cálculo do PIS e da Cofins do comprador."
+titulo: >-
+  STJ decide que desconto ao varejista não entra no PIS e na Cofins e mais 5
+  julgados
+resumo: >-
+  O Superior Tribunal de Justiça fixou teses sobre tributos, previdência,
+  servidores, repasses entre governos e FGTS. Entre elas, decidiu que descontos
+  dados pelo fornecedor ao varejista não entram no cálculo do PIS e da Cofins do
+  comprador.
 tribunal: STJ
-publicacao: "Informativo de Jurisprudência"
+publicacao: Informativo de Jurisprudência
 edicao: "910"
-periodo: ""
 data: 2026-12-10
+atualizado: 2026-12-10
 fontes:
-  - nome: "STJ, Informativo de Jurisprudência nº 910"
-    url: "https://ww2.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0910.cod.&from=feed"
-  - nome: "Documento da edição (PDF)"
-    url: "https://scon.stj.jus.br/SCON/GetPDFINFJ?edicao=0910"
-rascunho: true
+  - nome: STJ, Informativo de Jurisprudência nº 910
+    url: https://ww2.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0910.cod.&from=feed
+  - nome: Documento da edição (PDF)
+    url: https://scon.stj.jus.br/SCON/GetPDFINFJ?edicao=0910
+rascunho: false
 ---
-
 <!-- LACUNAS para o revisor (não aparece no site):
 O informativo não indica período coberto, só a data de 17/11/2026. O Tema 1469 não traz o ramo do direito; foi tratado como direito financeiro (Lei de Responsabilidade Fiscal). O item ii da tese do Tema 1469 foi resumido, e não citado, por limite de palavras. Os Temas 1180 (prazo com intimação dupla, envolve resoluções do CNJ) e 1426 (execução contra a Fazenda Pública) foram excluídos por estarem classificados só como direito processual civil; o revisor pode querer reavaliar. O Tema 1482 (sistema de crédito do Banco Central) foi excluído pela classificação bancário, consumidor e civil, apesar de tratar de sistema regulatório. O Tema 1334 é chamado de Tema de Relevância, mas o texto menciona rito repetitivo convertido. A afetação do Tema 1483 aparece sem a expressão 'de Relevância'.
 -->
