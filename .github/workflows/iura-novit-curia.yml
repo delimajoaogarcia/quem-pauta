@@ -4,7 +4,7 @@
 name: Iura Novit Curia
 
 on:
-  push:  # TEMPORÁRIO: teste do login no INLABS a partir do GitHub (sempre em modo verificar)
+  push:  # TEMPORÁRIO: primeiro rascunho de teste (DOU de 09/12/2026)
     branches: [claude/project-thread-jvqff7]
     paths: [automacao/iura-novit-curia/**, .github/workflows/iura-novit-curia.yml]
   schedule:
@@ -46,11 +46,11 @@ jobs:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           INLABS_EMAIL: ${{ secrets.INLABS_EMAIL }}
           INLABS_SENHA: ${{ secrets.INLABS_SENHA }}
-          MODO: ${{ github.event_name == 'push' && 'verificar' || inputs.modo || 'gerar' }}
+          MODO: ${{ inputs.modo || 'gerar' }}
           DATA: ${{ github.event_name == 'push' && '2026-12-09' || inputs.data }}
         run: node gerar.mjs
       - name: Gravar rascunho no repositório
-        if: ${{ github.event_name != 'push' && (inputs.modo || 'gerar') == 'gerar' }}
+        if: ${{ (inputs.modo || 'gerar') == 'gerar' }}
         run: |
           git config user.name "Iura Novit Curia (automação)"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
