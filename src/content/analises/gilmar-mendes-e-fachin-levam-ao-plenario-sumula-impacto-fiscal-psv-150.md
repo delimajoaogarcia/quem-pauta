@@ -1,28 +1,32 @@
 ---
-titulo: Gilmar Mendes e Fachin levam ao Plenário do STF súmula sobre impacto fiscal de leis
-destaque: Gilmar Mendes e Fachin
+titulo: Plenário do STF analisará PSV 150 sobre impacto orçamentário de leis
+destaque: impacto orçamentário de leis
 resumo: >-
-  O Plenário do Supremo Tribunal Federal (STF) julga até 18 de dezembro de
-  2026, em sessão virtual, uma proposta de súmula vinculante do ministro
-  Gilmar Mendes, incluída na pauta pelo presidente do tribunal, Edson Fachin.
-  Pelo texto proposto, é inconstitucional a lei ou ato normativo da União, de
-  estado, do Distrito Federal ou de município que crie ou altere despesa
-  obrigatória, conceda benefício fiscal ou implique renúncia de receita sem
-  estimativa prévia de impacto orçamentário e sem a indicação das medidas de
-  compensação.
+  O Plenário do Supremo Tribunal Federal (STF) julga até 18 de dezembro de 2026,
+  em sessão virtual, uma proposta de súmula vinculante do ministro Gilmar
+  Mendes, incluída na pauta pelo presidente do tribunal, Edson Fachin. Pelo
+  texto proposto, é inconstitucional a lei ou ato normativo da União, de estado,
+  do Distrito Federal ou de município que crie ou altere despesa obrigatória,
+  conceda benefício fiscal ou implique renúncia de receita sem estimativa prévia
+  de impacto orçamentário e sem a indicação das medidas de compensação.
 editoria: Análise
 poder: Judiciário
 data: 2026-12-11
+atualizado: 2026-12-11
 fontes:
   - nome: STF, andamento da Proposta de Súmula Vinculante 150
     url: https://portal.stf.jus.br/processos/detalhe.asp?incidente=7624830
   - nome: STF, partes da PSV 150
     url: https://portal.stf.jus.br/processos/abaPartes.asp?incidente=7624830
-  - nome: STF Notícias, STF discutirá proposta de súmula sobre impacto fiscal de projetos de lei (22/6/2026)
+  - nome: >-
+      STF Notícias, STF discutirá proposta de súmula sobre impacto fiscal de
+      projetos de lei (22/6/2026)
     url: https://noticias.stf.jus.br/postsnoticias/stf-discutira-proposta-de-sumula-sobre-impacto-fiscal-de-projetos-de-lei-que-aumentam-despesas/
   - nome: STF Notícias, destaques do Plenário Virtual desta semana (11/12/2026)
     url: https://noticias.stf.jus.br/postsnoticias/confira-os-destaques-do-plenario-virtual-desta-semana-12/
-  - nome: Constituição Federal (art. 103-A, art. 167, § 7º, e art. 113 do ADCT, incluído pela Emenda Constitucional 95/2016)
+  - nome: >-
+      Constituição Federal (art. 103-A, art. 167, § 7º, e art. 113 do ADCT,
+      incluído pela Emenda Constitucional 95/2016)
     url: https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm
   - nome: Lei 11.417/2006 (súmula vinculante)
     url: https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2006/lei/l11417.htm
@@ -30,9 +34,11 @@ fontes:
     url: https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp101.htm
   - nome: Ministério da Previdência Social, Conaprev publica resoluções (25/8/2026)
     url: https://www.gov.br/previdencia/pt-br/assuntos/rpps/destaques/conaprev-publica-resolucoes-em-defesa-da-seguranca-juridica-da-responsabilidade-fiscal-e-do-fortalecimento-do-pacto-federativo
-  - nome: Texto da CNM republicado pela Prefeitura de São Francisco do Maranhão (17/8/2026)
+  - nome: >-
+      Texto da CNM republicado pela Prefeitura de São Francisco do Maranhão
+      (17/8/2026)
     url: https://saofranciscodomaranhao.ma.gov.br/noticias/noticias/exibe/0045968-no-stf-cnm-debate-proposta-de-sumula-vinculante-que-trata-de-impacto-orcamentario-de-novas-despesas
-rascunho: true
+rascunho: false
 ---
 O Plenário do Supremo Tribunal Federal (STF) julga, em sessão virtual que começou às 11h desta sexta-feira (11) e termina às 23h59 de 18 de dezembro de 2026, a **Proposta de Súmula Vinculante (PSV) 150**. O texto transforma em súmula o entendimento do STF de que vale para União, estados, Distrito Federal e municípios a regra pela qual a proposta de lei que crie despesa obrigatória ou renúncia de receita precisa vir acompanhada da estimativa do impacto no orçamento.
 
