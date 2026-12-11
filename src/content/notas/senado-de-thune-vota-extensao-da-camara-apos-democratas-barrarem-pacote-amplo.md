@@ -1,6 +1,8 @@
 ---
-titulo: Senado de Thune vota extensão da Câmara após democratas barrarem pacote amplo
-destaque: Senado de Thune
+titulo: >-
+  Shutdown à vista? Senado de Thune vota extensão da Câmara após democratas
+  barrarem pacote amplo
+destaque: Shutdown à vista?
 resumo: >-
   O Senado estadunidense vota nesta sexta-feira, 11 de dezembro de 2026, o
   projeto aprovado pela Câmara por 344 a 74 que mantém a maior parte do governo
@@ -12,6 +14,7 @@ resumo: >-
 editoria: Análise
 regiao: América do Norte e Central
 data: 2026-12-11
+atualizado: 2026-12-11
 fontes:
   - nome: >-
       Senado dos Estados Unidos, votação nominal 300 (9 de dezembro de 2026),
@@ -54,7 +57,7 @@ fontes:
       Al Jazeera, US Congress helped end the Vietnam War. Can it stop the Iran
       war? (22 de novembro de 2026)
     url: https://www.aljazeera.com/news/2026/11/22/us-congress-helped-end-the-vietnam-war-can-it-stop-the-iran
-rascunho: true
+rascunho: false
 ---
 Os republicanos estão nas últimas semanas no controle do Congresso estadunidense: depois da vitória democrata nas eleições de meio de mandato de novembro, a nova legislatura assume em 3 de janeiro com maioria democrata nas duas Casas. Nessa transição vence, à meia-noite desta sexta-feira, 11 de dezembro de 2026 (2h de sábado em Brasília), o prazo fixado pelo próprio Congresso em setembro para garantir dinheiro ao governo federal.
 
