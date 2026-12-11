@@ -1,5 +1,5 @@
 ---
-titulo: Plenário do STF analisará PSV 150 sobre impacto orçamentário de leis
+titulo: Plenário do STF analisa PSV 150 sobre impacto orçamentário de leis
 destaque: impacto orçamentário de leis
 resumo: >-
   O Plenário do Supremo Tribunal Federal (STF) julga até 18 de dezembro de 2026,
