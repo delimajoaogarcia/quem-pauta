@@ -382,6 +382,67 @@ content:
         options:
           media: imagens
 
+  - name: glossario
+    label: Glossário
+    type: collection
+    path: src/content/glossario
+    format: yaml-frontmatter
+    filename:
+      template: '{primary}.md'
+      field: create
+    view:
+      primary: termo
+      fields: [termo, area, rascunho]
+      sort: [termo]
+      default:
+        sort: termo
+        order: asc
+    fields:
+      - name: termo
+        label: Termo
+        description: Como aparece no glossário, com inicial maiúscula (ex.: Medida provisória). O nome do arquivo vira o endereço /glossario/nome-do-arquivo.
+        type: string
+        required: true
+      - name: sigla
+        label: Sigla
+        description: Opcional (ex.: MP, PEC, ADI).
+        type: string
+      - name: area
+        label: Área
+        type: select
+        required: true
+        options:
+          values: [Legislativo, Orçamento, Judiciário, Executivo, Constituição, Eleições]
+      - name: definicao
+        label: Definição curta
+        description: Uma ou duas frases, em linguagem simples. Aparece na lista do glossário e na busca do Google.
+        type: text
+        required: true
+      - name: relacionados
+        label: Veja também
+        description: Termos de outros verbetes, escritos exatamente como no campo Termo deles.
+        type: string
+        list: true
+      - name: fontes
+        label: Fontes
+        type: object
+        list: true
+        fields:
+          - name: nome
+            label: Nome da fonte
+            type: string
+          - name: url
+            label: Link
+            type: string
+      - name: rascunho
+        label: Rascunho (não aparece no site)
+        type: boolean
+        default: false
+      - name: body
+        label: Explicação
+        description: Opcional. Detalhes, regras e artigos da lei, em poucas frases.
+        type: rich-text
+
   - name: videos
     label: Pedido de vista
     type: collection

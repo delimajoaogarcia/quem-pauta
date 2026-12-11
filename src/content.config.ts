@@ -1,5 +1,6 @@
 import { defineCollection, z } from 'astro:content';
 import { glob } from 'astro/loaders';
+import { AREAS_GLOSSARIO } from './lib';
 
 // O painel (Pages CMS) pode gravar campos opcionais vazios como "" ou null: tratamos como ausentes
 // Data com horário sem fuso ("2026-12-11T14:30", como o painel grava): lida como está, sem conversão
@@ -88,6 +89,20 @@ const obiter = defineCollection({
   }).transform((a) => ({ ...a, atualizado: a.atualizado && a.atualizado > a.data ? a.atualizado : undefined })),
 });
 
+// Glossário: um verbete por arquivo, com endereço próprio em /glossario/nome-do-arquivo
+const glossario = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: './src/content/glossario' }),
+  schema: z.object({
+    termo: z.string(),
+    sigla: vazio(z.string().optional()),
+    area: z.enum(AREAS_GLOSSARIO),
+    definicao: z.string(), // uma ou duas frases; aparece na lista e na descrição da página
+    relacionados: vazio(z.array(z.string()).default([])), // termos de outros verbetes, como estão no campo termo
+    fontes: vazio(z.array(z.object({ nome: z.string(), url: vazio(z.string().url().optional()) })).default([])),
+    rascunho: z.boolean().default(false),
+  }),
+});
+
 const videos = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/videos' }),
   schema: z.object({
@@ -102,4 +117,4 @@ const videos = defineCollection({
 });
 
 
-export const collections = { analises, notas, decisis, iura, obiter, videos };
+export const collections = { analises, notas, decisis, iura, obiter, videos, glossario };

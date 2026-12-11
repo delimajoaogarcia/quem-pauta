@@ -1,0 +1,72 @@
+---
+import Base from '../../layouts/Base.astro';
+import { getCollection } from 'astro:content';
+import { AREAS_GLOSSARIO, slugDaArea } from '../../lib';
+const itens = (await getCollection('glossario', (e) => !e.data.rascunho))
+  .sort((a, b) => a.data.termo.localeCompare(b.data.termo, 'pt-BR'));
+// Agrupa pela inicial, sem acento (Á vai para A)
+const inicial = (t: string) => t.normalize('NFD').replace(/[̀-ͯ]/g, '').charAt(0).toUpperCase();
+const letras = [...new Set(itens.map((i) => inicial(i.data.termo)))];
+---
+<Base titulo="Glossário" descricao="Os termos do processo legislativo, do orçamento, da Justiça e das eleições explicados em linguagem simples, com a base na Constituição e nas leis.">
+  <section class="qp-abre">
+    <div class="qp-chapeu">Referência</div>
+    <h1><span class="qp-pauta">Glossário</span></h1>
+    <p class="qp-texto">As palavras que aparecem nos nossos textos e vídeos, explicadas em linguagem simples. Cada verbete indica a regra da Constituição, da lei ou do regimento em que se apoia.</p>
+    <div class="qp-glossario-busca">
+      <label for="busca-glossario">Buscar termo</label>
+      <input id="busca-glossario" type="search" placeholder="Ex.: medida provisória, PEC, vista" autocomplete="off" />
+    </div>
+    <nav class="qp-filtro" aria-label="Filtrar por área">
+      <button type="button" data-area="" aria-current="true">Todas</button>
+      {AREAS_GLOSSARIO.map((a) => <button type="button" data-area={slugDaArea(a)}>{a}</button>)}
+    </nav>
+    <nav class="qp-glossario-letras" aria-label="Ir para a letra">
+      {letras.map((l) => <a href={`#letra-${l}`}>{l}</a>)}
+    </nav>
+  </section>
+  <div class="qp-glossario">
+    {letras.map((l) => (
+      <section class="qp-glossario-letra" id={`letra-${l}`}>
+        <h2>{l}</h2>
+        <dl>
+          {itens.filter((i) => inicial(i.data.termo) === l).map((i) => (
+            <div class="qp-verbete" data-area={slugDaArea(i.data.area)} data-busca={`${i.data.termo} ${i.data.sigla ?? ''}`.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase()}>
+              <dt><a href={`/glossario/${i.id}`}>{i.data.termo}</a>{i.data.sigla && <abbr> ({i.data.sigla})</abbr>} <small>{i.data.area}</small></dt>
+              <dd>{i.data.definicao}</dd>
+            </div>
+          ))}
+        </dl>
+      </section>
+    ))}
+    <p class="qp-aviso" id="glossario-vazio" hidden>Nenhum termo encontrado.</p>
+  </div>
+  <script is:inline>
+    // Busca e filtro por área; sem JavaScript, a lista aparece inteira
+    (() => {
+      const campo = document.getElementById('busca-glossario');
+      const botoes = [...document.querySelectorAll('.qp-filtro button')];
+      const verbetes = [...document.querySelectorAll('.qp-verbete')];
+      const letras = [...document.querySelectorAll('.qp-glossario-letra')];
+      const vazio = document.getElementById('glossario-vazio');
+      let area = '';
+      const norm = (s) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().trim();
+      const aplicar = () => {
+        const q = norm(campo.value);
+        let algum = false;
+        verbetes.forEach((v) => {
+          const ok = (!area || v.dataset.area === area) && (!q || v.dataset.busca.includes(q));
+          v.hidden = !ok; if (ok) algum = true;
+        });
+        letras.forEach((s) => { s.hidden = !s.querySelector('.qp-verbete:not([hidden])'); });
+        vazio.hidden = algum;
+      };
+      campo.addEventListener('input', aplicar);
+      botoes.forEach((b) => b.addEventListener('click', () => {
+        area = b.dataset.area;
+        botoes.forEach((x) => x.toggleAttribute('aria-current', x === b));
+        aplicar();
+      }));
+    })();
+  </script>
+</Base>
