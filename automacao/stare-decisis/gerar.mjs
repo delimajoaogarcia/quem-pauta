@@ -4,7 +4,8 @@
 //       MODO=verificar node gerar.mjs   só lista o que encontraria, sem chamar a API nem gravar nada
 //
 // Na primeira vez (estado vazio), pega só a edição mais recente de cada fonte.
-// Depois, gera as edições que ainda não estão em estado.json (no máximo 3 por fonte por rodada).
+// Depois, só gera edições mais novas que a última já vista ou já publicada (no máximo 3 por fonte por rodada).
+// Nunca volta ao passado.
 
 import fs from 'node:fs/promises';
 import path from 'node:path';
@@ -335,7 +336,14 @@ for (const [nome, buscar] of Object.entries(FONTES)) {
   catch (e) { console.log(`   não consegui verificar: ${e.message}`); falhas++; continue; }
   if (process.env.DEPURAR) disponiveis.slice(0, 3).forEach((d) => console.log(`   · ${JSON.stringify({ edicao: d.edicao, url: d.url, pagina: d.pagina })}`));
   const primeiraVez = est.vistos.length === 0 && !est.ultimo;
-  let novas = disponiveis.filter((d) => !est.vistos.includes(d.id));
+  // Só edições mais novas que a última já vista: a lista vem da mais recente para a mais antiga,
+  // e a busca para na primeira edição já vista ou que já tem texto no site. Não volta ao passado.
+  const jaTemTexto = (d) => d.edicao && existentes.some((x) => x.tribunal === d.tribunal && x.edicao === String(d.edicao));
+  let novas = [];
+  for (const d of disponiveis) {
+    if (est.vistos.includes(d.id) || jaTemTexto(d)) break;
+    novas.push(d);
+  }
   novas = novas.slice(0, primeiraVez ? 1 : MAX_POR_FONTE);
   console.log(`   ${disponiveis.length} edições na fonte, ${novas.length} para gerar${novas.length ? ': ' + novas.map((n) => n.edicao || n.id).join(', ') : ''}`);
   if (MODO !== 'gerar') continue;
