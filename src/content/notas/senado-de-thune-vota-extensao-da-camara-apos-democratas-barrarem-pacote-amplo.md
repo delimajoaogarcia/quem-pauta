@@ -13,7 +13,7 @@ resumo: >-
   45 votos, quando precisava de 60, segundo o registro do Senado.
 editoria: Análise
 regiao: América do Norte e Central
-data: 2026-12-11
+data: '2026-12-11T12:30'
 atualizado: 2026-12-11
 fontes:
   - nome: >-

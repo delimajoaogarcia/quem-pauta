@@ -2,6 +2,8 @@ import { defineCollection, z } from 'astro:content';
 import { glob } from 'astro/loaders';
 
 // O painel (Pages CMS) pode gravar campos opcionais vazios como "" ou null: tratamos como ausentes
+// Data com horário sem fuso ("2026-12-11T14:30", como o painel grava): lida como está, sem conversão
+const dataHora = z.preprocess((v) => (typeof v === 'string' && /T\d{2}:\d{2}(:\d{2})?$/.test(v) ? v + 'Z' : v), z.coerce.date());
 const vazio = <T extends z.ZodTypeAny>(t: T) => z.preprocess((v) => (v === '' || v === null ? undefined : v), t);
 
 const analises = defineCollection({
@@ -12,7 +14,7 @@ const analises = defineCollection({
     resumo: z.string(),
     editoria: z.string().default('Análise'),
     poder: vazio(z.enum(['Executivo', 'Legislativo', 'Judiciário']).optional()), // Poder central do texto
-    data: z.coerce.date(),
+    data: dataHora, // dia e hora da publicação; define a ordem das listas
     atualizado: vazio(z.coerce.date().optional()),
     nota: vazio(z.string().optional()), // nota de atualização visível ao leitor: o que mudou e quando
     fontes: vazio(z.array(z.object({ nome: z.string(), url: vazio(z.string().url().optional()) })).default([])),
@@ -30,7 +32,7 @@ const notas = defineCollection({
     resumo: z.string(),
     editoria: z.string().default('Análise'),
     regiao: vazio(z.enum(['América do Sul', 'América do Norte e Central', 'Europa', 'África', 'Oriente Médio', 'Ásia e Oceania', 'Multilateral']).optional()),
-    data: z.coerce.date(),
+    data: dataHora, // dia e hora da publicação; define a ordem das listas
     atualizado: vazio(z.coerce.date().optional()),
     fontes: vazio(z.array(z.object({ nome: z.string(), url: vazio(z.string().url().optional()) })).default([])),
     rascunho: z.boolean().default(false),

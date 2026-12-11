@@ -8,7 +8,7 @@ resumo: >-
   concluir o julgamento e proclamar o resultado da votação virtual de setembro.
 editoria: Análise
 poder: Judiciário
-data: 2026-12-10
+data: '2026-12-10T20:26'
 atualizado: 2026-12-10
 nota: >-
   Atualizado em 10/12/2026: o texto passou a nomear o presidente do STF, Edson

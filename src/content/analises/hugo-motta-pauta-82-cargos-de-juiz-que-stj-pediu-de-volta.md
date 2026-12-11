@@ -10,7 +10,7 @@ resumo: >-
   presidente, e o Regimento reserva ao Plenário a decisão sobre a retirada.
 editoria: Análise
 poder: Legislativo
-data: 2026-12-11
+data: '2026-12-11T13:21'
 atualizado: 2026-12-11
 fontes:
   - nome: Câmara dos Deputados, ficha de tramitação do PL 8.132/2014

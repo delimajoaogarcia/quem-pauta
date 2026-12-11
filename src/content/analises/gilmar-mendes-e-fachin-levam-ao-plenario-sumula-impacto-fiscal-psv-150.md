@@ -11,7 +11,7 @@ resumo: >-
   de impacto orçamentário e sem a indicação das medidas de compensação.
 editoria: Análise
 poder: Judiciário
-data: 2026-12-11
+data: '2026-12-11T12:53'
 atualizado: 2026-12-11
 fontes:
   - nome: STF, andamento da Proposta de Súmula Vinculante 150

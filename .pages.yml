@@ -57,11 +57,13 @@ content:
         options:
           values: [Executivo, Legislativo, Judiciário]
       - name: data
-        label: Data
+        label: Data e hora
+        description: Dia e hora da publicação, no horário de Brasília. Define a ordem das listas, do mais recente para o mais antigo.
         type: date
         required: true
         options:
-          format: yyyy-MM-dd
+          time: true
+          format: "yyyy-MM-dd'T'HH:mm"
       - name: atualizado
         label: Atualizado em
         description: Se o texto não foi corrigido depois de publicado, pode deixar igual à data acima ou apagar; o site ignora.
@@ -139,11 +141,13 @@ content:
         options:
           values: [América do Sul, América do Norte e Central, Europa, África, Oriente Médio, Ásia e Oceania, Multilateral]
       - name: data
-        label: Data
+        label: Data e hora
+        description: Dia e hora da publicação, no horário de Brasília. Define a ordem das listas, do mais recente para o mais antigo.
         type: date
         required: true
         options:
-          format: yyyy-MM-dd
+          time: true
+          format: "yyyy-MM-dd'T'HH:mm"
       - name: atualizado
         label: Atualizado em
         description: Se o texto não foi corrigido depois de publicado, pode deixar igual à data acima ou apagar; o site ignora.

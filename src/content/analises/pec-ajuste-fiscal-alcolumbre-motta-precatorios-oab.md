@@ -14,7 +14,7 @@ resumo: >-
   trecho que levava decisões definitivas à câmara de conciliação.
 editoria: Análise
 poder: Legislativo
-data: 2026-12-11
+data: '2026-12-11T14:58'
 atualizado: 2026-12-11
 fontes:
   - nome: Senado Federal, ficha da PEC 26/2026

@@ -9,7 +9,7 @@ resumo: >-
   2027.
 editoria: Análise
 regiao: América do Norte e Central
-data: 2026-12-09
+data: '2026-12-09T23:36'
 atualizado: 2026-12-10
 fontes:
   - nome: Federal Reserve, comunicado do FOMC de 9 de dezembro de 2026

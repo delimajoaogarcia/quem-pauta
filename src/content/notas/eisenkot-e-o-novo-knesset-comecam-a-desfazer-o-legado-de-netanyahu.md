@@ -13,7 +13,7 @@ resumo: >-
   palestinos dificilmente serão revertidas.
 editoria: Análise
 regiao: Oriente Médio
-data: 2026-12-10
+data: '2026-12-10T10:22'
 atualizado: 2026-12-10
 fontes:
   - nome: >-

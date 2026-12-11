@@ -10,7 +10,7 @@ resumo: >-
   janeiro de 2027, durante o recesso parlamentar.
 editoria: Análise
 poder: Executivo
-data: 2026-12-11
+data: '2026-12-11T13:16'
 atualizado: 2026-12-11
 fontes:
   - nome: Planalto, Lei Complementar nº 239, de 24 de novembro de 2026

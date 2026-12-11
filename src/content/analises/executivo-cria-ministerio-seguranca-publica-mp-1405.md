@@ -11,7 +11,7 @@ resumo: >-
   dias.
 editoria: Análise
 poder: Executivo
-data: 2026-12-09
+data: '2026-12-09T21:51'
 atualizado: 2026-12-10
 nota: >-
   Atualizado em 10/12/2026: a seção "A quem interessa" passou a listar os

@@ -8,7 +8,7 @@ resumo: >-
   já está quase cinco meses atrasado em relação ao prazo constitucional.
 editoria: Análise
 poder: Legislativo
-data: 2026-12-09
+data: '2026-12-09T21:59'
 atualizado: 2026-12-11
 nota: >-
   Atualizado em 11 de dezembro de 2026: a sessão de 10 de dezembro foi
