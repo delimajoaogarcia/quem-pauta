@@ -11,6 +11,7 @@ resumo: >-
 editoria: Análise
 poder: Legislativo
 data: 2026-12-11
+atualizado: 2026-12-11
 fontes:
   - nome: Câmara dos Deputados, ficha de tramitação do PL 8.132/2014
     url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=796251
@@ -24,7 +25,9 @@ fontes:
     url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3044342
   - nome: Câmara dos Deputados, ficha do REQ 4.531/2026 (urgência)
     url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2659669
-  - nome: Câmara dos Deputados, Dados Abertos, orientações das bancadas na votação da urgência
+  - nome: >-
+      Câmara dos Deputados, Dados Abertos, orientações das bancadas na votação
+      da urgência
     url: https://dadosabertos.camara.leg.br/api/v2/votacoes/2659669-7/orientacoes
   - nome: Câmara dos Deputados, pauta do Plenário de 11 de dezembro de 2026
     url: https://www.camara.leg.br/evento-legislativo/85725
@@ -34,17 +37,21 @@ fontes:
     url: https://dadosabertos.camara.leg.br/api/v2/orgaos/4/membros
   - nome: Câmara dos Deputados, Dados Abertos, deputados em exercício
     url: https://dadosabertos.camara.leg.br/api/v2/deputados
-  - nome: Regimento Interno da Câmara dos Deputados, texto atualizado (arts. 17, 86 e 104)
+  - nome: >-
+      Regimento Interno da Câmara dos Deputados, texto atualizado (arts. 17, 86
+      e 104)
     url: https://www2.camara.leg.br/legin/fed/rescad/1989/resolucaodacamaradosdeputados-17-21-setembro-1989-320110-normaatualizada-pl.html
   - nome: Planalto, Lei nº 14.226/2021 (cria o TRF da 6ª Região)
     url: https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/L14226.htm
-  - nome: Planalto, Lei nº 14.253/2021 (cargos de desembargador nos TRFs da 1ª à 5ª Região)
+  - nome: >-
+      Planalto, Lei nº 14.253/2021 (cargos de desembargador nos TRFs da 1ª à 5ª
+      Região)
     url: https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/L14253.htm
   - nome: Planalto, Constituição Federal (art. 169)
     url: https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm
   - nome: Senado Federal, Dados Abertos, composição da Mesa
     url: https://legis.senado.leg.br/dadosabertos/composicao/mesaSF.json
-rascunho: true
+rascunho: false
 ---
 O Plenário da Câmara dos Deputados tem na pauta de 11 de dezembro de 2026 o projeto de lei (PL) 8.132/2014, que cria 82 cargos de juiz nos **Tribunais Regionais Federais (TRFs)**, a segunda instância da Justiça Federal, da 1ª à 5ª Região. O projeto foi enviado pelo Superior Tribunal de Justiça (STJ) em 2014.
 
