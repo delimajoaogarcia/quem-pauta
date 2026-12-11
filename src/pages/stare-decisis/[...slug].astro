@@ -1,5 +1,6 @@
 ---
 import Base from '../../layouts/Base.astro';
+import { imagemDe } from '../../og/secoes';
 import Titulo from '../../components/Titulo.astro';
 import { getCollection, render } from 'astro:content';
 import { dataBR, TRIBUNAIS } from '../../lib';
@@ -12,7 +13,7 @@ const a = item.data;
 const t = TRIBUNAIS.find((x) => x.nome === a.tribunal);
 const { Content } = await render(item);
 ---
-<Base titulo={a.titulo} descricao={a.resumo}>
+<Base titulo={a.titulo} descricao={a.resumo} imagem={imagemDe('decisis', item.id)} artigo={{ secao: 'Stare decisis', publicado: a.data, atualizado: a.atualizado }}>
   <article class="qp-artigo">
     <div class="qp-chapeu"><a href="/stare-decisis"><em>Stare decisis</em></a> · <span class="qp-etiqueta"><a class="qp-poder" href={`/stare-decisis/tribunal/${t?.slug}`}>{a.tribunal}</a></span></div>
     <Titulo texto={a.titulo} />

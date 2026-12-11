@@ -1,5 +1,6 @@
 ---
 import Base from '../../layouts/Base.astro';
+import { imagemDe } from '../../og/secoes';
 import Titulo from '../../components/Titulo.astro';
 import { getCollection, render } from 'astro:content';
 import { dataBR } from '../../lib';
@@ -11,7 +12,7 @@ const { item } = Astro.props;
 const a = item.data;
 const { Content } = await render(item);
 ---
-<Base titulo={a.titulo} descricao={a.resumo}>
+<Base titulo={a.titulo} descricao={a.resumo} imagem={imagemDe('iura', item.id)} artigo={{ secao: 'Iura Novit Curia', publicado: a.data, atualizado: a.atualizado }}>
   <article class="qp-artigo">
     <div class="qp-chapeu"><a href="/iura-novit-curia"><em>Iura Novit Curia</em></a>{a.edicao && <> · <span class="qp-etiqueta">{a.edicao}</span></>}</div>
     <Titulo texto={a.titulo} />

@@ -1,7 +1,10 @@
 ---
 import { SITE } from '../lib';
-interface Props { titulo?: string; descricao?: string; imagem?: string }
-const { titulo, descricao = SITE.descricao, imagem = '/marca/banner-2560x1440.png' } = Astro.props;
+import { SECOES } from '../og/secoes';
+// artigo: só nas páginas de texto; liga og:type article e os dados estruturados para o Google
+interface Artigo { secao: string; publicado: Date; atualizado?: Date; autor?: 'joao' }
+interface Props { titulo?: string; descricao?: string; imagem?: string; artigo?: Artigo }
+const { titulo, descricao = SITE.descricao, imagem = '/marca/banner-2560x1440.png', artigo } = Astro.props;
 const tituloPagina = titulo ? `${titulo} · ${SITE.nome}` : `${SITE.nome}: ${SITE.assinatura}`;
 const atual = Astro.url.pathname.replace(/\/$/, '') || '/';
 const menu = [
@@ -10,6 +13,25 @@ const menu = [
   ['/sobre', 'Sobre'],
 ];
 const canonical = new URL(Astro.url.pathname, Astro.site);
+const imagemURL = new URL(imagem, Astro.site);
+// Feed da seção atual, além do feed geral
+const secaoFeed = Object.values(SECOES).find((x) => atual.startsWith(`/${x.caminho}`));
+// Dados estruturados (schema.org): o portal em todas as páginas e, nos textos, o artigo
+const portal = {
+  '@type': 'NewsMediaOrganization', '@id': `${Astro.site}#portal`, name: SITE.nome, url: `${Astro.site}`,
+  slogan: SITE.assinatura, description: SITE.descricao,
+  logo: { '@type': 'ImageObject', url: `${new URL('/marca/avatar-800.png', Astro.site)}`, width: 800, height: 800 },
+  publishingPrinciples: `${new URL('/sobre', Astro.site)}`, correctionsPolicy: `${new URL('/sobre#correcoes', Astro.site)}`,
+  founder: { '@type': 'Person', name: 'João Garcia de Lima', url: `${new URL('/sobre', Astro.site)}` },
+  sameAs: [SITE.dailymotion, SITE.youtube].filter(Boolean),
+};
+const ld = artigo ? {
+  '@context': 'https://schema.org', '@type': 'NewsArticle',
+  headline: titulo, description: descricao, image: [`${imagemURL}`], url: `${canonical}`,
+  mainEntityOfPage: `${canonical}`, inLanguage: 'pt-BR', articleSection: artigo.secao, isAccessibleForFree: true,
+  datePublished: artigo.publicado.toISOString(), dateModified: (artigo.atualizado ?? artigo.publicado).toISOString(),
+  author: artigo.autor === 'joao' ? portal.founder : { '@type': 'Organization', name: SITE.nome, url: `${Astro.site}` }, publisher: portal,
+} : { '@context': 'https://schema.org', '@graph': [portal, { '@type': 'WebSite', name: SITE.nome, url: `${Astro.site}`, inLanguage: 'pt-BR', publisher: { '@id': portal['@id'] } }] };
 ---
 <!doctype html>
 <html lang="pt-BR">
@@ -24,15 +46,24 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
   <meta property="og:site_name" content={SITE.nome} />
   <meta property="og:title" content={titulo ?? SITE.nome} />
   <meta property="og:description" content={descricao} />
-  <meta property="og:image" content={new URL(imagem, Astro.site)} />
+  <meta property="og:image" content={imagemURL} />
+  <meta property="og:url" content={canonical} />
+  <meta property="og:type" content={artigo ? 'article' : 'website'} />
   <meta property="og:locale" content="pt_BR" />
+  {artigo && <>
+    <meta property="article:published_time" content={artigo.publicado.toISOString()} />
+    {artigo.atualizado && <meta property="article:modified_time" content={artigo.atualizado.toISOString()} />}
+    <meta property="article:section" content={artigo.secao} />
+  </>}
+  <script type="application/ld+json" set:html={JSON.stringify(ld)} />
   <meta name="twitter:card" content="summary_large_image" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,900&family=Newsreader:ital,opsz,wght@0,6..72,600;0,6..72,700;1,6..72,600&family=Inter:wght@400;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="/quem-pauta.css" />
   <link rel="stylesheet" href="/site.css" />
-  <link rel="alternate" type="application/rss+xml" title="Quem pauta: distribuição de avulsos" href="/rss.xml" />
+  <link rel="alternate" type="application/rss+xml" title="Quem pauta: todos os textos" href="/rss.xml" />
+  {secaoFeed && <link rel="alternate" type="application/rss+xml" title={`Quem pauta: ${secaoFeed.nome}`} href={`/${secaoFeed.caminho}/rss.xml`} />}
 </head>
 <body>
   <a class="qp-pular" href="#conteudo">Pular para o conteúdo</a>

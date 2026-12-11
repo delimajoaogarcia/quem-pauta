@@ -1,5 +1,6 @@
 ---
 import Base from '../../layouts/Base.astro';
+import { imagemDe } from '../../og/secoes';
 import Titulo from '../../components/Titulo.astro';
 import Etiqueta from '../../components/Etiqueta.astro';
 import Recomendacoes from '../../components/Recomendacoes.astro';
@@ -13,7 +14,7 @@ const { item } = Astro.props;
 const a = item.data;
 const { Content } = await render(item);
 ---
-<Base titulo={a.titulo} descricao={a.resumo}>
+<Base titulo={a.titulo} descricao={a.resumo} imagem={imagemDe('analises', item.id)} artigo={{ secao: 'Distribuição de avulsos', publicado: a.data, atualizado: a.atualizado }}>
   <div class="qp-com-coluna">
   <article class="qp-artigo">
     <div class="qp-chapeu"><Etiqueta poder={a.poder} editoria={a.editoria} /></div>
