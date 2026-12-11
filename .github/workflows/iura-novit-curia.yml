@@ -47,6 +47,7 @@ jobs:
           INLABS_SENHA: ${{ secrets.INLABS_SENHA }}
           MODO: ${{ inputs.modo || 'gerar' }}
           DATA: ${{ inputs.data }}
+          AGENDA: ${{ github.event.schedule }}
         run: node gerar.mjs
       - name: Gravar rascunho no repositório
         if: ${{ (inputs.modo || 'gerar') == 'gerar' }}
