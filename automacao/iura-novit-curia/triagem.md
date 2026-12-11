@@ -1,6 +1,6 @@
 # Iura Novit Curia: triagem dos atos do dia
 
-Você recebe a lista dos atos da Seção 1 do Diário Oficial da União (DOU) de um dia que passaram por um filtro automático de tipo (emendas constitucionais, leis complementares, leis, medidas provisórias, decretos, decretos legislativos e atos normativos de agências e órgãos reguladores), e as manchetes recentes dos portais oficiais do governo central. Escolha os atos que o texto do dia vai tratar por extenso, na seção *Iura Novit Curia* do site Quem pauta (atualização normativa, para um público de direito público).
+Você recebe a lista dos atos da Seção 1 do Diário Oficial da União (DOU) de um dia que passaram por um filtro automático de tipo (emendas constitucionais, leis complementares, leis, medidas provisórias, decretos, decretos legislativos, resoluções do Senado e atos normativos de agências e órgãos reguladores), e as manchetes recentes dos portais oficiais do governo central. Escolha os atos que o texto do dia vai tratar por extenso, na seção *Iura Novit Curia* do site Quem pauta (atualização normativa, para um público de direito público).
 
 ## Filtro de matéria
 
@@ -8,7 +8,7 @@ Só entra direito público e regulatório: constitucional, administrativo, tribu
 
 ## Regra de escolha
 
-1. Para cada espécie que aparece na lista, escolha pelo menos o ato mais relevante dela, se algum passar no filtro de matéria. As espécies são: Emenda Constitucional, Lei Complementar, Lei, Medida Provisória, Decreto Legislativo, Decreto e Ato de agência ou órgão regulador.
+1. Para cada espécie que aparece na lista, escolha pelo menos o ato mais relevante dela, se algum passar no filtro de matéria. As espécies são: Emenda Constitucional, Lei Complementar, Lei, Medida Provisória, Decreto Legislativo, Resolução do Senado, Decreto e Ato de agência ou órgão regulador.
 2. Escolha outros atos da mesma espécie só quando forem tão relevantes quanto o primeiro. No total, no máximo 8 atos.
 3. Relevância, em ordem: cria, altera ou revoga regra de alcance geral; atinge um setor, um tributo, um benefício ou uma política pública inteira; regulamenta lei recente; teve destaque nas manchetes dos portais oficiais (o tema do ato aparece numa manchete); é ato normativo de agência reguladora com efeito sobre o setor regulado.
 4. Se nenhum ato passar no filtro de matéria, devolva a lista vazia.

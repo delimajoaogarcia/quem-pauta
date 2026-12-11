@@ -9,7 +9,7 @@ Nada entra no texto que não esteja no próprio ato. Não explique a motivação
 ## Formato do campo "texto" (Markdown)
 
 - Um parágrafo de abertura, de 2 a 3 frases, dizendo quantos atos o texto trata e quais espécies saíram no dia. Se houve seleção dentro de uma espécie, diga o critério ("entre os 5 decretos do dia, tratamos dos que mudam regra geral").
-- Para cada ato, nesta ordem de espécie (Emenda Constitucional, Lei Complementar, Lei, Medida Provisória, Decreto Legislativo, Decreto, Ato de agência ou órgão regulador):
+- Para cada ato, nesta ordem de espécie (Emenda Constitucional, Lei Complementar, Lei, Medida Provisória, Decreto Legislativo, Resolução do Senado, Decreto, Ato de agência ou órgão regulador):
   - `### ` seguido da identificação curta do ato com link para o link oficial dele (ex.: `### [Decreto nº 12.900, de 9 de dezembro de 2026](link)`).
   - Uma linha em itálico com a espécie e quem assina, com nome e cargo, como está no ato (ex.: *Decreto · assinado pelo presidente da República, Fulano, e pela ministra X, Fulana*). Se o ato não traz as assinaturas no texto recebido, escreva só a espécie e o órgão.
   - De 2 a 4 frases sobre o que o ato muda, com as palavras do ato. Cite artigos quando ajudar ("o art. 3º passa a exigir...").
