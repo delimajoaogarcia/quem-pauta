@@ -2,16 +2,19 @@
 titulo: Congresso pauta a LDO de 2027 fora do prazo e atrás de 28 vetos
 destaque: LDO de 2027 fora do prazo
 resumo: >-
-  Sessão conjunta desta quinta-feira (10/12) analisará o projeto da LDO 2027,
-  enviado pelo Executivo e relatado na CMO pelo senador Eduardo Gomes, e que
-  chega ao Plenário do Congresso quase cinco meses depois do prazo
-  constitucional. Na pauta, ele vem depois de 28 vetos que, pela Constituição, têm prioridade na votação.
+  A sessão conjunta de 10 de dezembro, que analisaria o projeto da LDO 2027 e
+  28 vetos, foi cancelada pelo presidente do Senado, Davi Alcolumbre. O
+  projeto, enviado pelo Executivo e relatado na CMO pelo senador Eduardo Gomes,
+  já está quase cinco meses atrasado em relação ao prazo constitucional.
 editoria: Análise
 poder: Legislativo
 data: 2026-12-09
-atualizado: 2026-12-10
+atualizado: 2026-12-11
 nota: >-
-  Atualizado em 10 de dezembro de 2026, de madrugada: incluídas as razões
+  Atualizado em 11 de dezembro de 2026: a sessão de 10 de dezembro foi
+  cancelada por Davi Alcolumbre, sem motivo informado na nota oficial e sem
+  nova data confirmada em fonte oficial; nem a LDO nem os vetos foram
+  votados. Em 10 de dezembro, de madrugada, foram incluídas as razões
   oficiais dos vetos 45/2025 e 17/2026 e a autoria dos projetos (STF e PGR),
   declarado o critério dos vetos em destaque e explicados termos técnicos.
 fontes:
@@ -29,6 +32,8 @@ fontes:
     url: https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm
   - nome: Congresso Nacional, Glossário de Termos Orçamentários (PLDO)
     url: https://www.congressonacional.leg.br/legislacao-e-publicacoes/glossario-orcamentario/-/orcamentario/termo/projeto_de_lei_de_diretrizes_orcamentarias_pldo
+  - nome: Agência Senado, Davi cancela sessão do Congresso prevista para quinta-feira
+    url: https://www12.senado.leg.br/noticias/materias/2026/12/10/davi-cancela-sessao-do-congresso-prevista-para-quinta-feira
   - nome: Fenajufe, sessão conjunta de 10 de dezembro e vetos 45/25 e 17/26
     url: https://www.fenajufe.org.br/noticias-da-fenajufe/sessao-conjunta-do-congresso-nacional-ocorrera-nesta-quinta-feira-10-evetos-45-25-e-17-26-estao-na-pauta/
   - nome: Sindjus-DF, Congresso convoca sessão e inclui os vetos 45 e 17 na pauta
@@ -47,7 +52,7 @@ rascunho: false
 
 O projeto da **Lei de Diretrizes Orçamentárias (LDO)** de 2027, o PLN 2/2026, é de iniciativa do Executivo: a pauta oficial o registra como projeto da Presidência da República. Na **Comissão Mista de Orçamento (CMO)**, colegiado de deputados e senadores que analisa as leis orçamentárias, o relator, senador Eduardo Gomes (PL-TO), apresentou um substitutivo, ou seja, um texto alternativo à proposta do Executivo. A CMO é presidida pelo deputado Domingos Neto (PSD-CE) e aprovou o relatório em 9 de dezembro de 2026.
 
-Quem decide agora é o Plenário do Congresso, em sessão conjunta marcada para 10 de dezembro de 2026, às 9h30, no Plenário da Câmara dos Deputados. A pauta tem 35 itens, e 28 deles são vetos presidenciais. Pela Constituição, a Mesa do Congresso é presidida pelo presidente do Senado, hoje o senador Davi Alcolumbre (União-AP). A página oficial da sessão não informa quem a convocou.
+Quem decide é o Plenário do Congresso, em sessão conjunta. A sessão marcada para 10 de dezembro de 2026, com 35 itens, 28 deles vetos presidenciais, foi cancelada pelo presidente do Senado, Davi Alcolumbre. A nota oficial não informa o motivo nem uma nova data. Pela Constituição, a Mesa do Congresso é presidida pelo presidente do Senado, hoje o senador Davi Alcolumbre (União-AP). A página oficial da sessão não informa quem a convocou.
 
 Dois dos vetos em pauta envolvem também outros Poderes como autores. O projeto de reajuste dos servidores do Judiciário foi enviado ao Congresso pelo Supremo Tribunal Federal (STF), e o dos servidores do Ministério Público da União (MPU), pela Procuradoria-Geral da República (PGR).
 
