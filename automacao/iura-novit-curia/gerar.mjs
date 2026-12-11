@@ -10,7 +10,7 @@
 //
 // Etapas:
 //  1. Filtro por tipo de ato, sem IA: só passam espécies normativas (EC, LC, lei, MP, decreto,
-//     decreto legislativo) e atos normativos de agências e órgãos reguladores.
+//     decreto legislativo, resolução do Senado) e atos normativos de agências e órgãos reguladores.
 //  2. Triagem com IA: escolhe, para cada espécie que saiu no dia, pelo menos o ato mais relevante,
 //     com o filtro de direito público do Sistema e o destaque nos portais oficiais.
 //  3. Redação com IA dos atos escolhidos. A lista "Também no DOU do dia" é montada pelo código,
@@ -130,6 +130,8 @@ const ROTINA_TIPO = /RESOLU[ÇC][ÃA]O[- ]RE\b|RESOLU[ÇC][ÃA]O AUTORIZATIVA|RE
 function especieDe(ato) {
   const base = `${ato.tipo} ${ato.identifica}`;
   for (const [nome, re] of ESPECIES) if (re.test(ato.tipo) || re.test(ato.identifica)) return nome;
+  // Resolução do Senado (Atos do Poder Legislativo): "Faço saber que o Senado Federal aprovou"
+  if (/^resolu[çc][ãa]o\b/i.test(ato.identifica) && /Senado Federal aprovou/i.test(ato.texto.slice(0, 600))) return 'Resolução do Senado';
   if (TIPOS_NORMATIVOS.test(base) && REGULADORES.test(ato.orgao)) return 'Ato de agência ou órgão regulador';
   return null;
 }
