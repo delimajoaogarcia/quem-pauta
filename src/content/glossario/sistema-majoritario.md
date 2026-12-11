@@ -1,0 +1,16 @@
+---
+termo: "Sistema majoritário"
+area: "Eleições"
+definicao: "Sistema eleitoral em que vence quem tem mais votos."
+relacionados:
+  - "Sistema proporcional"
+  - "Primeiro e segundo turno"
+fontes:
+  - nome: "Constituição Federal de 1988"
+    url: "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+  - nome: "Lei 4.737/1965 (Código Eleitoral)"
+    url: "https://www.planalto.gov.br/ccivil_03/leis/l4737compilado.htm"
+rascunho: false
+---
+
+É usado para presidente, governadores, prefeitos e senadores. Para os cargos do Executivo, é exigida maioria absoluta dos votos válidos, o que pode levar a segundo turno.

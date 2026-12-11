@@ -90,3 +90,29 @@ body{overflow-x:clip}
 .qp-obiter .qp-texto{font-size:19px;max-width:60ch;margin:0 0 var(--s4)}
 .qp-obiter-assina{font:italic 600 18px var(--f-titulo);margin:0 0 var(--s4)}
 .qp-obiter-mais{font-weight:600}
+/* Glossário: busca, filtro por área, letras e verbetes */
+.qp-filtro button{font:700 12px/1 var(--f-mono);text-transform:uppercase;letter-spacing:.02em;padding:9px 12px;border:1.5px solid var(--ink);border-radius:var(--raio);background:transparent;color:var(--ink);cursor:pointer}
+.qp-filtro button[aria-current]{background:var(--ink);color:var(--bg)}
+.qp-filtro button:not([aria-current]):hover{box-shadow:inset 0 -3px 0 var(--accent)}
+.qp-glossario-busca{display:flex;flex-direction:column;gap:6px;max-width:420px}
+.qp-glossario-busca label{font:700 12px var(--f-mono);text-transform:uppercase;letter-spacing:.04em}
+.qp-glossario-busca input{font:16px var(--f-texto);padding:10px 12px;border:1.5px solid var(--ink);border-radius:var(--raio);background:var(--bg);color:var(--ink)}
+.qp-glossario-busca input:focus{outline:3px solid var(--accent);outline-offset:2px}
+.qp-glossario-letras{display:flex;flex-wrap:wrap;gap:4px 12px;margin-top:var(--s4);font:700 15px var(--f-mono)}
+.qp-glossario-letras a{text-decoration:none}.qp-glossario-letras a:hover{text-decoration:underline;text-decoration-color:var(--accent)}
+.qp-glossario{max-width:var(--leitura)}
+.qp-glossario-letra{scroll-margin-top:var(--s5)}
+.qp-glossario-letra h2{font-size:32px;border-bottom:3px solid var(--ink);margin:var(--s6) 0 0;padding-bottom:4px}
+.qp-glossario dl{margin:0}
+.qp-verbete{border-bottom:1px solid var(--rule);padding:var(--s3) 0}
+.qp-verbete dt{font:700 20px/1.25 var(--f-titulo)}
+.qp-verbete dt a{text-decoration:none}.qp-verbete dt a:hover{text-decoration:underline;text-decoration-color:var(--accent)}
+.qp-verbete abbr{text-decoration:none;font-weight:600}
+.qp-verbete small{font:500 11px var(--f-mono);color:var(--mute);text-transform:uppercase;letter-spacing:.04em;margin-left:6px;white-space:nowrap}
+.qp-verbete dd{margin:4px 0 0;color:var(--ink)}
+.qp-verbete-sigla{font-weight:600}
+.qp-verbete-definicao{font:italic 600 22px/1.35 var(--f-titulo);border-left:6px solid var(--accent);padding-left:var(--s4);margin:var(--s4) 0 var(--s5)}
+.qp-verbete-rel ul{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:8px 16px}
+.qp-verbete-rel h2{font-size:22px}
+.qp-verbete-volta{margin-top:var(--s6);font-weight:600}
+.qp-glossario [hidden]{display:none!important}

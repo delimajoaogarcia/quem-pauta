@@ -10,7 +10,7 @@ const atual = Astro.url.pathname.replace(/\/$/, '') || '/';
 const menu = [
   ['/avulsos', 'Distribuição de avulsos'], ['/vista', 'Pedido de vista'], ['/obiter-dictum', 'Obiter dictum'], ['/notas-verbais', 'Notas verbais'],
   ['/stare-decisis', 'Stare decisis'], ['/iura-novit-curia', 'Iura Novit Curia'],
-  ['/sobre', 'Sobre'],
+  ['/glossario', 'Glossário'], ['/sobre', 'Sobre'],
 ];
 const canonical = new URL(Astro.url.pathname, Astro.site);
 const imagemURL = new URL(imagem, Astro.site);

@@ -1,0 +1,36 @@
+---
+import Base from '../../layouts/Base.astro';
+import { getCollection, render } from 'astro:content';
+export async function getStaticPaths() {
+  const itens = await getCollection('glossario', (e) => !e.data.rascunho);
+  return itens.map((item) => ({ params: { slug: item.id }, props: { item, todos: itens } }));
+}
+const { item, todos } = Astro.props;
+const g = item.data;
+const { Content } = await render(item);
+// "Veja também": liga pelo termo escrito no campo; ignora o que não tiver verbete publicado
+const relacionados = g.relacionados
+  .map((t) => todos.find((x) => x.data.termo.toLowerCase() === t.toLowerCase().trim()))
+  .filter((x): x is (typeof todos)[number] => Boolean(x));
+---
+<Base titulo={g.sigla ? `${g.termo} (${g.sigla}): o que é` : `${g.termo}: o que é`} descricao={g.definicao}>
+  <article class="qp-artigo qp-verbete-pagina">
+    <div class="qp-chapeu"><a href="/glossario">Glossário</a> · {g.area}</div>
+    <h1>{g.termo}{g.sigla && <span class="qp-verbete-sigla"> ({g.sigla})</span>}</h1>
+    <p class="qp-verbete-definicao">{g.definicao}</p>
+    <Content />
+    {relacionados.length > 0 && (
+      <section class="qp-verbete-rel">
+        <h2>Veja também</h2>
+        <ul>{relacionados.map((r) => <li><a href={`/glossario/${r.id}`}>{r.data.termo}</a></li>)}</ul>
+      </section>
+    )}
+    {g.fontes.length > 0 && (
+      <section class="qp-fontes">
+        <div class="qp-chapeu">Fontes</div>
+        <ol>{g.fontes.map((f) => <li>{f.url ? <a href={f.url}>{f.nome}</a> : f.nome}</li>)}</ol>
+      </section>
+    )}
+    <p class="qp-verbete-volta"><a href="/glossario">← Todos os termos</a></p>
+  </article>
+</Base>
