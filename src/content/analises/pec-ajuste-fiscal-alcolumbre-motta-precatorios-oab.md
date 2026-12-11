@@ -1,6 +1,8 @@
 ---
-titulo: "PEC do ajuste fiscal, pautada por Alcolumbre e Motta, muda precatórios; OAB contestou"
-destaque: Alcolumbre e Motta
+titulo: >-
+  PEC do ajuste fiscal, pautada por Alcolumbre e Motta, muda precatórios; OAB
+  contestou
+destaque: OAB contestou
 resumo: >-
   A PEC 26/2026, do ajuste fiscal, aprovada pelo Senado em 10 de dezembro de
   2026 e pela Câmara em 11 de dezembro, cria regras novas para o pagamento de
@@ -13,6 +15,7 @@ resumo: >-
 editoria: Análise
 poder: Legislativo
 data: 2026-12-11
+atualizado: 2026-12-11
 fontes:
   - nome: Senado Federal, ficha da PEC 26/2026
     url: https://www25.senado.leg.br/web/atividade/materias/-/materia/176820
@@ -24,7 +27,9 @@ fontes:
       Câmara dos Deputados, sessão de 10 de dezembro de 2026 (Ordem do Dia e
       presidência da sessão)
     url: https://www.camara.leg.br/evento-legislativo/85715
-  - nome: Câmara dos Deputados, Dados Abertos, pauta da sessão de 10 de dezembro de 2026
+  - nome: >-
+      Câmara dos Deputados, Dados Abertos, pauta da sessão de 10 de dezembro de
+      2026
     url: https://dadosabertos.camara.leg.br/api/v2/eventos/85715/pauta
   - nome: Senado Federal, Dados Abertos, composição da Mesa
     url: https://legis.senado.leg.br/dadosabertos/composicao/mesaSF.json
@@ -41,8 +46,8 @@ fontes:
       amplia investimentos sem cortar direitos", 7 de dezembro de 2026
     url: https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/nova-etapa-de-plano-fiscal-equilibra-contas-e-amplia-investimentos-sem-cortar-direitos
   - nome: >-
-      Agência Senado, "Jaques Wagner apresenta PEC de ajuste fiscal com
-      economia anual de R$ 78,4 bi", 8 de dezembro de 2026
+      Agência Senado, "Jaques Wagner apresenta PEC de ajuste fiscal com economia
+      anual de R$ 78,4 bi", 8 de dezembro de 2026
     url: https://www12.senado.leg.br/noticias/materias/2026/12/08/jaques-wagner-apresenta-pec-de-ajuste-fiscal-com-economia-anual-de-r-78-4-bi
   - nome: >-
       Agência Senado, "Senado aprova PEC do ajuste fiscal; texto vai à Câmara",
