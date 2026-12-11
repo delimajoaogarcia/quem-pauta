@@ -1,0 +1,53 @@
+// Imagem de compartilhamento (1200x630) de cada texto: chapéu, título com a linha de pauta e o logo.
+// Gerada no build com satori (layout em SVG) e resvg (SVG para PNG).
+import satori from 'satori';
+import { Resvg } from '@resvg/resvg-js';
+import { readFileSync } from 'node:fs';
+
+const fonte = (arquivo: string) => readFileSync(new URL(`./fontes/${arquivo}`, `file://${process.cwd()}/src/og/`));
+const FONTES = [
+  { name: 'Newsreader', data: fonte('Newsreader-Bold.ttf'), weight: 700 as const, style: 'normal' as const },
+  { name: 'Fraunces', data: fonte('Fraunces-Black.ttf'), weight: 900 as const, style: 'normal' as const },
+  { name: 'Mono', data: fonte('JetBrainsMono-Medium.ttf'), weight: 500 as const, style: 'normal' as const },
+];
+const PAPEL = '#f3efe4', TINTA = '#111111', PETROLEO = '#0e7c86';
+
+const el = (type: string, style: Record<string, any>, children?: any) => ({ type, props: { style, children } });
+
+// Palavras do título, marcando as que formam o destaque (mesma regra do componente Titulo)
+function palavras(titulo: string, destaque?: string) {
+  const i = destaque ? titulo.lastIndexOf(destaque) : -1;
+  const partes = i >= 0
+    ? [[titulo.slice(0, i), false], [destaque!, true], [titulo.slice(i + destaque!.length), false]] as const
+    : [[titulo, false]] as const;
+  return partes.flatMap(([t, d]) => t.split(/\s+/).filter(Boolean).map((p) => ({ p, d })));
+}
+
+export async function imagemPNG({ chapeu, titulo, destaque }: { chapeu: string; titulo: string; destaque?: string }) {
+  const n = titulo.length;
+  const tamanho = n <= 50 ? 76 : n <= 80 ? 64 : n <= 110 ? 54 : 46;
+  const svg = await satori(
+    el('div', { width: 1200, height: 630, display: 'flex', flexDirection: 'column', justifyContent: 'space-between', background: PAPEL, padding: '64px 72px', boxSizing: 'border-box' }, [
+      el('div', { display: 'flex', fontFamily: 'Mono', fontSize: 24, letterSpacing: 1, color: PETROLEO, textTransform: 'uppercase' }, chapeu),
+      el('div', { display: 'flex', flexWrap: 'wrap', width: 1056, fontFamily: 'Newsreader', fontSize: tamanho, lineHeight: 1.12, color: TINTA, letterSpacing: -1 },
+        palavras(titulo, destaque).map(({ p, d }, i, todas) => {
+          const espaco = tamanho * 0.24;
+          // dentro do destaque o espaço vira padding, para a linha de pauta seguir contínua entre as palavras
+          const continua = d && todas[i + 1]?.d;
+          return el('span', {
+            ...(continua ? { paddingRight: espaco } : { marginRight: espaco }),
+            ...(d ? { borderBottom: `${Math.round(tamanho / 10)}px solid ${PETROLEO}` } : {}),
+          }, p);
+        })),
+      el('div', { display: 'flex', alignItems: 'flex-end', justifyContent: 'space-between', borderTop: `3px solid ${TINTA}`, paddingTop: 24 }, [
+        el('div', { display: 'flex', fontFamily: 'Fraunces', fontSize: 46, color: TINTA, letterSpacing: -1 }, [
+          el('span', { borderBottom: `5px solid ${PETROLEO}`, marginRight: 12 }, 'Quem'),
+          el('span', {}, 'pauta'),
+        ]),
+        el('div', { display: 'flex', fontFamily: 'Mono', fontSize: 22, color: '#5a5a5a' }, 'quempauta.com.br'),
+      ]),
+    ]) as any,
+    { width: 1200, height: 630, fonts: FONTES },
+  );
+  return new Resvg(svg, { fitTo: { mode: 'width', value: 1200 } }).render().asPng();
+}
