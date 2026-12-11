@@ -29,7 +29,17 @@ const PASTA_TEXTOS = path.join(RAIZ, 'src/content/iura');
 const MODO = process.env.MODO ?? 'gerar';
 const MODELO = 'claude-opus-5-5';
 const UA = 'Mozilla/5.0 (compatible; QuemPautaBot/1.0; +https://quempauta.com.br/sobre)';
-const DATA = process.env.DATA || new Date(Date.now() - 3 * 3600e3).toISOString().slice(0, 10);
+// A rodada das 20h (cron das 23h UTC) é sempre sobre o DOU daquele dia, mesmo que o GitHub
+// atrase o disparo para depois da meia-noite.
+function dataPadrao() {
+  if ((process.env.AGENDA ?? '').startsWith('0 23')) {
+    const agora = new Date();
+    if (agora.getUTCHours() < 23) agora.setUTCDate(agora.getUTCDate() - 1);
+    return agora.toISOString().slice(0, 10);
+  }
+  return new Date(Date.now() - 3 * 3600e3).toISOString().slice(0, 10);
+}
+const DATA = process.env.DATA || dataPadrao();
 const [ANO, MES, DIA] = DATA.split('-');
 const DATA_BR = `${DIA}/${MES}/${ANO}`;
 const LEITURA_DO_DIA = `https://www.in.gov.br/leiturajornal?data=${DIA}-${MES}-${ANO}&secao=do1`;
@@ -86,7 +96,7 @@ function lerAtos(arquivos) {
     const inicio = identifica.split(/,| DE /)[0].trim();
     let ementa = textoPlano(elemento(xml, 'Ementa'))
       || textoPlano(parse(html).querySelector('p.ementa')?.innerHTML ?? '')
-      || texto.split('\n').map((l) => l.trim()).find((l) => l && !l.startsWith(inicio) && !/no uso d[aeo]s? (suas )?(atribui|compet)/i.test(l))?.slice(0, 400) || '';
+      || texto.split('\n').map((l) => l.trim()).find((l) => l && !l.startsWith(inicio) && !/no uso d[aeo]s? (suas )?(atribui|compet)|com base n[oa]|resolve:?$/i.test(l))?.slice(0, 400) || '';
     atos.push({
       id: atributo(xml, 'idMateria') || atributo(xml, 'id') || nome,
       tipo: entidades(atributo(xml, 'artType')),
@@ -115,7 +125,7 @@ const TIPOS_NORMATIVOS = /resolu[çc][ãa]o|instru[çc][ãa]o normativa|portaria
 // Rotina de baixo interesse: crédito orçamentário, nomeação, atos individuais
 const ROTINA = /cr[ée]dito (suplementar|especial|extraordin)|abre ao or[çc]amento|nomea|exonera|aposenta|declara de utilidade p[úu]blica|desapropria|concede (a medalha|a ordem)|indulto|transforma cargos|plano de gest[ãa]o anual|autoriza[çc][ãa]o de funcionamento|pesquisa cl[íi]nica|recurso administrativo|conhecer o recurso/i;
 // Atos individuais de agências (registros, autorizações) e atos internos
-const ROTINA_TIPO = /RESOLU[ÇC][ÃA]O[- ]RE\b|RESOLU[ÇC][ÃA]O INTERNA|ATO DECLARAT[ÓO]RIO EXECUTIVO|DESPACHO/i;
+const ROTINA_TIPO = /RESOLU[ÇC][ÃA]O[- ]RE\b|RESOLU[ÇC][ÃA]O AUTORIZATIVA|RESOLU[ÇC][ÃA]O HOMOLOGAT[ÓO]RIA|RESOLU[ÇC][ÃA]O INTERNA|ATO DECLARAT[ÓO]RIO EXECUTIVO|DESPACHO/i;
 
 function especieDe(ato) {
   const base = `${ato.tipo} ${ato.identifica}`;
