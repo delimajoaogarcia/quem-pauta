@@ -400,12 +400,12 @@ content:
     fields:
       - name: termo
         label: Termo
-        description: Como aparece no glossário, com inicial maiúscula (ex.: Medida provisória). O nome do arquivo vira o endereço /glossario/nome-do-arquivo.
+        description: 'Como aparece no glossário, com inicial maiúscula (ex.: Medida provisória). O nome do arquivo vira o endereço /glossario/nome-do-arquivo.'
         type: string
         required: true
       - name: sigla
         label: Sigla
-        description: Opcional (ex.: MP, PEC, ADI).
+        description: 'Opcional (ex.: MP, PEC, ADI).'
         type: string
       - name: area
         label: Área
