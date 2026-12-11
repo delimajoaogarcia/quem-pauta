@@ -21,6 +21,7 @@ const portal = {
   '@type': 'NewsMediaOrganization', '@id': `${Astro.site}#portal`, name: SITE.nome, url: `${Astro.site}`,
   slogan: SITE.assinatura, description: SITE.descricao,
   logo: { '@type': 'ImageObject', url: `${new URL('/marca/avatar-800.png', Astro.site)}`, width: 800, height: 800 },
+  email: SITE.email, contactPoint: { '@type': 'ContactPoint', contactType: 'editorial', email: SITE.email, availableLanguage: 'pt-BR' },
   publishingPrinciples: `${new URL('/sobre', Astro.site)}`, correctionsPolicy: `${new URL('/sobre#correcoes', Astro.site)}`,
   founder: { '@type': 'Person', name: 'João Garcia de Lima', url: `${new URL('/sobre', Astro.site)}` },
   sameAs: [SITE.dailymotion, SITE.youtube].filter(Boolean),
@@ -97,7 +98,7 @@ const ld = artigo ? {
       <div>
         <a class="qp-logo" href="/"><u>Quem</u> pauta</a>
       </div>
-      <p class="qp-texto">Canal apartidário sobre quem define a agenda do país. Toda afirmação vem com a fonte. Achou um erro? <a href="/sobre#correcoes">Veja como corrigimos</a>.</p>
+      <p class="qp-texto">Canal apartidário sobre quem define a agenda do país. Toda afirmação vem com a fonte. Achou um erro? Escreva para <a href={`mailto:${SITE.email}`}>{SITE.email}</a> e <a href="/sobre#correcoes">veja como corrigimos</a>.</p>
       <nav aria-label="Rodapé"><a href={SITE.dailymotion}>Dailymotion</a> · {SITE.youtube && <><a href={SITE.youtube}>YouTube</a> · </>}<a href="/rss.xml">RSS</a> · <a href="/sobre">Sobre</a></nav>
     </footer>
   </div>

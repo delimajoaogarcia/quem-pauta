@@ -6,6 +6,8 @@ export const SITE = {
   // Link do canal: deixar vazio até o canal estar em uso
   youtube: '',
   dailymotion: 'https://www.dailymotion.com/quempauta',
+  // Contato público (Email Routing da Cloudflare encaminha para o e-mail pessoal)
+  email: 'contato@quempauta.com.br',
 };
 
 type Video = { dailymotion?: string; youtube?: string; capa?: string };
