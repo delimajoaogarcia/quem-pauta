@@ -11,4 +11,4 @@ fontes:
 rascunho: false
 ---
 
-Ocorre seis meses antes da eleição, no último ano do mandato (art. 22-A da Lei 9.096/1995). Fora dela, a troca sem justa causa pode levar à perda do mandato.
+São os 30 dias que terminam seis meses antes da eleição, no último ano do mandato (art. 22-A da Lei 9.096/1995). Fora dela, a troca sem justa causa pode levar à perda do mandato.

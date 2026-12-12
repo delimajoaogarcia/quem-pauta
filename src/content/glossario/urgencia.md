@@ -17,4 +17,4 @@ fontes:
 rascunho: false
 ---
 
-Há dois tipos. A urgência constitucional é pedida pelo presidente da República para projetos dele: cada Casa tem 45 dias para votar e, depois disso, as demais deliberações ficam travadas (art. 64 da Constituição). A urgência regimental é aprovada pelo plenário a pedido de líderes ou de parte dos parlamentares; na Câmara, o requerimento precisa da maioria absoluta dos votos e leva o projeto direto ao plenário (art. 155 do Regimento Interno). Pedir urgência não é pautar: quem pauta continua sendo o presidente da Casa.
+Há dois tipos. A urgência constitucional é pedida pelo presidente da República para projetos dele: cada Casa tem 45 dias para votar e, depois disso, as demais deliberações ficam travadas (art. 64 da Constituição). A urgência regimental é aprovada pelo plenário a pedido de líderes ou de parte dos parlamentares; na Câmara, a forma mais usada exige o voto da maioria absoluta dos deputados e permite incluir o projeto na ordem do dia de imediato (art. 155 do Regimento Interno). Pedir urgência não é pautar: quem pauta continua sendo o presidente da Casa.

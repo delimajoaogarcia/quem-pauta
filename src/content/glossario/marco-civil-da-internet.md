@@ -1,6 +1,6 @@
 ---
 termo: "Marco Civil da Internet"
-area: "Constituição"
+area: "Judiciário"
 definicao: "A Lei 12.965/2014, que define direitos e deveres no uso da internet no Brasil, como a neutralidade de rede e a guarda de registros."
 relacionados:
   - "Tema"

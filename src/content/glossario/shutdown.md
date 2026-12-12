@@ -11,4 +11,4 @@ fontes:
 rascunho: false
 ---
 
-Sem autorização de despesa, os órgãos param serviços considerados não essenciais e parte dos servidores fica sem salário até o acordo. Acontece porque o orçamento estadunidense depende de leis de autorização de gastos aprovadas pelas duas Casas e sancionadas pelo presidente.
+Sem autorização de despesa, os órgãos param serviços considerados não essenciais e parte dos servidores fica sem salário até o acordo. Acontece porque o orçamento estadunidense depende de leis anuais de dotação de recursos (appropriations) aprovadas pelas duas Casas e sancionadas pelo presidente.

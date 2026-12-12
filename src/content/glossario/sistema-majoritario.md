@@ -13,4 +13,4 @@ fontes:
 rascunho: false
 ---
 
-É usado para presidente, governadores, prefeitos e senadores. Para os cargos do Executivo, é exigida maioria absoluta dos votos válidos, o que pode levar a segundo turno.
+É usado para presidente, governadores, prefeitos e senadores. Para presidente, governador e prefeito de município com mais de 200 mil eleitores, é exigida a maioria absoluta dos votos válidos, o que pode levar a segundo turno. Senadores e prefeitos dos demais municípios são eleitos em turno único, por maioria simples.

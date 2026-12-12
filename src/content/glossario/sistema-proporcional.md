@@ -15,4 +15,4 @@ fontes:
 rascunho: false
 ---
 
-É usado para deputados federais, estaduais e distritais e para vereadores (art. 45 da Constituição). Primeiro se calcula quantas vagas cada partido ou federação conquistou, pelo quociente eleitoral; depois, as vagas vão aos candidatos mais votados de cada um.
+É usado para deputados federais, estaduais e distritais e para vereadores (art. 45 da Constituição). Primeiro se calcula quantas vagas cada partido ou federação conquistou, pelo quociente eleitoral; depois, as vagas vão aos candidatos mais votados de cada um, desde que tenham votação individual de pelo menos 10% do quociente eleitoral (art. 108 do Código Eleitoral).
