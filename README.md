@@ -76,7 +76,7 @@ Revisão: igual ao *Stare decisis*, na coleção **Iura Novit Curia** do Pages C
 Faz pela API o que hoje se faz à mão no Playground do Console. Grava um texto por rodada em `src/content/analises/` com `rascunho: true`; a revisão e a publicação continuam no Pages CMS.
 
 - `.github/workflows/avulsos.yml` roda pela aba **Actions › Distribuição de avulsos › Run workflow**. O agendamento (de segunda a sábado, às 11h de Brasília) está desligado; para ligar, tire o `#` das duas linhas indicadas no arquivo.
-- Sem tema, escolhe sozinho um fato do Executivo do dia, a partir dos atos do DOU que a Iura Novit Curia já gravou e das manchetes do Planalto e da Secom. Com tema, escreve sobre ele, em qualquer Poder.
+- Sem tema, escolhe sozinho um fato do Executivo do dia, a partir dos atos do DOU que a Iura Novit Curia já gravou e das manchetes do Planalto. Com tema, escreve sobre ele, em qualquer Poder.
 - `automacao/avulsos/sistema.md` é o mesmo Sistema do Playground. A redação usa busca (até 4) e leitura de páginas (até 8, 30 mil tokens cada) só em `gov.br`, `leg.br` e `jus.br`.
 - Uma segunda chamada revisa o rascunho com `automacao/avulsos/regras-editoriais.md` (cópia das seções 1 a 8 das regras do projeto). Ela não abre fontes: a conferência dos fatos continua com o revisor.
 - No começo do texto fica um comentário, que não aparece no site, com o destaque alternativo, as lacunas, o checklist, os avisos da checagem mecânica, a mensagem usada e o custo estimado.

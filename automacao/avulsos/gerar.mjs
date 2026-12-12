@@ -81,7 +81,7 @@ async function candidatosDoDou() {
 
 async function manchetesDoPlanalto() {
   const lista = [];
-  for (const url of ['https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/noticias', 'https://www.gov.br/secom/pt-br/assuntos/noticias']) {
+  for (const url of ['https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/noticias']) {
     try {
       const r = await fetch(url, { headers: { 'user-agent': UA }, signal: AbortSignal.timeout(20000) });
       if (!r.ok) throw new Error(String(r.status));
@@ -200,7 +200,7 @@ if (!tema) {
   const mensagemPauta = [
     `Hoje é ${HOJE}.`,
     `\nAtos do DOU de hoje e de ontem (já resumidos na Iura Novit Curia):\n${dou.length ? dou.join('\n') : 'nenhum texto da Iura Novit Curia nestes dois dias'}`,
-    `\nManchetes recentes do Planalto e da Secom:\n${manchetes.length ? manchetes.map((m) => `- ${m.titulo} | ${m.url}`).join('\n') : 'indisponíveis nesta rodada'}`,
+    `\nManchetes recentes do Planalto:\n${manchetes.length ? manchetes.map((m) => `- ${m.titulo} | ${m.url}`).join('\n') : 'indisponíveis nesta rodada'}`,
     `\nTextos já publicados ou em rascunho na Distribuição de avulsos (não repetir):\n${anteriores.join('\n') || 'nenhum'}`,
   ].join('\n');
   if (MODO !== 'gerar') {
@@ -210,12 +210,12 @@ if (!tema) {
   console.log('Pauta…');
   const { bruto, conteudo } = await conversar({
     etapa: 'pauta', modelo: 'claude-opus-5-5', sistema: await fs.readFile(path.join(AQUI, 'pauta.md'), 'utf8'),
-    mensagem: mensagemPauta, ferramentas: ferramentasWeb(3, 0), esforco: 'medium', marcador: 'TEMA:',
+    mensagem: mensagemPauta, ferramentas: ferramentasWeb(4, 2), esforco: 'medium', marcador: 'TEMA:',
   });
   const p = lerPauta(bruto);
   if (p.nenhum) { log(`A pauta não achou tema do Executivo hoje: ${p.motivo || bruto}`); await resumir(); process.exit(0); }
   const vistos = new Set([...linksVistos(conteudo), ...manchetes.map((m) => m.url), ...dou.flatMap((l) => l.match(/https?:\/\/\S+/g) ?? [])]);
-  tema = p.tema; angulo = p.angulo; motivo = p.motivo;
+  tema = p.tema.replace(/[.\s]+$/, ''); angulo = p.angulo.replace(/[.\s]+$/, ''); motivo = p.motivo;
   paginas = p.paginas.filter((u) => dominioOficial(u) && !/\.pdf($|\?)/i.test(u) && vistos.has(u)).slice(0, 4);
   log(`- tema escolhido: ${tema}\n- ângulo: ${angulo}\n- motivo: ${motivo}`);
 }

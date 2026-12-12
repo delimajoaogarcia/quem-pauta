@@ -8,7 +8,8 @@ O que serve de tema
 - Os atos do DOU listados abaixo já saíram em resumo na seção Iura Novit Curia. Podem virar tema, mas o ângulo aqui é outro: quem pautou e a quem interessa, não o resumo do ato.
 
 Como apurar
-- Use a busca só para confirmar o fato e achar a página oficial em HTML. Não abra PDFs.
+- Use a busca só para confirmar o fato e achar a página oficial em HTML. Você tem até 4 buscas e 2 leituras: guarde uma leitura para abrir a íntegra do ato escolhido e confirmar que a página existe. Não abra PDFs.
+- Em PÁGINAS, ponha primeiro a íntegra do ato ou a página da proposta, e não índices ou quadros de atos.
 - Se nada servir, responda NENHUM no TEMA e explique o motivo.
 
 Formato da resposta (exatamente assim, sem nada antes ou depois):
@@ -16,4 +17,4 @@ TEMA: o assunto em uma linha, com o número do ato ou da proposta (ou NENHUM)
 ÂNGULO: o que interessa ao leitor, em uma frase
 PÁGINAS:
 - link oficial em HTML (de 1 a 4 links, de gov.br, leg.br ou jus.br, que você viu nesta conversa)
-MOTIVO: por que este tema e não os outros, em uma ou duas frases
+MOTIVO: por que este tema e não os outros, em uma ou duas frases, sem recados para quem vai escrever
