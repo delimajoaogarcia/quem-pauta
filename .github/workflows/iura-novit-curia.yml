@@ -1,13 +1,14 @@
-# Iura Novit Curia: de segunda a sexta lê a Seção 1 do DOU do dia no INLABS e grava um rascunho
+# Iura Novit Curia: de segunda a sábado lê a Seção 1 do DOU do dia no INLABS e grava um rascunho
 # em src/content/iura/ (aparece no Pages CMS). Às 10h (Brasília), o texto do dia; às 20h, só a
-# edição extra, se houver alguma que o texto da manhã não trouxe.
+# edição extra, se houver alguma que o texto da manhã não trouxe. No sábado
+# o DOU só sai em edição extra; sem ela, a rodada termina sem gravar nada.
 # Para rodar na hora ou para outro dia: aba Actions › Iura Novit Curia › Run workflow.
 name: Iura Novit Curia
 
 on:
   schedule:
-    - cron: '0 13 * * 1-5'   # 10h em Brasília, segunda a sexta: texto do dia
-    - cron: '0 23 * * 1-5'   # 20h em Brasília, segunda a sexta: edição extra, se houver
+    - cron: '0 13 * * 1-6'   # 10h em Brasília, segunda a sábado: texto do dia
+    - cron: '0 23 * * 1-6'   # 20h em Brasília, segunda a sábado: edição extra, se houver
   workflow_dispatch:
     inputs:
       modo:

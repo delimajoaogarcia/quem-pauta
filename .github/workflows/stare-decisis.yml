@@ -1,12 +1,11 @@
-# Stare decisis: todo dia às 7h e às 19h (Brasília) verifica os informativos oficiais
+# Stare decisis: de segunda a sexta às 7h (Brasília) verifica os informativos oficiais
 # e grava um rascunho por edição nova em src/content/decisis/ (aparece no Pages CMS).
 # Para rodar na hora: aba Actions › Stare decisis › Run workflow.
 name: Stare decisis
 
 on:
   schedule:
-    - cron: '0 10 * * *'   # 7h em Brasília
-    - cron: '0 22 * * *'   # 19h em Brasília
+    - cron: '0 10 * * 1-5'   # 7h em Brasília, segunda a sexta
   workflow_dispatch:
     inputs:
       modo:

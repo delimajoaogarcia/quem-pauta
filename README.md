@@ -55,7 +55,7 @@ Na tela nova do Cloudflare (Workers & Pages › Create application › From Git 
 
 Seção de informativos de jurisprudência do STF, STJ, TSE, TCU, CJF (TNU), CNJ e CNMP, em `src/content/decisis/`, com página em `/stare-decisis`. Os rascunhos são gerados sozinhos:
 
-- `.github/workflows/stare-decisis.yml` roda todo dia às 7h e às 19h (Brasília) e também pela aba **Actions › Stare decisis › Run workflow** (modo `verificar` só lista o que encontraria, sem gastar nada).
+- `.github/workflows/stare-decisis.yml` roda de segunda a sexta às 7h (Brasília) e também pela aba **Actions › Stare decisis › Run workflow** (modo `verificar` só lista o que encontraria, sem gastar nada).
 - `automacao/stare-decisis/gerar.mjs` verifica cada fonte oficial, baixa as edições novas (HTML ou PDF), extrai o texto e chama a API da Anthropic (`claude-opus-5-5`, esforço médio, Sistema com cache). Grava um arquivo por edição com `rascunho: true`. Links que não estão no documento oficial são removidos do texto.
 - `automacao/stare-decisis/sistema.md` é o Sistema (regras de redação da seção). `estado.json` guarda as edições já vistas.
 - A chave fica no secret `ANTHROPIC_API_KEY` do repositório (Settings › Secrets and variables › Actions), de um espaço de trabalho próprio no Console com limite de gasto.
@@ -66,7 +66,7 @@ Revisão: o rascunho aparece em **Stare decisis** no Pages CMS. Um comentário `
 
 Seção de atualização normativa, em `src/content/iura/`, com página em `/iura-novit-curia`. Um rascunho por dia útil com publicação relevante na Seção 1 do DOU:
 
-- `.github/workflows/iura-novit-curia.yml` roda de segunda a sexta às 20h (Brasília) e também pela aba **Actions › Iura Novit Curia › Run workflow** (dá para escolher o dia; o modo `verificar` só lista os atos que passaram no filtro, sem gastar nada).
+- `.github/workflows/iura-novit-curia.yml` roda de segunda a sábado às 10h e às 20h (Brasília; no sábado, só há DOU se sair edição extra) e também pela aba **Actions › Iura Novit Curia › Run workflow** (dá para escolher o dia; o modo `verificar` só lista os atos que passaram no filtro, sem gastar nada).
 - `automacao/iura-novit-curia/gerar.mjs` entra no INLABS da Imprensa Nacional (segredos `INLABS_EMAIL` e `INLABS_SENHA`), baixa o XML da Seção 1 (e da edição extra), filtra por espécie de ato sem IA, faz a triagem com a API (`triagem.md`) e redige o texto (`sistema.md`). A lista "Também no DOU do dia" é montada pelo código, com número, ementa e link.
 
 Revisão: igual ao *Stare decisis*, na coleção **Iura Novit Curia** do Pages CMS.
