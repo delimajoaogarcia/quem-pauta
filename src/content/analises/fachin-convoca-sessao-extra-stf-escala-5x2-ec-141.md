@@ -1,0 +1,94 @@
+---
+titulo: 'Escala 5x2: Fachin convoca sessão extra do STF a pedido de Dino para julgar a EC 141'
+destaque: Fachin convoca sessão extra
+resumo: >-
+  O presidente do STF, Edson Fachin, convocou sessão extra, a pedido de Flávio
+  Dino, para julgar em 14 e 15 de dezembro quatro ações sobre a escala 5x2 (EC
+  141). As ações são de três confederações patronais, que pedem mais
+  tempo para a mudança e contestam o decreto do governo; a Advocacia-Geral da
+  União pede que sejam rejeitadas e que a liminar de Dino seja revogada.
+editoria: Análise
+poder: Judiciário
+data: '2026-12-12T13:00'
+fontes:
+  - nome: STF, andamento da ADI 8.041 (despachos de 10 e 11/12/2026)
+    url: https://portal.stf.jus.br/processos/detalhe.asp?incidente=7740896
+  - nome: STF, andamento da ADI 8.042
+    url: https://portal.stf.jus.br/processos/detalhe.asp?incidente=7741658
+  - nome: STF, andamento da ADI 8.051
+    url: https://portal.stf.jus.br/processos/detalhe.asp?incidente=7759706
+  - nome: STF, andamento da ADI 8.052
+    url: https://portal.stf.jus.br/processos/detalhe.asp?incidente=7759982
+  - nome: Emenda Constitucional 141/2026
+    url: https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc141.htm
+  - nome: Decreto 13.173/2026
+    url: https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13173.htm
+  - nome: Portaria MTE 2.041/2026 (PDF)
+    url: https://www.gov.br/trabalho-e-emprego/pt-br/assuntos/legislacao/portarias-1/portarias-vigentes-3/Portaria2041de19denovembrode2026.pdf
+  - nome: STF, íntegra da decisão liminar de 12/11/2026 (PDF)
+    url: https://portal.stf.jus.br/processos/downloadPeca.asp?id=15392248509&ext=.pdf
+  - nome: >-
+      STF Notícias, Entenda: STF vai decidir regras de transição para
+      implementação da jornada 5x2 (11/12/2026)
+    url: https://noticias.stf.jus.br/postsnoticias/entenda-stf-vai-decidir-regras-de-transicao-para-implementacao-da-jornada-5x2/
+  - nome: STF Notícias, destaques do Plenário Virtual desta semana (11/12/2026)
+    url: https://noticias.stf.jus.br/postsnoticias/confira-os-destaques-do-plenario-virtual-desta-semana-12/
+  - nome: >-
+      STF Notícias, STF requisita informações do governo federal sobre
+      regulamentação da escala 5x2 (2/12/2026)
+    url: https://noticias.stf.jus.br/postsnoticias/stf-requisita-informacoes-do-governo-federal-sobre-regulamentacao-da-escala-5x2/
+  - nome: >-
+      STF Notícias, CNI questiona no STF normas do Executivo que regulamentam
+      escala 5x2 (26/11/2026)
+    url: https://noticias.stf.jus.br/postsnoticias/cni-questiona-no-stf-normas-do-executivo-que-regulamentam-escala-5x2/
+  - nome: >-
+      STF Notícias, STF mantém regra de transição para implementação da jornada
+      5x2 (12/11/2026)
+    url: https://noticias.stf.jus.br/postsnoticias/stf-mantem-regra-de-transicao-para-implementacao-da-jornada-5x2/
+  - nome: >-
+      STF Notícias, Escala 5x2: relator decidirá sobre implementação da nova
+      jornada (10/11/2026)
+    url: https://noticias.stf.jus.br/postsnoticias/escala-5x2-relator-decidira-sobre-implementacao-da-nova-jornada-ate-sexta-feira-13/
+  - nome: >-
+      AGU, AGU defende improcedência de ADIs que questionam fim da escala 6x1
+      (23/11/2026)
+    url: https://www.gov.br/agu/pt-br/comunicacao/noticias/agu-defende-improcedencia-de-adis-que-questionam-fim-da-escala-6x1
+  - nome: >-
+      MPF, Para MPF, escala de trabalho 5x2 representa avanço nos direitos
+      sociais (12/11/2026)
+    url: https://www.mpf.mp.br/o-mpf/unidades/procuradoria-geral-da-republica-pgr/noticias/para-mpf-escala-de-trabalho-5x2-representa-avanco-nos-direitos-sociais
+rascunho: true
+---
+O Plenário do Supremo Tribunal Federal (STF) julga, das 9h de segunda-feira, 14 de dezembro de 2026, às 23h59 de terça-feira (15), quatro ações diretas de inconstitucionalidade (ADIs) sobre a **Emenda Constitucional 141/2026**. A emenda reduz a jornada máxima de 44 para 40 horas semanais e garante dois dias de repouso remunerado por semana, sem redução de salário. Com isso, acaba a escala de seis dias de trabalho por um de descanso (6x1). O julgamento é do mérito, em sessão virtual extraordinária.
+
+A primeira etapa da emenda começa em 16 de dezembro de 2026, dois meses depois da publicação: a jornada passa a 42 horas semanais, com os dois dias de repouso. O limite de 40 horas vale um ano depois.
+
+## Quem pautou
+
+- **Flávio Dino**, ministro do STF e relator das quatro ações (tem voto): em despacho de 10 de dezembro, pediu ao presidente do tribunal a convocação de sessão virtual extraordinária para o julgamento conjunto do mérito, "ante a excepcional urgência" do tema.
+- **Edson Fachin**, presidente do STF (tem o poder formal de convocar a sessão): em despacho de 11 de dezembro, acolheu o pedido "diante da fundamentada excepcionalidade do caso" e mandou incluir os processos na sessão.
+- **Luiz Fux**, ministro do STF (tem voto): pediu destaque, que leva o caso à sessão presencial, quando o Plenário analisava em sessão virtual se confirmava a liminar de Dino. Depois disso, segundo o STF, Dino determinou o julgamento direto do mérito. O andamento registra o cancelamento do destaque em 10 de dezembro.
+- **Três confederações patronais** (autoras, sem voto): a Confederação Nacional do Comércio de Bens, Serviços e Turismo (CNC) propôs a ADI 8.041; a Confederação Nacional da Indústria (CNI), as ADIs 8.042 e 8.051; e a Confederação das Associações Comerciais e Empresariais do Brasil (CACB), a ADI 8.052.
+
+## A quem interessa
+
+- **CNC e CNI** pedem mais tempo para adotar a nova jornada. Segundo o STF, alegam que o prazo de dois meses é desproporcional. Do lado oposto, na audiência de conciliação de 10 de novembro, as centrais sindicais afirmaram, segundo o STF, que os trabalhadores estão preparados para a mudança, "desde que tenham salários dignos".
+- **CNI**, na ADI 8.051, contesta também o Decreto 13.173/2026 e a Portaria 2.041/2026 do Ministério do Trabalho e Emprego, que regulamentam a emenda. Segundo o STF, a entidade alega que o Executivo criou obrigações que só o Congresso poderia criar e pede a suspensão das normas. Do lado oposto, o andamento registra informações requisitadas por Dino ao governo e petição da Advocacia-Geral da União (AGU), não analisadas.
+- **AGU**, que representa a União: pediu que as ADIs 8.041 e 8.042 sejam julgadas improcedentes e que a liminar seja revogada por perda de objeto. Para a AGU, o decreto resolveu as dúvidas de interpretação, e manter a liminar faria conviver "duas referências normativas". Do lado oposto, a CNI sustenta que o próprio decreto é inconstitucional.
+- **Ministério Público Federal (MPF)**: na audiência, o subprocurador-geral da República Paulo Vasconcelos Jacobina disse que só os ajustes práticos e setoriais podem ser negociados, não a aplicação dos direitos da emenda. As petições da Procuradoria-Geral da República de 11 de dezembro não foram analisadas. O lado oposto é o das confederações patronais.
+
+Entidades de empregadores e de trabalhadores foram admitidas como *amici curiae* (terceiros que levam argumentos ao tribunal sem ser parte). As manifestações delas não foram analisadas para este texto.
+
+## O que a liminar de Dino fixou, segundo o STF
+
+A descrição segue o resumo oficial do STF sobre a decisão de 12 de novembro, e não a íntegra. A liminar manteve o cronograma da emenda, com ajustes. Ela é provisória, não o resultado do julgamento.
+
+- **Jornada diária:** sem acordo ou convenção coletiva até 15 de dezembro de 2026, as 42 horas podem ser distribuídas em cinco dias, com até 8 horas e 24 minutos por dia, sem hora extra pelos 24 minutos. A regra vale até 15 de dezembro de 2027. Na emenda, essa ampliação depende de convenção ou acordo coletivo.
+- **Folgas:** a frequência e a distribuição dos repousos podem ser definidas por negociação coletiva, sem os limites semanais e mensais, desde que haja dois repousos por semana. No regime compensatório da emenda, a média é de dois dias no mês, com pelo menos um por semana.
+- **Acordos coletivos:** há 90 dias, a partir de 16 de dezembro, para renegociar contrapartidas.
+- **Estatais:** empregados de empresas públicas e sociedades de economia mista que atuam em concorrência podem seguir o regime da emenda sem controle de jornada, se tiverem nível superior e a remuneração mínima exigida.
+- **Congresso:** prazo de 180 dias para regulamentar os regimes diferenciados e as regras para micro e pequenas empresas.
+
+## O que o Plenário decide
+
+Segundo o STF, não estão em discussão a flexibilização da emenda nem a autorização para manter a escala 6x1. Estão em discussão o prazo da primeira etapa, os pontos da liminar descritos acima, a perda imediata de validade das cláusulas de acordos que preveem a escala 6x1 e o pedido da AGU, com os efeitos do decreto.
