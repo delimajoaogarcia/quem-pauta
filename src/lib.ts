@@ -77,5 +77,5 @@ export function ordenarDecisis<T extends Decisao>(itens: T[]): T[] {
 }
 
 // Glossário: áreas (filtro da página) e endereço de cada verbete a partir do termo
-export const AREAS_GLOSSARIO = ['Legislativo', 'Orçamento', 'Judiciário', 'Executivo', 'Constituição', 'Eleições'] as const;
-export const slugDaArea = (a: string) => a.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+export const AREAS_GLOSSARIO = ['Legislativo', 'Orçamento', 'Judiciário', 'Executivo', 'Constituição', 'Eleições', 'Ciência política', 'Internacional'] as const;
+export const slugDaArea = (a: string) => a.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/\s+/g, '-');

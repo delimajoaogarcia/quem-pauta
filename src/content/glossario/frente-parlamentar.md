@@ -5,6 +5,7 @@ definicao: "Associação de parlamentares de vários partidos em torno de um tem
 relacionados:
   - "Bancada"
   - "Bloco parlamentar"
+  - "Grupo de interesse"
 fontes:
   - nome: "Regimento Interno da Câmara dos Deputados (Resolução 17/1989)"
     url: "https://www2.camara.leg.br/atividade-legislativa/legislacao/regimento-interno-da-camara-dos-deputados"

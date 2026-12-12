@@ -5,6 +5,7 @@ definicao: "O conjunto de regras que limita o crescimento das despesas da União
 relacionados:
   - "Meta fiscal"
   - "Contingenciamento"
+  - "Teto de gastos"
 fontes:
   - nome: "Lei Complementar 200/2023 (Regime Fiscal Sustentável)"
     url: "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp200.htm"

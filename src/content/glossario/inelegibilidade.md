@@ -5,6 +5,8 @@ definicao: "Impedimento de uma pessoa ser candidata, total ou para certos cargos
 relacionados:
   - "Lei da Ficha Limpa"
   - "Direitos políticos"
+  - "Desincompatibilização"
+  - "Registro de candidatura"
 fontes:
   - nome: "Constituição Federal de 1988"
     url: "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
