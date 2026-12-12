@@ -66,7 +66,7 @@ body{overflow-x:clip}
 /* coluna de recomendações à direita dos textos */
 .qp-com-coluna{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:var(--s7);align-items:start}
 .qp-com-coluna .qp-artigo{max-width:none}
-.qp-coluna{position:sticky;top:var(--s5);margin-top:var(--s7);border-top:3px solid var(--qp-tinta);padding-top:var(--s4)}
+.qp-coluna{position:sticky;top:var(--s5);margin-top:var(--s7);border-top:3px solid var(--ink);padding-top:var(--s4)}
 .qp-coluna section+section{margin-top:var(--s6)}
 .qp-coluna ul{list-style:none;margin:var(--s3) 0 0;padding:0}
 .qp-coluna li{border-bottom:1px solid var(--linha,#ddd);padding:var(--s3) 0}
@@ -84,7 +84,7 @@ body{overflow-x:clip}
 .qp-com-coluna:not(:has(.qp-coluna)){display:block}
 .qp-com-coluna:not(:has(.qp-coluna)) .qp-artigo{max-width:var(--leitura)}
 /* Obiter dictum na home: um texto só, em faixa própria */
-.qp-obiter{margin:var(--s7) 0;padding:var(--s6) var(--s6) var(--s6) var(--s5);border:1px solid var(--qp-tinta);border-left:6px solid var(--accent);background:#fffdf7}
+.qp-obiter{margin:var(--s7) 0;padding:var(--s6) var(--s6) var(--s6) var(--s5);border:1px solid var(--ink);border-left:6px solid var(--accent);background:var(--card)}
 .qp-obiter .qp-chapeu a{color:inherit;text-decoration:none}
 .qp-obiter-link{color:inherit;text-decoration:none}
 .qp-obiter h2{font-size:clamp(30px,4vw,44px);line-height:1.08;margin:var(--s3) 0 var(--s4);max-width:22ch}
