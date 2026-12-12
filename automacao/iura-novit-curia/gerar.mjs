@@ -27,7 +27,10 @@ const AQUI = path.dirname(fileURLToPath(import.meta.url));
 const RAIZ = path.resolve(AQUI, '../..');
 const PASTA_TEXTOS = path.join(RAIZ, 'src/content/iura');
 const MODO = process.env.MODO ?? 'gerar';
-const MODELO = 'claude-opus-5-5';
+const MODELO = 'claude-fable-5-2';
+// Se o Fable devolver resposta vazia ou JSON inválido, tenta de novo uma vez e depois passa ao Opus
+const MODELO_RESERVA = 'claude-opus-5-5';
+const TENTATIVAS = [MODELO, MODELO, MODELO_RESERVA];
 const UA = 'Mozilla/5.0 (compatible; QuemPautaBot/1.0; +https://quempauta.com.br/sobre)';
 // A rodada das 20h (cron das 23h UTC) é sempre sobre o DOU daquele dia, mesmo que o GitHub
 // atrase o disparo para depois da meia-noite.
@@ -47,7 +50,7 @@ const LEITURA_DO_DIA = `https://www.in.gov.br/leiturajornal?data=${DIA}-${MES}-$
 // ---------- INLABS ----------
 // Protocolo do script oficial da Imprensa Nacional (github.com/Imprensa-Nacional/inlabs):
 // login em logar.php devolve o cookie inlabs_session_cookie; o zip do dia sai em
-// index.php?p=AAAA-MM-DD&dl=AAAA-MM-DD-DO1.zip. 404 = sem edição (domingo, feriado).
+// index.php?p=AAAA-MM-DD&dl=AAAA-MM-DD-DO1.zip. 404 = sem edição (sábado sem extra, domingo, feriado).
 
 async function entrarNoInlabs() {
   const { INLABS_EMAIL: email, INLABS_SENHA: senha } = process.env;
@@ -70,8 +73,10 @@ async function baixarSecao(sessao, secao) {
   if (r.status === 404) return null;
   if (!r.ok) throw new Error(`${r.status} ao baixar ${secao}`);
   const bytes = new Uint8Array(await r.arrayBuffer());
-  // Sem edição extra no dia, o INLABS devolve uma página HTML em vez de 404
-  if (!(bytes[0] === 0x50 && bytes[1] === 0x4b) && secao === 'DO1E') return null;
+  // Sem edição extra no dia, o INLABS devolve uma página HTML em vez de 404. No fim de semana
+  // a Seção 1 normal não sai, e a resposta pode vir do mesmo jeito: também conta como sem edição.
+  const fimDeSemana = [0, 6].includes(new Date(`${DATA}T12:00:00Z`).getUTCDay());
+  if (!(bytes[0] === 0x50 && bytes[1] === 0x4b) && (secao === 'DO1E' || fimDeSemana)) return null;
   if (!(bytes[0] === 0x50 && bytes[1] === 0x4b)) throw new Error(`${secao}: o INLABS devolveu uma página em vez do zip (sessão expirada?)`);
   return unzipSync(bytes);
 }
@@ -164,20 +169,27 @@ async function manchetes() {
 // ---------- API ----------
 
 async function chamar(client, sistema, texto, esquema, maxTokens) {
-  const resposta = await client.beta.messages.create({
-    model: MODELO,
-    max_tokens: maxTokens,
-    betas: ['server-side-fallback-2026-07-01'],
-    fallbacks: 'default',
-    system: [{ type: 'text', text: sistema, cache_control: { type: 'ephemeral' } }],
-    output_config: { effort: 'medium', format: { type: 'json_schema', schema: esquema } },
-    messages: [{ role: 'user', content: texto }],
-  });
-  if (resposta.stop_reason === 'refusal') throw new Error(`recusa do modelo (${resposta.stop_details?.category ?? 'sem categoria'})`);
-  if (resposta.stop_reason === 'max_tokens') throw new Error('resposta cortada por tamanho');
-  const u = resposta.usage;
-  console.log(`   tokens: entrada ${u.input_tokens}, cache lido ${u.cache_read_input_tokens ?? 0}, saída ${u.output_tokens}`);
-  return JSON.parse(resposta.content.find((b) => b.type === 'text').text);
+  let ultimoErro;
+  for (const [i, modelo] of TENTATIVAS.entries()) {
+    if (i > 0) console.log(`   nova tentativa com ${modelo} (${ultimoErro.message})`);
+    const resposta = await client.beta.messages.create({
+      model: modelo,
+      max_tokens: maxTokens,
+      betas: ['server-side-fallback-2026-07-01'],
+      fallbacks: 'default',
+      system: [{ type: 'text', text: sistema, cache_control: { type: 'ephemeral' } }],
+      output_config: { effort: 'medium', format: { type: 'json_schema', schema: esquema } },
+      messages: [{ role: 'user', content: texto }],
+    });
+    if (resposta.stop_reason === 'refusal') throw new Error(`recusa do modelo (${resposta.stop_details?.category ?? 'sem categoria'})`);
+    if (resposta.stop_reason === 'max_tokens') throw new Error('resposta cortada por tamanho');
+    const u = resposta.usage;
+    console.log(`   ${resposta.model} · tokens: entrada ${u.input_tokens}, cache lido ${u.cache_read_input_tokens ?? 0}, saída ${u.output_tokens}`);
+    const bloco = resposta.content.find((b) => b.type === 'text');
+    if (!bloco?.text?.trim()) { ultimoErro = new Error('resposta vazia'); continue; }
+    try { return JSON.parse(bloco.text); } catch { ultimoErro = new Error('JSON inválido na resposta'); }
+  }
+  throw ultimoErro;
 }
 
 const ESQUEMA_TRIAGEM = {
@@ -205,14 +217,16 @@ const textoDoDia = await fs.readFile(arquivoDia, 'utf8').catch(() => null);
 const SO_EXTRA = textoDoDia !== null;
 const arquivoFinal = SO_EXTRA ? arquivoExtra : arquivoDia;
 if (SO_EXTRA && await fs.stat(arquivoExtra).catch(() => null)) { console.log(`Já existem os rascunhos de ${DATA_BR} (dia e edição extra); nada a fazer.`); process.exit(0); }
-const EDICAO = SO_EXTRA ? `DOU de ${DATA_BR}, Seção 1, edição extra` : `DOU de ${DATA_BR}, Seção 1`;
-
 const sessao = await entrarNoInlabs();
 const atos = [];
+const secoesLidas = [];
 for (const secao of SO_EXTRA ? ['DO1E'] : ['DO1', 'DO1E']) { // DO1E: edição extra da Seção 1
   const arquivos = await baixarSecao(sessao, secao);
-  if (arquivos) atos.push(...lerAtos(arquivos));
+  if (arquivos) { atos.push(...lerAtos(arquivos)); secoesLidas.push(secao); }
 }
+// Sábado (ou dia sem a Seção 1 normal) com edição extra: o texto diz que é edição extra
+const SO_EDICAO_EXTRA = SO_EXTRA || (secoesLidas.length > 0 && !secoesLidas.includes('DO1'));
+const EDICAO = SO_EDICAO_EXTRA ? `DOU de ${DATA_BR}, Seção 1, edição extra` : `DOU de ${DATA_BR}, Seção 1`;
 // Na rodada da noite, deixa de fora o que o texto da manhã já trouxe
 if (SO_EXTRA) for (let i = atos.length - 1; i >= 0; i--) if (textoDoDia.includes(atos[i].identifica)) atos.splice(i, 1);
 if (!atos.length) { console.log(SO_EXTRA ? `Sem edição extra nova da Seção 1 em ${DATA_BR}.` : `Sem DOU Seção 1 em ${DATA_BR}.`); process.exit(0); }
