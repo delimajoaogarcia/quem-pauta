@@ -260,8 +260,22 @@ if (REVISAR) {
 
 const { texto, removidos } = tirarLinksNaoVistos(r.texto, vistos);
 if (removidos.length) avisos.push(`links tirados do texto por não terem aparecido na apuração: ${removidos.join(', ')}`);
-const fontesNaoLidas = r.fontes.filter((f) => !lidos.has(f.url)).map((f) => f.url);
-if (fontesNaoLidas.length) avisos.push(`fontes listadas que o modelo não abriu nesta rodada (conferir): ${fontesNaoLidas.join(', ')}`);
+// Fontes que o modelo listou sem abrir: o script abre cada uma (sem custo de API) para ver se a
+// página existe. Isso confere o link, não o que o texto diz sobre a fonte.
+const semBarra = (u) => u.replace(/#.*$/, '').replace(/\/$/, '');
+const lidosNorm = new Set([...lidos].map(semBarra));
+const naoLidas = r.fontes.filter((f) => !lidosNorm.has(semBarra(f.url)));
+const conferidas = await Promise.all(naoLidas.map((f) => conferirLink(f.url)));
+const existem = [];
+const comProblema = [];
+naoLidas.forEach((f, i) => {
+  const c = conferidas[i];
+  if (c.ok && lidosNorm.has(semBarra(c.final))) return; // redirecionou para uma página que o modelo leu
+  if (c.ok) existem.push(`${f.url}${c.final !== f.url ? ` (redireciona para ${c.final})` : ''}${c.titulo ? ` [título da página: ${c.titulo}]` : ''}`);
+  else comProblema.push(`${f.url} (${c.motivo})`);
+});
+if (comProblema.length) avisos.push(`fontes que o modelo não leu e que o script não conseguiu abrir (conferir se o link existe):\n${comProblema.map((x) => `    · ${x}`).join('\n')}`);
+if (existem.length) avisos.push(`fontes que o modelo listou sem ler; a página existe, mas o conteúdo não foi conferido:\n${existem.map((x) => `    · ${x}`).join('\n')}`);
 
 const comentario = [
   'GERADO PELA AUTOMAÇÃO (não aparece no site; apague este bloco ao publicar, se quiser)',
@@ -293,6 +307,21 @@ log(`- título: ${r.titulo}`);
 log(`- custo estimado da rodada: US$ ${usoTotal.toFixed(2)}`);
 if (avisos.length) log(`- avisos: ${avisos.join('; ')}`);
 await resumir();
+
+async function conferirLink(url) {
+  try {
+    const resp = await fetch(url, { headers: { 'user-agent': UA, accept: 'text/html,*/*' }, redirect: 'follow', signal: AbortSignal.timeout(20000) });
+    if (!resp.ok) return { ok: false, motivo: `status ${resp.status}` };
+    const tipo = resp.headers.get('content-type') ?? '';
+    if (!/html/i.test(tipo)) return { ok: true, final: resp.url, titulo: tipo.split(';')[0] };
+    const html = new TextDecoder(/8859-1|latin1|1252/i.test(tipo) ? 'latin1' : 'utf-8').decode((await resp.arrayBuffer()).slice(0, 200000));
+    const titulo = /<title[^>]*>([\s\S]*?)<\/title>/i.exec(html)?.[1]?.replace(/\s+/g, ' ').trim().slice(0, 120) ?? '';
+    if (/captcha|access denied|acesso negado|just a moment/i.test(`${titulo} ${html.slice(0, 3000)}`)) return { ok: false, motivo: 'a página pede verificação (captcha) ou bloqueia robôs' };
+    return { ok: true, final: resp.url, titulo };
+  } catch (e) {
+    return { ok: false, motivo: e.name === 'TimeoutError' ? 'sem resposta em 20 segundos' : `falha de rede (${e.cause?.code ?? e.message})` };
+  }
+}
 
 async function resumir() {
   if (process.env.GITHUB_STEP_SUMMARY) await fs.appendFile(process.env.GITHUB_STEP_SUMMARY, resumoDaRodada.join('\n') + '\n');
