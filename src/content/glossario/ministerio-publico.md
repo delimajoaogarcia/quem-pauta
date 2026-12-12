@@ -6,6 +6,7 @@ definicao: "Instituição independente que defende a ordem jurídica, o regime d
 relacionados:
   - "Procurador-geral da República"
   - "Conselho Nacional do Ministério Público"
+  - "Ministério Público Federal"
 fontes:
   - nome: "Constituição Federal de 1988"
     url: "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"

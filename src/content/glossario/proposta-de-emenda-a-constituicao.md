@@ -8,6 +8,7 @@ relacionados:
   - "Cláusula pétrea"
   - "Maioria qualificada"
   - "Comissão especial"
+  - "Comissão de Constituição e Justiça"
 fontes:
   - nome: "Constituição Federal de 1988"
     url: "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"

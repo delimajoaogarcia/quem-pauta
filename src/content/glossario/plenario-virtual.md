@@ -6,6 +6,7 @@ relacionados:
   - "Pedido de vista"
   - "Destaque (STF)"
   - "Proclamação do resultado"
+  - "Sessão virtual"
 fontes:
   - nome: "Regimento Interno do Supremo Tribunal Federal"
     url: "https://www.stf.jus.br/arquivo/cms/legislacaoregimentointerno/anexo/ristf.pdf"

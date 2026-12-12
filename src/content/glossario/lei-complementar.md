@@ -6,6 +6,7 @@ definicao: "Lei sobre assuntos que a Constituição manda tratar dessa forma, ap
 relacionados:
   - "Lei ordinária"
   - "Maioria absoluta"
+  - "Projeto de lei complementar"
 fontes:
   - nome: "Constituição Federal de 1988"
     url: "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
