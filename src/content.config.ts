@@ -83,6 +83,9 @@ const obiter = defineCollection({
     titulo: z.string(),
     destaque: vazio(z.string().optional()),
     resumo: z.string(),
+    // Ilustração da coluna: aparece no topo do texto, no quadro da home e na pré-visualização de compartilhamento
+    imagem: vazio(z.string().optional()),
+    descricao_imagem: vazio(z.string().optional()), // texto alternativo, para leitores de tela
     data: z.coerce.date(),
     atualizado: vazio(z.coerce.date().optional()),
     rascunho: z.boolean().default(false),

@@ -360,6 +360,16 @@ content:
         description: Aparece nos cartões da página inicial e da seção.
         type: text
         required: true
+      - name: imagem
+        label: Ilustração
+        description: Aparece no topo do texto, no quadro da coluna na página inicial e na pré-visualização ao compartilhar. Use JPG ou PNG, de preferência 1600x900.
+        type: image
+        options:
+          media: imagens
+      - name: descricao_imagem
+        label: Descrição da ilustração
+        description: O que a imagem mostra, para leitores de tela.
+        type: text
       - name: data
         label: Data
         type: date

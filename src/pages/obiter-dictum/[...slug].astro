@@ -13,13 +13,14 @@ const { item } = Astro.props;
 const a = item.data;
 const { Content } = await render(item);
 ---
-<Base titulo={a.titulo} descricao={a.resumo} imagem={imagemDe('obiter', item.id)} artigo={{ secao: 'Obiter dictum', publicado: a.data, atualizado: a.atualizado, autor: 'joao' }}>
+<Base titulo={a.titulo} descricao={a.resumo} imagem={a.imagem ?? imagemDe('obiter', item.id)} imagemPropria={!!a.imagem} artigo={{ secao: 'Obiter dictum', publicado: a.data, atualizado: a.atualizado, autor: 'joao' }}>
   <div class="qp-com-coluna">
   <article class="qp-artigo">
     <div class="qp-chapeu"><a href="/obiter-dictum"><em>Obiter dictum</em></a></div>
     <Titulo texto={a.titulo} destaque={a.destaque} />
     <p class="qp-texto" style="font-size:19px">{a.resumo}</p>
     <div class="qp-meta">Por João Garcia de Lima · {dataBR(a.data)}{a.atualizado && ` · atualizado em ${dataBR(a.atualizado)}`}</div>
+    {a.imagem && <img class="qp-obiter-imagem" src={a.imagem} alt={a.descricao_imagem ?? ''} width="1600" height="900" />}
     <Content />
   </article>
   <Recomendacoes atual={item.id} />

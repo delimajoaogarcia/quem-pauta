@@ -27,7 +27,13 @@ const [novo, ...outros] = videos;
   )}
 
   {obiter[0] && (
-    <section class="qp-obiter">
+    <section class:list={['qp-obiter', { 'qp-obiter-com-imagem': obiter[0].data.imagem }]}>
+      {obiter[0].data.imagem && (
+        <a class="qp-obiter-figura" href={`/obiter-dictum/${obiter[0].id}`} tabindex="-1" aria-hidden="true">
+          <img src={obiter[0].data.imagem} alt="" width="1600" height="900" loading="lazy" />
+        </a>
+      )}
+      <div class="qp-obiter-corpo">
       <div class="qp-chapeu"><a href="/obiter-dictum"><em>Obiter dictum</em></a> · Coluna</div>
       <a class="qp-obiter-link" href={`/obiter-dictum/${obiter[0].id}`}>
         <Titulo texto={obiter[0].data.titulo} destaque={obiter[0].data.destaque} nivel="h2" />
@@ -35,6 +41,7 @@ const [novo, ...outros] = videos;
       <p class="qp-texto">{obiter[0].data.resumo}</p>
       <p class="qp-obiter-assina">João Garcia de Lima · {dataBR(obiter[0].data.data)}</p>
       <a class="qp-obiter-mais" href={`/obiter-dictum/${obiter[0].id}`}>Ler a coluna</a>
+      </div>
     </section>
   )}
 

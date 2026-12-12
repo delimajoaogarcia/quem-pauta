@@ -3,8 +3,8 @@ import { SITE } from '../lib';
 import { SECOES } from '../og/secoes';
 // artigo: só nas páginas de texto; liga og:type article e os dados estruturados para o Google
 interface Artigo { secao: string; publicado: Date; atualizado?: Date; autor?: 'joao' }
-interface Props { titulo?: string; descricao?: string; imagem?: string; artigo?: Artigo }
-const { titulo, descricao = SITE.descricao, imagem = '/marca/banner-2560x1440.png', artigo } = Astro.props;
+interface Props { titulo?: string; descricao?: string; imagem?: string; imagemPropria?: boolean; artigo?: Artigo }
+const { titulo, descricao = SITE.descricao, imagem = '/marca/banner-2560x1440.png', imagemPropria = false, artigo } = Astro.props;
 const tituloPagina = titulo ? `${titulo} · ${SITE.nome}` : `${SITE.nome}: ${SITE.assinatura}`;
 const atual = Astro.url.pathname.replace(/\/$/, '') || '/';
 const menu = [
@@ -53,7 +53,7 @@ const ld = artigo ? {
   <meta property="og:title" content={titulo ?? SITE.nome} />
   <meta property="og:description" content={descricao} />
   <meta property="og:image" content={imagemURL} />
-  {artigo && <><meta property="og:image:width" content="1200" /><meta property="og:image:height" content="630" /></>}
+  {artigo && !imagemPropria && <><meta property="og:image:width" content="1200" /><meta property="og:image:height" content="630" /></>}
   <meta property="og:url" content={canonical} />
   <meta property="og:type" content={artigo ? 'article' : 'website'} />
   <meta property="og:locale" content="pt_BR" />
