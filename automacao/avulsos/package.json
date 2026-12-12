@@ -1,0 +1,13 @@
+{
+  "name": "avulsos-automacao",
+  "private": true,
+  "type": "module",
+  "description": "Gera rascunhos da Distribuição de avulsos pela API (o mesmo Sistema do Playground)",
+  "scripts": {
+    "gerar": "node gerar.mjs"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.19.0",
+    "node-html-parser": "^9.0.17"
+  }
+}

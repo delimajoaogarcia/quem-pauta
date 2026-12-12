@@ -1,0 +1,86 @@
+# Distribuição de avulsos: faz pela API o que hoje se faz no Playground do Console e grava o
+# texto em src/content/analises/ com "Rascunho" marcado (aparece no Pages CMS para revisão).
+# Sem tema, escolhe sozinho um fato do Executivo do dia; com tema, escreve sobre ele (qualquer Poder).
+# Para rodar na hora: aba Actions › Distribuição de avulsos › Run workflow.
+name: Distribuição de avulsos
+
+on:
+  # Agendamento DESLIGADO até o OK do João. Para ligar, tire o "#" das duas linhas abaixo:
+  # schedule:
+  #   - cron: '0 14 * * 1-6'   # 11h em Brasília, de segunda a sábado (depois da Iura Novit Curia das 10h)
+  workflow_dispatch:
+    inputs:
+      tema:
+        description: 'tema (vazio = escolhe sozinho um fato do Executivo do dia)'
+        type: string
+        default: ''
+      poder:
+        description: 'Poder no centro do texto'
+        type: choice
+        default: Executivo
+        options: [Executivo, Legislativo, Judiciário]
+      angulo:
+        description: 'ângulo (opcional)'
+        type: string
+        default: ''
+      paginas:
+        description: 'páginas oficiais em HTML para ler, separadas por espaço (opcional)'
+        type: string
+        default: ''
+      modelo:
+        description: 'opus (Opus 5.5), sonnet-advisor (Sonnet 5.5 escrevendo, Opus 5.5 orientando) ou fable (Fable 5.2)'
+        type: choice
+        default: opus
+        options: [opus, sonnet-advisor, fable]
+      revisar:
+        description: 'segunda chamada de revisão com as regras editoriais'
+        type: boolean
+        default: true
+      modo:
+        description: 'gerar (chama a API e grava o rascunho) ou verificar (só mostra os candidatos e a mensagem, sem gastar)'
+        type: choice
+        default: gerar
+        options: [gerar, verificar]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: avulsos
+  cancel-in-progress: false
+
+jobs:
+  gerar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Instalar dependências da automação
+        working-directory: automacao/avulsos
+        run: npm ci
+      - name: Gerar o rascunho
+        working-directory: automacao/avulsos
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY_AVULSOS || secrets.ANTHROPIC_API_KEY }}  # chave própria da seção, se existir
+          TEMA: ${{ inputs.tema }}
+          PODER: ${{ inputs.poder || 'Executivo' }}
+          ANGULO: ${{ inputs.angulo }}
+          PAGINAS: ${{ inputs.paginas }}
+          MODELO: ${{ inputs.modelo || 'opus' }}
+          REVISAR: ${{ (inputs.revisar == false && '0') || '1' }}
+          MODO: ${{ inputs.modo || 'gerar' }}
+          AGENDA: ${{ github.event.schedule }}
+        run: node gerar.mjs
+      - name: Gravar rascunho no repositório
+        if: ${{ (inputs.modo || 'gerar') == 'gerar' }}
+        run: |
+          git config user.name "Distribuição de avulsos (automação)"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add src/content/analises
+          if git diff --cached --quiet; then echo "Nada novo."; exit 0; fi
+          git commit -m "Avulso (rascunho automático): $(git diff --cached --name-only | head -1 | xargs basename)"
+          git pull --rebase origin "${GITHUB_REF_NAME}"
+          git push origin "HEAD:${GITHUB_REF_NAME}"
