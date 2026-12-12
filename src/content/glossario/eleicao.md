@@ -16,4 +16,4 @@ fontes:
 rascunho: false
 ---
 
-No Brasil, o voto é direto, secreto, universal e periódico, e é obrigatório para quem tem entre 18 e 70 anos (art. 14 da Constituição). As eleições gerais (presidente, governadores, senadores e deputados) e as municipais (prefeitos e vereadores) se alternam a cada dois anos. São organizadas pela Justiça Eleitoral.
+No Brasil, o voto é direto, secreto, universal e periódico, e é obrigatório para os maiores de 18 anos. É facultativo para analfabetos, para maiores de 70 anos e para quem tem 16 ou 17 anos (art. 14 da Constituição). As eleições gerais (presidente, governadores, senadores e deputados) e as municipais (prefeitos e vereadores) se alternam a cada dois anos. São organizadas pela Justiça Eleitoral.

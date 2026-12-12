@@ -11,4 +11,4 @@ fontes:
 rascunho: false
 ---
 
-Como Israel é parlamentarista, o governo depende da maioria da Knesset. Por isso as coalizões entre partidos decidem quem será primeiro-ministro e podem levar a eleições antecipadas.
+Como Israel é parlamentarista, o governo depende da maioria do Knesset. Por isso as coalizões entre partidos decidem quem será primeiro-ministro e podem levar a eleições antecipadas.

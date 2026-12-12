@@ -14,4 +14,4 @@ fontes:
 rascunho: false
 ---
 
-Quando há vários textos sobre o mesmo assunto, como projetos apensados ou PECs semelhantes, a preferência decide qual vai a voto primeiro. Se ele for aprovado, os outros ficam prejudicados. Por isso, quem pede preferência e o placar da votação ajudam a entender quem escolheu o texto (art. 160 do Regimento Interno da Câmara).
+Quando há vários textos sobre o mesmo assunto, como projetos apensados ou PECs semelhantes, a preferência decide qual vai a voto primeiro. Se o texto votado primeiro for aprovado, os outros ficam prejudicados, isto é, deixam de ser votados. Por isso, quem pede preferência e o placar da votação ajudam a entender quem escolheu o texto (art. 160 do Regimento Interno da Câmara).

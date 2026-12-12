@@ -11,4 +11,4 @@ fontes:
 rascunho: false
 ---
 
-Cada legislatura tem quatro sessões legislativas, uma por ano (art. 44, parágrafo único, da Constituição). A legislatura atual, a 57ª, vai de 2023 a 2027.
+Cada legislatura tem quatro sessões legislativas, uma por ano (art. 44, parágrafo único, da Constituição). A 57ª legislatura vai de 1º de fevereiro de 2023 a 31 de janeiro de 2027.

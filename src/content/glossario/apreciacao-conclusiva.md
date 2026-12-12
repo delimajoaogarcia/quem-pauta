@@ -15,4 +15,4 @@ fontes:
 rascunho: false
 ---
 
-A Constituição autoriza esse poder (art. 58, § 2º, I). Se um décimo dos membros da Casa apresentar recurso, o projeto vai ao plenário. Não vale para PEC, lei complementar, projetos em regime de urgência e outros casos listados nos regimentos (art. 24 do Regimento Interno da Câmara; art. 91 do do Senado).
+A Constituição autoriza esse poder (art. 58, § 2º, I). Se um décimo dos membros da Casa apresentar recurso, o projeto vai ao plenário. Não vale para PEC, lei complementar, projetos em regime de urgência e outros casos listados nos regimentos (art. 24 do Regimento Interno da Câmara; art. 91 do regimento do Senado).

@@ -17,4 +17,4 @@ fontes:
 rascunho: false
 ---
 
-Nas Casas do Congresso, quem pauta o plenário é o presidente da Casa, ouvido o colégio de líderes; nas comissões, o presidente da comissão. No STF, o presidente do tribunal define a pauta do plenário, e os relatores liberam os casos para julgamento. Pautar não é votar: um item pode ser pautado e não ser votado, ou sair da pauta. É a pergunta que dá nome a este site.
+Nas Casas do Congresso, quem pauta o plenário é o presidente da Casa, ouvido o colégio de líderes; nas comissões, o presidente da comissão. No STF, o presidente do tribunal define a pauta do plenário, e os relatores liberam os casos para julgamento. Pautar não é votar: um item pode ser pautado e não ser votado, ou sair da pauta. Saber quem pautou é a pergunta que dá nome a este site.

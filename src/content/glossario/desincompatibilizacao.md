@@ -12,4 +12,4 @@ fontes:
 rascunho: false
 ---
 
-Os prazos variam: ministros e secretários, por exemplo, deixam o cargo seis meses antes da eleição para disputar outro cargo (Lei Complementar 64/1990; art. 14, § 6º, da Constituição).
+Presidente, governadores e prefeitos que queiram disputar outro cargo devem renunciar até seis meses antes da eleição (art. 14, § 6º, da Constituição). Para ministros, secretários, magistrados, servidores e dirigentes de entidades, os prazos variam conforme o cargo ocupado e o cargo em disputa e estão na Lei Complementar 64/1990.
