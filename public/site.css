@@ -91,6 +91,11 @@ body{overflow-x:clip}
 .qp-obiter .qp-texto{font-size:19px;max-width:60ch;margin:0 0 var(--s4)}
 .qp-obiter-assina{font:italic 600 18px var(--f-titulo);margin:0 0 var(--s4)}
 .qp-obiter-mais{font-weight:600}
+.qp-obiter-com-imagem{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:var(--s6);align-items:center}
+.qp-obiter-figura{display:block;order:2}
+.qp-obiter-figura img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+@media (max-width:760px){.qp-obiter-com-imagem{grid-template-columns:1fr;gap:var(--s4)}.qp-obiter-figura{order:0}}
+.qp-obiter-imagem{display:block;width:100%;height:auto;margin:0 0 var(--s6)}
 /* Glossário: busca, filtro por área, letras e verbetes */
 .qp-filtro button{font:700 12px/1 var(--f-mono);text-transform:uppercase;letter-spacing:.02em;padding:9px 12px;border:1.5px solid var(--ink);border-radius:var(--raio);background:transparent;color:var(--ink);cursor:pointer}
 .qp-filtro button[aria-current]{background:var(--ink);color:var(--bg)}
