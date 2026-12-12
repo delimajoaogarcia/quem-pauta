@@ -51,12 +51,6 @@ const HOJE = agoraBrasilia().slice(0, 10);
 const resumoDaRodada = []; // vai para o resumo do GitHub Actions
 const log = (s) => { console.log(s); resumoDaRodada.push(s); };
 
-// Domingo não tem rodada agendada (o cron já pula, isto é só a segunda trava)
-if (process.env.AGENDA && new Date(`${HOJE}T12:00:00Z`).getUTCDay() === 0) {
-  console.log('Domingo: sem rodada.');
-  process.exit(0);
-}
-
 // ---------- etapa 1: pauta ----------
 
 const tirarAspas = (s) => s.trim().replace(/^["']|["']$/g, '');

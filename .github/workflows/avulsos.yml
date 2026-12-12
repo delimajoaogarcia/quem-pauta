@@ -6,9 +6,8 @@
 name: Distribuição de avulsos
 
 on:
-  # Agendamento DESLIGADO até o OK do João. Para ligar, tire o "#" das duas linhas abaixo:
-  # schedule:
-  #   - cron: '0 14 * * 1-6'   # 11h em Brasília, de segunda a sábado: um texto de cada Poder
+  schedule:
+    - cron: '0 14 * * 1-5'   # 11h em Brasília, de segunda a sexta: um texto de cada Poder
   workflow_dispatch:
     inputs:
       tema:
@@ -86,7 +85,6 @@ jobs:
           MODELO: ${{ inputs.modelo || 'opus' }}
           REVISAR: ${{ (inputs.revisar == false && '0') || '1' }}
           MODO: ${{ inputs.modo || 'gerar' }}
-          AGENDA: ${{ github.event.schedule }}
         run: node gerar.mjs
       - name: Gravar rascunho no repositório
         if: ${{ (inputs.modo || 'gerar') == 'gerar' }}
