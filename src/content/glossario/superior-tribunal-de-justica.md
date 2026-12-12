@@ -6,6 +6,8 @@ definicao: "O tribunal que dá a palavra final sobre a interpretação das leis 
 relacionados:
   - "Recurso especial"
   - "Tribunais superiores"
+  - "Corte Especial do STJ"
+  - "Conselho da Justiça Federal"
 fontes:
   - nome: "Constituição Federal de 1988"
     url: "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"

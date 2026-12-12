@@ -6,6 +6,7 @@ relacionados:
   - "Repercussão geral"
   - "Tese"
   - "Recurso especial"
+  - "Recurso repetitivo"
 fontes:
   - nome: "Lei 13.105/2015 (Código de Processo Civil)"
     url: "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm"

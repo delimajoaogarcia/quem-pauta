@@ -5,6 +5,7 @@ definicao: "Ato de ministros e outras autoridades para dar instruções e organi
 relacionados:
   - "Decreto"
   - "Agência reguladora"
+  - "Instrução normativa"
 fontes:
   - nome: "Constituição Federal de 1988"
     url: "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"

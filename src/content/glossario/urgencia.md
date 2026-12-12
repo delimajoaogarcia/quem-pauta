@@ -6,6 +6,7 @@ relacionados:
   - "Trancamento de pauta"
   - "Pauta"
   - "Maioria absoluta"
+  - "Requerimento"
 fontes:
   - nome: "Constituição Federal de 1988"
     url: "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
