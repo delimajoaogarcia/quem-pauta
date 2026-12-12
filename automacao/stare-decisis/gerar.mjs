@@ -56,7 +56,8 @@ const hojeBR = () => new Date(Date.now() - 3 * 3600e3).toISOString().slice(0, 10
 // Extrai texto e links de um documento baixado
 async function conteudo(doc) {
   if (ehPdf(doc)) {
-    const pdf = await getDocumentProxy(doc.bytes);
+    // cópia: o leitor de PDF esvazia o buffer que recebe, e o PDF escaneado ainda vai para a API
+    const pdf = await getDocumentProxy(doc.bytes.slice());
     const { text } = await extractText(pdf, { mergePages: true });
     const links = [...new Set(text.match(/https?:\/\/[^\s)>\]"]+/g) ?? [])];
     return { texto: text, links, pdf: doc.bytes };
@@ -248,6 +249,7 @@ async function manchetes(tribunal) {
 // Monta o pedido de um informativo (o mesmo na Batch API e na chamada direta)
 async function montarPedido(sistema, edicao, doc) {
   const pouco = doc.texto.trim().length < 800; // PDF escaneado ou extração falhou: manda o PDF inteiro
+  if (pouco && doc.pdf && !doc.pdf.length) throw new Error('documento vazio ou ilegível na fonte');
   const noticias = await manchetes(edicao.tribunal);
   doc.links.push(...noticias.map((n) => n.url)); // notícias do portal oficial podem ser citadas como fonte
   const destaque = noticias.length
@@ -359,11 +361,13 @@ async function gravarResultado(ed, r, links) {
 async function coletarLote() {
   const lote = estado._lote;
   if (!lote) return true;
-  const info = await client.messages.batches.retrieve(lote.id);
-  if (info.processing_status !== 'ended') { console.log(`   lote ${lote.id} ainda em processamento`); return false; }
-  console.log(`\n== LOTE ${lote.id}: ${info.request_counts.succeeded} ok, ${info.request_counts.errored} com erro, ${info.request_counts.expired} expirados`);
   const feitos = new Set();
-  for await (const res of await client.messages.batches.results(lote.id)) {
+  if (lote.id) {
+    const info = await client.messages.batches.retrieve(lote.id);
+    if (info.processing_status !== 'ended') { console.log(`   lote ${lote.id} ainda em processamento`); return false; }
+    console.log(`\n== LOTE ${lote.id}: ${info.request_counts.succeeded} ok, ${info.request_counts.errored} com erro, ${info.request_counts.expired} expirados`);
+  }
+  for await (const res of lote.id ? await client.messages.batches.results(lote.id) : []) {
     const item = lote.itens[res.custom_id];
     if (!item || res.result.type !== 'succeeded') continue;
     try { await gravarResultado(item.ed, lerJson(res.result.message), item.links); feitos.add(res.custom_id); }
@@ -375,7 +379,13 @@ async function coletarLote() {
     try {
       const doc = await conteudo(await baixar(item.ed.url));
       await gravarResultado(item.ed, await gerarTexto(client, sistema, item.ed, doc), doc.links);
-    } catch (e) { console.log(`   falhou a edição ${item.ed.edicao || item.ed.id}: ${e.message}`); falhas++; }
+    } catch (e) {
+      console.log(`   falhou a edição ${item.ed.edicao || item.ed.id}: ${e.message}; fica para a próxima rodada`);
+      falhas++;
+      // Tira a edição dos vistos, para a próxima rodada tentar de novo
+      const est = estado[item.fonte];
+      if (est) est.vistos = est.vistos.filter((v) => v !== item.ed.id);
+    }
   }
   delete estado._lote;
   await salvarEstado();
@@ -429,7 +439,7 @@ for (const [nome, buscar] of Object.entries(FONTES)) {
     try {
       const doc = await conteudo(await baixar(ed.url));
       const params = await montarPedido(sistema, ed, doc);
-      pedidos.push({ custom_id: `i${pedidos.length}`, ed, links: doc.links, params });
+      pedidos.push({ custom_id: `i${pedidos.length}`, ed, fonte: nome, links: doc.links, params });
       est.vistos.push(ed.id);
       if (nome === 'stf') est.ultimo = Math.max(est.ultimo ?? 0, Number(ed.edicao));
     } catch (e) {
@@ -441,10 +451,11 @@ for (const [nome, buscar] of Object.entries(FONTES)) {
 }
 
 if (pedidos.length) {
+  // Se a Batch API recusar o lote, o lote "local" abaixo manda tudo pela chamada direta
   const lote = await client.messages.batches.create({
     requests: pedidos.map((p) => ({ custom_id: p.custom_id, params: { ...p.params, model: MODELO } })),
-  });
-  estado._lote = { id: lote.id, itens: Object.fromEntries(pedidos.map((p) => [p.custom_id, { ed: p.ed, links: p.links }])) };
+  }).catch((e) => { console.log(`\nA Batch API recusou o lote (${e.message}); usando a chamada direta.`); return { id: null }; });
+  estado._lote = { id: lote.id, itens: Object.fromEntries(pedidos.map((p) => [p.custom_id, { ed: p.ed, fonte: p.fonte, links: p.links }])) };
   await salvarEstado();
   console.log(`\nLote ${lote.id} enviado com ${pedidos.length} informativo(s). Esperando até ${ESPERA_MIN} minutos…`);
   const limite = Date.now() + ESPERA_MIN * 60e3;

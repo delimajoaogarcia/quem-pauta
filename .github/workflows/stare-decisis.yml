@@ -31,7 +31,7 @@ concurrency:
 jobs:
   gerar:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -49,7 +49,8 @@ jobs:
           AGENDA: ${{ github.event.schedule }}
         run: node gerar.mjs
       - name: Gravar rascunhos no repositório
-        if: ${{ (inputs.modo || 'gerar') == 'gerar' }}
+        # roda mesmo se o passo anterior falhar, para não perder o lote anotado em estado.json
+        if: ${{ always() && (inputs.modo || 'gerar') == 'gerar' }}
         run: |
           git config user.name "Stare decisis (automação)"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
