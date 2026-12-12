@@ -20,7 +20,10 @@ const PASTA_TEXTOS = path.join(RAIZ, 'src/content/decisis');
 const ARQ_ESTADO = path.join(AQUI, 'estado.json');
 const MODO = process.env.MODO ?? 'gerar';
 const MAX_POR_FONTE = 3;
-const MODELO = 'claude-opus-5-5';
+const MODELO = 'claude-fable-5-2';
+// Se o Fable devolver resposta vazia ou JSON inválido, tenta de novo uma vez e depois passa ao Opus
+const MODELO_RESERVA = 'claude-opus-5-5';
+const TENTATIVAS = [MODELO, MODELO, MODELO_RESERVA];
 const UA = 'Mozilla/5.0 (compatible; QuemPautaBot/1.0; +https://quempauta.com.br/sobre)';
 
 // ---------- utilidades ----------
@@ -257,22 +260,28 @@ async function gerarTexto(client, sistema, edicao, doc) {
       ]
     : [{ type: 'text', text: `${cabecalho}\n\n--- TEXTO DO INFORMATIVO ---\n${doc.texto}` }];
 
-  const resposta = await client.beta.messages.create({
-    model: MODELO,
-    max_tokens: 16000,
-    betas: ['server-side-fallback-2026-07-01'],
-    fallbacks: 'default',
-    // Sistema fixo com cache: a partir do segundo informativo da rodada, sai a 5% do preço
-    system: [{ type: 'text', text: sistema, cache_control: { type: 'ephemeral' } }],
-    output_config: { effort: 'medium', format: { type: 'json_schema', schema: ESQUEMA } },
-    messages: [{ role: 'user', content: conteudoUsuario }],
-  });
-  if (resposta.stop_reason === 'refusal') throw new Error(`recusa do modelo (${resposta.stop_details?.category ?? 'sem categoria'})`);
-  if (resposta.stop_reason === 'max_tokens') throw new Error('resposta cortada por tamanho');
-  const bloco = resposta.content.find((b) => b.type === 'text');
-  const u = resposta.usage;
-  console.log(`   tokens: entrada ${u.input_tokens}, cache lido ${u.cache_read_input_tokens ?? 0}, cache gravado ${u.cache_creation_input_tokens ?? 0}, saída ${u.output_tokens}`);
-  return JSON.parse(bloco.text);
+  let ultimoErro;
+  for (const [i, modelo] of TENTATIVAS.entries()) {
+    if (i > 0) console.log(`   nova tentativa com ${modelo} (${ultimoErro.message})`);
+    const resposta = await client.beta.messages.create({
+      model: modelo,
+      max_tokens: 16000,
+      betas: ['server-side-fallback-2026-07-01'],
+      fallbacks: 'default',
+      // Sistema fixo com cache: a partir do segundo informativo da rodada, sai a 5% do preço
+      system: [{ type: 'text', text: sistema, cache_control: { type: 'ephemeral' } }],
+      output_config: { effort: 'medium', format: { type: 'json_schema', schema: ESQUEMA } },
+      messages: [{ role: 'user', content: conteudoUsuario }],
+    });
+    if (resposta.stop_reason === 'refusal') throw new Error(`recusa do modelo (${resposta.stop_details?.category ?? 'sem categoria'})`);
+    if (resposta.stop_reason === 'max_tokens') throw new Error('resposta cortada por tamanho');
+    const u = resposta.usage;
+    console.log(`   ${resposta.model} · tokens: entrada ${u.input_tokens}, cache lido ${u.cache_read_input_tokens ?? 0}, cache gravado ${u.cache_creation_input_tokens ?? 0}, saída ${u.output_tokens}`);
+    const bloco = resposta.content.find((b) => b.type === 'text');
+    if (!bloco?.text?.trim()) { ultimoErro = new Error('resposta vazia'); continue; }
+    try { return JSON.parse(bloco.text); } catch { ultimoErro = new Error('JSON inválido na resposta'); }
+  }
+  throw ultimoErro;
 }
 
 // Remove links que não estão no documento oficial (o modelo não pode inventar endereço)

@@ -27,7 +27,10 @@ const AQUI = path.dirname(fileURLToPath(import.meta.url));
 const RAIZ = path.resolve(AQUI, '../..');
 const PASTA_TEXTOS = path.join(RAIZ, 'src/content/iura');
 const MODO = process.env.MODO ?? 'gerar';
-const MODELO = 'claude-opus-5-5';
+const MODELO = 'claude-fable-5-2';
+// Se o Fable devolver resposta vazia ou JSON inválido, tenta de novo uma vez e depois passa ao Opus
+const MODELO_RESERVA = 'claude-opus-5-5';
+const TENTATIVAS = [MODELO, MODELO, MODELO_RESERVA];
 const UA = 'Mozilla/5.0 (compatible; QuemPautaBot/1.0; +https://quempauta.com.br/sobre)';
 // A rodada das 20h (cron das 23h UTC) é sempre sobre o DOU daquele dia, mesmo que o GitHub
 // atrase o disparo para depois da meia-noite.
@@ -166,20 +169,27 @@ async function manchetes() {
 // ---------- API ----------
 
 async function chamar(client, sistema, texto, esquema, maxTokens) {
-  const resposta = await client.beta.messages.create({
-    model: MODELO,
-    max_tokens: maxTokens,
-    betas: ['server-side-fallback-2026-07-01'],
-    fallbacks: 'default',
-    system: [{ type: 'text', text: sistema, cache_control: { type: 'ephemeral' } }],
-    output_config: { effort: 'medium', format: { type: 'json_schema', schema: esquema } },
-    messages: [{ role: 'user', content: texto }],
-  });
-  if (resposta.stop_reason === 'refusal') throw new Error(`recusa do modelo (${resposta.stop_details?.category ?? 'sem categoria'})`);
-  if (resposta.stop_reason === 'max_tokens') throw new Error('resposta cortada por tamanho');
-  const u = resposta.usage;
-  console.log(`   tokens: entrada ${u.input_tokens}, cache lido ${u.cache_read_input_tokens ?? 0}, saída ${u.output_tokens}`);
-  return JSON.parse(resposta.content.find((b) => b.type === 'text').text);
+  let ultimoErro;
+  for (const [i, modelo] of TENTATIVAS.entries()) {
+    if (i > 0) console.log(`   nova tentativa com ${modelo} (${ultimoErro.message})`);
+    const resposta = await client.beta.messages.create({
+      model: modelo,
+      max_tokens: maxTokens,
+      betas: ['server-side-fallback-2026-07-01'],
+      fallbacks: 'default',
+      system: [{ type: 'text', text: sistema, cache_control: { type: 'ephemeral' } }],
+      output_config: { effort: 'medium', format: { type: 'json_schema', schema: esquema } },
+      messages: [{ role: 'user', content: texto }],
+    });
+    if (resposta.stop_reason === 'refusal') throw new Error(`recusa do modelo (${resposta.stop_details?.category ?? 'sem categoria'})`);
+    if (resposta.stop_reason === 'max_tokens') throw new Error('resposta cortada por tamanho');
+    const u = resposta.usage;
+    console.log(`   ${resposta.model} · tokens: entrada ${u.input_tokens}, cache lido ${u.cache_read_input_tokens ?? 0}, saída ${u.output_tokens}`);
+    const bloco = resposta.content.find((b) => b.type === 'text');
+    if (!bloco?.text?.trim()) { ultimoErro = new Error('resposta vazia'); continue; }
+    try { return JSON.parse(bloco.text); } catch { ultimoErro = new Error('JSON inválido na resposta'); }
+  }
+  throw ultimoErro;
 }
 
 const ESQUEMA_TRIAGEM = {
