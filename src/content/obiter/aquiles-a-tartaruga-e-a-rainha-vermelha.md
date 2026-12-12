@@ -17,7 +17,7 @@ rascunho: false
 ---
 Uma mudança nas regras globais de uma plataforma digital atinge, no mesmo instante, um usuário em Brasília e outro em Lisboa. O oceano que separa as duas cidades tornou-se irrelevante para as empresas que estabelecem seus próprios termos. Para o legislador brasileiro, contudo, o Atlântico ainda parece consideravelmente largo.
 
-No paradoxo de Zenão de Eleia, Aquiles, o mais veloz dos guerreiros gregos, concede à tartaruga uma vantagem na largada. Para alcançá-la, precisa primeiro chegar ao ponto de onde ela partiu. Nesse intervalo, a tartaruga já terá avançado um pouco mais. Quando Aquiles percorrer essa nova distância, outra, ainda menor, estará à sua espera. E assim, ao infinito.
+No paradoxo de Zenão de Eleia, Aquiles, o mais veloz dos guerreiros gregos, concede à tartaruga uma vantagem na largada. Para alcançá-la, precisa primeiro chegar ao ponto de onde ela partiu. Nesse intervalo, a tartaruga já terá avançado um pouco mais. Quando Aquiles percorrer essa nova distância, outra, ainda menor, estará à sua espera. E, assim, ao infinito.
 
 O Congresso Nacional brasileiro faz, por vezes, o papel de Aquiles. Concede aos países do chamado Primeiro Mundo a vantagem de legislar primeiro sobre problemas que afetam simultaneamente a comunidade global. Aguarda que formulem suas respostas, observa os resultados, estuda a conveniência de incorporá-las ao nosso ordenamento e, quando finalmente se dispõe a fazê-lo, encontra o legislador estrangeiro às voltas com a geração seguinte de problemas.
 
