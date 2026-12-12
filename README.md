@@ -55,8 +55,8 @@ Na tela nova do Cloudflare (Workers & Pages › Create application › From Git 
 
 Seção de informativos de jurisprudência do STF, STJ, TSE, TCU, CJF (TNU), CNJ e CNMP, em `src/content/decisis/`, com página em `/stare-decisis`. Os rascunhos são gerados sozinhos:
 
-- `.github/workflows/stare-decisis.yml` roda de segunda a sexta às 7h (Brasília) e também pela aba **Actions › Stare decisis › Run workflow** (modo `verificar` só lista o que encontraria, sem gastar nada).
-- `automacao/stare-decisis/gerar.mjs` verifica cada fonte oficial, baixa as edições novas (HTML ou PDF), extrai o texto e chama a API da Anthropic (`claude-fable-5-2`, esforço médio, Sistema com cache; se a resposta vier vazia, tenta de novo e depois usa o `claude-opus-5-5`). Grava um arquivo por edição com `rascunho: true`. Links que não estão no documento oficial são removidos do texto.
+- `.github/workflows/stare-decisis.yml` roda de segunda a sexta às 7h (Brasília; às 8h, só coleta o lote da Batch API se ele ainda não tiver terminado) e também pela aba **Actions › Stare decisis › Run workflow** (modo `verificar` só lista o que encontraria, sem gastar nada).
+- `automacao/stare-decisis/gerar.mjs` verifica cada fonte oficial, baixa as edições novas (HTML ou PDF), extrai o texto e chama a API da Anthropic num lote da Batch API, que custa metade (`claude-fable-5-2`, esforço médio, Sistema com cache; se a resposta vier vazia, tenta de novo e depois usa o `claude-opus-5-5`). Grava um arquivo por edição com `rascunho: true`. Links que não estão no documento oficial são removidos do texto.
 - `automacao/stare-decisis/sistema.md` é o Sistema (regras de redação da seção). `estado.json` guarda as edições já vistas.
 - A chave fica no secret `ANTHROPIC_API_KEY` do repositório (Settings › Secrets and variables › Actions), de um espaço de trabalho próprio no Console com limite de gasto.
 
@@ -67,7 +67,7 @@ Revisão: o rascunho aparece em **Stare decisis** no Pages CMS. Um comentário `
 Seção de atualização normativa, em `src/content/iura/`, com página em `/iura-novit-curia`. Um rascunho por dia útil com publicação relevante na Seção 1 do DOU:
 
 - `.github/workflows/iura-novit-curia.yml` roda de segunda a sábado às 10h e às 20h (Brasília; no sábado, só há DOU se sair edição extra) e também pela aba **Actions › Iura Novit Curia › Run workflow** (dá para escolher o dia; o modo `verificar` só lista os atos que passaram no filtro, sem gastar nada).
-- `automacao/iura-novit-curia/gerar.mjs` entra no INLABS da Imprensa Nacional (segredos `INLABS_EMAIL` e `INLABS_SENHA`), baixa o XML da Seção 1 (e da edição extra), filtra por espécie de ato sem IA, faz a triagem com a API (`triagem.md`) e redige o texto (`sistema.md`), com o `claude-fable-5-2` (resposta vazia: nova tentativa e depois `claude-opus-5-5`). A lista "Também no DOU do dia" é montada pelo código, com número, ementa e link.
+- `automacao/iura-novit-curia/gerar.mjs` entra no INLABS da Imprensa Nacional (segredos `INLABS_EMAIL` e `INLABS_SENHA`), baixa o XML da Seção 1 (e da edição extra), filtra por espécie de ato sem IA, faz a triagem com o `claude-haiku-5-5` (`triagem.md`) e redige o texto (`sistema.md`) com o `claude-fable-5-2` (resposta vazia: nova tentativa e depois `claude-opus-5-5`). A lista "Também no DOU do dia" é montada pelo código, com número, ementa e link.
 
 Revisão: igual ao *Stare decisis*, na coleção **Iura Novit Curia** do Pages CMS.
 
@@ -75,7 +75,7 @@ Revisão: igual ao *Stare decisis*, na coleção **Iura Novit Curia** do Pages C
 
 Faz pela API o que hoje se faz à mão no Playground do Console. Grava um texto por rodada em `src/content/analises/` com `rascunho: true`; a revisão e a publicação continuam no Pages CMS.
 
-- `.github/workflows/avulsos.yml` roda pela aba **Actions › Distribuição de avulsos › Run workflow**. Também roda sozinho de segunda a sexta, às 11h de Brasília, com um texto de cada Poder; para desligar, comente as linhas de `schedule` no arquivo.
+- `.github/workflows/avulsos.yml` roda pela aba **Actions › Distribuição de avulsos › Run workflow**. Os rascunhos automáticos de segunda a sexta, às 11h, com um texto de cada Poder, saem de uma tarefa agendada do Claude, com o Fable, fora do Console; para voltar ao agendamento pelo GitHub, descomente as linhas de `schedule` no arquivo.
 - Sem tema, escolhe sozinho um fato do dia para cada Poder e grava um texto de cada (ou só do Poder escolhido). Candidatos: no Executivo, os atos do DOU que a Iura Novit Curia já gravou e as manchetes do Planalto; no Legislativo, a agenda dos plenários do Senado e do Congresso e as notícias das agências da Câmara e do Senado; no Judiciário, as notícias do STF, do STJ e do CNJ. A pauta também busca por conta própria e não repete tema de texto anterior. Com tema, escreve sobre ele no Poder indicado.
 - `automacao/avulsos/sistema.md` é o mesmo Sistema do Playground. A redação usa busca (até 4) e leitura de páginas (até 8, 30 mil tokens cada) só em `gov.br`, `leg.br` e `jus.br`.
 - Uma segunda chamada, com o `claude-fable-5-2`, revisa o rascunho com `automacao/avulsos/regras-editoriais.md` (cópia das seções 1 a 8 das regras do projeto). Ela não abre fontes: a conferência dos fatos continua com o revisor. Se a resposta vier vazia, tenta de novo e depois usa o `claude-opus-5-5`.

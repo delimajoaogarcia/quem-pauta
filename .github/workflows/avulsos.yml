@@ -3,11 +3,13 @@
 # Sem tema, escolhe sozinho um fato do dia para cada Poder (um texto por Poder); com tema, escreve
 # sobre ele no Poder indicado.
 # Para rodar na hora: aba Actions › Distribuição de avulsos › Run workflow.
+# Os rascunhos automáticos das 11h saem de uma tarefa agendada do Claude, com o Fable, fora do
+# Console. Este workflow fica só para rodar à mão. Para voltar ao agendamento, descomente:
+#   schedule:
+#     - cron: '0 14 * * 1-5'   # 11h em Brasília, de segunda a sexta: um texto de cada Poder
 name: Distribuição de avulsos
 
 on:
-  schedule:
-    - cron: '0 14 * * 1-5'   # 11h em Brasília, de segunda a sexta: um texto de cada Poder
   workflow_dispatch:
     inputs:
       tema:

@@ -11,9 +11,9 @@
 // Etapas:
 //  1. Filtro por tipo de ato, sem IA: só passam espécies normativas (EC, LC, lei, MP, decreto,
 //     decreto legislativo, resolução do Senado) e atos normativos de agências e órgãos reguladores.
-//  2. Triagem com IA: escolhe, para cada espécie que saiu no dia, pelo menos o ato mais relevante,
+//  2. Triagem com IA (Haiku 5.5): escolhe, para cada espécie que saiu no dia, pelo menos o ato mais relevante,
 //     com o filtro de direito público do Sistema e o destaque nos portais oficiais.
-//  3. Redação com IA dos atos escolhidos. A lista "Também no DOU do dia" é montada pelo código,
+//  3. Redação com IA (Fable 5.2) dos atos escolhidos. A lista "Também no DOU do dia" é montada pelo código,
 //     com número, ementa e link de todo o resto que passou pela etapa 1.
 
 import fs from 'node:fs/promises';
@@ -31,6 +31,9 @@ const MODELO = 'claude-fable-5-2';
 // Se o Fable devolver resposta vazia ou JSON inválido, tenta de novo uma vez e depois passa ao Opus
 const MODELO_RESERVA = 'claude-opus-5-5';
 const TENTATIVAS = [MODELO, MODELO, MODELO_RESERVA];
+// A triagem só escolhe atos de uma lista: vai com o Haiku 5.5, bem mais barato
+const MODELO_TRIAGEM = 'claude-haiku-5-5';
+const TENTATIVAS_TRIAGEM = [MODELO_TRIAGEM, MODELO_RESERVA];
 const UA = 'Mozilla/5.0 (compatible; QuemPautaBot/1.0; +https://quempauta.com.br/sobre)';
 // A rodada das 20h (cron das 23h UTC) é sempre sobre o DOU daquele dia, mesmo que o GitHub
 // atrase o disparo para depois da meia-noite.
@@ -168,19 +171,21 @@ async function manchetes() {
 
 // ---------- API ----------
 
-async function chamar(client, sistema, texto, esquema, maxTokens) {
+async function chamar(client, sistema, texto, esquema, maxTokens, tentativas = TENTATIVAS) {
   let ultimoErro;
-  for (const [i, modelo] of TENTATIVAS.entries()) {
+  for (const [i, modelo] of tentativas.entries()) {
     if (i > 0) console.log(`   nova tentativa com ${modelo} (${ultimoErro.message})`);
+    // O Haiku não tem reserva automática por recusa no servidor: uma recusa passa à próxima tentativa
+    const haiku = modelo.startsWith('claude-haiku');
     const resposta = await client.beta.messages.create({
       model: modelo,
       max_tokens: maxTokens,
-      betas: ['server-side-fallback-2026-07-01'],
-      fallbacks: 'default',
+      ...(haiku ? {} : { betas: ['server-side-fallback-2026-07-01'], fallbacks: 'default' }),
       system: [{ type: 'text', text: sistema, cache_control: { type: 'ephemeral' } }],
       output_config: { effort: 'medium', format: { type: 'json_schema', schema: esquema } },
       messages: [{ role: 'user', content: texto }],
     });
+    if (resposta.stop_reason === 'refusal' && haiku && i < tentativas.length - 1) { ultimoErro = new Error('recusa do Haiku'); continue; }
     if (resposta.stop_reason === 'refusal') throw new Error(`recusa do modelo (${resposta.stop_details?.category ?? 'sem categoria'})`);
     if (resposta.stop_reason === 'max_tokens') throw new Error('resposta cortada por tamanho');
     const u = resposta.usage;
@@ -254,7 +259,7 @@ const listaTriagem = candidatos.map((a, i) => `[${i}] (${a.especie}) ${a.identif
 const manchetesTexto = noticias.length ? noticias.map((n) => `- ${n.titulo} | ${n.url}`).join('\n') : 'indisponíveis nesta rodada';
 const { escolhidos } = await chamar(client, triagem,
   `${EDICAO}. Atos que passaram pelo filtro de tipo:\n${listaTriagem}\n\nManchetes recentes nos portais oficiais do governo central:\n${manchetesTexto}`,
-  ESQUEMA_TRIAGEM, 4000);
+  ESQUEMA_TRIAGEM, 4000, TENTATIVAS_TRIAGEM);
 const selecionados = escolhidos.filter((e) => candidatos[e.n]).map((e) => ({ ...candidatos[e.n], motivo: e.motivo }));
 if (!selecionados.length) { console.log('A triagem não achou ato de direito público relevante; nenhum rascunho gravado.'); process.exit(0); }
 console.log(`   escolhidos: ${selecionados.map((a) => a.identifica).join('; ')}`);

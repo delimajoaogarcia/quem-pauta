@@ -5,7 +5,7 @@
 //
 // Na primeira vez (estado vazio), pega só a edição mais recente de cada fonte.
 // Depois, só gera edições mais novas que a última já vista ou já publicada (no máximo 3 por fonte por rodada).
-// Nunca volta ao passado.
+// Nunca volta ao passado. Os pedidos à API vão num lote da Batch API, que custa metade.
 
 import fs from 'node:fs/promises';
 import path from 'node:path';
@@ -245,7 +245,8 @@ async function manchetes(tribunal) {
   }
 }
 
-async function gerarTexto(client, sistema, edicao, doc) {
+// Monta o pedido de um informativo (o mesmo na Batch API e na chamada direta)
+async function montarPedido(sistema, edicao, doc) {
   const pouco = doc.texto.trim().length < 800; // PDF escaneado ou extração falhou: manda o PDF inteiro
   const noticias = await manchetes(edicao.tribunal);
   doc.links.push(...noticias.map((n) => n.url)); // notícias do portal oficial podem ser citadas como fonte
@@ -259,27 +260,42 @@ async function gerarTexto(client, sistema, edicao, doc) {
         { type: 'text', text: cabecalho },
       ]
     : [{ type: 'text', text: `${cabecalho}\n\n--- TEXTO DO INFORMATIVO ---\n${doc.texto}` }];
+  return {
+    max_tokens: 16000,
+    // Sistema fixo com cache: a partir do segundo informativo da rodada, sai bem mais barato
+    system: [{ type: 'text', text: sistema, cache_control: { type: 'ephemeral' } }],
+    output_config: { effort: 'medium', format: { type: 'json_schema', schema: ESQUEMA } },
+    messages: [{ role: 'user', content: conteudoUsuario }],
+  };
+}
 
+// Lê o JSON de uma resposta; resposta vazia ou JSON inválido viram erro
+function lerJson(resposta) {
+  if (resposta.stop_reason === 'refusal') throw new Error(`recusa do modelo (${resposta.stop_details?.category ?? 'sem categoria'})`);
+  if (resposta.stop_reason === 'max_tokens') throw new Error('resposta cortada por tamanho');
+  const u = resposta.usage;
+  console.log(`   ${resposta.model} · tokens: entrada ${u.input_tokens}, cache lido ${u.cache_read_input_tokens ?? 0}, cache gravado ${u.cache_creation_input_tokens ?? 0}, saída ${u.output_tokens}`);
+  const bloco = resposta.content.find((b) => b.type === 'text');
+  if (!bloco?.text?.trim()) throw new Error('resposta vazia');
+  try { return JSON.parse(bloco.text); } catch { throw new Error('JSON inválido na resposta'); }
+}
+
+// Chamada direta, com reserva por recusa: usada quando um pedido do lote falha
+async function gerarTexto(client, sistema, edicao, doc) {
+  const pedido = await montarPedido(sistema, edicao, doc);
   let ultimoErro;
   for (const [i, modelo] of TENTATIVAS.entries()) {
     if (i > 0) console.log(`   nova tentativa com ${modelo} (${ultimoErro.message})`);
     const resposta = await client.beta.messages.create({
+      ...pedido,
       model: modelo,
-      max_tokens: 16000,
       betas: ['server-side-fallback-2026-07-01'],
       fallbacks: 'default',
-      // Sistema fixo com cache: a partir do segundo informativo da rodada, sai a 5% do preço
-      system: [{ type: 'text', text: sistema, cache_control: { type: 'ephemeral' } }],
-      output_config: { effort: 'medium', format: { type: 'json_schema', schema: ESQUEMA } },
-      messages: [{ role: 'user', content: conteudoUsuario }],
     });
-    if (resposta.stop_reason === 'refusal') throw new Error(`recusa do modelo (${resposta.stop_details?.category ?? 'sem categoria'})`);
-    if (resposta.stop_reason === 'max_tokens') throw new Error('resposta cortada por tamanho');
-    const u = resposta.usage;
-    console.log(`   ${resposta.model} · tokens: entrada ${u.input_tokens}, cache lido ${u.cache_read_input_tokens ?? 0}, cache gravado ${u.cache_creation_input_tokens ?? 0}, saída ${u.output_tokens}`);
-    const bloco = resposta.content.find((b) => b.type === 'text');
-    if (!bloco?.text?.trim()) { ultimoErro = new Error('resposta vazia'); continue; }
-    try { return JSON.parse(bloco.text); } catch { ultimoErro = new Error('JSON inválido na resposta'); }
+    try { return lerJson(resposta); } catch (e) {
+      if (/^recusa|cortada/.test(e.message)) throw e;
+      ultimoErro = e;
+    }
   }
   throw ultimoErro;
 }
@@ -327,6 +343,52 @@ const estado = JSON.parse(await fs.readFile(ARQ_ESTADO, 'utf8').catch(() => '{}'
 const sistema = await fs.readFile(path.join(AQUI, 'sistema.md'), 'utf8');
 const client = MODO === 'gerar' ? new Anthropic() : null;
 let falhas = 0;
+const salvarEstado = async () => { if (MODO === 'gerar') await fs.writeFile(ARQ_ESTADO, JSON.stringify(estado, null, 2) + '\n'); };
+
+// ---------- lote (Batch API: metade do preço) ----------
+// Os informativos novos vão num lote só. O script espera o lote por até ESPERA_MIN minutos; se não
+// terminar, o lote fica anotado em estado.json e a rodada de coleta (8h) grava os rascunhos.
+const ESPERA_MIN = 20;
+const SO_COLETAR = (process.env.AGENDA ?? '').startsWith('0 11');
+
+async function gravarResultado(ed, r, links) {
+  if (/SEM JULGADOS DE DIREITO P[ÚU]BLICO/i.test(r.texto)) console.log(`   ${ed.edicao || ed.id}: sem julgados de direito público; nenhum rascunho gravado`);
+  else await gravarRascunho(ed, r, { links });
+}
+
+async function coletarLote() {
+  const lote = estado._lote;
+  if (!lote) return true;
+  const info = await client.messages.batches.retrieve(lote.id);
+  if (info.processing_status !== 'ended') { console.log(`   lote ${lote.id} ainda em processamento`); return false; }
+  console.log(`\n== LOTE ${lote.id}: ${info.request_counts.succeeded} ok, ${info.request_counts.errored} com erro, ${info.request_counts.expired} expirados`);
+  const feitos = new Set();
+  for await (const res of await client.messages.batches.results(lote.id)) {
+    const item = lote.itens[res.custom_id];
+    if (!item || res.result.type !== 'succeeded') continue;
+    try { await gravarResultado(item.ed, lerJson(res.result.message), item.links); feitos.add(res.custom_id); }
+    catch (e) { console.log(`   ${item.ed.edicao || item.ed.id}: ${e.message}; vai pela chamada direta`); }
+  }
+  // O que falhou no lote (erro, recusa, resposta vazia) vai pela chamada direta, com reserva
+  for (const [id, item] of Object.entries(lote.itens)) {
+    if (feitos.has(id)) continue;
+    try {
+      const doc = await conteudo(await baixar(item.ed.url));
+      await gravarResultado(item.ed, await gerarTexto(client, sistema, item.ed, doc), doc.links);
+    } catch (e) { console.log(`   falhou a edição ${item.ed.edicao || item.ed.id}: ${e.message}`); falhas++; }
+  }
+  delete estado._lote;
+  await salvarEstado();
+  return true;
+}
+
+if (MODO === 'gerar' && estado._lote && !(await coletarLote())) {
+  if (SO_COLETAR) process.exit(0);
+  console.log('   há um lote anterior pendente; as edições novas ficam para a próxima rodada');
+  process.exit(0);
+}
+if (SO_COLETAR) { console.log('Rodada de coleta: nenhum lote pendente.'); process.exit(0); }
+const pedidos = [];
 
 // Edições que já têm texto em src/content/decisis (lê tribunal e edição do frontmatter de cada arquivo)
 const existentes = [];
@@ -366,9 +428,8 @@ for (const [nome, buscar] of Object.entries(FONTES)) {
     }
     try {
       const doc = await conteudo(await baixar(ed.url));
-      const r = await gerarTexto(client, sistema, ed, doc);
-      if (/SEM JULGADOS DE DIREITO P[ÚU]BLICO/i.test(r.texto)) console.log('   sem julgados de direito público; nenhum rascunho gravado');
-      else await gravarRascunho(ed, r, doc);
+      const params = await montarPedido(sistema, ed, doc);
+      pedidos.push({ custom_id: `i${pedidos.length}`, ed, links: doc.links, params });
       est.vistos.push(ed.id);
       if (nome === 'stf') est.ultimo = Math.max(est.ultimo ?? 0, Number(ed.edicao));
     } catch (e) {
@@ -379,5 +440,17 @@ for (const [nome, buscar] of Object.entries(FONTES)) {
   est.vistos = est.vistos.slice(-60);
 }
 
-if (MODO === 'gerar') await fs.writeFile(ARQ_ESTADO, JSON.stringify(estado, null, 2) + '\n');
+if (pedidos.length) {
+  const lote = await client.messages.batches.create({
+    requests: pedidos.map((p) => ({ custom_id: p.custom_id, params: { ...p.params, model: MODELO } })),
+  });
+  estado._lote = { id: lote.id, itens: Object.fromEntries(pedidos.map((p) => [p.custom_id, { ed: p.ed, links: p.links }])) };
+  await salvarEstado();
+  console.log(`\nLote ${lote.id} enviado com ${pedidos.length} informativo(s). Esperando até ${ESPERA_MIN} minutos…`);
+  const limite = Date.now() + ESPERA_MIN * 60e3;
+  while (!(await coletarLote()) && Date.now() < limite) await new Promise((ok) => setTimeout(ok, 60e3));
+  if (estado._lote) console.log('O lote não terminou a tempo; a rodada de coleta das 8h grava os rascunhos.');
+}
+
+await salvarEstado();
 console.log(`\nFim. ${falhas} falha(s).`);
