@@ -7,14 +7,17 @@ resumo: >-
   começam a rever como experiência do passado.
 imagem: /imagens/obiter/elmo-casco-rainha-natureza-morta.jpg
 descricao_imagem: >-
-  Natureza-morta: sobre uma mesa de madeira coberta por um pano creme, um elmo grego de bronze com penacho, deitado de lado, um casco de tartaruga e uma peça de xadrez da rainha pintada de vermelho, diante de uma parede azul-petróleo escura e de uma janela à esquerda.
+  Natureza-morta: sobre uma mesa de madeira coberta por um pano creme, um elmo
+  grego de bronze com penacho, deitado de lado, um casco de tartaruga e uma peça
+  de xadrez da rainha pintada de vermelho, diante de uma parede azul-petróleo
+  escura e de uma janela à esquerda.
 data: 2026-12-12
 atualizado: 2026-12-12
 rascunho: false
 ---
 Uma mudança nas regras globais de uma plataforma digital atinge, no mesmo instante, um usuário em Brasília e outro em Lisboa. O oceano que separa as duas cidades tornou-se irrelevante para as empresas que estabelecem seus próprios termos. Para o legislador brasileiro, contudo, o Atlântico ainda parece consideravelmente largo.
 
-No célebre paradoxo de Zenão de Eleia, Aquiles, o mais veloz dos guerreiros gregos, concede à tartaruga uma vantagem na largada. Para alcançá-la, precisa primeiro chegar ao ponto de onde ela partiu. Nesse intervalo, a tartaruga já terá avançado um pouco mais. Quando Aquiles percorrer essa nova distância, outra, ainda menor, estará à sua espera. E assim, ao infinito.
+No paradoxo de Zenão de Eleia, Aquiles, o mais veloz dos guerreiros gregos, concede à tartaruga uma vantagem na largada. Para alcançá-la, precisa primeiro chegar ao ponto de onde ela partiu. Nesse intervalo, a tartaruga já terá avançado um pouco mais. Quando Aquiles percorrer essa nova distância, outra, ainda menor, estará à sua espera. E assim, ao infinito.
 
 O Congresso Nacional brasileiro faz, por vezes, o papel de Aquiles. Concede aos países do chamado Primeiro Mundo a vantagem de legislar primeiro sobre problemas que afetam simultaneamente a comunidade global. Aguarda que formulem suas respostas, observa os resultados, estuda a conveniência de incorporá-las ao nosso ordenamento e, quando finalmente se dispõe a fazê-lo, encontra o legislador estrangeiro às voltas com a geração seguinte de problemas.
 
