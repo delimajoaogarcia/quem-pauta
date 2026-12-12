@@ -53,6 +53,9 @@ const decisis = defineCollection({
   schema: z.object({
     titulo: z.string(),
     resumo: z.string(),
+    imagem: vazio(z.string().optional()), // foto em /public/imagens, com licença aberta (ver instagram/LEIA-ME.md)
+    descricao_imagem: vazio(z.string().optional()), // texto alternativo, para leitores de tela
+    credito_imagem: vazio(z.string().optional()), // ex.: Foto: Nome/Agência Brasil (obrigatório quando há foto)
     tribunal: z.enum(['STF', 'STJ', 'TSE', 'TCU', 'CJF', 'CNJ', 'CNMP']), // tribunal ou conselho
     publicacao: vazio(z.string().optional()), // ex.: Informativo STF, Boletim de Jurisprudência
     edicao: vazio(z.coerce.string().optional()), // número da edição

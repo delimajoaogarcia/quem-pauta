@@ -17,6 +17,9 @@ fontes:
   - nome: Documento da edição (PDF)
     url: https://scon.stj.jus.br/SCON/GetPDFINFJ?edicao=0912
 rascunho: false
+imagem: /imagens/textos/stj-predio-aereo.jpg
+credito_imagem: 'Foto: Rafa Neddermeyer/Agência Brasil'
+descricao_imagem: 'Vista aérea do prédio do Superior Tribunal de Justiça, em Brasília'
 ---
 <!-- LACUNAS para o revisor (não aparece no site):
 O informativo traz só a data de 1/12/2026, sem período coberto; campo periodo deixado vazio. No habeas data (HD 649-DF), o informativo não diz expressamente o desfecho processual (por exemplo, extinção do processo); o texto se limita a dizer quem deve figurar como autoridade. O informativo não expande as siglas PIS e Cofins. O julgado sobre bem de família em embargos à execução fiscal foi excluído porque o informativo o classifica só como direito civil, embora envolva execução fiscal; o julgado sobre medida socioeducativa (direito da criança e do adolescente) também foi excluído; revisor pode reavaliar. O julgado da Segunda Seção sobre competência da Justiça Federal (Tema 1449) cita a Constituição, mas está classificado só como processual civil. O Tema 1489 é apenas a admissão do caso, sem tese.

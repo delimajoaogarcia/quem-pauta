@@ -15,6 +15,9 @@ fontes:
   - nome: TCU, Boletim de Jurisprudência nº 613
     url: https://contas.tcu.gov.br/egestao/ObterDocumentoSisdoc?codArqCatalogado=34163777
 rascunho: false
+imagem: /imagens/textos/tcu-fachada.jpg
+credito_imagem: 'Foto: Valter Campanato/Agência Brasil'
+descricao_imagem: 'Sede do Tribunal de Contas da União, em Brasília'
 ---
 <!-- LACUNAS para o revisor (não aparece no site):
 O boletim informa apenas as sessões (17 e 18 de novembro de 2026), sem a data exata de cada acórdão, e não diz se as decisões foram unânimes ou por maioria. A contagem usou acórdãos (8) como julgados; a edição tem 10 enunciados, pois os Acórdãos 3156/2026 e 5469/2026 aparecem duas vezes cada. Os enunciados de processo interno do TCU e os que aplicam regras penais ou civis à prescrição e à representação processual foram tratados como direito público por se referirem ao controle externo; o revisor pode conferir. Nenhuma manchete do portal se refere aos julgados desta edição. O próprio boletim avisa que os enunciados não são resumo oficial das decisões.
