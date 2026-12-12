@@ -6,24 +6,25 @@ destaque: China
 resumo: >-
   A China informou em 12 de dezembro de 2026 que convocou a GM e outras
   montadoras estadunidenses pelo projeto que barra carros chineses nos Estados
-  Unidos. O texto passou na Câmara em 9 de dezembro, com apoio das
-  próprias montadoras, e está parado no Senado, onde o senador Rand Paul
-  bloqueou a votação acelerada, segundo o Investing.com.
+  Unidos. O texto passou na Câmara em 9 de dezembro, com apoio das próprias
+  montadoras, e está parado no Senado, onde o senador Rand Paul bloqueou a
+  votação acelerada, segundo o Investing.com.
 editoria: Análise
 regiao: Ásia e Oceania
-data: '2026-12-12T12:45'
+data: 2026-12-12T12:45
+atualizado: 2026-12-12
 fontes:
   - nome: >-
       Xinhua, nota sobre a resposta do porta-voz do Ministério do Comércio da
       China, em chinês (12 de dezembro de 2026)
     url: https://www.news.cn/fortune/20261212/1a2b68eb23c6448e905ed5a2ed42b4e8/c.html
   - nome: >-
-      Congress.gov, H.R. 8730, Connected Vehicle Security Act of 2026: todas
-      as ações
+      Congress.gov, H.R. 8730, Connected Vehicle Security Act of 2026: todas as
+      ações
     url: https://www.congress.gov/bill/119th-congress/house-bill/8730/all-actions
   - nome: >-
-      Congress.gov, H.R. 8730: texto aprovado pela Câmara (Engrossed in House,
-      9 de dezembro de 2026)
+      Congress.gov, H.R. 8730: texto aprovado pela Câmara (Engrossed in House, 9
+      de dezembro de 2026)
     url: https://www.congress.gov/bill/119th-congress/house-bill/8730/text
   - nome: >-
       American Automotive Policy Council, AAPC Statement on Connected Vehicle
@@ -44,14 +45,14 @@ fontes:
       de 2026)
     url: https://www.globaltimes.cn/page/202612/1376111.shtml
   - nome: >-
-      Investing.com (via Yahoo News), China summons GM, other US automakers
-      over bill to ban Chinese connected vehicles (12 de dezembro de 2026)
+      Investing.com (via Yahoo News), China summons GM, other US automakers over
+      bill to ban Chinese connected vehicles (12 de dezembro de 2026)
     url: https://www.yahoo.com/news/politics/articles/china-summons-gm-other-us-130000411.html
   - nome: >-
       AP (reproduzida pela PBS), trecho "Senate punts bill to permanently ban
       Chinese cars until after midterms" (30 de setembro de 2026)
     url: https://www.pbs.org/newshour/politics/watch-live-data-center-bill-falls-short-as-senate-holds-final-votes-before-the-midterms
-rascunho: true
+rascunho: false
 ---
 O Ministério do Comércio da China informou em 12 de dezembro de 2026 que convocou a General Motors (GM) e outras montadoras estadunidenses para uma conversa. O motivo é um projeto de lei em votação no Congresso dos Estados Unidos, a Lei de Segurança de Veículos Conectados de 2026 (Connected Vehicle Security Act of 2026), que fecha o mercado do país aos carros chineses e a programas e equipamentos chineses de conexão dos veículos à internet.
 
