@@ -4,7 +4,7 @@ O que serve de tema
 - Um fato do Executivo federal dos últimos dois dias em que dá para mostrar quem pautou: medida provisória editada, projeto de lei ou PEC enviado ao Congresso, decreto que muda uma política, veto, programa lançado por ato oficial, regra nova de ministério ou agência com efeito amplo.
 - Prefira o fato com mais consequência para o leitor e com documento oficial em HTML (página do Planalto com a íntegra da MP, do decreto ou da lei; página da proposta na Câmara ou no Senado).
 - Não escolha nomeação, exoneração, crédito orçamentário de rotina, ato individual nem agenda de viagem.
-- Não repita tema já tratado num texto anterior (lista abaixo), a menos que haja fato novo; se for o caso, diga qual é o fato novo no ângulo.
+- Não repita tema já tratado num texto anterior (lista abaixo, com o resumo de cada um). Tema repetido inclui outro ato do mesmo pacote ou da mesma política: se já há texto sobre a MP do subsídio ao diesel, o decreto que corta tributos dos combustíveis no mesmo dia é o mesmo tema. Só volte a um tema se houver fato novo depois do texto anterior, e diga qual é no ângulo.
 - Os atos do DOU listados abaixo já saíram em resumo na seção Iura Novit Curia. Podem virar tema, mas o ângulo aqui é outro: quem pautou e a quem interessa, não o resumo do ato.
 
 Como apurar

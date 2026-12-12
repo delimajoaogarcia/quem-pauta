@@ -104,7 +104,7 @@ async function textosAnteriores() {
     const md = await fs.readFile(path.join(PASTA_TEXTOS, n), 'utf8');
     const t = campo(md, 'titulo');
     const data = /^data:\s*'?([\d-]+)/m.exec(md)?.[1] ?? '';
-    out.push(`- ${data} ${t ?? n}`);
+    out.push(`- ${data} ${t ?? n}${campo(md, 'resumo') ? ` | Resumo: ${campo(md, 'resumo')}` : ''}`);
   }
   return out.sort().reverse().slice(0, 40);
 }
