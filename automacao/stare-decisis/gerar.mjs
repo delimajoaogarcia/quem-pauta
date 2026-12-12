@@ -13,6 +13,7 @@ import { fileURLToPath } from 'node:url';
 import Anthropic from '@anthropic-ai/sdk';
 import { parse } from 'node-html-parser';
 import { extractText, getDocumentProxy } from 'unpdf';
+import { carregarVerbetes, instrucaoGlossario, ajustarLinksGlossario, termosSemLink, semLinks, ehLinkDoGlossario } from '../glossario.mjs';
 
 const AQUI = path.dirname(fileURLToPath(import.meta.url));
 const RAIZ = path.resolve(AQUI, '../..');
@@ -280,9 +281,10 @@ async function gerarTexto(client, sistema, edicao, doc) {
   throw ultimoErro;
 }
 
-// Remove links que não estão no documento oficial (o modelo não pode inventar endereço)
+// Remove links que não estão no documento oficial (o modelo não pode inventar endereço).
+// Links de glossário passam, depois de conferidos em ajustarLinksGlossario (../glossario.mjs).
 function limparLinks(texto, permitidos) {
-  return texto.replace(/\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/g, (m, rotulo, url) => (permitidos.has(url) ? m : rotulo));
+  return texto.replace(/\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/g, (m, rotulo, url) => (permitidos.has(url) || ehLinkDoGlossario(url) ? m : rotulo));
 }
 
 const yaml = (v) => JSON.stringify(v ?? ''); // string JSON é YAML válido
@@ -296,10 +298,19 @@ async function gravarRascunho(edicao, r, doc) {
   try { await fs.access(arquivo); console.log(`   já existe ${nome}.md, não sobrescrevo`); return; } catch {}
   const fontes = [{ nome: `${edicao.tribunal}, ${r.publicacao || edicao.publicacao}${num ? ` nº ${num}` : ''}`, url: edicao.pagina }];
   if (edicao.url !== edicao.pagina) fontes.push({ nome: 'Documento da edição (PDF)', url: edicao.url });
-  const lacunas = r.lacunas?.trim() ? `\n<!-- LACUNAS para o revisor (não aparece no site):\n${r.lacunas.replace(/-->/g, '—>')}\n-->\n` : '';
+  const glossario = ajustarLinksGlossario(r.texto, verbetes);
+  const texto = limparLinks(glossario.texto, permitidos).trim();
+  const semLink = termosSemLink(texto, verbetes);
+  console.log(`   glossário: ${glossario.linkados.length} verbetes linkados${glossario.tirados.length ? `, ${glossario.tirados.length} links tirados` : ''}`);
+  const notaGlossario = [
+    `GLOSSÁRIO: verbetes linkados: ${glossario.linkados.join(', ') || 'nenhum'}`,
+    ...(glossario.tirados.length ? [`Links de glossário tirados: ${glossario.tirados.join('; ')}`] : []),
+    ...(semLink.length ? [`Termos com verbete que aparecem sem link (conferir se é o mesmo sentido): ${semLink.map((v) => v.termo).join(', ')}`] : []),
+  ].join('\n');
+  const lacunas = `\n<!-- ${r.lacunas?.trim() ? `LACUNAS para o revisor (não aparece no site):\n${r.lacunas.replace(/-->/g, '—>')}\n\n` : 'Para o revisor (não aparece no site):\n'}${notaGlossario}\n-->\n`;
   const md = `---
-titulo: ${yaml(r.titulo)}
-resumo: ${yaml(r.resumo)}
+titulo: ${yaml(semLinks(r.titulo))}
+resumo: ${yaml(semLinks(r.resumo))}
 tribunal: ${edicao.tribunal}
 publicacao: ${yaml(r.publicacao || edicao.publicacao)}
 edicao: ${yaml(num)}
@@ -310,7 +321,7 @@ ${fontes.map((f) => `  - nome: ${yaml(f.nome)}\n    url: ${yaml(f.url)}`).join('
 rascunho: true
 ---
 ${lacunas}
-${limparLinks(r.texto, permitidos).trim()}
+${texto}
 `;
   await fs.mkdir(PASTA_TEXTOS, { recursive: true });
   await fs.writeFile(arquivo, md);
@@ -320,7 +331,8 @@ ${limparLinks(r.texto, permitidos).trim()}
 // ---------- rodada ----------
 
 const estado = JSON.parse(await fs.readFile(ARQ_ESTADO, 'utf8').catch(() => '{}'));
-const sistema = await fs.readFile(path.join(AQUI, 'sistema.md'), 'utf8');
+const verbetes = await carregarVerbetes(RAIZ);
+const sistema = (await fs.readFile(path.join(AQUI, 'sistema.md'), 'utf8')) + instrucaoGlossario(verbetes);
 const client = MODO === 'gerar' ? new Anthropic() : null;
 let falhas = 0;
 const salvarEstado = async () => { if (MODO === 'gerar') await fs.writeFile(ARQ_ESTADO, JSON.stringify(estado, null, 2) + '\n'); };

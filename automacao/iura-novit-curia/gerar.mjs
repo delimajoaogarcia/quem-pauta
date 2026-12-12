@@ -14,7 +14,9 @@
 //  2. Triagem com IA (Fable 5.2): escolhe, para cada espécie que saiu no dia, pelo menos o ato mais relevante,
 //     com o filtro de direito público do Sistema e o destaque nos portais oficiais.
 //  3. Redação com IA (Fable 5.2) dos atos escolhidos. A lista "Também no DOU do dia" é montada pelo código,
-//     com número, ementa e link de todo o resto que passou pela etapa 1.
+//     com número, ementa e link de todo o resto que passou pela etapa 1. O texto linka a primeira
+//     ocorrência de cada termo que tem verbete no glossário do site (lista no fim do Sistema), e o
+//     código confere esses links (ver ../glossario.mjs).
 
 import fs from 'node:fs/promises';
 import path from 'node:path';
@@ -22,6 +24,7 @@ import { fileURLToPath } from 'node:url';
 import Anthropic from '@anthropic-ai/sdk';
 import { unzipSync, strFromU8 } from 'fflate';
 import { parse } from 'node-html-parser';
+import { carregarVerbetes, instrucaoGlossario, ajustarLinksGlossario, termosSemLink, semLinks, ehLinkDoGlossario } from '../glossario.mjs';
 
 const AQUI = path.dirname(fileURLToPath(import.meta.url));
 const RAIZ = path.resolve(AQUI, '../..');
@@ -250,7 +253,8 @@ if (!candidatos.length) { console.log('Nenhum ato normativo no dia; nenhum rascu
 
 const client = new Anthropic();
 const triagem = await fs.readFile(path.join(AQUI, 'triagem.md'), 'utf8');
-const sistema = await fs.readFile(path.join(AQUI, 'sistema.md'), 'utf8');
+const verbetes = await carregarVerbetes(RAIZ);
+const sistema = (await fs.readFile(path.join(AQUI, 'sistema.md'), 'utf8')) + instrucaoGlossario(verbetes);
 const noticias = await manchetes();
 
 // Etapa 2: triagem
@@ -273,8 +277,17 @@ const r = await chamar(client, sistema,
   `${EDICAO}. Leitura do dia: ${LEITURA_DO_DIA}\n\nLinks permitidos:\n${[...links].join('\n')}\n\nManchetes recentes nos portais oficiais:\n${manchetesTexto}\n\n${integra}`,
   ESQUEMA_TEXTO, 16000);
 
-// Links fora da lista permitida saem do texto (fica só o texto do link)
-const texto = r.texto.replace(/\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/g, (m, t, u) => (links.has(u) ? m : t));
+// Links de glossário conferidos (verbete existe, só o primeiro uso, fora de subtítulos);
+// os demais links fora da lista permitida saem do texto (fica só o texto do link)
+const glossario = ajustarLinksGlossario(r.texto, verbetes);
+const texto = glossario.texto.replace(/\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/g, (m, t, u) => (links.has(u) || ehLinkDoGlossario(u) ? m : t));
+const semLink = termosSemLink(texto, verbetes);
+console.log(`   glossário: ${glossario.linkados.length} verbetes linkados${glossario.tirados.length ? `, ${glossario.tirados.length} links tirados` : ''}`);
+const notaGlossario = [
+  `GLOSSÁRIO: verbetes linkados: ${glossario.linkados.join(', ') || 'nenhum'}`,
+  ...(glossario.tirados.length ? [`Links de glossário tirados: ${glossario.tirados.join('; ')}`] : []),
+  ...(semLink.length ? [`Termos com verbete que aparecem sem link (conferir se é o mesmo sentido): ${semLink.map((v) => v.termo).join(', ')}`] : []),
+].join('\n');
 
 // "Também no DOU do dia": o resto do filtro de tipo, montado pelo código
 const resto = candidatos.filter((a) => !selecionados.includes(a) && !selecionados.some((s) => s.id === a.id));
@@ -289,8 +302,8 @@ const fontes = [
 ];
 const md = [
   '---',
-  `titulo: ${yaml(r.titulo)}`,
-  `resumo: ${yaml(r.resumo)}`,
+  `titulo: ${yaml(semLinks(r.titulo))}`,
+  `resumo: ${yaml(semLinks(r.resumo))}`,
   `edicao: ${yaml(EDICAO)}`,
   'especies:',
   ...[...new Set(selecionados.map((a) => a.especie))].map((e) => `  - ${yaml(e)}`),
@@ -300,7 +313,7 @@ const md = [
   'rascunho: true',
   '---',
   '',
-  r.lacunas?.trim() ? `<!--\nLACUNAS (para o revisor; não aparece no site):\n${r.lacunas.trim()}\n-->\n` : '',
+  `<!--\n${r.lacunas?.trim() ? `LACUNAS (para o revisor; não aparece no site):\n${r.lacunas.trim().replace(/-->/g, '—>')}\n\n` : ''}${notaGlossario}\n-->\n`,
   texto.trim() + lista,
   '',
 ].join('\n');

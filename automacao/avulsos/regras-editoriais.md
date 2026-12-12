@@ -68,6 +68,7 @@ Cópia das seções 1 a 8 de regras-editoriais.md (arquivos do projeto no Claude
 - O resumo é literal, sem metáforas, e compreensível para quem não leu o texto.
 - Atos sem conteúdo público (liminar ou despacho sem teor divulgado) ficam fora do texto e vão para LACUNAS.
 - **Gentílico "estadunidense"** (sobretudo nas Notas verbais): para os Estados Unidos, sempre "estadunidense", nunca "americano", "norte-americano", "dos EUA" ou equivalentes, inclusive ao traduzir "American" ou "North American"; nos compostos também (sino-estadunidense, russo-estadunidense). O nome do país continua "Estados Unidos". Ficam de fora os nomes próprios (OEA, American Airlines, Copa América), o sentido continental (latino-americano, sul-americano, interamericano, e norte-americano quando inclui Canadá e México) e as citações de textos já publicados em português.
+- **Links para o glossário:** na primeira ocorrência de um termo que tem verbete publicado no glossário do site (arquivos em `src/content/glossario/` do repositório), usado no mesmo sentido do verbete, o texto linka o verbete em `https://quempauta.com.br/glossario/<nome-do-arquivo>/`. Só o primeiro uso de cada termo leva link. Não há link no título, no destaque, no resumo, nos subtítulos, em citações nem em FONTES. O link não substitui a explicação do termo na primeira menção. Termo sem verbete fica sem link; nunca se inventa endereço de glossário.
 - **Tamanho:** no máximo 900 palavras. Contagem antes de publicar, com ordem fixa de cortes: primeiro calendário e rodízios, depois contexto internacional, depois projeções de longo prazo.
 
 ## 7. Campos do frontmatter
@@ -90,6 +91,7 @@ Ao entregar, Claude diz o que passou e o que não passou.
 - [ ] Critério declarado ao destacar itens de uma lista.
 - [ ] Toda lei citada nas fontes; toda fonte lida listada em FONTES, com a primária primeiro.
 - [ ] No máximo 900 palavras.
+- [ ] Links do glossário: primeira ocorrência de cada termo com verbete linkada, uma vez só, no mesmo sentido do verbete; nenhum link para verbete inexistente nem no título, destaque, resumo ou subtítulos (seção 6).
 - [ ] Quem ocupa hoje cada cargo; identificação de toda pessoa nomeada.
 - [ ] Resultado registrado de sessões virtuais.
 - [ ] Números-chave conferidos na fonte primária; o que só tem fonte secundária apontado a João.
