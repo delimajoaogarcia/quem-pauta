@@ -9,7 +9,7 @@ data: 2026-12-12
 atualizado: 2026-12-12
 rascunho: false
 ---
-![Aquiles, de capacete e escudo, corre sobre uma linha azul-petróleo atrás de uma tartaruga; ao fundo, uma rainha do xadrez corre sem sair do lugar junto a uma árvore, diante do mar, enquanto mãos digitais translúcidas entortam a pista e um rolo de termos de uso desce do céu.](/imagens/obiter/aquiles-tartaruga-rainha-vermelha.webp)
+![Natureza-morta: sobre uma mesa de madeira coberta por um pano creme, um elmo grego de bronze com penacho, deitado de lado, um casco de tartaruga e uma peça de xadrez da rainha pintada de vermelho, diante de uma parede azul-petróleo escura e de uma janela à esquerda.](/imagens/obiter/elmo-casco-rainha-natureza-morta.webp)
 
 *Ilustração gerada com o Nano Banana, do Google.*
 
