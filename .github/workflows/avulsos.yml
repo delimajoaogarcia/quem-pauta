@@ -67,6 +67,8 @@ jobs:
           echo "Com tema, escolha um Poder (Executivo, Legislativo ou Judiciário) em vez de 'todos'." >> "$GITHUB_STEP_SUMMARY"
           exit 1
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}   # a ponta do branch, para ver o rascunho que o Poder anterior acabou de gravar
       - uses: actions/setup-node@v4
         with:
           node-version: 22
