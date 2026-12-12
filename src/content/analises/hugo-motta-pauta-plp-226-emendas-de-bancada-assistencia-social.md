@@ -1,15 +1,18 @@
 ---
-titulo: Hugo Motta pauta PLP 226, que permite dividir emenda de bancada na assistência social
+titulo: >-
+  Hugo Motta pauta PLP 226, que permite dividir emenda de bancada na assistência
+  social
 destaque: Hugo Motta
 resumo: >-
   O PLP 226/2025 está na pauta do Plenário da Câmara de 14 de dezembro de 2026,
-  definida pelo presidente da Casa, Hugo Motta, em regime de urgência. Segundo
-  o parecer do relator, Daniel Agrobom, o projeto permite repartir uma emenda
-  de bancada estadual entre fundos de assistência social de vários municípios,
-  sem o valor mínimo por parte, como a lei já permite na saúde.
+  definida pelo presidente da Casa, Hugo Motta, em regime de urgência. Segundo o
+  parecer do relator, Daniel Agrobom, o projeto permite repartir uma emenda de
+  bancada estadual entre fundos de assistência social de vários municípios, sem
+  o valor mínimo por parte, como a lei já permite na saúde.
 editoria: Análise
 poder: Legislativo
-data: '2026-12-12T12:30'
+data: 2026-12-12T12:30
+atualizado: 2026-12-12
 fontes:
   - nome: Câmara dos Deputados, ficha de tramitação do PLP 226/2025
     url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2579088
@@ -24,8 +27,8 @@ fontes:
       novembro de 2026 (PDF)
     url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3196936
   - nome: >-
-      Câmara dos Deputados, requerimentos apresentados ao PLP 226/2025
-      (urgência e retirada de pauta)
+      Câmara dos Deputados, requerimentos apresentados ao PLP 226/2025 (urgência
+      e retirada de pauta)
     url: https://www.camara.leg.br/proposicoesWeb/prop_requerimentos?idProposicao=2579088
   - nome: Câmara dos Deputados, REQ 2.994/2026, requerimento de urgência (PDF)
     url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3132962
@@ -48,12 +51,12 @@ fontes:
       e 183)
     url: https://www2.camara.leg.br/legin/fed/rescad/1989/resolucaodacamaradosdeputados-17-21-setembro-1989-320110-normaatualizada-pl.html
   - nome: >-
-      Câmara dos Deputados, Constituição Federal, texto atualizado (arts. 65, 66,
-      69 e 166, § 12)
+      Câmara dos Deputados, Constituição Federal, texto atualizado (arts. 65,
+      66, 69 e 166, § 12)
     url: https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html
   - nome: Senado Federal, Comissão Diretora (composição da Mesa)
     url: https://www25.senado.leg.br/web/senadores/comissao-diretora
-rascunho: true
+rascunho: false
 ---
 O Plenário da Câmara dos Deputados tem na pauta da sessão de 14 de dezembro de 2026, às 18h, o projeto de lei complementar (PLP) 226/2025. Ele muda uma regra das **emendas de bancada estadual**, as emendas ao Orçamento da União apresentadas em conjunto pelos deputados e senadores de cada estado. O projeto esteve na pauta das sessões de 8 a 11 de dezembro e não foi votado.
 
