@@ -129,27 +129,6 @@ const FONTES = {
     }).filter(Boolean);
   },
 
-  // TSE: página anual com a lista de edições (PDF)
-  async tse() {
-    const ano = new Date().getFullYear();
-    const pag = `https://www.tse.jus.br/jurisprudencia/informativo-tse/informativos-de-jurisprudencia-do-tse-infojur-tse-ano-${ano - 1998}-${ano}`;
-    const d = await baixar(pag);
-    const html = parse(decodificar(d));
-    const itens = html.querySelectorAll('a')
-      .map((a) => ({ href: absoluto(a.getAttribute('href') ?? '', d.url), texto: a.text.trim() }))
-      .filter((a) => a.href && a.href.includes('/informativo-tse/arquivos/'));
-    const vistos = new Set();
-    const lista = [];
-    for (const a of itens) {
-      if (vistos.has(a.href)) continue;
-      vistos.add(a.href);
-      const num = /n[º°o.]*\s*(\d+)/i.exec(a.texto)?.[1] ?? /no?-?(\d+)/i.exec(a.href.split('/').pop())?.[1];
-      lista.push({ id: a.href, tribunal: 'TSE', publicacao: 'Informativo TSE', edicao: num ? String(Number(num)) : '', url: a.href, pagina: a.href });
-    }
-    // a página lista da mais antiga para a mais recente
-    return lista.reverse();
-  },
-
   // TCU: Boletim de Jurisprudência, listado no portal com links para PDF
   async tcu() {
     const d = await baixar('https://portal.tcu.gov.br/jurisprudencia');
@@ -217,7 +196,6 @@ const ESQUEMA = {
 const NOTICIAS = {
   STF: 'https://noticias.stf.jus.br/',
   STJ: 'https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Ultimas-noticias.aspx',
-  TSE: 'https://www.tse.jus.br/comunicacao/noticias',
   TCU: 'https://portal.tcu.gov.br/imprensa/noticias',
   CJF: 'https://www.cjf.jus.br/cjf/noticias',
   CNJ: 'https://www.cnj.jus.br/noticias/',

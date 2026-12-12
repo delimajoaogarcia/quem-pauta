@@ -53,7 +53,7 @@ Na tela nova do Cloudflare (Workers & Pages › Create application › From Git 
 
 ## *Stare decisis* (automação)
 
-Seção de informativos de jurisprudência do STF, STJ, TSE, TCU, CJF (TNU), CNJ e CNMP, em `src/content/decisis/`, com página em `/stare-decisis`. Os rascunhos são gerados sozinhos:
+Seção de informativos de jurisprudência do STF, STJ, TCU, CJF (TNU), CNJ e CNMP, em `src/content/decisis/`, com página em `/stare-decisis`. Os rascunhos são gerados sozinhos:
 
 - `.github/workflows/stare-decisis.yml` roda de segunda a sexta às 7h (Brasília; às 8h, só coleta o lote da Batch API se ele ainda não tiver terminado) e também pela aba **Actions › Stare decisis › Run workflow** (modo `verificar` só lista o que encontraria, sem gastar nada).
 - `automacao/stare-decisis/gerar.mjs` verifica cada fonte oficial, baixa as edições novas (HTML ou PDF), extrai o texto e chama a API da Anthropic num lote da Batch API, que custa metade (`claude-fable-5-2`, esforço médio, Sistema com cache; se a resposta vier vazia, tenta de novo e depois usa o `claude-opus-5-5`). Grava um arquivo por edição com `rascunho: true`. Links que não estão no documento oficial são removidos do texto.
