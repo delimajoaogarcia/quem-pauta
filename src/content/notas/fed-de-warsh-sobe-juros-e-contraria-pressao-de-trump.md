@@ -51,6 +51,9 @@ fontes:
       persistent inflation (10 de dezembro de 2026)
     url: https://www.globaltimes.cn/page/202612/1375967.shtml
 rascunho: false
+imagem: /imagens/textos/kevin-warsh.jpg
+credito_imagem: 'Foto: Federal Reserve (domínio público)'
+descricao_imagem: 'Retrato oficial de Kevin Warsh, presidente do Federal Reserve'
 ---
 ## Quem pautou
 

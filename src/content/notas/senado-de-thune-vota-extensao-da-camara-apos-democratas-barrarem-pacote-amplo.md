@@ -66,6 +66,9 @@ fontes:
       war? (22 de novembro de 2026)
     url: https://www.aljazeera.com/news/2026/11/22/us-congress-helped-end-the-vietnam-war-can-it-stop-the-iran
 rascunho: false
+imagem: /imagens/textos/john-thune.jpg
+credito_imagem: 'Foto: Estúdio Fotográfico do Senado dos EUA (domínio público)'
+descricao_imagem: 'Retrato oficial do senador John Thune'
 ---
 Os republicanos estão nas últimas semanas no controle do Congresso estadunidense: depois da vitória democrata nas eleições de meio de mandato de novembro, a nova legislatura assume em 3 de janeiro com maioria democrata nas duas Casas. Nessa transição venceu, à meia-noite de sexta-feira, 11 de dezembro de 2026 (2h de sábado em Brasília), o prazo fixado pelo próprio Congresso em setembro para garantir dinheiro ao governo federal.
 

@@ -49,6 +49,20 @@ content:
         description: Aparece nos cartões da página inicial e da seção.
         type: text
         required: true
+      - name: imagem
+        label: Foto
+        description: Aparece no topo do texto e, reduzida, nos cartões da página inicial e da seção. Só foto com licença aberta (Câmara, Senado, Agência Brasil ou foto oficial em domínio público), com o crédito abaixo.
+        type: image
+        options:
+          media: imagens
+      - name: credito_imagem
+        label: Crédito da foto
+        description: 'Ex.: Foto: Marcelo Camargo/Agência Brasil.'
+        type: string
+      - name: descricao_imagem
+        label: Descrição da foto
+        description: O que a foto mostra, para leitores de tela.
+        type: text
       - name: editoria
         label: Editoria
         type: select
@@ -133,6 +147,20 @@ content:
         description: Aparece nos cartões da página inicial e da seção.
         type: text
         required: true
+      - name: imagem
+        label: Foto
+        description: Aparece no topo do texto e, reduzida, nos cartões da página inicial e da seção. Só foto com licença aberta (Câmara, Senado, Agência Brasil ou foto oficial em domínio público), com o crédito abaixo.
+        type: image
+        options:
+          media: imagens
+      - name: credito_imagem
+        label: Crédito da foto
+        description: 'Ex.: Foto: Marcelo Camargo/Agência Brasil.'
+        type: string
+      - name: descricao_imagem
+        label: Descrição da foto
+        description: O que a foto mostra, para leitores de tela.
+        type: text
       - name: editoria
         label: Editoria
         type: select
@@ -289,6 +317,20 @@ content:
         description: Aparece nos cartões da seção.
         type: text
         required: true
+      - name: imagem
+        label: Foto
+        description: Aparece no topo do texto e, reduzida, nos cartões da página inicial e da seção. Só foto com licença aberta (Câmara, Senado, Agência Brasil ou foto oficial em domínio público), com o crédito abaixo.
+        type: image
+        options:
+          media: imagens
+      - name: credito_imagem
+        label: Crédito da foto
+        description: 'Ex.: Foto: Marcelo Camargo/Agência Brasil.'
+        type: string
+      - name: descricao_imagem
+        label: Descrição da foto
+        description: O que a foto mostra, para leitores de tela.
+        type: text
       - name: edicao
         label: Edição do DOU
         description: 'Ex.: DOU de 10/12/2026, Seção 1.'

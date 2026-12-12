@@ -5,6 +5,7 @@ const { item, base = '/avulsos' } = Astro.props; // base: /avulsos ou /notas-ver
 const a = item.data;
 ---
 <article class="qp-card">
+  {a.imagem && <a class="qp-card-foto" href={`${base}/${item.id}`} tabindex="-1" aria-hidden="true"><img src={a.imagem} alt="" width="640" height="360" loading="lazy" /></a>}
   <small><Etiqueta poder={a.poder} regiao={a.regiao} editoria={a.editoria} /></small>
   <a href={`${base}/${item.id}`}><h3>{a.titulo}</h3></a>
   <p>{a.atualizado ? `Atualizado em ${dataBR(a.atualizado)}` : dataBR(a.data)}</p>

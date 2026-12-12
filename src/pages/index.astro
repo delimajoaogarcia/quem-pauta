@@ -75,6 +75,7 @@ const [novo, ...outros] = videos;
       <header><h2><em>Iura Novit Curia</em></h2><a href="/iura-novit-curia">Todas as edições</a></header>
       <div class="qp-grade">{iura.slice(0, 3).map((item) => (
         <article class="qp-card">
+          {item.data.imagem && <a class="qp-card-foto" href={`/iura-novit-curia/${item.id}`} tabindex="-1" aria-hidden="true"><img src={item.data.imagem} alt="" width="640" height="360" loading="lazy" /></a>}
           <small><span class="qp-etiqueta">{item.data.edicao ?? 'DOU'}</span></small>
           <a href={`/iura-novit-curia/${item.id}`}><h3>{item.data.titulo}</h3></a>
           <p>{item.data.atualizado ? `Atualizado em ${dataBR(item.data.atualizado)}` : dataBR(item.data.data)}</p>
