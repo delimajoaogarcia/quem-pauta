@@ -13,10 +13,11 @@ export const SITE = {
   email: 'contato@quempauta.com.br',
 };
 
-type Video = { dailymotion?: string; youtube?: string; capa?: string };
+type Video = { dailymotion?: string; youtube?: string; capa?: string; arquivo?: string };
 // Link do vídeo na plataforma, ou null se o vídeo ainda não foi publicado
 export const playerDe = (v: Video) =>
-  v.dailymotion ? `https://www.dailymotion.com/video/${v.dailymotion}`
+  v.arquivo ? v.arquivo
+  : v.dailymotion ? `https://www.dailymotion.com/video/${v.dailymotion}`
   : v.youtube ? `https://www.youtube.com/watch?v=${v.youtube}`
   : null;
 // Endereço para o <iframe>, ou null se não der para incorporar (Dailymotion sem ID de player)

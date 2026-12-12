@@ -20,7 +20,9 @@ const outros = (await getCollection('videos')).filter((o) => o.id !== item.id)
   <article style="margin:var(--s7) 0">
     <div class="qp-chapeu">{player ? <>Vídeo{v.duracao && ` · ${v.duracao}`}</> : 'Em breve'}</div>
     <Titulo texto={v.titulo} destaque={v.titulo.split(' ').slice(-2).join(' ')} />
-    {embed
+    {v.arquivo
+      ? <video class="qp-video" src={v.arquivo} poster={capaDe(v)} controls preload="metadata" playsinline title={v.titulo}></video>
+      : embed
       ? <iframe class="qp-video" src={embed} title={v.titulo} allow="autoplay; fullscreen; picture-in-picture; web-share" allowfullscreen referrerpolicy="strict-origin-when-cross-origin" loading="lazy"></iframe>
       : player
       ? <a class="qp-video-capa qp-video-link" href={player} style={`background-image:url(${capaDe(v)})`} aria-label={`Assistir ${v.titulo} no Dailymotion`}><span class="qp-btn">▶ Assistir no Dailymotion</span></a>

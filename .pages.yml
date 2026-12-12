@@ -8,6 +8,11 @@ media:
     input: public/imagens
     output: /imagens
     extensions: [jpg, jpeg, png, webp, gif, svg]
+  - name: videos
+    label: Arquivos de vídeo
+    input: public/midia
+    output: /midia
+    extensions: [mp4]
   - name: thumbs
     label: Capas dos vídeos
     input: public/thumbs
@@ -477,6 +482,13 @@ content:
         label: Link do vídeo no Dailymotion
         description: Cole o link do vídeo (ex.: https://www.dailymotion.com/video/x9abcde ou https://dai.ly/x9abcde). Deixe vazio até o vídeo sair.
         type: string
+      - name: arquivo
+        label: Arquivo do vídeo (hospedado no site)
+        description: 'Envie o .mp4 com até 25 MB. Se preenchido, o vídeo toca no próprio site; o link do Dailymotion continua valendo como canal.'
+        type: file
+        options:
+          media: videos
+          extensions: [mp4]
       - name: duracao
         label: Duração
         description: Exemplo, 22 min

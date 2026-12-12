@@ -113,6 +113,7 @@ const videos = defineCollection({
     // aceita o id (x9abcde) ou o link inteiro (dailymotion.com/video/x9abcde, dai.ly/x9abcde)
     dailymotion: z.preprocess((v) => { if (typeof v !== 'string' || !v.trim()) return undefined; const m = v.match(/(?:dailymotion\.com\/(?:embed\/)?video\/|dai\.ly\/|[?&]video=)([a-zA-Z0-9]+)/); return m ? m[1] : v.trim(); }, z.string().optional()), // id do vídeo no Dailymotion, ex.: x9abcde (o que vem depois de /video/ no link)
     youtube: z.string().optional(), // alternativa: id do vídeo no YouTube
+    arquivo: vazio(z.string().optional()), // vídeo hospedado no próprio site, ex.: /midia/especies-legislativas.mp4 (até 25 MB)
     duracao: vazio(z.string().optional()),
     capa: vazio(z.string().optional()), // imagem em /public/thumbs; se vazio usa a da plataforma
     data: z.coerce.date(),
