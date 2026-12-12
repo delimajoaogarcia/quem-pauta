@@ -6,6 +6,8 @@ relacionados:
   - "Cláusula de desempenho"
   - "Fundo partidário"
   - "Federação partidária"
+  - "Janela partidária"
+  - "Fidelidade partidária"
 fontes:
   - nome: "Constituição Federal de 1988"
     url: "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"

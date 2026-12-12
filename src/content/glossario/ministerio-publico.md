@@ -7,6 +7,7 @@ relacionados:
   - "Procurador-geral da República"
   - "Conselho Nacional do Ministério Público"
   - "Ministério Público Federal"
+  - "Ação civil pública"
 fontes:
   - nome: "Constituição Federal de 1988"
     url: "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"

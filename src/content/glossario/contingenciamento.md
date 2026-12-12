@@ -5,6 +5,7 @@ definicao: "Congelamento temporário de despesas do orçamento quando a arrecada
 relacionados:
   - "Meta fiscal"
   - "Arcabouço fiscal"
+  - "Empenho"
 fontes:
   - nome: "Lei Complementar 101/2000 (Lei de Responsabilidade Fiscal)"
     url: "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp101.htm"

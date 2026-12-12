@@ -6,6 +6,7 @@ relacionados:
   - "Ordem do dia"
   - "Presidente da Câmara"
   - "Colégio de líderes"
+  - "Agenda"
 fontes:
   - nome: "Regimento Interno da Câmara dos Deputados (Resolução 17/1989)"
     url: "https://www2.camara.leg.br/atividade-legislativa/legislacao/regimento-interno-da-camara-dos-deputados"
