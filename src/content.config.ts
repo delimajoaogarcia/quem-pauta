@@ -110,7 +110,8 @@ const videos = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/videos' }),
   schema: z.object({
     titulo: z.string(),
-    dailymotion: z.string().optional(), // id do vídeo no Dailymotion, ex.: x9abcde (o que vem depois de /video/ no link)
+    // aceita o id (x9abcde) ou o link inteiro (dailymotion.com/video/x9abcde, dai.ly/x9abcde)
+    dailymotion: z.preprocess((v) => { if (typeof v !== 'string' || !v.trim()) return undefined; const m = v.match(/(?:dailymotion\.com\/(?:embed\/)?video\/|dai\.ly\/|[?&]video=)([a-zA-Z0-9]+)/); return m ? m[1] : v.trim(); }, z.string().optional()), // id do vídeo no Dailymotion, ex.: x9abcde (o que vem depois de /video/ no link)
     youtube: z.string().optional(), // alternativa: id do vídeo no YouTube
     duracao: vazio(z.string().optional()),
     capa: vazio(z.string().optional()), // imagem em /public/thumbs; se vazio usa a da plataforma

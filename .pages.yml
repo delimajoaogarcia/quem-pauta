@@ -474,8 +474,8 @@ content:
         type: string
         required: true
       - name: dailymotion
-        label: Id do vídeo no Dailymotion
-        description: Em dailymotion.com/video/x9abcde, o id é x9abcde. Deixe vazio até o vídeo sair.
+        label: Link do vídeo no Dailymotion
+        description: Cole o link do vídeo (ex.: https://www.dailymotion.com/video/x9abcde ou https://dai.ly/x9abcde). Deixe vazio até o vídeo sair.
         type: string
       - name: duracao
         label: Duração
