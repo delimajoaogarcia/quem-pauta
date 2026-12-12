@@ -22,6 +22,10 @@ fontes:
       as ações
     url: https://www.congress.gov/bill/119th-congress/house-bill/8730/all-actions
   - nome: >-
+      Congress.gov, H.R. 8730: texto aprovado pela Câmara (Engrossed in House,
+      9 de dezembro de 2026)
+    url: https://www.congress.gov/bill/119th-congress/house-bill/8730/text
+  - nome: >-
       American Automotive Policy Council, AAPC Statement on Connected Vehicle
       Security Act (8 de dezembro de 2026)
     url: https://www.americanautomakers.org/aapc-statement-connected-vehicle-security-act
@@ -43,37 +47,43 @@ fontes:
       Investing.com (via Yahoo News), China summons GM, other US automakers
       over bill to ban Chinese connected vehicles (12 de dezembro de 2026)
     url: https://www.yahoo.com/news/politics/articles/china-summons-gm-other-us-130000411.html
+  - nome: >-
+      AP (reproduzida pela PBS), trecho "Senate punts bill to permanently ban
+      Chinese cars until after midterms" (30 de setembro de 2026)
+    url: https://www.pbs.org/newshour/politics/watch-live-data-center-bill-falls-short-as-senate-holds-final-votes-before-the-midterms
 rascunho: true
 ---
-O Ministério do Comércio da China informou em 12 de dezembro de 2026 que convocou recentemente a General Motors (GM) e outras montadoras estadunidenses para uma conversa. O motivo é um projeto de lei em votação no Congresso dos Estados Unidos, a Lei de Segurança de Veículos Conectados de 2026 (Connected Vehicle Security Act of 2026), que fecha o mercado do país aos carros chineses. **Veículo conectado** é o que troca dados por internet, satélite ou outra rede sem fio.
+O Ministério do Comércio da China informou em 12 de dezembro de 2026 que convocou a General Motors (GM) e outras montadoras estadunidenses para uma conversa. O motivo é um projeto de lei em votação no Congresso dos Estados Unidos, a Lei de Segurança de Veículos Conectados de 2026 (Connected Vehicle Security Act of 2026), que fecha o mercado do país aos carros chineses e a programas e equipamentos chineses de conexão dos veículos à internet.
 
-A nota do ministério, divulgada pela agência estatal Xinhua, só nomeia a GM. Segundo o porta-voz, o governo quis entender o projeto e lembrou às empresas que não devem fazer nada que prejudique a estabilidade das relações econômicas entre os dois países.
+A nota do ministério, divulgada pela agência estatal Xinhua, só nomeia a GM. Segundo o porta-voz, o governo lembrou às empresas que não devem prejudicar a estabilidade das relações econômicas entre os dois países.
 
 ## Quem pautou
 
 **Com poder formal de decidir**
 
-- **Ministério do Comércio da China.** Convocou as empresas e tornou a convocação pública. O porta-voz, que a nota não identifica, disse que a China se opõe ao projeto e que, se necessário, tomará medidas para defender os direitos das empresas chinesas. A nota não diz quando foi a reunião, quais outras montadoras foram chamadas nem que medidas seriam essas.
-- **Câmara dos Representantes dos Estados Unidos.** O projeto, de número H.R. 8730, é do deputado John Moolenaar, republicano de Michigan, e tem 176 coautores. Em 9 de dezembro, o deputado Brett Guthrie, republicano de Kentucky, pediu a votação pelo rito de suspensão das regras, e o texto foi aprovado por votação simbólica, sem contagem nominal de votos. O Global Times e o Investing.com descrevem a aprovação como unânime; o registro oficial não traz placar.
-- **Senado dos Estados Unidos.** Recebeu o projeto em 10 de dezembro. Os senadores Bernie Moreno, republicano de Ohio, e Elissa Slotkin, democrata de Michigan, apresentaram em 29 de abril a versão do Senado. Em 10 de dezembro, o senador Rand Paul, republicano de Kentucky, bloqueou a votação acelerada do texto, segundo o Investing.com.
+- **Ministério do Comércio da China.** Convocou as empresas e tornou a convocação pública. O porta-voz disse que a China se opõe ao projeto e que, se necessário, tomará medidas para defender as empresas chinesas. A nota não diz quando foi a reunião nem quais outras montadoras foram chamadas.
+- **Câmara dos Representantes dos Estados Unidos.** O projeto, de número H.R. 8730, é do deputado John Moolenaar, republicano de Michigan, e tem 176 coautores. Em 9 de dezembro, o deputado Brett Guthrie, republicano de Kentucky, pediu a votação pelo rito de suspensão das regras, e o texto foi aprovado por votação simbólica, sem contagem nominal de votos. O Global Times e o Investing.com falam em aprovação unânime; o registro oficial não traz placar.
+- **Senado dos Estados Unidos.** Recebeu o projeto em 10 de dezembro. Os senadores Bernie Moreno, republicano de Ohio, e Elissa Slotkin, democrata de Michigan, apresentaram em 29 de abril a versão do Senado. Em 10 de dezembro, o senador Rand Paul, republicano de Kentucky, bloqueou a votação acelerada do texto, segundo o Investing.com. Em setembro, ele já era o único senador contra, segundo a agência AP: dizia que a versão do Senado poderia atingir injustamente a Mercedes-Benz, que tem quase 20% de participação chinesa passiva.
 
 **Pressionaram de fora**
 
-- **As montadoras estadunidenses.** O American Automotive Policy Council (AAPC), entidade que representa Ford, GM e Stellantis, divulgou em 8 de dezembro, véspera da votação na Câmara, uma nota de apoio ao projeto. A GM já havia elogiado o texto em abril, no comunicado de lançamento dos senadores.
-- **O sindicato dos trabalhadores das montadoras.** O UAW (United Auto Workers) apoiou o projeto no mesmo comunicado de abril, pela voz do presidente, Shawn Fain.
+- **As montadoras estadunidenses.** O American Automotive Policy Council (AAPC), entidade que representa Ford, GM e Stellantis, divulgou em 8 de dezembro uma nota de apoio ao projeto. A GM já havia elogiado o texto em abril, no comunicado dos senadores.
+- **O sindicato dos trabalhadores das montadoras.** O UAW (United Auto Workers) apoiou o projeto no mesmo comunicado, pela voz do presidente, Shawn Fain, como proteção aos empregos.
 
 ## A quem interessa
 
-- **Montadoras estadunidenses.** Matt Blunt, presidente do AAPC, afirma que o projeto protege a indústria e a segurança nacional de montadoras chinesas apoiadas pelo Estado e do excesso de capacidade de produção. A GM diz que consegue competir com qualquer empresa "when we are given a level playing field" (quando as condições são iguais). **Lado oposto:** para o porta-voz do ministério chinês, algumas empresas se beneficiam da cooperação automotiva entre os dois países e, ao mesmo tempo, fazem declarações que a prejudicam. Li Yong, pesquisador da Associação Chinesa de Comércio Internacional, disse ao Global Times, jornal estatal chinês, que as montadoras aplicam dois pesos e duas medidas. Segundo o jornal, que cita a própria empresa, a GM e suas joint ventures entregaram quase 1,9 milhão de veículos na China em 2025. Procurada, a GM não respondeu de imediato, segundo o Investing.com.
-- **Governo e montadoras da China.** O ministério chinês afirma que os Estados Unidos já impõem aos carros chineses tarifas altas, restrições em compras públicas e subsídios discriminatórios, e pede que o país pare de ampliar o conceito de segurança nacional. **Lado oposto:** para Slotkin, os carros chineses podem coletar dados de cidadãos e de locais sensíveis. Moreno diz que as montadoras chinesas recebem subsídios maciços do Estado e ameaçam a indústria e os empregos do setor.
-- **Trabalhadores do setor.** Fain, do UAW, defende o projeto como proteção aos empregos e cobra das montadoras investimento em tecnologia e em carros acessíveis. Não há, nas fontes lidas, posição de trabalhadores ou de consumidores contra o texto.
+- **Montadoras estadunidenses.** Matt Blunt, presidente do AAPC, afirma que o projeto protege a indústria e a segurança nacional de montadoras chinesas apoiadas pelo Estado. A GM diz que consegue competir com qualquer empresa "when we are given a level playing field" (quando as condições são iguais). **Lado oposto:** para o porta-voz do ministério chinês, algumas empresas se beneficiam da cooperação automotiva entre os dois países e, ao mesmo tempo, fazem declarações que a prejudicam. Li Yong, pesquisador da Associação Chinesa de Comércio Internacional, disse ao Global Times, jornal estatal chinês, que as montadoras aplicam dois pesos e duas medidas. Segundo o jornal, que cita a empresa, a GM e suas joint ventures entregaram quase 1,9 milhão de veículos na China em 2025. Procurada, a GM não respondeu de imediato, segundo o Investing.com.
+- **Governo e montadoras da China.** O ministério afirma que os Estados Unidos já impõem aos carros chineses tarifas altas e subsídios discriminatórios, e pede que o país pare de ampliar o conceito de segurança nacional. **Lado oposto:** para Slotkin, os carros chineses podem coletar dados de cidadãos e de locais sensíveis. Moreno diz que as montadoras chinesas recebem subsídios maciços do Estado e ameaçam os empregos do setor.
 
-## O que o projeto prevê, segundo os autores e a imprensa
+## O que diz o texto aprovado pela Câmara
 
-O texto aprovado pela Câmara não foi lido para esta nota. Na versão apresentada em abril, segundo o comunicado dos senadores, o projeto proíbe importar, fabricar, vender e revender veículos conectados, programas e equipamentos ligados à China ou a outros países considerados adversários, inclusive os de empresas sob controle deles. As restrições a veículos e programas valeriam a partir de 2027, e as de equipamentos, a partir de 2030.
-
-Segundo o Global Times e o Investing.com, a versão aprovada pela Câmara mantém os carros chineses fora do mercado estadunidense ao menos até 2042.
+- **Países atingidos:** China, Rússia, Irã e Coreia do Norte.
+- **Veículos:** a partir de 1º de janeiro de 2027, ficam proibidas a fabricação, a venda e a importação de veículos feitos por empresas desses países ou controladas por eles, e também de veículos projetados ou fabricados principalmente neles.
+- **Controle:** uma montadora é tratada como controlada quando mais de 20% do capital ou do poder de voto estão com pessoas ou empresas desses países. A partir de 2030, o limite cai para 15%.
+- **Programas e equipamentos:** a proibição de programas vale para carros do ano-modelo 2027 em diante. A de equipamentos de conexão, a partir de 1º de janeiro de 2030.
+- **Exceções:** o secretário de Comércio pode autorizar casos sem risco à segurança nacional, inclusive os de participação acionária passiva.
+- **Prazo:** as proibições terminam 15 anos depois da entrada em vigor, e o secretário pode prorrogá-las por períodos de cinco anos. O Global Times e o Investing.com resumem o prazo como ao menos até 2042.
 
 ## O que falta decidir
 
-O projeto ainda precisa passar pelo Senado e ser sancionado pelo presidente. Segundo o Investing.com, a objeção de Rand Paul põe em dúvida a aprovação antes do fim da atual legislatura, neste mês, e a convocação veio a público na véspera da chegada do presidente chinês, Xi Jinping, aos Estados Unidos para a cúpula do G20, em Miami.
+O projeto precisa passar pelo Senado e ser sancionado pelo presidente Donald Trump. Segundo o Investing.com, a objeção de Paul põe em dúvida a aprovação antes do fim da legislatura, neste mês. Em setembro, segundo a AP, Trump disse que não se oporia a montadoras chinesas que construíssem fábricas nos Estados Unidos, e a Casa Branca não respondeu à agência sobre o projeto.
