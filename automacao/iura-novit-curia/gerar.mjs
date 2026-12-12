@@ -11,7 +11,7 @@
 // Etapas:
 //  1. Filtro por tipo de ato, sem IA: só passam espécies normativas (EC, LC, lei, MP, decreto,
 //     decreto legislativo, resolução do Senado) e atos normativos de agências e órgãos reguladores.
-//  2. Triagem com IA (Haiku 5.5): escolhe, para cada espécie que saiu no dia, pelo menos o ato mais relevante,
+//  2. Triagem com IA (Fable 5.2): escolhe, para cada espécie que saiu no dia, pelo menos o ato mais relevante,
 //     com o filtro de direito público do Sistema e o destaque nos portais oficiais.
 //  3. Redação com IA (Fable 5.2) dos atos escolhidos. A lista "Também no DOU do dia" é montada pelo código,
 //     com número, ementa e link de todo o resto que passou pela etapa 1.
@@ -31,9 +31,9 @@ const MODELO = 'claude-fable-5-2';
 // Se o Fable devolver resposta vazia ou JSON inválido, tenta de novo uma vez e depois passa ao Opus
 const MODELO_RESERVA = 'claude-opus-5-5';
 const TENTATIVAS = [MODELO, MODELO, MODELO_RESERVA];
-// A triagem só escolhe atos de uma lista: vai com o Haiku 5.5, bem mais barato
-const MODELO_TRIAGEM = 'claude-haiku-5-5';
-const TENTATIVAS_TRIAGEM = [MODELO_TRIAGEM, MODELO_RESERVA];
+// A triagem decide o que entra no texto: vai com o mesmo modelo da redação
+const MODELO_TRIAGEM = MODELO;
+const TENTATIVAS_TRIAGEM = TENTATIVAS;
 const UA = 'Mozilla/5.0 (compatible; QuemPautaBot/1.0; +https://quempauta.com.br/sobre)';
 // A rodada das 20h (cron das 23h UTC) é sempre sobre o DOU daquele dia, mesmo que o GitHub
 // atrase o disparo para depois da meia-noite.
