@@ -9,6 +9,10 @@ data: 2026-12-12
 atualizado: 2026-12-12
 rascunho: false
 ---
+![Aquiles, de capacete e escudo, corre sobre uma linha azul-petróleo atrás de uma tartaruga; ao fundo, uma rainha do xadrez corre sem sair do lugar junto a uma árvore, diante do mar, enquanto mãos digitais translúcidas entortam a pista e um rolo de termos de uso desce do céu.](/imagens/obiter/aquiles-tartaruga-rainha-vermelha.webp)
+
+*Ilustração gerada com o Nano Banana, do Google.*
+
 Uma mudança nas regras globais de uma plataforma digital atinge, no mesmo instante, um usuário em Brasília e outro em Lisboa. O oceano que separa as duas cidades tornou-se irrelevante para as empresas que estabelecem seus próprios termos. Para o legislador brasileiro, contudo, o Atlântico ainda parece consideravelmente largo.
 
 No célebre paradoxo de Zenão de Eleia, Aquiles, o mais veloz dos guerreiros gregos, concede à tartaruga uma vantagem na largada. Para alcançá-la, precisa primeiro chegar ao ponto de onde ela partiu. Nesse intervalo, a tartaruga já terá avançado um pouco mais. Quando Aquiles percorrer essa nova distância, outra, ainda menor, estará à sua espera. E assim, ao infinito.
