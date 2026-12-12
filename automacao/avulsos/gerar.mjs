@@ -1,6 +1,6 @@
 // Distribuição de avulsos: faz pela API o que hoje se faz à mão no Playground do Console.
 //
-// Uso:  node gerar.mjs                                  escolhe sozinho um tema do Executivo
+// Uso:  PODER=Legislativo node gerar.mjs                escolhe sozinho um tema do Poder (padrão: Executivo)
 //       TEMA="MP 1.405" PODER=Executivo node gerar.mjs  tema dado (qualquer Poder)
 //       MODO=verificar node gerar.mjs                   só mostra os candidatos e a mensagem; não chama a API
 //
@@ -8,8 +8,10 @@
 // por espaço ou linha), MODELO (opus, sonnet-advisor ou fable), REVISAR (1 ou 0), ANTHROPIC_API_KEY.
 //
 // Etapas:
-//  1. Pauta (só sem TEMA): lê os atos do DOU que a Iura Novit Curia já gravou e as manchetes do
-//     Planalto e pede ao modelo um tema do Executivo, com as páginas oficiais em HTML.
+//  1. Pauta (só sem TEMA): junta os candidatos do Poder da rodada (Executivo: atos do DOU que a
+//     Iura Novit Curia já gravou e manchetes do Planalto; Legislativo: agenda dos plenários do
+//     Senado e do Congresso e notícias das agências da Câmara e do Senado; Judiciário: notícias
+//     do STF, do STJ e do CNJ) e pede ao modelo um tema, com as páginas oficiais em HTML.
 //  2. Redação: o mesmo Sistema do Playground (sistema.md), com busca e leitura limitadas a gov.br,
 //     leg.br e jus.br, e a mensagem no modelo do Playground.
 //  3. Revisão: segunda chamada, sem ferramentas, com as seções 1 a 8 de regras-editoriais.md.
@@ -49,12 +51,6 @@ const HOJE = agoraBrasilia().slice(0, 10);
 const resumoDaRodada = []; // vai para o resumo do GitHub Actions
 const log = (s) => { console.log(s); resumoDaRodada.push(s); };
 
-// Domingo não tem rodada agendada (o cron já pula, isto é só a segunda trava)
-if (process.env.AGENDA && new Date(`${HOJE}T12:00:00Z`).getUTCDay() === 0) {
-  console.log('Domingo: sem rodada.');
-  process.exit(0);
-}
-
 // ---------- etapa 1: pauta ----------
 
 const tirarAspas = (s) => s.trim().replace(/^["']|["']$/g, '');
@@ -79,23 +75,63 @@ async function candidatosDoDou() {
   return linhas;
 }
 
-async function manchetesDoPlanalto() {
+async function manchetes(urls) {
   const lista = [];
-  for (const url of ['https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/noticias', 'https://www.gov.br/secom/pt-br/assuntos/noticias']) {
+  for (const url of urls) {
     try {
       const r = await fetch(url, { headers: { 'user-agent': UA }, signal: AbortSignal.timeout(20000) });
       if (!r.ok) throw new Error(String(r.status));
+      let n = 0;
       for (const a of parse(await r.text()).querySelectorAll('a')) {
         const titulo = a.text.replace(/\s+/g, ' ').trim();
         const href = a.getAttribute('href');
         if (!href || titulo.length < 40 || lista.some((x) => x.titulo === titulo)) continue;
         lista.push({ titulo, url: new URL(href, url).href });
-        if (lista.length >= 40) break;
+        if (++n >= 25) break;
       }
     } catch (e) { console.log(`   ${url} indisponível (${e.message})`); }
   }
-  return lista;
+  return lista.map((m) => `- ${m.titulo} | ${m.url}`);
 }
+
+// Agenda dos plenários do Senado e do Congresso (dados abertos do Senado), de hoje a três dias
+async function agendaDoSenado() {
+  const linhas = [];
+  const tag = (xml, nome) => new RegExp(`<${nome}>([\\s\\S]*?)</${nome}>`).exec(xml)?.[1]?.replace(/\s+/g, ' ').replace(/&quot;/g, '"').replace(/&amp;/g, '&').trim() ?? '';
+  for (let d = 0; d <= 3; d++) {
+    const dia = new Date(Date.parse(`${HOJE}T12:00:00Z`) + d * 864e5).toISOString().slice(0, 10);
+    try {
+      const r = await fetch(`https://legis.senado.leg.br/dadosabertos/plenario/agenda/dia/${dia.replaceAll('-', '')}`, { headers: { 'user-agent': UA }, signal: AbortSignal.timeout(20000) });
+      if (!r.ok) throw new Error(String(r.status));
+      for (const sessao of (await r.text()).split('<Sessao>').slice(1)) {
+        const tipo = tag(sessao, 'TipoSessao');
+        const materias = sessao.split('<Materia>').slice(1);
+        if (!materias.length || /especial|solene/i.test(tipo)) continue;
+        linhas.push(`Sessão de ${dia} (${tag(sessao, 'Casa') === 'CN' ? 'Congresso Nacional' : 'Senado'}, ${tipo}, ${tag(sessao, 'SituacaoSessao')}, pauta confirmada: ${tag(sessao, 'PautaConfirmada')})`);
+        for (const m of materias.slice(0, 20)) {
+          linhas.push(`- ${tag(m, 'DescricaoIdentificacaoMateria')}: ${tag(m, 'Ementa').slice(0, 300)} | ${tag(m, 'Apreciacao')} | https://www25.senado.leg.br/web/atividade/materias/-/materia/${tag(m, 'CodigoMateria')}`);
+        }
+        if (materias.length > 20) linhas.push(`- (e mais ${materias.length - 20} itens)`);
+      }
+    } catch (e) { console.log(`   agenda do Senado de ${dia} indisponível (${e.message})`); }
+  }
+  return linhas;
+}
+
+// De onde vêm os candidatos de cada Poder. A pauta ainda pode buscar por conta própria.
+const CANDIDATOS = {
+  Executivo: async () => [
+    ['Atos do DOU de hoje e de ontem (já resumidos na Iura Novit Curia)', await candidatosDoDou()],
+    ['Manchetes recentes do Planalto', await manchetes(['https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/noticias'])],
+  ],
+  Legislativo: async () => [
+    ['Agenda dos plenários do Senado e do Congresso, de hoje a três dias', await agendaDoSenado()],
+    ['Notícias recentes da Agência Câmara e da Agência Senado', await manchetes(['https://www.camara.leg.br/noticias/ultimas', 'https://www12.senado.leg.br/noticias/ultimas'])],
+  ],
+  'Judiciário': async () => [
+    ['Notícias recentes do STF, do STJ e do CNJ', await manchetes(['https://noticias.stf.jus.br/', 'https://www.stj.jus.br/sites/portalp/Comunicacao/Ultimas-noticias', 'https://www.cnj.jus.br/noticias/'])],
+  ],
+};
 
 async function textosAnteriores() {
   const nomes = (await fs.readdir(PASTA_TEXTOS).catch(() => [])).filter((n) => n.endsWith('.md'));
@@ -104,7 +140,7 @@ async function textosAnteriores() {
     const md = await fs.readFile(path.join(PASTA_TEXTOS, n), 'utf8');
     const t = campo(md, 'titulo');
     const data = /^data:\s*'?([\d-]+)/m.exec(md)?.[1] ?? '';
-    out.push(`- ${data} ${t ?? n}`);
+    out.push(`- ${data} ${t ?? n}${campo(md, 'resumo') ? ` | Resumo: ${campo(md, 'resumo')}` : ''}`);
   }
   return out.sort().reverse().slice(0, 40);
 }
@@ -195,12 +231,10 @@ let motivo = '';
 
 log(`## Distribuição de avulsos, ${HOJE}`);
 if (!tema) {
-  if (PODER !== 'Executivo') throw new Error('a escolha automática de tema só existe para o Executivo; informe TEMA para os outros Poderes');
-  const [dou, manchetes, anteriores] = await Promise.all([candidatosDoDou(), manchetesDoPlanalto(), textosAnteriores()]);
+  const [blocos, anteriores] = await Promise.all([CANDIDATOS[PODER](), textosAnteriores()]);
   const mensagemPauta = [
-    `Hoje é ${HOJE}.`,
-    `\nAtos do DOU de hoje e de ontem (já resumidos na Iura Novit Curia):\n${dou.length ? dou.join('\n') : 'nenhum texto da Iura Novit Curia nestes dois dias'}`,
-    `\nManchetes recentes do Planalto e da Secom:\n${manchetes.length ? manchetes.map((m) => `- ${m.titulo} | ${m.url}`).join('\n') : 'indisponíveis nesta rodada'}`,
+    `Hoje é ${HOJE}. O Poder desta rodada é o ${PODER}.`,
+    ...blocos.map(([titulo, linhas]) => `\n${titulo}:\n${linhas.length ? linhas.join('\n') : 'indisponível nesta rodada; use a busca'}`),
     `\nTextos já publicados ou em rascunho na Distribuição de avulsos (não repetir):\n${anteriores.join('\n') || 'nenhum'}`,
   ].join('\n');
   if (MODO !== 'gerar') {
@@ -210,12 +244,12 @@ if (!tema) {
   console.log('Pauta…');
   const { bruto, conteudo } = await conversar({
     etapa: 'pauta', modelo: 'claude-opus-5-5', sistema: await fs.readFile(path.join(AQUI, 'pauta.md'), 'utf8'),
-    mensagem: mensagemPauta, ferramentas: ferramentasWeb(3, 0), esforco: 'medium', marcador: 'TEMA:',
+    mensagem: mensagemPauta, ferramentas: ferramentasWeb(4, 2), esforco: 'medium', marcador: 'TEMA:',
   });
   const p = lerPauta(bruto);
-  if (p.nenhum) { log(`A pauta não achou tema do Executivo hoje: ${p.motivo || bruto}`); await resumir(); process.exit(0); }
-  const vistos = new Set([...linksVistos(conteudo), ...manchetes.map((m) => m.url), ...dou.flatMap((l) => l.match(/https?:\/\/\S+/g) ?? [])]);
-  tema = p.tema; angulo = p.angulo; motivo = p.motivo;
+  if (p.nenhum) { log(`A pauta não achou tema do ${PODER} hoje: ${p.motivo || bruto}`); await resumir(); process.exit(0); }
+  const vistos = new Set([...linksVistos(conteudo), ...(mensagemPauta.match(/https?:\/\/[^\s)]+/g) ?? [])]);
+  tema = p.tema.replace(/[.\s]+$/, ''); angulo = p.angulo.replace(/[.\s]+$/, ''); motivo = p.motivo;
   paginas = p.paginas.filter((u) => dominioOficial(u) && !/\.pdf($|\?)/i.test(u) && vistos.has(u)).slice(0, 4);
   log(`- tema escolhido: ${tema}\n- ângulo: ${angulo}\n- motivo: ${motivo}`);
 }
@@ -260,8 +294,22 @@ if (REVISAR) {
 
 const { texto, removidos } = tirarLinksNaoVistos(r.texto, vistos);
 if (removidos.length) avisos.push(`links tirados do texto por não terem aparecido na apuração: ${removidos.join(', ')}`);
-const fontesNaoLidas = r.fontes.filter((f) => !lidos.has(f.url)).map((f) => f.url);
-if (fontesNaoLidas.length) avisos.push(`fontes listadas que o modelo não abriu nesta rodada (conferir): ${fontesNaoLidas.join(', ')}`);
+// Fontes que o modelo listou sem abrir: o script abre cada uma (sem custo de API) para ver se a
+// página existe. Isso confere o link, não o que o texto diz sobre a fonte.
+const semBarra = (u) => u.replace(/#.*$/, '').replace(/\/$/, '');
+const lidosNorm = new Set([...lidos].map(semBarra));
+const naoLidas = r.fontes.filter((f) => !lidosNorm.has(semBarra(f.url)));
+const conferidas = await Promise.all(naoLidas.map((f) => conferirLink(f.url)));
+const existem = [];
+const comProblema = [];
+naoLidas.forEach((f, i) => {
+  const c = conferidas[i];
+  if (c.ok && lidosNorm.has(semBarra(c.final))) return; // redirecionou para uma página que o modelo leu
+  if (c.ok) existem.push(`${f.url}${c.final !== f.url ? ` (redireciona para ${c.final})` : ''}${c.titulo ? ` [título da página: ${c.titulo}]` : ''}`);
+  else comProblema.push(`${f.url} (${c.motivo})`);
+});
+if (comProblema.length) avisos.push(`fontes que o modelo não leu e que o script não conseguiu abrir (conferir se o link existe):\n${comProblema.map((x) => `    · ${x}`).join('\n')}`);
+if (existem.length) avisos.push(`fontes que o modelo listou sem ler; a página existe, mas o conteúdo não foi conferido:\n${existem.map((x) => `    · ${x}`).join('\n')}`);
 
 const comentario = [
   'GERADO PELA AUTOMAÇÃO (não aparece no site; apague este bloco ao publicar, se quiser)',
@@ -293,6 +341,21 @@ log(`- título: ${r.titulo}`);
 log(`- custo estimado da rodada: US$ ${usoTotal.toFixed(2)}`);
 if (avisos.length) log(`- avisos: ${avisos.join('; ')}`);
 await resumir();
+
+async function conferirLink(url) {
+  try {
+    const resp = await fetch(url, { headers: { 'user-agent': UA, accept: 'text/html,*/*' }, redirect: 'follow', signal: AbortSignal.timeout(20000) });
+    if (!resp.ok) return { ok: false, motivo: `status ${resp.status}` };
+    const tipo = resp.headers.get('content-type') ?? '';
+    if (!/html/i.test(tipo)) return { ok: true, final: resp.url, titulo: tipo.split(';')[0] };
+    const html = new TextDecoder(/8859-1|latin1|1252/i.test(tipo) ? 'latin1' : 'utf-8').decode((await resp.arrayBuffer()).slice(0, 200000));
+    const titulo = /<title[^>]*>([\s\S]*?)<\/title>/i.exec(html)?.[1]?.replace(/\s+/g, ' ').trim().slice(0, 120) ?? '';
+    if (/captcha|access denied|acesso negado|just a moment/i.test(`${titulo} ${html.slice(0, 3000)}`)) return { ok: false, motivo: 'a página pede verificação (captcha) ou bloqueia robôs' };
+    return { ok: true, final: resp.url, titulo };
+  } catch (e) {
+    return { ok: false, motivo: e.name === 'TimeoutError' ? 'sem resposta em 20 segundos' : `falha de rede (${e.cause?.code ?? e.message})` };
+  }
+}
 
 async function resumir() {
   if (process.env.GITHUB_STEP_SUMMARY) await fs.appendFile(process.env.GITHUB_STEP_SUMMARY, resumoDaRodada.join('\n') + '\n');

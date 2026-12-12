@@ -1,24 +1,24 @@
 # Distribuição de avulsos: faz pela API o que hoje se faz no Playground do Console e grava o
 # texto em src/content/analises/ com "Rascunho" marcado (aparece no Pages CMS para revisão).
-# Sem tema, escolhe sozinho um fato do Executivo do dia; com tema, escreve sobre ele (qualquer Poder).
+# Sem tema, escolhe sozinho um fato do dia para cada Poder (um texto por Poder); com tema, escreve
+# sobre ele no Poder indicado.
 # Para rodar na hora: aba Actions › Distribuição de avulsos › Run workflow.
 name: Distribuição de avulsos
 
 on:
-  # Agendamento DESLIGADO até o OK do João. Para ligar, tire o "#" das duas linhas abaixo:
-  # schedule:
-  #   - cron: '0 14 * * 1-6'   # 11h em Brasília, de segunda a sábado (depois da Iura Novit Curia das 10h)
+  schedule:
+    - cron: '0 14 * * 1-5'   # 11h em Brasília, de segunda a sexta: um texto de cada Poder
   workflow_dispatch:
     inputs:
       tema:
-        description: 'tema (vazio = escolhe sozinho um fato do Executivo do dia)'
+        description: 'tema (vazio = escolhe sozinho um fato do dia)'
         type: string
         default: ''
       poder:
-        description: 'Poder no centro do texto'
+        description: 'Poder no centro do texto (todos = um texto de cada, só com tema vazio)'
         type: choice
-        default: Executivo
-        options: [Executivo, Legislativo, Judiciário]
+        default: todos
+        options: [todos, Executivo, Legislativo, Judiciário]
       angulo:
         description: 'ângulo (opcional)'
         type: string
@@ -51,10 +51,23 @@ concurrency:
 
 jobs:
   gerar:
+    name: ${{ matrix.poder }}
     runs-on: ubuntu-latest
     timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      max-parallel: 1   # um Poder de cada vez: o seguinte já vê o rascunho do anterior e não repete o tema
+      matrix:
+        poder: ${{ fromJSON((github.event_name == 'schedule' || inputs.poder == 'todos') && '["Executivo","Legislativo","Judiciário"]' || format('["{0}"]', inputs.poder)) }}
     steps:
+      - name: Conferir a combinação de tema e Poder
+        if: ${{ inputs.tema != '' && inputs.poder == 'todos' }}
+        run: |
+          echo "Com tema, escolha um Poder (Executivo, Legislativo ou Judiciário) em vez de 'todos'." >> "$GITHUB_STEP_SUMMARY"
+          exit 1
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}   # a ponta do branch, para ver o rascunho que o Poder anterior acabou de gravar
       - uses: actions/setup-node@v4
         with:
           node-version: 22
@@ -66,13 +79,12 @@ jobs:
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY_AVULSOS || secrets.ANTHROPIC_API_KEY }}  # chave própria da seção, se existir
           TEMA: ${{ inputs.tema }}
-          PODER: ${{ inputs.poder || 'Executivo' }}
+          PODER: ${{ matrix.poder }}
           ANGULO: ${{ inputs.angulo }}
           PAGINAS: ${{ inputs.paginas }}
           MODELO: ${{ inputs.modelo || 'opus' }}
           REVISAR: ${{ (inputs.revisar == false && '0') || '1' }}
           MODO: ${{ inputs.modo || 'gerar' }}
-          AGENDA: ${{ github.event.schedule }}
         run: node gerar.mjs
       - name: Gravar rascunho no repositório
         if: ${{ (inputs.modo || 'gerar') == 'gerar' }}

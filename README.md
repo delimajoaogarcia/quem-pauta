@@ -75,10 +75,11 @@ Revisão: igual ao *Stare decisis*, na coleção **Iura Novit Curia** do Pages C
 
 Faz pela API o que hoje se faz à mão no Playground do Console. Grava um texto por rodada em `src/content/analises/` com `rascunho: true`; a revisão e a publicação continuam no Pages CMS.
 
-- `.github/workflows/avulsos.yml` roda pela aba **Actions › Distribuição de avulsos › Run workflow**. O agendamento (de segunda a sábado, às 11h de Brasília) está desligado; para ligar, tire o `#` das duas linhas indicadas no arquivo.
-- Sem tema, escolhe sozinho um fato do Executivo do dia, a partir dos atos do DOU que a Iura Novit Curia já gravou e das manchetes do Planalto e da Secom. Com tema, escreve sobre ele, em qualquer Poder.
+- `.github/workflows/avulsos.yml` roda pela aba **Actions › Distribuição de avulsos › Run workflow**. Também roda sozinho de segunda a sexta, às 11h de Brasília, com um texto de cada Poder; para desligar, comente as linhas de `schedule` no arquivo.
+- Sem tema, escolhe sozinho um fato do dia para cada Poder e grava um texto de cada (ou só do Poder escolhido). Candidatos: no Executivo, os atos do DOU que a Iura Novit Curia já gravou e as manchetes do Planalto; no Legislativo, a agenda dos plenários do Senado e do Congresso e as notícias das agências da Câmara e do Senado; no Judiciário, as notícias do STF, do STJ e do CNJ. A pauta também busca por conta própria e não repete tema de texto anterior. Com tema, escreve sobre ele no Poder indicado.
 - `automacao/avulsos/sistema.md` é o mesmo Sistema do Playground. A redação usa busca (até 4) e leitura de páginas (até 8, 30 mil tokens cada) só em `gov.br`, `leg.br` e `jus.br`.
 - Uma segunda chamada revisa o rascunho com `automacao/avulsos/regras-editoriais.md` (cópia das seções 1 a 8 das regras do projeto). Ela não abre fontes: a conferência dos fatos continua com o revisor.
+- As fontes que o modelo listou sem abrir são abertas pelo script, que registra se a página existe. Isso confere o link, não o conteúdo.
 - No começo do texto fica um comentário, que não aparece no site, com o destaque alternativo, as lacunas, o checklist, os avisos da checagem mecânica, a mensagem usada e o custo estimado.
 - Modelos: `opus` (Opus 5.5, padrão), `sonnet-advisor` (Sonnet 5.5 escrevendo, com o Opus 5.5 orientando pelo advisor tool, em beta) ou `fable` (Fable 5.2).
 - Se o Sistema mudar no Playground, copie o novo texto para `automacao/avulsos/sistema.md`; se as regras mudarem, para `regras-editoriais.md`.
