@@ -82,7 +82,7 @@ A nota do ministério, divulgada pela agência estatal Xinhua, só nomeia a GM. 
 - **Controle:** uma montadora é tratada como controlada quando mais de 20% do capital ou do poder de voto estão com pessoas ou empresas desses países. A partir de 2030, o limite cai para 15%.
 - **Programas e equipamentos:** a proibição de programas vale para carros do ano-modelo 2027 em diante. A de equipamentos de conexão, a partir de 1º de janeiro de 2030.
 - **Exceções:** o secretário de Comércio pode autorizar casos sem risco à segurança nacional, inclusive os de participação acionária passiva.
-- **Prazo:** as proibições terminam 15 anos depois da entrada em vigor, e o secretário pode prorrogá-las por períodos de cinco anos. O Global Times e o Investing.com resumem o prazo como ao menos até 2042.
+- **Prazo:** as proibições terminam 15 anos depois da entrada em vigor, e o secretário pode prorrogá-las por períodos de cinco anos.
 
 ## O que falta decidir
 
