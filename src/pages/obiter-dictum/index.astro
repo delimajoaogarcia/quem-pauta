@@ -11,12 +11,19 @@ const itens = (await getCollection('obiter', (e) => !e.data.rascunho)).sort((a, 
     <p class="qp-texto"><em>Obiter dictum</em> é o "dito de passagem" de uma decisão: a reflexão que integra o voto sem pretender decidir o caso. Aqui estão os textos autorais de João Garcia de Lima, mais pessoais e menos técnicos que o resto do site.</p>
   </section>
   {itens.length
-    ? <div class="qp-grade">{itens.map((item) => (
-        <article class="qp-card">
-          <a href={`/obiter-dictum/${item.id}`}><h3>{item.data.titulo}</h3></a>
-          <p>{item.data.resumo}</p>
-          <p>{item.data.atualizado ? `Atualizado em ${dataBR(item.data.atualizado)}` : dataBR(item.data.data)}</p>
-        </article>
-      ))}</div>
+    ? <ol class="qp-obiter-lista">{itens.map((item) => (
+        <li class:list={['qp-obiter-item', { 'qp-obiter-item-com-imagem': item.data.imagem }]}>
+          {item.data.imagem && (
+            <a class="qp-obiter-miniatura" href={`/obiter-dictum/${item.id}`} tabindex="-1" aria-hidden="true">
+              <img src={item.data.imagem} alt="" width="1600" height="900" loading="lazy" />
+            </a>
+          )}
+          <div>
+            <a href={`/obiter-dictum/${item.id}`}><h3>{item.data.titulo}</h3></a>
+            <p>{item.data.resumo}</p>
+            <p class="qp-obiter-data">{item.data.atualizado ? `Atualizado em ${dataBR(item.data.atualizado)}` : dataBR(item.data.data)}</p>
+          </div>
+        </li>
+      ))}</ol>
     : <p class="qp-aviso">Os primeiros textos estão a caminho.</p>}
 </Base>
