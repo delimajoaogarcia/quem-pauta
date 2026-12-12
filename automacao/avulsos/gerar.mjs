@@ -14,7 +14,7 @@
 //     do STF, do STJ e do CNJ) e pede ao modelo um tema, com as páginas oficiais em HTML.
 //  2. Redação: o mesmo Sistema do Playground (sistema.md), com busca e leitura limitadas a gov.br,
 //     leg.br e jus.br, e a mensagem no modelo do Playground.
-//  3. Revisão: segunda chamada, sem ferramentas, com as seções 1 a 8 de regras-editoriais.md.
+//  3. Revisão: segunda chamada, com o Fable 5.2 e sem ferramentas, com as seções 1 a 8 de regras-editoriais.md.
 //     Ajusta título, destaques e resumo e marca o checklist. A conferência das fontes continua
 //     com o revisor humano (ou com o Claude do projeto).
 //  4. Grava src/content/analises/<slug>.md com "rascunho: true". Destaque 2, lacunas, checklist,
@@ -204,22 +204,30 @@ async function conversar({ etapa, modelo, sistema, mensagem, ferramentas, esforc
   return { bruto, conteudo };
 }
 
+// Se o modelo devolver resposta vazia ou JSON inválido, tenta de novo uma vez e depois passa ao Opus
 async function chamarJson({ etapa, modelo, sistema, mensagem, esquema, esforco }) {
-  const r = await client.beta.messages.stream({
-    model: modelo,
-    max_tokens: 32000,
-    betas: ['server-side-fallback-2026-07-01'],
-    fallbacks: 'default',
-    system: [{ type: 'text', text: sistema, cache_control: { type: 'ephemeral' } }],
-    output_config: { effort: esforco, format: { type: 'json_schema', schema: esquema } },
-    messages: [{ role: 'user', content: mensagem }],
-  }).finalMessage();
-  if (r.stop_reason === 'refusal') throw new Error(`recusa do modelo na ${etapa}`);
-  if (r.stop_reason === 'max_tokens') throw new Error(`resposta da ${etapa} cortada por tamanho`);
-  const dolares = custo(modelo, r.usage);
-  usoTotal += dolares ?? 0;
-  log(`- ${etapa}: ${modelo}, ${r.usage.input_tokens + (r.usage.cache_read_input_tokens ?? 0)} tokens de entrada, ${r.usage.output_tokens} de saída, cerca de US$ ${dolares?.toFixed(2) ?? '?'}`);
-  return JSON.parse(r.content.find((b) => b.type === 'text').text);
+  let ultimoErro;
+  for (const [i, m] of [modelo, modelo, 'claude-opus-5-5'].entries()) {
+    if (i > 0) log(`- ${etapa}: nova tentativa com ${m} (${ultimoErro.message})`);
+    const r = await client.beta.messages.stream({
+      model: m,
+      max_tokens: 32000,
+      betas: ['server-side-fallback-2026-07-01'],
+      fallbacks: 'default',
+      system: [{ type: 'text', text: sistema, cache_control: { type: 'ephemeral' } }],
+      output_config: { effort: esforco, format: { type: 'json_schema', schema: esquema } },
+      messages: [{ role: 'user', content: mensagem }],
+    }).finalMessage();
+    if (r.stop_reason === 'refusal') throw new Error(`recusa do modelo na ${etapa}`);
+    if (r.stop_reason === 'max_tokens') throw new Error(`resposta da ${etapa} cortada por tamanho`);
+    const dolares = custo(r.model, r.usage) ?? custo(m, r.usage);
+    usoTotal += dolares ?? 0;
+    log(`- ${etapa}: ${r.model}, ${r.usage.input_tokens + (r.usage.cache_read_input_tokens ?? 0)} tokens de entrada, ${r.usage.output_tokens} de saída, cerca de US$ ${dolares?.toFixed(2) ?? '?'}`);
+    const bloco = r.content.find((b) => b.type === 'text');
+    if (!bloco?.text?.trim()) { ultimoErro = new Error('resposta vazia'); continue; }
+    try { return JSON.parse(bloco.text); } catch { ultimoErro = new Error('JSON inválido na resposta'); }
+  }
+  throw ultimoErro;
 }
 
 // ---------- rodada ----------
@@ -275,7 +283,7 @@ if (REVISAR) {
   const regras = await fs.readFile(path.join(AQUI, 'regras-editoriais.md'), 'utf8');
   const sistemaRevisao = `Você revisa rascunhos da seção "Distribuição de avulsos" do "Quem pauta" com as regras editoriais abaixo. Corrija só o que as regras pedem: forma, título, destaques, resumo, ordem e nome das seções, atribuições, ressalvas, causas presumidas, tamanho. Não acrescente fato, número, nome, data ou link que não esteja no rascunho: você não tem acesso às fontes. Quando uma regra exigir conferência na fonte, marque o item do checklist como não conferido e diga o que conferir. Mantenha o Markdown, os links e os subtítulos em ##.\n\n${regras}`;
   revisao = await chamarJson({
-    etapa: 'revisão', modelo: 'claude-opus-5-5', sistema: sistemaRevisao, esforco: 'high',
+    etapa: 'revisão', modelo: 'claude-fable-5-2', sistema: sistemaRevisao, esforco: 'high',
     mensagem: `Mensagem que gerou o rascunho:\n${mensagem}\n\nPáginas que o rascunho leu de fato:\n${[...lidos].join('\n') || 'nenhuma'}\n\nAvisos da checagem mecânica:\n${avisos.map((a) => `- ${a}`).join('\n') || 'nenhum'}\n\nRascunho:\n${bruto}`,
     esquema: {
       type: 'object', additionalProperties: false,
