@@ -1,15 +1,16 @@
 ---
-titulo: 'Lula edita MP 1.406 e abre R$ 15,4 bilhões para o subsídio ao diesel'
+titulo: Lula edita MP 1.406 e abre R$ 15,4 bilhões para o subsídio ao diesel
 destaque: Lula
 resumo: >-
-  O presidente Lula editou em 9 de dezembro de 2026 a MP 1.406, que abre
-  crédito extraordinário de R$ 15,4 bilhões para o subsídio ao diesel. A medida
-  já está em vigor, e o governo pode gastar o dinheiro antes de o Congresso
-  votar; o primeiro prazo de 60 dias para a votação vai até 19 de março de
-  2027, por causa do recesso.
+  O presidente Lula editou em 9 de dezembro de 2026 a MP 1.406, que abre crédito
+  extraordinário de R$ 15,4 bilhões para o subsídio ao diesel. A medida já está
+  em vigor, e o governo pode gastar o dinheiro antes de o Congresso votar; o
+  primeiro prazo de 60 dias para a votação vai até 19 de março de 2027, por
+  causa do recesso.
 editoria: Análise
 poder: Executivo
-data: '2026-12-12T12:30'
+data: 2026-12-12T12:30
+atualizado: 2026-12-12
 fontes:
   - nome: Planalto, Medida Provisória nº 1.406, de 9 de dezembro de 2026
     url: https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/mpv/mpv1406.htm
@@ -17,7 +18,9 @@ fontes:
     url: https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/mpv/mpv1391.htm
   - nome: Planalto, Constituição Federal (arts. 57, 62 e 167, §§ 2º e 3º)
     url: https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm
-  - nome: Congresso Nacional, MPV 1406/2026 (tramitação, prazos e resumo da proposta)
+  - nome: >-
+      Congresso Nacional, MPV 1406/2026 (tramitação, prazos e resumo da
+      proposta)
     url: https://www.congressonacional.leg.br/materias/medidas-provisorias/-/mpv/176917
   - nome: Congresso Nacional, MPV 1391/2026 (tramitação e prazos)
     url: https://www.congressonacional.leg.br/materias/medidas-provisorias/-/mpv/175784
@@ -27,13 +30,15 @@ fontes:
     url: https://www.congressonacional.leg.br/web/cmo/composicao
   - nome: Congresso Nacional, Mesa do Congresso Nacional
     url: https://www.congressonacional.leg.br/parlamentares/mesa-do-congresso-nacional
-  - nome: Agência Senado, MP destina R$ 15,4 bi para subsidiar diesel (10 de dezembro de 2026)
+  - nome: >-
+      Agência Senado, MP destina R$ 15,4 bi para subsidiar diesel (10 de
+      dezembro de 2026)
     url: https://www12.senado.leg.br/noticias/materias/2026/12/10/mp-destina-r-15-4-bi-para-subsidiar-diesel
   - nome: Ministério do Planejamento e Orçamento, gabinete do ministro
     url: https://www.gov.br/planejamento/pt-br/composicao/gabinete-do-ministro
   - nome: Ministério da Fazenda, ministro
     url: https://www.gov.br/fazenda/pt-br/composicao/ministro
-rascunho: true
+rascunho: false
 ---
 O presidente Luiz Inácio Lula da Silva editou em 9 de dezembro de 2026 a **Medida Provisória (MP) 1.406**, que abre um crédito extraordinário de R$ 15,4 bilhões para o Ministério de Minas e Energia. Crédito extraordinário é uma autorização de gasto fora do Orçamento aprovado, que a Constituição só admite para despesas imprevisíveis e urgentes. O dinheiro vai para a Agência Nacional do Petróleo, Gás Natural e Biocombustíveis (ANP) pagar a **subvenção econômica** do diesel: um valor por litro que o governo repassa a produtores e importadores e que eles têm de descontar do preço de venda. A MP saiu em edição extra do Diário Oficial da União, tem força de lei e vale desde a publicação. O governo pode, portanto, gastar o dinheiro antes de o Congresso votar.
 
