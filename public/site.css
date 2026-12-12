@@ -131,3 +131,6 @@ body{overflow-x:clip}
 .qp-verbete-rel h2{font-size:22px}
 .qp-verbete-volta{margin-top:var(--s6);font-weight:600}
 .qp-glossario [hidden]{display:none!important}
+/* vídeo sem player incorporado: capa com link para a plataforma */
+.qp-video-link{display:flex;align-items:center;justify-content:center;text-decoration:none}
+.qp-video-link .qp-btn{box-shadow:0 2px 12px rgba(0,0,0,.3)}

@@ -6,14 +6,22 @@ export const SITE = {
   // Link do canal: deixar vazio até o canal estar em uso
   youtube: '',
   dailymotion: 'https://www.dailymotion.com/quempauta',
+  // ID do player criado no Dailymotion Studio (Players), ex.: x1ab2c. Sem ele, o Dailymotion recusa o vídeo incorporado
+  // e o site mostra a capa com link para assistir lá.
+  dailymotionPlayer: '',
   // Contato público (Email Routing da Cloudflare encaminha para o e-mail pessoal)
   email: 'contato@quempauta.com.br',
 };
 
 type Video = { dailymotion?: string; youtube?: string; capa?: string };
-// Endereço do player para o <iframe>, ou null se o vídeo ainda não foi publicado
+// Link do vídeo na plataforma, ou null se o vídeo ainda não foi publicado
 export const playerDe = (v: Video) =>
-  v.dailymotion ? `https://geo.dailymotion.com/player.html?video=${v.dailymotion}`
+  v.dailymotion ? `https://www.dailymotion.com/video/${v.dailymotion}`
+  : v.youtube ? `https://www.youtube.com/watch?v=${v.youtube}`
+  : null;
+// Endereço para o <iframe>, ou null se não der para incorporar (Dailymotion sem ID de player)
+export const embedDe = (v: Video) =>
+  v.dailymotion ? (SITE.dailymotionPlayer ? `https://geo.dailymotion.com/player/${SITE.dailymotionPlayer}.html?video=${v.dailymotion}` : null)
   : v.youtube ? `https://www.youtube-nocookie.com/embed/${v.youtube}`
   : null;
 export const capaDe = (v: Video) =>

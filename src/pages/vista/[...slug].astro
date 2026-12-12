@@ -3,7 +3,7 @@ import Base from '../../layouts/Base.astro';
 import Titulo from '../../components/Titulo.astro';
 import CartaoVideo from '../../components/CartaoVideo.astro';
 import { getCollection, render } from 'astro:content';
-import { dataBR, playerDe, capaDe } from '../../lib';
+import { dataBR, playerDe, embedDe, capaDe } from '../../lib';
 export async function getStaticPaths() {
   const videos = await getCollection('videos');
   return videos.map((item) => ({ params: { slug: item.id }, props: { item } }));
@@ -11,6 +11,7 @@ export async function getStaticPaths() {
 const { item } = Astro.props;
 const v = item.data;
 const player = playerDe(v);
+const embed = embedDe(v);
 const { Content } = await render(item);
 const outros = (await getCollection('videos')).filter((o) => o.id !== item.id)
   .sort((a, b) => b.data.data.valueOf() - a.data.data.valueOf()).slice(0, 3);
@@ -19,8 +20,10 @@ const outros = (await getCollection('videos')).filter((o) => o.id !== item.id)
   <article style="margin:var(--s7) 0">
     <div class="qp-chapeu">{player ? <>Vídeo{v.duracao && ` · ${v.duracao}`}</> : 'Em breve'}</div>
     <Titulo texto={v.titulo} destaque={v.titulo.split(' ').slice(-2).join(' ')} />
-    {player
-      ? <iframe class="qp-video" src={player} title={v.titulo} allow="autoplay; fullscreen; picture-in-picture; web-share" allowfullscreen referrerpolicy="no-referrer-when-downgrade" loading="lazy"></iframe>
+    {embed
+      ? <iframe class="qp-video" src={embed} title={v.titulo} allow="autoplay; fullscreen; picture-in-picture; web-share" allowfullscreen referrerpolicy="strict-origin-when-cross-origin" loading="lazy"></iframe>
+      : player
+      ? <a class="qp-video-capa qp-video-link" href={player} style={`background-image:url(${capaDe(v)})`} aria-label={`Assistir ${v.titulo} no Dailymotion`}><span class="qp-btn">▶ Assistir no Dailymotion</span></a>
       : <div class="qp-video-capa" style={`background-image:url(${capaDe(v)})`} role="img" aria-label="Vídeo em breve"></div>}
     <div class="qp-artigo" style="margin-top:var(--s5)">
       {v.resumo && <p class="qp-texto" style="font-size:19px">{v.resumo}</p>}
