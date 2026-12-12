@@ -2,11 +2,9 @@
 titulo: Aquiles e a tartaruga, as leis e a Rainha Vermelha
 destaque: as leis
 resumo: >-
-  Coluna sobre o paradoxo de Aquiles e a tartaruga e a corrida da Rainha
-  Vermelha, de Lewis Carroll, como imagens da produção de leis no Brasil. O
-  texto usa dois exemplos oficiais: a Constituição, que recebeu 142 emendas
-  desde 1988, e o Decreto 10.139, de 2019, que mandou revisar os atos abaixo de
-  decreto, teve o prazo final adiado três vezes e foi revogado em 2024.
+  Talvez seja esse um dos sentidos mais contemporâneos da expressão “vanguarda
+  do atraso”. Celebramos como conquista do futuro aquilo que os outros já
+  começam a rever como experiência do passado.
 data: 2026-12-12
 atualizado: 2026-12-12
 rascunho: false
