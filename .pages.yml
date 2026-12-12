@@ -480,7 +480,7 @@ content:
         required: true
       - name: dailymotion
         label: Link do vídeo no Dailymotion
-        description: Cole o link do vídeo (ex.: https://www.dailymotion.com/video/x9abcde ou https://dai.ly/x9abcde). Deixe vazio até o vídeo sair.
+        description: 'Cole o link do vídeo (ex.: https://www.dailymotion.com/video/x9abcde ou https://dai.ly/x9abcde). Deixe vazio até o vídeo sair.'
         type: string
       - name: arquivo
         label: Arquivo do vídeo (hospedado no site)
