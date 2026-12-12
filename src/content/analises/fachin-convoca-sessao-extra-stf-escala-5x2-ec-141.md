@@ -1,5 +1,7 @@
 ---
-titulo: 'Escala 5x2: Fachin convoca sessão extra do STF a pedido de Dino para julgar a EC 141'
+titulo: >-
+  Escala 5x2: Fachin convoca sessão extra do STF a pedido de Dino para julgar a
+  EC 141
 destaque: Fachin convoca sessão extra
 resumo: >-
   O presidente do STF, Edson Fachin, convocou sessão extra, a pedido de Flávio
@@ -10,7 +12,8 @@ resumo: >-
   ações e a revogação da liminar (decisão provisória) de Dino.
 editoria: Análise
 poder: Judiciário
-data: '2026-12-12T13:00'
+data: 2026-12-12T13:00
+atualizado: 2026-12-12
 fontes:
   - nome: STF, andamento da ADI 8.041 (despachos de 10 e 11/12/2026)
     url: https://portal.stf.jus.br/processos/detalhe.asp?incidente=7740896
@@ -60,7 +63,7 @@ fontes:
       MPF, Para MPF, escala de trabalho 5x2 representa avanço nos direitos
       sociais (12/11/2026)
     url: https://www.mpf.mp.br/o-mpf/unidades/procuradoria-geral-da-republica-pgr/noticias/para-mpf-escala-de-trabalho-5x2-representa-avanco-nos-direitos-sociais
-rascunho: true
+rascunho: false
 ---
 O Plenário do Supremo Tribunal Federal (STF) julga, das 9h de segunda-feira, 14 de dezembro de 2026, às 23h59 de terça-feira (15), quatro ações diretas de inconstitucionalidade (ADIs) sobre a **Emenda Constitucional 141/2026**. A emenda reduz a jornada máxima de 44 para 40 horas semanais e garante dois dias de repouso remunerado por semana, sem redução de salário. Segundo o STF, o texto extingue a escala de seis dias de trabalho por um de descanso (6x1). O julgamento é do mérito (a decisão definitiva), em sessão virtual extraordinária.
 
