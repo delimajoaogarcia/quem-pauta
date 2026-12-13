@@ -15,6 +15,9 @@ fontes:
   - nome: CNMP, Boletim da Sessão Virtual nº 21
     url: https://cnmp.mp.br/portal/images/CALJ/Boletim_de_Sessao/Edio-n-21.-Ano-2026.-Virtual.pdf
 rascunho: false
+imagem: /imagens/textos/pgr-sede.jpg
+credito_imagem: 'Foto: José Cruz/Agência Brasil'
+descricao_imagem: 'Sede da Procuradoria-Geral da República, em Brasília'
 ---
 <!-- LACUNAS para o revisor (não aparece no site):
 O boletim não indica o ramo do direito de cada julgado. A divisão entre direito público (40) e outros (17) é desta seção. Os processos 1.00634/2026-27 e 1.00797/2026-09, julgados em conjunto, foram contados separadamente no total de 57. Casos de fronteira: o 1.00650/2026-00 (inquérito civil sobre crime ambiental no Sisflora) foi tratado como penal. O 1.00778/2026-65 (madeira sem licença) foi tratado como ambiental não penal, pois a ementa não diz se é apuração criminal. O 1.00521/2026-86 (injúria e atendimento preferencial) ficou fora. O boletim não traz data individual de julgamento; foi usado o período da sessão. No PCA sobre cotas em Goiás, o boletim não detalha os fundamentos. O documento termina com três linhas 'Não houve.' sem título visível, possivelmente seções cortadas na extração. A manchete sobre cotas em concursos trata de proposta normativa, não deste PCA, e não foi citada.

@@ -16,9 +16,9 @@ fontes:
   - nome: Documento da edição (PDF)
     url: https://scon.stj.jus.br/SCON/GetPDFINFJ?edicao=0911
 rascunho: false
-imagem: /imagens/textos/stj-fachada-2.jpg
+imagem: /imagens/textos/banco-central-logo.jpg
 credito_imagem: 'Foto: Marcello Casal Jr./Agência Brasil'
-descricao_imagem: 'Placa e fachada do Superior Tribunal de Justiça, em Brasília'
+descricao_imagem: 'Logotipo do Banco Central na sede do banco, em Brasília'
 ---
 <!-- LACUNAS para o revisor (não aparece no site):
 O informativo não indica período de cobertura, apenas a data de 24 de novembro de 2026. Por isso o campo período ficou vazio. Os dois temas de relevância (1486 e 1487) só registram a admissão da controvérsia, sem decisão de mérito. O Tema repetitivo 929 (Corte Especial, por maioria) foi excluído por ser classificado como direito do consumidor. O caso concreto envolve descontos de banco nos proventos de um aposentado, uma disputa entre particulares; vale conferir a exclusão. A explicação do regime de relevância da questão federal ficou restrita ao que o informativo diz (uniformizar o entendimento). As manchetes do portal oficial estavam indisponíveis.
