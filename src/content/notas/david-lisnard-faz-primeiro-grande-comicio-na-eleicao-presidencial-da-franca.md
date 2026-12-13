@@ -5,13 +5,17 @@ titulo: >-
 destaque: David Lisnard
 resumo: >-
   David Lisnard, prefeito de Cannes, faz em 13 de dezembro de 2026 o primeiro
-  grande comício de sua campanha à eleição presidencial da França. A
-  organização esperava mais de 12 mil pessoas, segundo a AFP, e a média de
-  pesquisas da franceinfo o põe em terceiro lugar, atrás de Marine Le Pen e de
-  Jean-Luc Mélenchon.
+  grande comício de sua campanha à eleição presidencial da França. A organização
+  esperava mais de 12 mil pessoas, segundo a AFP, e a média de pesquisas da
+  franceinfo o põe em terceiro lugar, atrás de Marine Le Pen e de Jean-Luc
+  Mélenchon.
+imagem: /imagens/textos/david-lisnard-2026.jpg
+credito_imagem: "Foto: Grégor Sauvagère/Wikimedia Commons (CC BY-SA 4.0)"
+descricao_imagem: David Lisnard, prefeito de Cannes, em retrato de 2026
 editoria: Análise
 regiao: Europa
 data: 2026-12-13T11:00
+atualizado: 2026-12-13
 fontes:
   - nome: >-
       Vie publique (governo francês), Élection présidentielle 2027: calendário
@@ -21,7 +25,7 @@ fontes:
       Vie publique (governo francês), Élection présidentielle: les règles pour
       les parrainages des candidats (atualizado em 9 de dezembro de 2026)
     url: https://www.vie-publique.fr/eclairage/23872-parrainage-des-candidats-la-presidentielle-les-500-signatures
-  - nome: 'Nouvelle Énergie, agenda: Meeting de David Lisnard à Lyon'
+  - nome: "Nouvelle Énergie, agenda: Meeting de David Lisnard à Lyon"
     url: https://www.unenouvelleenergie.fr/event/meeting-de-david-lisnard-a-lyon/
   - nome: >-
       AFP (publicada pela France 24), French right-wing presidential hopeful
@@ -36,8 +40,8 @@ fontes:
       plus de 12 000 personnes attendues (13 de dezembro de 2026)
     url: https://france3-regions.franceinfo.fr/auvergne-rhone-alpes/rhone/lyon/david-lisnard-en-meeting-a-lyon-plus-de-12-000-personnes-attendues-3465437.html
   - nome: >-
-      France 24 com AFP, Présidentielle 2027: David Lisnard se pose en
-      "meilleur antidote aux extrêmes" (10 de dezembro de 2026)
+      France 24 com AFP, Présidentielle 2027: David Lisnard se pose en "meilleur
+      antidote aux extrêmes" (10 de dezembro de 2026)
     url: https://www.france24.com/fr/france/20261210-pr%C3%A9sidentielle-en-france-david-lisnard-se-pose-en-meilleur-antidote-contre-les-extr%C3%AAmes
   - nome: >-
       franceinfo, Sondages. Présidentielle 2027: suivez les intentions de vote
@@ -48,18 +52,15 @@ fontes:
       confirmer son envolée à droite (13 de dezembro de 2026)
     url: https://www.franceinfo.fr/politique/david-lisnard/ca-peut-devenir-un-bulldozer-a-lyon-david-lisnard-veut-confirmer-son-envolee-a-droite_8327031.html
   - nome: >-
-      France 24 com AFP, Une primaire de la droite et du centre prend forme
-      avec les équipes d'Attal, Retailleau et Lisnard (18 de novembro de 2026)
+      France 24 com AFP, Une primaire de la droite et du centre prend forme avec
+      les équipes d'Attal, Retailleau et Lisnard (18 de novembro de 2026)
     url: https://www.france24.com/fr/france/20261117-equipes-attal-retailleau-lisnard-avancent-sur-une-primaire-droite-centre-sans-edouard-philippe-presidentielle-2027-election-candidats-lr-nouvelle-energie-renaissance
   - nome: >-
-      Public Sénat com AFP, Présidentielle 2027: David Lisnard, maire de
-      Cannes, annonce sa candidature et quitte officiellement les LR (1º de
-      abril de 2026)
+      Public Sénat com AFP, Présidentielle 2027: David Lisnard, maire de Cannes,
+      annonce sa candidature et quitte officiellement les LR (1º de abril de
+      2026)
     url: https://www.publicsenat.fr/actualites/politique/presidentielle-2027-david-lisnard-maire-de-cannes-annonce-sa-candidature-et-quitte-officiellement-les-lr
-rascunho: true
-imagem: /imagens/textos/david-lisnard-2026.jpg
-credito_imagem: 'Foto: Grégor Sauvagère/Wikimedia Commons (CC BY-SA 4.0)'
-descricao_imagem: 'David Lisnard, prefeito de Cannes, em retrato de 2026'
+rascunho: false
 ---
 David Lisnard, prefeito de Cannes e candidato à Presidência da França, marcou para este domingo, 13 de dezembro de 2026, às 15h no horário local, o primeiro grande comício de sua campanha. O ato ocorre no Eurexpo, centro de convenções nos arredores de Lyon. A organização esperava mais de 12 mil pessoas, segundo a agência France-Presse (AFP), em texto publicado pela France 24.
 
