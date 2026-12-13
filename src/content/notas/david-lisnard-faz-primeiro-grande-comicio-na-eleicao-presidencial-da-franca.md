@@ -57,6 +57,9 @@ fontes:
       abril de 2026)
     url: https://www.publicsenat.fr/actualites/politique/presidentielle-2027-david-lisnard-maire-de-cannes-annonce-sa-candidature-et-quitte-officiellement-les-lr
 rascunho: true
+imagem: /imagens/textos/david-lisnard-2026.jpg
+credito_imagem: 'Foto: Grégor Sauvagère/Wikimedia Commons (CC BY-SA 4.0)'
+descricao_imagem: 'David Lisnard, prefeito de Cannes, em retrato de 2026'
 ---
 David Lisnard, prefeito de Cannes e candidato à Presidência da França, marcou para este domingo, 13 de dezembro de 2026, às 15h no horário local, o primeiro grande comício de sua campanha. O ato ocorre no Eurexpo, centro de convenções nos arredores de Lyon. A organização esperava mais de 12 mil pessoas, segundo a agência France-Presse (AFP), em texto publicado pela France 24.
 
