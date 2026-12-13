@@ -2,8 +2,6 @@
 termo: "Extinção de mandato"
 area: "Eleições"
 definicao: "Encerramento do vínculo de uma pessoa com o cargo para o qual foi eleita."
-relacionados:
-  - "Renúncia"
 fontes:
   - nome: "Constituição Federal de 1988"
     url: "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"

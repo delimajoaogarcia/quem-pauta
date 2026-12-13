@@ -4,7 +4,6 @@ area: "Constituição"
 definicao: "Unidade da Federação que abriga Brasília, a capital federal. Reúne competências legislativas estaduais e municipais, organiza-se por lei orgânica e tem sua divisão em municípios vedada pela Constituição."
 relacionados:
   - "Federação"
-  - "Capital"
 fontes:
   - nome: "Constituição Federal de 1988"
     url: "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
