@@ -17,7 +17,7 @@ const [novo, ...outros] = videos;
 <Base>
   {novo && (
     <section class="qp-abre">
-      <div class="qp-chapeu">{playerDe(novo.data) ? <>Vídeo novo{novo.data.duracao && ` · ${novo.data.duracao}`}</> : 'Vídeo em breve'}</div>
+      <div class="qp-chapeu"><a href="/vista">Pedido de vista</a> · {playerDe(novo.data) ? <>Vídeo{novo.data.duracao && ` · ${novo.data.duracao}`}</> : 'Vídeo em breve'}</div>
       <Titulo texto={novo.data.titulo} destaque={novo.data.titulo.split(' ').slice(-2).join(' ')} />
       {novo.data.resumo && <p class="qp-texto">{novo.data.resumo}</p>}
       <div class="qp-acoes">
