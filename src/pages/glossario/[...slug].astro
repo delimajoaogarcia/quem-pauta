@@ -13,7 +13,7 @@ const relacionados = g.relacionados
   .map((t) => todos.find((x) => x.data.termo.toLowerCase() === t.toLowerCase().trim()))
   .filter((x): x is (typeof todos)[number] => Boolean(x));
 ---
-<Base titulo={g.sigla ? `${g.termo} (${g.sigla}): o que é` : `${g.termo}: o que é`} descricao={g.definicao}>
+<Base titulo={g.sigla ? `${g.termo} (${g.sigla}): o que é` : `${g.termo}: o que é`} descricao={g.definicao} buscavel secaoBusca="Glossário">
   <article class="qp-artigo qp-verbete-pagina">
     <div class="qp-chapeu"><a href="/glossario">Glossário</a> · {g.area}</div>
     <h1>{g.termo}{g.sigla && <span class="qp-verbete-sigla"> ({g.sigla})</span>}</h1>

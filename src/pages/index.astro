@@ -47,20 +47,20 @@ const [novo, ...outros] = videos;
 
   <section class="qp-secao">
     <header><div><h2>Distribuição de avulsos</h2><p class="qp-secao-desc">{DESCRICOES['/avulsos']}</p></div><a href="/avulsos">Todos os textos</a></header>
-    <div class="qp-grade">{analises.slice(0, 3).map((a) => <CartaoAnalise item={a} />)}</div>
+    <div class="qp-grade qp-grade-home">{analises.slice(0, 3).map((a) => <CartaoAnalise item={a} />)}</div>
   </section>
 
   {notas.length > 0 && (
     <section class="qp-secao">
       <header><div><h2>Notas verbais</h2><p class="qp-secao-desc">{DESCRICOES['/notas-verbais']}</p></div><a href="/notas-verbais">Todas as notas</a></header>
-      <div class="qp-grade">{notas.slice(0, 3).map((a) => <CartaoAnalise item={a} base="/notas-verbais" />)}</div>
+      <div class="qp-grade qp-grade-home">{notas.slice(0, 3).map((a) => <CartaoAnalise item={a} base="/notas-verbais" />)}</div>
     </section>
   )}
 
   {decisis.length > 0 && (
     <section class="qp-secao">
       <header><div><h2><em>Stare decisis</em></h2><p class="qp-secao-desc">{DESCRICOES['/stare-decisis']}</p></div><a href="/stare-decisis">Todos os informativos</a></header>
-      <div class="qp-grade">{decisis.slice(0, 3).map((item) => (
+      <div class="qp-grade qp-grade-home">{decisis.slice(0, 3).map((item) => (
         <article class="qp-card">
           {item.data.imagem && <a class="qp-card-foto" href={`/stare-decisis/${item.id}`} tabindex="-1" aria-hidden="true"><img src={item.data.imagem} alt="" width="640" height="360" loading="lazy" /></a>}
           <small><span class="qp-etiqueta"><a class="qp-poder" href={`/stare-decisis/tribunal/${item.data.tribunal.toLowerCase()}`}>{item.data.tribunal}</a></span></small>
@@ -74,7 +74,7 @@ const [novo, ...outros] = videos;
   {iura.length > 0 && (
     <section class="qp-secao">
       <header><div><h2><em>Iura Novit Curia</em></h2><p class="qp-secao-desc">{DESCRICOES['/iura-novit-curia']}</p></div><a href="/iura-novit-curia">Todas as edições</a></header>
-      <div class="qp-grade">{iura.slice(0, 3).map((item) => (
+      <div class="qp-grade qp-grade-home">{iura.slice(0, 3).map((item) => (
         <article class="qp-card">
           {item.data.imagem && <a class="qp-card-foto" href={`/iura-novit-curia/${item.id}`} tabindex="-1" aria-hidden="true"><img src={item.data.imagem} alt="" width="640" height="360" loading="lazy" /></a>}
           <small><span class="qp-etiqueta">{item.data.edicao ?? 'DOU'}</span></small>
@@ -88,7 +88,7 @@ const [novo, ...outros] = videos;
   {outros.length > 0 && (
     <section class="qp-secao">
       <header><div><h2>Pedido de vista</h2><p class="qp-secao-desc">{DESCRICOES['/vista']}</p></div><a href="/vista">Todos os vídeos</a></header>
-      <div class="qp-grade">{outros.slice(0, 3).map((v) => <CartaoVideo video={v} />)}</div>
+      <div class="qp-grade qp-grade-home">{outros.slice(0, 3).map((v) => <CartaoVideo video={v} />)}</div>
     </section>
   )}
 </Base>

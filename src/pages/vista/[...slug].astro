@@ -16,7 +16,7 @@ const { Content } = await render(item);
 const outros = (await getCollection('videos')).filter((o) => o.id !== item.id)
   .sort((a, b) => b.data.data.valueOf() - a.data.data.valueOf()).slice(0, 3);
 ---
-<Base titulo={v.titulo} descricao={v.resumo} imagem={capaDe(v)}>
+<Base titulo={v.titulo} descricao={v.resumo} imagem={capaDe(v)} buscavel secaoBusca="Pedido de vista">
   <article style="margin:var(--s7) 0">
     <div class="qp-chapeu">{player ? <>Vídeo{v.duracao && ` · ${v.duracao}`}</> : 'Em breve'}</div>
     <Titulo texto={v.titulo} destaque={v.titulo.split(' ').slice(-2).join(' ')} />
@@ -34,7 +34,7 @@ const outros = (await getCollection('videos')).filter((o) => o.id !== item.id)
     </div>
   </article>
   {outros.length > 0 && (
-    <section class="qp-secao">
+    <section class="qp-secao" data-pagefind-ignore>
       <header><h2>Mais em Pedido de vista</h2><a href="/vista">Todos os vídeos</a></header>
       <div class="qp-grade">{outros.map((o) => <CartaoVideo video={o} />)}</div>
     </section>

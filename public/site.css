@@ -169,3 +169,27 @@ body{overflow-x:clip}
 .qp-secao-desc{margin:4px 0 0;font:500 12px/1.3 var(--f-mono);color:var(--mute);text-transform:uppercase;letter-spacing:.04em}
 /* no celular a coluna é estreita: texto alinhado à esquerda evita buracos entre palavras */
 @media (max-width:600px){.qp-artigo p,.qp-artigo li{text-align:left}}
+/* Etapa 3: cartões compactos no celular (página inicial): o primeiro de cada seção fica grande, os demais com miniatura ao lado */
+@media (max-width:600px){
+  .qp-grade-home .qp-card:not(:first-child):has(.qp-card-foto){display:grid;grid-template-columns:112px minmax(0,1fr);column-gap:var(--s3);align-content:start}
+  .qp-grade-home .qp-card:not(:first-child) .qp-card-foto{grid-column:1;grid-row:1 / span 3;margin:0}
+  .qp-grade-home .qp-card:not(:first-child) .qp-card-foto img{aspect-ratio:1/1}
+  .qp-grade-home .qp-card:not(:first-child):has(.qp-card-foto)>:not(.qp-card-foto){grid-column:2}
+  .qp-grade-home .qp-card:not(:first-child) h3{font-size:18px;line-height:1.2;margin:4px 0}
+  .qp-grade-home .qp-card:not(:first-child){margin-top:var(--s4)}
+}
+/* Busca */
+.qp-topo-acoes{display:flex;align-items:center;gap:var(--s5)}
+.qp-busca-link{display:inline-flex;align-items:center;gap:8px;min-height:44px;font:700 var(--t-peq)/1 var(--f-texto);text-decoration:none}
+.qp-busca-link[aria-current]{box-shadow:inset 0 -3px 0 var(--accent)}
+@media (max-width:480px){.qp-topo-acoes{gap:var(--s4)}.qp-busca-link span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}}
+.qp-busca{max-width:var(--leitura);margin-bottom:var(--s8);
+  --pagefind-ui-primary:var(--accent-texto);--pagefind-ui-text:var(--ink);--pagefind-ui-background:var(--card);--pagefind-ui-border:var(--ink);--pagefind-ui-tag:var(--rule);
+  --pagefind-ui-border-width:2px;--pagefind-ui-border-radius:var(--raio);--pagefind-ui-font:var(--f-texto);--pagefind-ui-scale:.9}
+.qp-busca .pagefind-ui__result-title{font-family:var(--f-titulo);font-size:22px}
+.qp-busca .pagefind-ui__result-link{text-decoration:none}
+.qp-busca .pagefind-ui__result-link:hover{text-decoration:underline;text-decoration-color:var(--accent)}
+.qp-busca mark{background:var(--qp-amarelo,#ffd84a);color:#111;padding:0 2px}
+.qp-busca .pagefind-ui__result-tags{padding-left:0}
+.qp-busca .pagefind-ui__result-tag{font:700 11px var(--f-mono);text-transform:uppercase;letter-spacing:.04em;background:none;border:1px solid var(--rule);color:var(--mute)}
+.qp-busca .pagefind-ui__search-clear{border:0;background:none;font:600 13px var(--f-texto);color:var(--mute);padding:0 var(--s4)}

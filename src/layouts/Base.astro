@@ -3,8 +3,11 @@ import { SITE, DESCRICOES } from '../lib';
 import { SECOES } from '../og/secoes';
 // artigo: só nas páginas de texto; liga og:type article e os dados estruturados para o Google
 interface Artigo { secao: string; publicado: Date; atualizado?: Date; autor?: 'joao' }
-interface Props { titulo?: string; descricao?: string; imagem?: string; imagemPropria?: boolean; artigo?: Artigo }
-const { titulo, descricao = SITE.descricao, imagem = '/marca/banner-2560x1440.png', imagemPropria = false, artigo } = Astro.props;
+interface Props { titulo?: string; descricao?: string; imagem?: string; imagemPropria?: boolean; artigo?: Artigo; buscavel?: boolean; secaoBusca?: string }
+const { titulo, descricao = SITE.descricao, imagem = '/marca/banner-2560x1440.png', imagemPropria = false, artigo, secaoBusca } = Astro.props;
+// buscavel: a página entra no índice da busca (Pagefind). Por padrão, só as páginas de texto.
+const buscavel = Astro.props.buscavel ?? !!artigo;
+const rotuloBusca = secaoBusca ?? artigo?.secao;
 const tituloPagina = titulo ? `${titulo} · ${SITE.nome}` : `${SITE.nome}: ${SITE.assinatura}`;
 const atual = Astro.url.pathname.replace(/\/$/, '') || '/';
 const menu = [
@@ -81,6 +84,8 @@ const ld = artigo ? {
         <p class="qp-chapeu">{SITE.assinatura}</p>
         <p class="qp-proposta">{SITE.proposta}</p>
       </div>
+      <div class="qp-topo-acoes">
+      <a class="qp-busca-link" href="/busca" aria-current={atual === '/busca' ? 'page' : undefined}><svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><circle cx="8.5" cy="8.5" r="6" fill="none" stroke="currentColor" stroke-width="2"/><path d="M13 13l5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span>Buscar</span></a>
       <details class="qp-gaveta">
         <summary><span class="qp-gaveta-rotulo">Menu</span><span class="qp-gaveta-icone" aria-hidden="true"></span></summary>
         <nav class="qp-menu" aria-label="Principal">
@@ -89,8 +94,9 @@ const ld = artigo ? {
           ))}
         </nav>
       </details>
+      </div>
     </header>
-    <main id="conteudo"><slot /></main>
+    <main id="conteudo" data-pagefind-body={buscavel ? '' : undefined}>{buscavel && rotuloBusca && <span hidden data-pagefind-meta={`Seção:${rotuloBusca}`}></span>}<slot /></main>
     <aside class="qp-epigrafe" aria-label="Epígrafe">
       <div class="qp-epigrafe-miolo">
         <p class="qp-chapeu">Epígrafe</p>
