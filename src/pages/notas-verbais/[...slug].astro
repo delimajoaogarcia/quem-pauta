@@ -21,6 +21,12 @@ const { Content } = await render(item);
     <Titulo texto={a.titulo} destaque={a.destaque} />
     <p class="qp-texto" style="font-size:19px">{a.resumo}</p>
     <div class="qp-meta">Publicado em {dataBR(a.data)}{a.atualizado && ` · atualizado em ${dataBR(a.atualizado)}`}</div>
+    {a.imagem && (
+      <figure class="qp-foto">
+        <img src={a.imagem} alt={a.descricao_imagem ?? ''} width="1600" height="900" />
+        {a.credito_imagem && <figcaption>{a.credito_imagem}</figcaption>}
+      </figure>
+    )}
     <Content />
     {a.fontes.length > 0 && (
       <section class="qp-fontes">

@@ -134,3 +134,9 @@ body{overflow-x:clip}
 /* vídeo sem player incorporado: capa com link para a plataforma */
 .qp-video-link{display:flex;align-items:center;justify-content:center;text-decoration:none}
 .qp-video-link .qp-btn{box-shadow:0 2px 12px rgba(0,0,0,.3)}
+/* Foto dos textos (avulsos, notas verbais, Iura): no topo do texto, com crédito; reduzida nos cartões */
+.qp-foto{margin:0 0 var(--s6)}
+.qp-foto img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+.qp-foto figcaption{font:500 12px/1.4 var(--f-mono);color:var(--mute);text-align:right;margin-top:6px}
+.qp-card-foto{display:block;margin-bottom:var(--s3)}
+.qp-card-foto img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}

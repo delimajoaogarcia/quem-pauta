@@ -46,6 +46,9 @@ fontes:
   - nome: Senado Federal, página da CCJ (presidência)
     url: https://legis.senado.leg.br/atividade/comissoes/comissao/34/
 rascunho: false
+imagem: /imagens/textos/supersalarios-lula.jpg
+credito_imagem: 'Foto: Valter Campanato/Agência Brasil'
+descricao_imagem: 'O presidente Lula discursa na cerimônia de diplomação no TSE, em 10 de dezembro de 2026'
 ---
 O Ministério da Fazenda anunciou em 7 de dezembro de 2026 que o plano fiscal do governo será complementado por um projeto de lei para combater os **supersalários** no serviço público. No dia seguinte, o líder do governo na Câmara, deputado Paulo Pimenta, do Partido dos Trabalhadores (PT) do Rio Grande do Sul, disse que o projeto será enviado sem esperar o fim do prazo que o Congresso tem para tratar do tema e que o governo quer aprová-lo até o fim do ano. Até 11 de dezembro, nenhum registro oficial mostra o envio, o número ou o texto desse projeto.
 

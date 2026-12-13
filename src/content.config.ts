@@ -13,6 +13,9 @@ const analises = defineCollection({
     titulo: z.string(),
     destaque: vazio(z.string().optional()), // trecho do título que ganha a linha de pauta
     resumo: z.string(),
+    imagem: vazio(z.string().optional()), // foto em /public/imagens, com licença aberta (ver instagram/LEIA-ME.md)
+    descricao_imagem: vazio(z.string().optional()), // texto alternativo, para leitores de tela
+    credito_imagem: vazio(z.string().optional()), // ex.: Foto: Nome/Agência Brasil (obrigatório quando há foto)
     editoria: z.string().default('Análise'),
     poder: vazio(z.enum(['Executivo', 'Legislativo', 'Judiciário']).optional()), // Poder central do texto
     data: dataHora, // dia e hora da publicação; define a ordem das listas
@@ -31,6 +34,9 @@ const notas = defineCollection({
     titulo: z.string(),
     destaque: vazio(z.string().optional()),
     resumo: z.string(),
+    imagem: vazio(z.string().optional()), // foto em /public/imagens, com licença aberta (ver instagram/LEIA-ME.md)
+    descricao_imagem: vazio(z.string().optional()), // texto alternativo, para leitores de tela
+    credito_imagem: vazio(z.string().optional()), // ex.: Foto: Nome/Agência Brasil (obrigatório quando há foto)
     editoria: z.string().default('Análise'),
     regiao: vazio(z.enum(['América do Sul', 'América do Norte e Central', 'Europa', 'África', 'Oriente Médio', 'Ásia e Oceania', 'Multilateral']).optional()),
     data: dataHora, // dia e hora da publicação; define a ordem das listas
@@ -47,6 +53,9 @@ const decisis = defineCollection({
   schema: z.object({
     titulo: z.string(),
     resumo: z.string(),
+    imagem: vazio(z.string().optional()), // foto em /public/imagens, com licença aberta (ver instagram/LEIA-ME.md)
+    descricao_imagem: vazio(z.string().optional()), // texto alternativo, para leitores de tela
+    credito_imagem: vazio(z.string().optional()), // ex.: Foto: Nome/Agência Brasil (obrigatório quando há foto)
     tribunal: z.enum(['STF', 'STJ', 'TSE', 'TCU', 'CJF', 'CNJ', 'CNMP']), // tribunal ou conselho
     publicacao: vazio(z.string().optional()), // ex.: Informativo STF, Boletim de Jurisprudência
     edicao: vazio(z.coerce.string().optional()), // número da edição
@@ -66,6 +75,9 @@ const iura = defineCollection({
   schema: z.object({
     titulo: z.string(),
     resumo: z.string(),
+    imagem: vazio(z.string().optional()), // foto em /public/imagens, com licença aberta (ver instagram/LEIA-ME.md)
+    descricao_imagem: vazio(z.string().optional()), // texto alternativo, para leitores de tela
+    credito_imagem: vazio(z.string().optional()), // ex.: Foto: Nome/Agência Brasil (obrigatório quando há foto)
     edicao: vazio(z.string().optional()), // ex.: DOU de 10/12/2026, Seção 1
     especies: vazio(z.array(z.string()).default([])), // espécies tratadas por extenso (Lei, Decreto...)
     data: z.coerce.date(),
