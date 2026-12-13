@@ -18,7 +18,7 @@ const outros = (await getCollection('videos')).filter((o) => o.id !== item.id)
 ---
 <Base titulo={v.titulo} descricao={v.resumo} imagem={capaDe(v)} buscavel secaoBusca="Pedido de vista">
   <article style="margin:var(--s7) 0">
-    <div class="qp-chapeu">{player ? <>Vídeo{v.duracao && ` · ${v.duracao}`}</> : 'Em breve'}</div>
+    <div class="qp-chapeu"><a href="/vista" style="color:inherit;text-decoration:none">Pedido de vista</a> · {player ? <>Vídeo{v.duracao && ` · ${v.duracao}`}</> : 'Em breve'}</div>
     <Titulo texto={v.titulo} destaque={v.titulo.split(' ').slice(-2).join(' ')} />
     {v.arquivo
       ? <video class="qp-video" src={v.arquivo} poster={capaDe(v)} controls preload="metadata" playsinline title={v.titulo}></video>
