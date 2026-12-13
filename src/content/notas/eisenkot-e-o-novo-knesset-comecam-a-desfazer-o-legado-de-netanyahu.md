@@ -62,9 +62,9 @@ fontes:
       Palestinians? (31 de março de 2026)
     url: https://www.aljazeera.com/news/2026/3/31/whats-israels-death-penalty-law-that-only-applies-to-palestinians
 rascunho: false
-imagem: /imagens/textos/gadi-eisenkot.jpg
-credito_imagem: 'Foto: Yahav Trudler/Yahav Studio (CC BY-SA 3.0)'
-descricao_imagem: 'Retrato de Gadi Eisenkot'
+imagem: /imagens/textos/knesset.jpg
+credito_imagem: 'Foto: Clema12/Wikimedia Commons (CC BY-SA 4.0)'
+descricao_imagem: 'Fachada do Knesset, o Parlamento de Israel, em Jerusalém'
 ---
 Em 10 de dezembro de 2026, o **Knesset**, o parlamento de Israel, com 120 cadeiras, eleito em 27 de outubro, aprovou por 58 votos a 50 o governo de Gadi Eisenkot, que tomou posse em seguida e encerrou o mandato de Benjamin Netanyahu, segundo a AP. Antes, o Knesset começou a desfazer a reforma do Judiciário de Netanyahu. Em 9 de dezembro de 2026, o plenário aprovou por 65 votos a 44, em votação final, a revogação da lei de 2025 que mudou a **Comissão de Seleção Judicial**, o órgão que escolhe os juízes do país, segundo o Times of Israel e o Jerusalem Post. A lei aumentou o peso dos políticos na comissão e deu ao governo poder efetivo de veto às nomeações, informou o Times of Israel.
 
