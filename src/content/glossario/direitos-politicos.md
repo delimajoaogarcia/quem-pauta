@@ -4,7 +4,8 @@ area: "Constituição"
 definicao: "Os direitos de participar da vida política: votar, ser votado e propor leis, plebiscitos e referendos."
 relacionados:
   - "Inelegibilidade"
-  - "Plebiscito e referendo"
+  - "Plebiscito"
+  - "Referendo"
   - "Iniciativa popular"
 fontes:
   - nome: "Constituição Federal de 1988"

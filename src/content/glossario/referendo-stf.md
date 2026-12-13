@@ -5,7 +5,7 @@ definicao: "A confirmação, pelo colegiado, de uma decisão urgente tomada indi
 relacionados:
   - "Liminar"
   - "Decisão monocrática"
-  - "Plebiscito e referendo"
+  - "Referendo"
 fontes:
   - nome: "Regimento Interno do Supremo Tribunal Federal"
     url: "https://www.stf.jus.br/arquivo/cms/legislacaoregimentointerno/anexo/ristf.pdf"
@@ -14,4 +14,4 @@ fontes:
 rascunho: false
 ---
 
-Até o referendo, a decisão do relator vale, mas pode cair se a maioria não a confirmar. Não confundir com o referendo eleitoral, que é uma consulta à população.
+Até o referendo, a decisão do relator vale, mas pode cair se a maioria não a confirmar. Não confundir com o referendo em que a população vota para confirmar ou rejeitar uma lei.
