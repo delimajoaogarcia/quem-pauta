@@ -17,9 +17,9 @@ fontes:
   - nome: CNJ, Informativo de Jurisprudência do CNJ nº 13
     url: https://atos.cnj.jus.br/files/original203927202610196ad67fffb0e52.pdf
 rascunho: false
-imagem: /imagens/textos/cnj-fachada.jpg
-credito_imagem: 'Foto: Rafa Neddermeyer/Agência Brasil'
-descricao_imagem: 'Prédio do Conselho Nacional de Justiça, em Brasília'
+imagem: /imagens/textos/presidio-silhueta.jpg
+credito_imagem: 'Foto: Wilson Dias/Agência Brasil'
+descricao_imagem: 'Silhueta de presos atrás das grades de um presídio'
 ---
 <!-- LACUNAS para o revisor (não aparece no site):
 O informativo não indica período coberto, só a data da edição (14 de setembro de 2026); o campo período ficou vazio. Há incoerência de datas: a edição é de 14 de setembro, mas registra esclarecimentos do PCA julgados na 14ª Sessão Virtual em 2 de outubro de 2026; conferir. No PCA, o texto ora fala no § 4º, ora nos §§ 4º, 5º e 6º do art. 43 do código gaúcho como dispositivos afastados; conferir o alcance. Os julgados não trazem tese formal, apenas ementas-resumo, por isso não houve citação de tese. O informativo não informa o nome do desembargador nem o tribunal de origem no PAD. Nenhuma manchete do portal do CNJ corresponde aos julgados da edição.
