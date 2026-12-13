@@ -4,9 +4,9 @@ titulo: >-
   Mélenchon
 destaque: David Lisnard
 resumo: >-
-  David Lisnard, prefeito de Cannes, faz em 13 de dezembro de 2026 o primeiro
-  grande comício de sua campanha à eleição presidencial da França. A organização
-  esperava mais de 12 mil pessoas, segundo a AFP, e a média de pesquisas da
+  David Lisnard, prefeito de Cannes, fez em 13 de dezembro de 2026 o primeiro
+  grande comício de sua campanha à eleição presidencial da França. Ele estimou o
+  público em quase 15 mil pessoas, segundo a AFP, e a média de pesquisas da
   franceinfo o põe em terceiro lugar, atrás de Marine Le Pen e de Jean-Luc
   Mélenchon.
 imagem: /imagens/textos/eliseu-bandeiras.jpg
@@ -29,11 +29,13 @@ fontes:
     url: https://www.unenouvelleenergie.fr/event/meeting-de-david-lisnard-a-lyon/
   - nome: >-
       AFP (publicada pela France 24), French right-wing presidential hopeful
-      Lisnard holds key campaign rally (13 de dezembro de 2026)
+      Lisnard calls for 'spirit of independence' (13 de dezembro de 2026,
+      atualizada depois do comício)
     url: https://www.france24.com/en/france/20261213-french-right-wing-presidential-hopeful-lisnard-holds-key-campaign-rally
   - nome: >-
-      France 24 com AFP, Présidentielle 2027: à Lyon, David Lisnard veut
-      consolider sa campagne avant la trêve de Noël (13 de dezembro de 2026)
+      France 24 com AFP, Présidentielle: le libéral David Lisnard prône "un
+      vent de liberté" contre le "gâchis français" (13 de dezembro de 2026,
+      atualizada depois do comício)
     url: https://www.france24.com/fr/france/20261213-en-direct-presidentielle-2027-lyon-david-lisnard-meeting-campagne-avant-treve-noel-france-politique
   - nome: >-
       France 3 Auvergne-Rhône-Alpes com AFP, David Lisnard en meeting à Lyon:
@@ -60,9 +62,14 @@ fontes:
       annonce sa candidature et quitte officiellement les LR (1º de abril de
       2026)
     url: https://www.publicsenat.fr/actualites/politique/presidentielle-2027-david-lisnard-maire-de-cannes-annonce-sa-candidature-et-quitte-officiellement-les-lr
+  - nome: >-
+      Europe 1 com AFP, Élection présidentielle 2027: pour son premier grand
+      meeting, David Lisnard salue «le vent de liberté» qui souffle sur sa
+      candidature (13 de dezembro de 2026)
+    url: https://www.europe1.fr/politique/election-presidentielle-2027-pour-son-premier-grand-meeting-david-lisnard-salue-le-vent-de-liberte-qui-souffle-sur-sa-candidature-1257176
 rascunho: false
 ---
-David Lisnard, prefeito de Cannes e candidato à Presidência da França, marcou para este domingo, 13 de dezembro de 2026, às 15h no horário local, o primeiro grande comício de sua campanha. O ato ocorre no Eurexpo, centro de convenções nos arredores de Lyon. A organização esperava mais de 12 mil pessoas, segundo a agência France-Presse (AFP), em texto publicado pela France 24.
+David Lisnard, prefeito de Cannes e candidato à Presidência da França, fez neste domingo, 13 de dezembro de 2026, o primeiro grande comício de sua campanha, no Eurexpo, centro de convenções nos arredores de Lyon. Ele estimou o público em quase 15 mil pessoas, segundo a agência France-Presse (AFP), em texto publicado pela France 24. A rádio Europe 1 fala em mais de 10 mil. A organização esperava mais de 12 mil.
 
 A [eleição](https://quempauta.com.br/glossario/eleicao/) que vai escolher o sucessor de Emmanuel Macron tem primeiro turno em 18 de abril de 2027 e [segundo turno](https://quempauta.com.br/glossario/primeiro-e-segundo-turno/) em 2 de maio. Lisnard se apresenta como alternativa a um segundo turno entre Marine Le Pen, da Reunião Nacional (Rassemblement National, RN), e Jean-Luc Mélenchon, da França Insubmissa (La France Insoumise, LFI). A AFP descreve a primeira como de extrema direita ("far-right") e o segundo como de esquerda radical ("hard-left").
 
@@ -84,9 +91,9 @@ A [eleição](https://quempauta.com.br/glossario/eleicao/) que vai escolher o su
 
 ## A quem interessa
 
-- **Lisnard e a Nova Energia.** O partido afirma ter quase 200 mil filiados pagantes, segundo a AFP. O candidato defende cortar 200 bilhões de euros de gasto público em cinco anos, suspender de forma "partielle et provisoire" (parcial e provisória) a correção das aposentadorias acima de 2.200 euros e limitar a 100 mil por ano as autorizações de residência para estrangeiros. **Lado oposto:** Jordan Bardella, presidente da RN, disse em 12 de dezembro: "Le système croit avoir trouvé son nouveau Macron" (o sistema acha que encontrou seu novo Macron). Raphaël Glucksmann, candidato de esquerda, criticou a proposta de um período de experiência para estrangeiros naturalizados, segundo a AFP.
-- **Os Republicanos e Bruno Retailleau.** Retailleau preside o partido e é seu candidato. Segundo a AFP, que cita um participante, integrantes da campanha dele mencionaram numa reunião desta semana a adesão a Lisnard. A franceinfo informou que o entorno de Retailleau se dá prazo até o fim de janeiro para decidir. **Lado oposto:** ao sair, Lisnard disse que o partido não havia desfeito suas ambiguidades em relação ao campo de Macron. Retailleau respondeu que não entendia a decisão, segundo a emissora Public Sénat.
-- **Candidatos do centro.** Philippe, ex-primeiro-ministro e candidato do partido Horizontes (Horizons), e Attal, do Renascimento (Renaissance), partido de Macron, são os outros candidatos desse campo. O deputado Guillaume Kasbarian, ex-ministro tido como próximo de Attal, aderiu a Lisnard, segundo a AFP. **Lado oposto:** Lisnard disse na France 2 que não fará a "danse du centre" (dança do centro) para atrair adesões.
+- **Lisnard e a Nova Energia.** O partido afirma ter quase 200 mil filiados pagantes, segundo a AFP. O candidato defende cortar 200 bilhões de euros de gasto público em cinco anos, suspender de forma "partielle et provisoire" (parcial e provisória) a correção das aposentadorias acima de 2.200 euros e limitar a 100 mil por ano as autorizações de residência para estrangeiros. **Lado oposto:** Jordan Bardella, presidente da RN, disse em 12 de dezembro que o sistema acha ter encontrado seu novo Macron, segundo a AFP.
+- **Os Republicanos e Bruno Retailleau.** Retailleau preside o partido e é seu candidato. A franceinfo informou que o entorno de Retailleau se dá prazo até o fim de janeiro para tomar uma decisão. **Lado oposto:** ao sair, Lisnard disse que o partido não havia desfeito suas ambiguidades em relação ao campo de Macron. Retailleau respondeu que não entendia a decisão, segundo a emissora Public Sénat.
+- **Candidatos do centro.** Philippe, ex-primeiro-ministro e candidato do partido Horizontes (Horizons), e Attal, do Renascimento (Renaissance), partido de Macron, são os outros candidatos desse campo. Guillaume Kasbarian, ex-ministro do campo de Macron, aderiu a Lisnard, segundo a franceinfo. **Lado oposto:** Lisnard disse na France 2 que não fará a "danse du centre" (dança do centro) para atrair adesões.
 
 ## O que as pesquisas não garantem
 
@@ -95,4 +102,10 @@ A franceinfo adverte que as pesquisas já se mostraram aproximadas ou erradas: d
 ## O que falta decidir
 
 - **A primária.** Em 17 de novembro, as equipes de Attal, Retailleau e Lisnard acertaram em princípio uma primária em dois turnos, em janeiro. Philippe recusa participar. Neste domingo, Lisnard disse aos jornais do grupo Ebra que a primária fica "moins probable" (menos provável) a cada dia, segundo a AFP.
-- **O comício.** O público presente e o conteúdo do discurso entram neste texto depois do ato.
+## O que Lisnard disse em Lyon
+
+No discurso, Lisnard afirmou: "J'envisage d'être devant Jean-Luc Mélenchon au premier tour" (pretendo ficar à frente de Jean-Luc Mélenchon no primeiro turno), segundo a AFP. Sobre quem duvida de sua subida nas pesquisas e do número de filiados, disse não ver na sala "aucun robot, aucun algorithme, aucune bulle" (nenhum robô, nenhum algoritmo, nenhuma bolha).
+
+Prometeu inscrever na Constituição o princípio da subsidiariedade, que dá preferência à decisão local sobre a nacional, e criticou o excesso de Estado, de leis, de gasto público, de impostos e de dívida. Condenou o que chamou de violência política da extrema esquerda, numa referência à LFI, segundo a AFP.
+
+*Atualização em 13 de dezembro de 2026, à tarde: o texto, escrito antes do comício, passou a informar o público estimado e o conteúdo do discurso, segundo a AFP e a Europe 1. Saíram três informações da AFP que deixaram de constar nas páginas citadas, reescritas pela France 24 depois do ato: a crítica de Raphaël Glucksmann, a reunião da campanha de Retailleau e a frase original de Bardella em francês.*
