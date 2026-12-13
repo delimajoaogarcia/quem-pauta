@@ -53,9 +53,9 @@ fontes:
       Chinese cars until after midterms" (30 de setembro de 2026)
     url: https://www.pbs.org/newshour/politics/watch-live-data-center-bill-falls-short-as-senate-holds-final-votes-before-the-midterms
 rascunho: false
-imagem: /imagens/textos/john-moolenaar.jpg
-credito_imagem: 'Foto: Câmara dos Representantes dos EUA (domínio público)'
-descricao_imagem: 'Retrato oficial do deputado John Moolenaar'
+imagem: /imagens/textos/gm-renaissance-center.jpg
+credito_imagem: 'Foto: Chris Woodrich/Wikimedia Commons (CC BY-SA 4.0)'
+descricao_imagem: 'O Renaissance Center, sede da General Motors, às margens do rio Detroit'
 ---
 O Ministério do Comércio da China informou em 12 de dezembro de 2026 que convocou a General Motors (GM) e outras montadoras estadunidenses para uma conversa. O motivo é um projeto de lei em votação no Congresso dos Estados Unidos, a Lei de Segurança de Veículos Conectados de 2026 (Connected Vehicle Security Act of 2026), que fecha o mercado do país aos carros chineses e a programas e equipamentos chineses de conexão dos veículos à internet.
 
