@@ -534,13 +534,9 @@ content:
         label: Título
         type: string
         required: true
-      - name: dailymotion
-        label: Link do vídeo no Dailymotion
-        description: 'Cole o link do vídeo (ex.: https://www.dailymotion.com/video/x9abcde ou https://dai.ly/x9abcde). Deixe vazio até o vídeo sair.'
-        type: string
       - name: arquivo
         label: Arquivo do vídeo (hospedado no site)
-        description: 'Envie o .mp4 com até 25 MB. Se preenchido, o vídeo toca no próprio site; o link do Dailymotion continua valendo como canal.'
+        description: 'Envie o .mp4 com até 25 MB. O vídeo toca no próprio site. Deixe vazio até o vídeo sair.'
         type: file
         options:
           media: videos
@@ -551,7 +547,7 @@ content:
         type: string
       - name: capa
         label: Capa
-        description: Se ficar vazio, usa a imagem do Dailymotion.
+        description: Imagem que aparece antes de o vídeo começar e nos cartões.
         type: image
         options:
           media: thumbs

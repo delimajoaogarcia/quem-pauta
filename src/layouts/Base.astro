@@ -109,7 +109,7 @@ const ld = artigo ? {
         <a class="qp-logo" href="/"><u>Quem</u> pauta</a>
       </div>
       <p class="qp-texto">Canal apartidário sobre quem define a agenda do país. Toda afirmação vem com a fonte. Achou um erro? Escreva para <a href={`mailto:${SITE.email}`}>{SITE.email}</a> e <a href="/sobre#correcoes">veja como corrigimos</a>.</p>
-      <nav aria-label="Rodapé"><a href={SITE.dailymotion}>Dailymotion</a> · {SITE.youtube && <><a href={SITE.youtube}>YouTube</a> · </>}<a href="/rss.xml">RSS</a> · <a href="/sobre">Sobre</a></nav>
+      <nav aria-label="Rodapé">{SITE.dailymotion && <><a href={SITE.dailymotion}>Dailymotion</a> · </>}{SITE.youtube && <><a href={SITE.youtube}>YouTube</a> · </>}<a href="/rss.xml">RSS</a> · <a href="/sobre">Sobre</a></nav>
     </footer>
   </div>
   <script is:inline>

@@ -7,7 +7,7 @@ export const SITE = {
   proposta: 'Quem define a agenda entre Executivo, Legislativo e Judiciário.',
   // Link do canal: deixar vazio até o canal estar em uso
   youtube: '',
-  dailymotion: 'https://www.dailymotion.com/quempauta',
+  dailymotion: '', // canal abandonado em dez/2026: os vídeos ficam hospedados no próprio site
   // ID do player criado no Dailymotion Studio (Players), ex.: x1ab2c. Sem ele, o Dailymotion recusa o vídeo incorporado
   // e o site mostra a capa com link para assistir lá.
   dailymotionPlayer: '',

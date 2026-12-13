@@ -38,7 +38,8 @@ const [novo, ...outros] = videos;
       <a class="qp-obiter-link" href={`/obiter-dictum/${obiter[0].id}`}>
         <Titulo texto={obiter[0].data.titulo} destaque={obiter[0].data.destaque} nivel="h2" />
       </a>
-      <p class="qp-texto">{obiter[0].data.resumo}</p>
+      {/* teste (dez/2026): na home só a primeira frase do resumo, para o bloco ficar mais compacto */}
+      <p class="qp-texto">{obiter[0].data.resumo.match(/^.*?[.!?]["”’)]?(?=\s|$)/)?.[0] ?? obiter[0].data.resumo}</p>
       <p class="qp-obiter-assina">João Garcia de Lima · {dataBR(obiter[0].data.data)}</p>
       <a class="qp-obiter-mais" href={`/obiter-dictum/${obiter[0].id}`}>Ler a coluna</a>
       </div>

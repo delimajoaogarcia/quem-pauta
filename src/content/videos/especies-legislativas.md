@@ -1,6 +1,5 @@
 ---
 titulo: As 7 espécies legislativas
-dailymotion: "https://dai.ly/xc4p87u"
 data: 2026-12-12
 arquivo: /midia/especies-legislativas.mp4
 capa: /thumbs/especies-legislativas.jpg
