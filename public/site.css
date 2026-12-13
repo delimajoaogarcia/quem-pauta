@@ -140,3 +140,21 @@ body{overflow-x:clip}
 .qp-foto figcaption{font:500 12px/1.4 var(--f-mono);color:var(--mute);text-align:right;margin-top:6px}
 .qp-card-foto{display:block;margin-bottom:var(--s3)}
 .qp-card-foto img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+/* Refinamentos de usabilidade (dez/2026) */
+/* petróleo um pouco mais escuro só para texto pequeno: 5,1:1 sobre o papel (AA); a linha de pauta mantém o tom original */
+:root{--accent-texto:light-dark(#0b7079,var(--qp-petroleo-claro))}
+.qp-chapeu,.qp-etiqueta .qp-poder{color:var(--accent-texto)}
+.qp-epigrafe .qp-chapeu{color:var(--qp-petroleo-claro)}
+/* área de toque do menu */
+.qp-gaveta summary{min-height:44px;box-sizing:border-box}
+/* celular: menos espaço vertical e cabeçalho de seção empilhado */
+@media (max-width:600px){
+  .qp-abre{padding:var(--s6) 0 var(--s4)}
+  .qp-obiter{margin:var(--s6) 0;padding:20px var(--s4)}
+  .qp-obiter .qp-texto{font-size:17px;line-height:1.55}
+  .qp-secao{margin:40px 0 var(--s6)}
+  .qp-card small,.qp-verbete small{font-size:12px}
+}
+@media (max-width:480px){
+  .qp-secao>header{flex-direction:column;align-items:flex-start;gap:var(--s2)}
+}
