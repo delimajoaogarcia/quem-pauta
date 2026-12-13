@@ -4,7 +4,7 @@ import Titulo from '../components/Titulo.astro';
 import CartaoVideo from '../components/CartaoVideo.astro';
 import CartaoAnalise from '../components/CartaoAnalise.astro';
 import { getCollection } from 'astro:content';
-import { playerDe, dataBR, ordenarDecisis } from '../lib';
+import { playerDe, dataBR, ordenarDecisis, DESCRICOES } from '../lib';
 const porData = (a: any, b: any) => b.data.data.valueOf() - a.data.data.valueOf();
 const videos = (await getCollection('videos')).sort(porData);
 const analises = (await getCollection('analises', (e) => !e.data.rascunho)).sort(porData);
@@ -21,7 +21,7 @@ const [novo, ...outros] = videos;
       <Titulo texto={novo.data.titulo} destaque={novo.data.titulo.split(' ').slice(-2).join(' ')} />
       {novo.data.resumo && <p class="qp-texto">{novo.data.resumo}</p>}
       <div class="qp-acoes">
-        <a class="qp-btn" href={`/vista/${novo.id}`}>{playerDe(novo.data) ? 'Assistir' : 'Saiba mais'}</a>
+        <a class="qp-btn" href={`/vista/${novo.id}`}>{playerDe(novo.data) ? '▶ Assistir ao vídeo' : 'Saiba mais'}</a>
       </div>
     </section>
   )}
@@ -34,7 +34,7 @@ const [novo, ...outros] = videos;
         </a>
       )}
       <div class="qp-obiter-corpo">
-      <div class="qp-chapeu"><a href="/obiter-dictum"><em>Obiter dictum</em></a> · Coluna</div>
+      <div class="qp-chapeu"><a href="/obiter-dictum"><em>Obiter dictum</em></a> · Colunas e ensaios</div>
       <a class="qp-obiter-link" href={`/obiter-dictum/${obiter[0].id}`}>
         <Titulo texto={obiter[0].data.titulo} destaque={obiter[0].data.destaque} nivel="h2" />
       </a>
@@ -46,20 +46,20 @@ const [novo, ...outros] = videos;
   )}
 
   <section class="qp-secao">
-    <header><h2>Distribuição de avulsos</h2><a href="/avulsos">Todos os textos</a></header>
+    <header><div><h2>Distribuição de avulsos</h2><p class="qp-secao-desc">{DESCRICOES['/avulsos']}</p></div><a href="/avulsos">Todos os textos</a></header>
     <div class="qp-grade">{analises.slice(0, 3).map((a) => <CartaoAnalise item={a} />)}</div>
   </section>
 
   {notas.length > 0 && (
     <section class="qp-secao">
-      <header><h2>Notas verbais</h2><a href="/notas-verbais">Todas as notas</a></header>
+      <header><div><h2>Notas verbais</h2><p class="qp-secao-desc">{DESCRICOES['/notas-verbais']}</p></div><a href="/notas-verbais">Todas as notas</a></header>
       <div class="qp-grade">{notas.slice(0, 3).map((a) => <CartaoAnalise item={a} base="/notas-verbais" />)}</div>
     </section>
   )}
 
   {decisis.length > 0 && (
     <section class="qp-secao">
-      <header><h2><em>Stare decisis</em></h2><a href="/stare-decisis">Todos os informativos</a></header>
+      <header><div><h2><em>Stare decisis</em></h2><p class="qp-secao-desc">{DESCRICOES['/stare-decisis']}</p></div><a href="/stare-decisis">Todos os informativos</a></header>
       <div class="qp-grade">{decisis.slice(0, 3).map((item) => (
         <article class="qp-card">
           {item.data.imagem && <a class="qp-card-foto" href={`/stare-decisis/${item.id}`} tabindex="-1" aria-hidden="true"><img src={item.data.imagem} alt="" width="640" height="360" loading="lazy" /></a>}
@@ -73,7 +73,7 @@ const [novo, ...outros] = videos;
 
   {iura.length > 0 && (
     <section class="qp-secao">
-      <header><h2><em>Iura Novit Curia</em></h2><a href="/iura-novit-curia">Todas as edições</a></header>
+      <header><div><h2><em>Iura Novit Curia</em></h2><p class="qp-secao-desc">{DESCRICOES['/iura-novit-curia']}</p></div><a href="/iura-novit-curia">Todas as edições</a></header>
       <div class="qp-grade">{iura.slice(0, 3).map((item) => (
         <article class="qp-card">
           {item.data.imagem && <a class="qp-card-foto" href={`/iura-novit-curia/${item.id}`} tabindex="-1" aria-hidden="true"><img src={item.data.imagem} alt="" width="640" height="360" loading="lazy" /></a>}
@@ -87,7 +87,7 @@ const [novo, ...outros] = videos;
 
   {outros.length > 0 && (
     <section class="qp-secao">
-      <header><h2>Pedido de vista</h2><a href="/vista">Todos os vídeos</a></header>
+      <header><div><h2>Pedido de vista</h2><p class="qp-secao-desc">{DESCRICOES['/vista']}</p></div><a href="/vista">Todos os vídeos</a></header>
       <div class="qp-grade">{outros.slice(0, 3).map((v) => <CartaoVideo video={v} />)}</div>
     </section>
   )}

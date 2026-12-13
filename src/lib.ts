@@ -3,6 +3,8 @@ export const SITE = {
   nome: 'Quem pauta',
   assinatura: 'Fluxos, Ritos e Crivos',
   descricao: 'Quem define a agenda entre Executivo, Legislativo e Judiciário. Canal apartidário, com a fonte de cada informação.',
+  // Linha de proposta, sob a assinatura no cabeçalho
+  proposta: 'Quem define a agenda entre Executivo, Legislativo e Judiciário.',
   // Link do canal: deixar vazio até o canal estar em uso
   youtube: '',
   dailymotion: 'https://www.dailymotion.com/quempauta',
@@ -79,3 +81,14 @@ export function ordenarDecisis<T extends Decisao>(itens: T[]): T[] {
 // Glossário: áreas (filtro da página) e endereço de cada verbete a partir do termo
 export const AREAS_GLOSSARIO = ['Legislativo', 'Orçamento', 'Judiciário', 'Executivo', 'Constituição', 'Eleições', 'Ciência política', 'Internacional'] as const;
 export const slugDaArea = (a: string) => a.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/\s+/g, '-');
+
+// Descrição funcional de cada editoria: aparece no menu e nos cabeçalhos de seção da página inicial
+export const DESCRICOES: Record<string, string> = {
+  '/avulsos': 'A agenda dos Três Poderes',
+  '/vista': 'Vídeos explicativos',
+  '/obiter-dictum': 'Colunas e ensaios',
+  '/notas-verbais': 'Política e instituições pelo mundo',
+  '/stare-decisis': 'Informativos de jurisprudência',
+  '/iura-novit-curia': 'Atualizações normativas',
+  '/glossario': 'Conceitos para entender o poder',
+};

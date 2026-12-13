@@ -1,5 +1,5 @@
 ---
-import { SITE } from '../lib';
+import { SITE, DESCRICOES } from '../lib';
 import { SECOES } from '../og/secoes';
 // artigo: só nas páginas de texto; liga og:type article e os dados estruturados para o Google
 interface Artigo { secao: string; publicado: Date; atualizado?: Date; autor?: 'joao' }
@@ -79,12 +79,13 @@ const ld = artigo ? {
       <div class="qp-marca">
         <a class="qp-logo" href="/"><u>Quem</u> pauta</a>
         <p class="qp-chapeu">{SITE.assinatura}</p>
+        <p class="qp-proposta">{SITE.proposta}</p>
       </div>
       <details class="qp-gaveta">
         <summary><span class="qp-gaveta-rotulo">Menu</span><span class="qp-gaveta-icone" aria-hidden="true"></span></summary>
         <nav class="qp-menu" aria-label="Principal">
           {menu.map(([href, nome]) => (
-            <a href={href} aria-current={atual.startsWith(href) ? 'page' : undefined}>{href === '/stare-decisis' || href === '/iura-novit-curia' ? <em>{nome}</em> : nome}</a>
+            <a href={href} aria-current={atual.startsWith(href) ? 'page' : undefined}><span class="qp-menu-nome">{href === '/stare-decisis' || href === '/iura-novit-curia' ? <em>{nome}</em> : nome}</span>{DESCRICOES[href] && <small>{DESCRICOES[href]}</small>}</a>
           ))}
         </nav>
       </details>
