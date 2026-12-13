@@ -5,6 +5,8 @@ definicao: "O direito dos cidadãos de apresentar um projeto de lei à Câmara d
 relacionados:
   - "Projeto de lei"
   - "Lei da Ficha Limpa"
+  - "Plebiscito"
+  - "Referendo"
 fontes:
   - nome: "Constituição Federal de 1988"
     url: "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
