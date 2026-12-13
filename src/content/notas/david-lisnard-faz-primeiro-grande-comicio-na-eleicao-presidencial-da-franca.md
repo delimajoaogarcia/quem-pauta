@@ -9,9 +9,9 @@ resumo: >-
   esperava mais de 12 mil pessoas, segundo a AFP, e a média de pesquisas da
   franceinfo o põe em terceiro lugar, atrás de Marine Le Pen e de Jean-Luc
   Mélenchon.
-imagem: /imagens/textos/david-lisnard-2026.jpg
-credito_imagem: "Foto: Grégor Sauvagère/Wikimedia Commons (CC BY-SA 4.0)"
-descricao_imagem: David Lisnard, prefeito de Cannes, em retrato de 2026
+imagem: /imagens/textos/eliseu-bandeiras.jpg
+credito_imagem: "Foto: Giorgi Abdaladze/Wikimedia Commons (CC BY-SA 4.0)"
+descricao_imagem: Bandeiras da França e da União Europeia na fachada do Palácio do Eliseu, sede da Presidência francesa, em Paris
 editoria: Análise
 regiao: Europa
 data: 2026-12-13T11:00
