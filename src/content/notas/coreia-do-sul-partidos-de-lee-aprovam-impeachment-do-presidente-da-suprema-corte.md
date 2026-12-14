@@ -8,6 +8,9 @@ resumo: >-
   da Suprema Corte, proposto pelo partido do presidente Lee e por quatro
   aliados. Jo está suspenso, e o Tribunal Constitucional tem até 8 de junho de
   2027 para decidir se ele perde o cargo, segundo o JoongAng.
+imagem: /imagens/textos/suprema-corte-coreia-do-sul.jpg
+credito_imagem: "Foto: Seoul Institute/Wikimedia Commons (CC BY 4.0)"
+descricao_imagem: Vista aérea do prédio da Suprema Corte da Coreia do Sul, no distrito de Seocho, em Seul, com o jardim oval diante da entrada principal
 editoria: Análise
 regiao: Ásia e Oceania
 data: 2026-12-14T12:00
