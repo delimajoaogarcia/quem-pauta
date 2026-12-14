@@ -1,29 +1,38 @@
 ---
-titulo: Moraes destaca os 15 recursos do marco temporal e tira o Tema 1.031 do Plenário Virtual
-destaque: Moraes
+titulo: >-
+  Moraes destaca os 15 recursos do marco temporal e tira o Tema 1.031 do
+  Plenário Virtual
+destaque: tira o Tema 1.031 do Plenário Virtual
 resumo: >-
   O ministro Alexandre de Moraes pediu destaque, em 12 de dezembro de 2026, nos
   15 recursos do marco temporal (Tema 1.031) que o STF julgava em sessão
   virtual. Com isso o caso sai do sistema eletrônico e passa a depender de uma
   data no plenário presencial, ainda não marcada.
+imagem: /imagens/textos/indigenas-stf-marco-temporal.jpg
+credito_imagem: "Foto: Rafa Neddermeyer/Agência Brasil"
+descricao_imagem: >-
+  Indígena em ato contra a Lei do Marco Temporal em frente ao Supremo Tribunal
+  Federal, em Brasília, em 20 de março de 2024
 editoria: Análise
 poder: Judiciário
 data: 2026-12-14T11:30
+atualizado: 2026-12-14
 fontes:
   - nome: STF, RE 1017365 (Tema 1.031), andamentos do processo
     url: https://portal.stf.jus.br/processos/detalhe.asp?incidente=5109720
-  - nome: STF, Confira os destaques do Plenário Virtual desta semana (11 de dezembro de 2026)
+  - nome: >-
+      STF, Confira os destaques do Plenário Virtual desta semana (11 de dezembro
+      de 2026)
     url: https://noticias.stf.jus.br/postsnoticias/confira-os-destaques-do-plenario-virtual-desta-semana-12/
   - nome: >-
       STF, STF considera inconstitucional trecho de lei que institui marco
       temporal para terras indígenas (22 de dezembro de 2025)
     url: https://noticias.stf.jus.br/postsnoticias/stf-considera-inconstitucional-trecho-de-lei-que-institui-marco-temporal-para-terras-indigenas/
-  - nome: STF, ADI 5911, andamentos do processo (descrição oficial do efeito do destaque)
+  - nome: >-
+      STF, ADI 5911, andamentos do processo (descrição oficial do efeito do
+      destaque)
     url: https://portal.stf.jus.br/processos/detalhe.asp?incidente=5368307
 rascunho: true
-imagem: /imagens/textos/indigenas-stf-marco-temporal.jpg
-credito_imagem: 'Foto: Rafa Neddermeyer/Agência Brasil'
-descricao_imagem: 'Indígena em ato contra a Lei do Marco Temporal em frente ao Supremo Tribunal Federal, em Brasília, em 20 de março de 2024'
 ---
 O ministro Alexandre de Moraes pediu [destaque](https://quempauta.com.br/glossario/destaque-stf/), em 12 de dezembro de 2026, nos 15 recursos que o [Supremo Tribunal Federal](https://quempauta.com.br/glossario/supremo-tribunal-federal/) (STF) julgava em sessão virtual contra a decisão que rejeitou o marco temporal das terras indígenas. O julgamento tinha começado na véspera, 11 de dezembro, e terminaria em 18 de dezembro. O destaque é o pedido de um ministro para que o caso saia do sistema eletrônico, em que os votos são depositados por escrito, e seja julgado com os ministros reunidos. O andamento do processo registra o destaque em cada um dos 15 recursos. Até 14 de dezembro de 2026, não havia nova data.
 
