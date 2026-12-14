@@ -1,13 +1,11 @@
 ---
-titulo: >-
-  Lula edita a MP 1.404 e autoriza até R$ 3 bilhões em crédito a companhias
-  aéreas
-destaque: Lula edita a MP 1.404
+titulo: PR edita a MP 1.404 e autoriza até R$ 3 bilhões em crédito a companhias aéreas
+destaque: PR edita a MP 1.404
 resumo: >-
-  O presidente Lula editou em 3 de dezembro de 2026 a MP 1.404, que autoriza até
-  R$ 3 bilhões em empréstimos a companhias aéreas em 2027, com risco da União. A
-  medida também adia tarifas de navegação aérea e mantém em 3% o imposto sobre o
-  aluguel de aviões; o Congresso recebeu 27 emendas.
+  O presidente da República editou em 3 de dezembro de 2026 a MP 1.404, que
+  autoriza até R$ 3 bilhões em empréstimos a companhias aéreas em 2027, com
+  risco da União. A medida também adia tarifas de navegação aérea e mantém em 3%
+  o imposto sobre o aluguel de aviões; o Congresso recebeu 27 emendas.
 imagem: /imagens/textos/aeroporto-brasilia-avioes.jpg
 credito_imagem: "Foto: Rafa Neddermeyer/Agência Brasil"
 descricao_imagem: Aviões no pátio do Aeroporto Internacional de Brasília
@@ -38,7 +36,7 @@ fontes:
     url: https://www.gov.br/turismo/pt-br/assuntos/noticias/gustavo-feliciano-assume-o-ministerio-do-turismo
 rascunho: false
 ---
-O presidente Luiz Inácio Lula da Silva editou em 3 de dezembro de 2026 a **Medida Provisória (MP) 1.404**, que autoriza a União a emprestar até R$ 3 bilhões, em 2027, a companhias aéreas que operam voos regulares. É a segunda autorização do tipo no ano: em abril, outra medida provisória havia liberado até R$ 1 bilhão para 2026. A MP também adia o pagamento de tarifas de navegação aérea e mantém reduzido, até o fim de 2027, o imposto sobre o aluguel de aviões e motores no exterior. A [medida provisória](https://quempauta.com.br/glossario/medida-provisoria/) tem força de lei e foi publicada no Diário Oficial da União de 4 de dezembro.
+O presidente da República Luiz Inácio Lula da Silva editou em 3 de dezembro de 2026 a **Medida Provisória (MP) 1.404**, que autoriza a União a emprestar até R$ 3 bilhões, em 2027, a companhias aéreas que operam voos regulares. É a segunda autorização do tipo no ano: em abril, outra medida provisória havia liberado até R$ 1 bilhão para 2026. A MP também adia o pagamento de tarifas de navegação aérea e mantém reduzido, até o fim de 2027, o imposto sobre o aluguel de aviões e motores no exterior. A [medida provisória](https://quempauta.com.br/glossario/medida-provisoria/) tem força de lei e foi publicada no Diário Oficial da União de 4 de dezembro.
 
 ## Quem pautou
 
