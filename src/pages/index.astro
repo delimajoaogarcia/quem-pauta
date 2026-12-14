@@ -4,10 +4,31 @@ import Titulo from '../components/Titulo.astro';
 import CartaoVideo from '../components/CartaoVideo.astro';
 import CartaoAnalise from '../components/CartaoAnalise.astro';
 import { getCollection } from 'astro:content';
-import { playerDe, dataBR, ordenarDecisis, DESCRICOES } from '../lib';
+import { playerDe, dataBR, ordenarDecisis, DESCRICOES, PODERES } from '../lib';
 const porData = (a: any, b: any) => b.data.data.valueOf() - a.data.data.valueOf();
 const videos = (await getCollection('videos')).sort(porData);
 const analises = (await getCollection('analises', (e) => !e.data.rascunho)).sort(porData);
+// Trocas editoriais de 14/12, válidas apenas enquanto o trio original abrir a lista.
+const avulsos = [...analises];
+if (avulsos[0]?.id === 'moraes-destaca-recursos-marco-temporal-tema-1031' &&
+    avulsos[1]?.id === 'nunes-marques-pauta-adi-7500-mulheres-aeronautica' &&
+    avulsos[2]?.id === 'fachin-pauta-adi-5911-laqueadura-vasectomia-16-dezembro') {
+  const lula = avulsos.findIndex(a => a.id === 'lula-decide-sancao-pl-6155-cide-digital-csll-bancos');
+  const camara = avulsos.findIndex(a => a.id === 'camara-retira-limite-doacao-de-empresas-ec-143');
+  if (lula >= 3 && camara >= 3) {
+    [avulsos[0], avulsos[lula]] = [avulsos[lula], avulsos[0]];
+    [avulsos[2], avulsos[camara]] = [avulsos[camara], avulsos[2]];
+  }
+}
+
+// Seleciona o primeiro texto com foto de cada Poder, mesmo fora dos nove mais recentes.
+const destaques: typeof avulsos = [];
+for (const a of avulsos) {
+  if (!a.data.imagem || !PODERES.some(p => p.nome === a.data.poder)) continue;
+  if (!destaques.some(b => b.data.poder === a.data.poder)) destaques.push(a);
+  if (destaques.length === PODERES.length) break;
+}
+const manchetes = avulsos.filter(a => !destaques.includes(a)).slice(0, 9 - destaques.length);
 const notas = (await getCollection('notas', (e) => !e.data.rascunho)).sort(porData);
 const decisis = ordenarDecisis(await getCollection('decisis', (e) => !e.data.rascunho));
 const iura = (await getCollection('iura', (e) => !e.data.rascunho)).sort(porData);
@@ -48,8 +69,8 @@ const [novo, ...outros] = videos;
   <section class="qp-secao">
     <header><div><h2>Distribuição de avulsos</h2><p class="qp-secao-desc">{DESCRICOES['/avulsos']}</p></div><a href="/avulsos">Todos os textos</a></header>
     <div class="qp-grade qp-grade-home qp-avulsos-home">
-      {analises.slice(0, 3).map((a) => <CartaoAnalise item={a} />)}
-      {analises.slice(3, 9).map((a) => (
+      {destaques.map((a) => <CartaoAnalise item={a} />)}
+      {manchetes.map((a) => (
         <div class="qp-manchete">
           <h3><a href={`/avulsos/${a.id}`}>{a.data.titulo}</a></h3>
           <p>{a.data.atualizado ? `Atualizado em ${dataBR(a.data.atualizado)}` : dataBR(a.data.data)}</p>
