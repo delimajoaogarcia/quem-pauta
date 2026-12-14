@@ -1,18 +1,29 @@
 ---
-titulo: Câmara derruba limite e EC 143 libera doação de empresas a campanhas eleitorais
-destaque: Câmara
+titulo: >-
+  Câmara derruba limite e EC 143 libera doação de empresas a campanhas
+  eleitorais
+destaque: Câmara derruba limite
 resumo: >-
-  A Câmara retirou em 11 de dezembro de 2026 o limite para doação de empresas
-  a campanhas, e a regra entrou na Constituição pela EC 143, do ajuste fiscal.
-  A volta desse financiamento, vetado pelo STF em 2015, ainda depende de uma
-  lei que defina as condições.
+  A Câmara retirou em 11 de dezembro de 2026 o limite para doação de empresas a
+  campanhas, e a regra entrou na Constituição pela EC 143, do ajuste fiscal. A
+  volta desse financiamento, vetado pelo STF em 2015, ainda depende de uma lei
+  que defina as condições.
+imagem: /imagens/textos/camara-silvio-costa-filho-ec-143.jpg
+credito_imagem: "Foto: Bruno Spada/Câmara dos Deputados"
+descricao_imagem: >-
+  O deputado Silvio Costa Filho (Republicanos-PE), líder da Maioria, discursa no
+  Plenário da Câmara durante a votação da PEC do ajuste fiscal, em 11 de
+  dezembro de 2026
 editoria: Análise
 poder: Legislativo
 data: 2026-12-14T09:50
+atualizado: 2026-12-14
 fontes:
   - nome: Planalto, Emenda Constitucional nº 143, de 11 de dezembro de 2026
     url: https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm
-  - nome: Câmara dos Deputados, PEC 26/2026 (ficha de tramitação, votações e destaques)
+  - nome: >-
+      Câmara dos Deputados, PEC 26/2026 (ficha de tramitação, votações e
+      destaques)
     url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664325
   - nome: Senado Federal, PEC 26/2026 (autoria, relatoria e votações)
     url: https://www25.senado.leg.br/web/atividade/materias/-/materia/176820
@@ -32,10 +43,7 @@ fontes:
     url: https://www.tse.jus.br/comunicacao/noticias/2016/Agosto/doacoes-de-pessoas-juridicas-estao-proibidas-nas-eleicoes-2016
   - nome: Planalto, Constituição Federal (arts. 16, 17, 60 e 166)
     url: https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm
-rascunho: true
-imagem: /imagens/textos/camara-silvio-costa-filho-ec-143.jpg
-credito_imagem: 'Foto: Bruno Spada/Câmara dos Deputados'
-descricao_imagem: 'O deputado Silvio Costa Filho (Republicanos-PE), líder da Maioria, discursa no Plenário da Câmara durante a votação da PEC do ajuste fiscal, em 11 de dezembro de 2026'
+rascunho: false
 ---
 A Constituição passou a dizer, desde a promulgação da **Emenda Constitucional (EC) 143**, em 11 de dezembro de 2026, que é "permitido, nos termos da lei, o financiamento de campanhas eleitorais por meio de doações de pessoas físicas e jurídicas". Pessoas jurídicas são as empresas. Esse tipo de doação estava proibido desde 2015, quando o Supremo Tribunal Federal (STF) o declarou inconstitucional. A frase entrou no artigo 17 da Constituição dentro da emenda do ajuste fiscal, a antiga PEC 26. O Senado tinha aprovado a volta das doações com um limite. A Câmara retirou o limite no dia da promulgação.
 
