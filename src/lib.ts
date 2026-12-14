@@ -14,8 +14,7 @@ export const SITE = {
   // Contato público (Email Routing da Cloudflare encaminha para o e-mail pessoal)
   email: 'contato@quempauta.com.br',
   // Ordem do Dia, boletim semanal no Substack. Vazio = a chamada de assinatura some do site inteiro.
-  // Trocar pela página de inscrição da publicação (…/subscribe) quando ela estiver confirmada.
-  substack: 'https://substack.com/@quempauta',
+  substack: 'https://quempauta.substack.com/subscribe',
 };
 
 type Video = { dailymotion?: string; youtube?: string; capa?: string; arquivo?: string };
