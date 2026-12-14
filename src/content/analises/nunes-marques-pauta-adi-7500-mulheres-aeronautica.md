@@ -1,14 +1,16 @@
 ---
 titulo: Nunes Marques pauta a ADI 7500, sobre a restrição a mulheres na Aeronáutica
-destaque: Nunes Marques pauta a ADI 7500,
+destaque: restrição a mulheres na Aeronáutica
 resumo: >-
   O ministro Nunes Marques pôs em julgamento virtual no STF a ADI 7500, da PGR,
   contra regras que permitem restringir mulheres na Aeronáutica. A sessão vai de
   11 a 18 de dezembro de 2026; o caso tinha sido retirado de pauta duas vezes no
   ano, e os votos ainda não são públicos.
-imagem: /imagens/textos/militares-mulheres-aeronautica.jpg
+imagem: /imagens/militares-mulheres-aeronautica.jpg
 credito_imagem: "Foto: FAB/Divulgação"
-descricao_imagem: Mulheres militares da Aeronáutica, de uniforme branco, perfiladas com espadas em cerimônia
+descricao_imagem: >-
+  Mulheres militares da Aeronáutica, de uniforme branco, perfiladas com espadas
+  em cerimônia
 editoria: Análise
 poder: Judiciário
 data: 2026-12-14T11:20
