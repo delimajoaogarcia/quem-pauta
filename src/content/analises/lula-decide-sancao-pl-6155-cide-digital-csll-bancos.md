@@ -52,7 +52,7 @@ Na Câmara, segundo a Agência Câmara, "alguns parlamentares", que a agência n
 ## O que o texto prevê, segundo as agências da Câmara e do Senado
 
 - **Cide-Digital:** 5% sobre a receita bruta de empresas com receita global de pelo menos 750 milhões de euros e receita no Brasil de pelo menos R$ 100 milhões, em três atividades: exploração da atenção do usuário, intermediação de bens e serviços e exploração econômica de dados. Começa em abril de 2027.
-- **Bancos:** CSLL de 25%, também a partir de abril de 2027. O texto muda ainda regras sobre a dedução de perdas com devedores.
+- **Bancos:** CSLL de 25%, também a partir de abril de 2027.
 - **Investimentos:** Imposto de Renda de 5% sobre rendimentos de títulos imobiliários e do agronegócio hoje isentos, como LCI e LCA, e, em alguns casos, sobre fundos imobiliários e do agronegócio. Títulos emitidos até 31 de dezembro de 2026 continuam isentos.
 - **Imposto Seletivo:** o projeto incorpora a MP 1.399, que fixa as alíquotas de 2027.
 
