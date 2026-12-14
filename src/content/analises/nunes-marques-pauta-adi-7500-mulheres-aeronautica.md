@@ -6,11 +6,11 @@ resumo: >-
   contra regras que permitem restringir mulheres na Aeronáutica. A sessão vai de
   11 a 18 de dezembro de 2026; o caso tinha sido retirado de pauta duas vezes no
   ano, e os votos ainda não são públicos.
-imagem: /imagens/textos/militares-mulheres-desfile.jpg
-credito_imagem: "Foto: Fabio Rodrigues-Pozzebom/Agência Brasil"
+imagem: /imagens/textos/militares-mulheres-aeronautica.jpg
+credito_imagem: "Foto: FAB/Divulgação"
 descricao_imagem: >-
-  Mulheres militares do Exército desfilam no 7 de Setembro de 2024, na Esplanada
-  dos Ministérios, em Brasília
+  Mulheres militares da Aeronáutica, de uniforme branco, perfiladas com espadas
+  em cerimônia
 editoria: Análise
 poder: Judiciário
 data: 2026-12-14T11:20
