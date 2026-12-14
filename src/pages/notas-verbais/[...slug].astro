@@ -4,6 +4,7 @@ import { imagemDe } from '../../og/secoes';
 import Titulo from '../../components/Titulo.astro';
 import Etiqueta from '../../components/Etiqueta.astro';
 import Recomendacoes from '../../components/Recomendacoes.astro';
+import ChamadaBoletim from '../../components/ChamadaBoletim.astro';
 import { getCollection, render } from 'astro:content';
 import { dataBR } from '../../lib';
 export async function getStaticPaths() {
@@ -34,6 +35,7 @@ const { Content } = await render(item);
         <ol>{a.fontes.map((f) => <li>{f.url ? <a href={f.url}>{f.nome}</a> : f.nome}</li>)}</ol>
       </section>
     )}
+    <ChamadaBoletim origem="texto" />
   </article>
   <Recomendacoes atual={item.id} />
   </div>

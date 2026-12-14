@@ -13,6 +13,8 @@ export const SITE = {
   dailymotionPlayer: '',
   // Contato público (Email Routing da Cloudflare encaminha para o e-mail pessoal)
   email: 'contato@quempauta.com.br',
+  // Ordem do Dia, boletim semanal no Substack. Vazio = a chamada de assinatura some do site inteiro.
+  substack: 'https://quempauta.substack.com/subscribe',
 };
 
 type Video = { dailymotion?: string; youtube?: string; capa?: string; arquivo?: string };

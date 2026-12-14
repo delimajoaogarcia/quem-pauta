@@ -195,3 +195,9 @@ body{overflow-x:clip}
 .qp-busca .pagefind-ui__search-clear{border:0;background:none;font:600 13px var(--f-texto);color:var(--mute);padding:0 var(--s4)}
 .qp-abre .qp-chapeu a{color:inherit;text-decoration:none}
 @media (max-width:600px){.qp-abre .qp-texto{font-size:17px;line-height:1.55;margin-bottom:var(--s4)}}
+
+/* Ordem do Dia: chamada de assinatura (home, fim dos textos) */
+.qp-boletim{border-top:3px solid var(--accent);padding-top:var(--s4);margin:var(--s7) 0}
+.qp-boletim h2{font:800 clamp(22px,2.4vw,28px)/1.2 var(--f-titulo);margin:0 0 var(--s3)}
+.qp-boletim .qp-texto{max-width:60ch;margin:0 0 var(--s2)}
+.qp-boletim-nota{font:600 14px/1.4 var(--f-texto);color:var(--mute);margin:0 0 var(--s4)}
