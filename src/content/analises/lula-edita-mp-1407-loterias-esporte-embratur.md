@@ -1,8 +1,8 @@
 ---
 titulo: >-
-  Lula edita a MP 1.407 e reduz a fatia de prêmios das loterias para esporte e
+  PR edita a MP 1.407 e reduz a fatia de prêmios das loterias para esporte e
   Embratur
-destaque: Lula edita a MP 1.407
+destaque: PR edita a MP 1.407
 resumo: >-
   O presidente Lula editou em 10 de dezembro de 2026 a MP 1.407, que reduz de
   43,79% para 41,68% a fatia das loterias destinada a prêmios. A diferença vai
@@ -38,7 +38,7 @@ fontes:
     url: https://www.gov.br/turismo/pt-br/assuntos/noticias/gustavo-feliciano-assume-o-ministerio-do-turismo
 rascunho: false
 ---
-O presidente Luiz Inácio Lula da Silva editou em 10 de dezembro de 2026 a **Medida Provisória (MP) 1.407**, que muda a divisão do dinheiro arrecadado pelas loterias de prognósticos numéricos, aquelas em que o apostador tenta acertar números sorteados, como Mega-Sena, Lotofácil, Quina e Lotomania. A parcela reservada aos prêmios e ao Imposto de Renda cobrado sobre eles cai de 43,79% para 41,68% da arrecadação. Os 2,11 pontos percentuais de diferença passam a ir para entidades esportivas e para a Agência Brasileira de Promoção Internacional do Turismo (Embratur), que divulga destinos brasileiros no exterior. A [medida provisória](https://quempauta.com.br/glossario/medida-provisoria/) tem força de lei, saiu em edição extra do [Diário Oficial da União](https://quempauta.com.br/glossario/diario-oficial-da-uniao/) e vale desde a publicação.
+O presidente da República Luiz Inácio Lula da Silva editou em 10 de dezembro de 2026 a **Medida Provisória (MP) 1.407**, que muda a divisão do dinheiro arrecadado pelas loterias de prognósticos numéricos, aquelas em que o apostador tenta acertar números sorteados, como Mega-Sena, Lotofácil, Quina e Lotomania. A parcela reservada aos prêmios e ao Imposto de Renda cobrado sobre eles cai de 43,79% para 41,68% da arrecadação. Os 2,11 pontos percentuais de diferença passam a ir para entidades esportivas e para a Agência Brasileira de Promoção Internacional do Turismo (Embratur), que divulga destinos brasileiros no exterior. A [medida provisória](https://quempauta.com.br/glossario/medida-provisoria/) tem força de lei, saiu em edição extra do [Diário Oficial da União](https://quempauta.com.br/glossario/diario-oficial-da-uniao/) e vale desde a publicação.
 
 ## Quem pautou
 
