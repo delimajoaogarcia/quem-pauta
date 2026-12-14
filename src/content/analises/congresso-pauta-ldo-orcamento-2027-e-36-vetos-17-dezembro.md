@@ -34,7 +34,7 @@ fontes:
     url: https://www12.senado.leg.br/noticias/materias/2026/12/09/comissao-mista-de-orcamento-aprova-lei-de-diretrizes-orcamentarias
   - nome: Planalto, Constituição Federal (arts. 57 e 66)
     url: https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm
-rascunho: true
+rascunho: false
 ---
 A agenda oficial do Congresso Nacional registrava, em 14 de dezembro de 2026, uma [sessão conjunta](https://quempauta.com.br/glossario/sessao-conjunta/) de deputados e senadores convocada para 17 de dezembro, ao meio-dia, com 46 itens. Entre eles estão os dois projetos que organizam as contas federais do ano que vem: o da [Lei de Diretrizes Orçamentárias](https://quempauta.com.br/glossario/lei-de-diretrizes-orcamentarias/) (LDO) de 2027, que fixa a meta fiscal e as regras para montar o Orçamento, e o da [Lei Orçamentária Anual](https://quempauta.com.br/glossario/lei-orcamentaria-anual/) (LOA), o Orçamento em si. Antes deles, na ordem da pauta, vêm 36 vetos presidenciais. É a terceira data divulgada para votar a LDO em uma semana, e o recesso começa em 23 de dezembro.
 
