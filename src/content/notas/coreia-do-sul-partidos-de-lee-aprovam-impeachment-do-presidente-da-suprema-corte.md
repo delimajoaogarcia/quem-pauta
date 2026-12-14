@@ -10,10 +10,13 @@ resumo: >-
   2027 para decidir se ele perde o cargo, segundo o JoongAng.
 imagem: /imagens/textos/suprema-corte-coreia-do-sul.jpg
 credito_imagem: "Foto: Seoul Institute/Wikimedia Commons (CC BY 4.0)"
-descricao_imagem: Vista aérea do prédio da Suprema Corte da Coreia do Sul, no distrito de Seocho, em Seul, com o jardim oval diante da entrada principal
+descricao_imagem: >-
+  Vista aérea do prédio da Suprema Corte da Coreia do Sul, no distrito de
+  Seocho, em Seul, com o jardim oval diante da entrada principal
 editoria: Análise
 regiao: Ásia e Oceania
 data: 2026-12-14T12:00
+atualizado: 2026-12-14
 fontes:
   - nome: >-
       Assembleia Nacional da Coreia do Sul, Sistema de Informação Legislativa:
@@ -24,11 +27,13 @@ fontes:
       Assembleia Nacional da Coreia do Sul, ata da 1ª sessão plenária da 440ª
       sessão extraordinária (10 de dezembro de 2026)
     url: https://record.assembly.go.kr/assembly/viewer/minutes/xml.do?id=57887&type=view
-  - nome: Assembleia Nacional da Coreia do Sul, lista de deputados da 22ª legislatura
+  - nome: >-
+      Assembleia Nacional da Coreia do Sul, lista de deputados da 22ª
+      legislatura
     url: https://www.assembly.go.kr/portal/cnts/cntsCont/dataA.do?cntsDivCd=NAAS&menuNo=600137
   - nome: >-
-      Constituição da República da Coreia (tradução oficial do Korea
-      Legislation Research Institute), arts. 65, 111 e 113
+      Constituição da República da Coreia (tradução oficial do Korea Legislation
+      Research Institute), arts. 65, 111 e 113
     url: https://elaw.klri.re.kr/eng_service/lawView.do?hseq=1&lang=ENG
   - nome: Constituição Federal do Brasil, art. 52
     url: https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm
@@ -56,7 +61,7 @@ fontes:
       Al Jazeera com Reuters, South Korea parliament votes to impeach Supreme
       Court chief justice (10 de dezembro de 2026)
     url: https://www.aljazeera.com/news/2026/12/10/south-korea-parliament-votes-to-impeach-supreme-court-chief-justice
-rascunho: true
+rascunho: false
 ---
 A Assembleia Nacional da Coreia do Sul, o parlamento unicameral do país, aprovou em 10 de dezembro de 2026 o impeachment de Jo Hee-de, presidente da Suprema Corte. É a primeira vez no país. A única tentativa anterior, em 1985, sob o regime militar, fracassou, segundo o jornal Korea JoongAng Daily.
 
