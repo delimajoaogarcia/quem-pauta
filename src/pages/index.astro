@@ -36,30 +36,32 @@ const obiter = (await getCollection('obiter', (e) => !e.data.rascunho)).sort(por
 const [novo, ...outros] = videos;
 ---
 <Base>
-  {novo && (
-    <section class="qp-abre">
-      <div class="qp-chapeu"><a href="/vista">Pedido de vista</a> · {playerDe(novo.data) ? <>Vídeo{novo.data.duracao && ` · ${novo.data.duracao}`}</> : 'Vídeo em breve'}</div>
-      <Titulo texto={novo.data.titulo} destaque={novo.data.titulo.split(' ').slice(-2).join(' ')} />
-      {novo.data.resumo && <p class="qp-texto">{novo.data.resumo}</p>}
-      <div class="qp-acoes">
-        <a class="qp-btn" href={`/vista/${novo.id}`}>{playerDe(novo.data) ? '▶ Assistir ao vídeo' : 'Saiba mais'}</a>
-      </div>
-    </section>
-  )}
-
   <div class:list={['qp-capa', { 'qp-capa-com-coluna': obiter.length > 0 }]}>
-    <section class="qp-secao">
-      <header><div><h2>Distribuição de avulsos</h2><p class="qp-secao-desc">{DESCRICOES['/avulsos']}</p></div><a href="/avulsos">Todos os textos</a></header>
-      <div class="qp-grade qp-grade-home qp-avulsos-home">
-        {destaques.map((a) => <CartaoAnalise item={a} />)}
-        {manchetes.map((a) => (
-          <div class="qp-manchete">
-            <h3><a href={`/avulsos/${a.id}`}>{a.data.titulo}</a></h3>
-            <p>{a.data.atualizado ? `Atualizado em ${dataBR(a.data.atualizado)}` : dataBR(a.data.data)}</p>
+    <div class="qp-principal">
+      {novo && (
+        <section class="qp-abre">
+          <div class="qp-chapeu"><a href="/vista">Pedido de vista</a> · {playerDe(novo.data) ? <>Vídeo{novo.data.duracao && ` · ${novo.data.duracao}`}</> : 'Vídeo em breve'}</div>
+          <Titulo texto={novo.data.titulo} destaque={novo.data.titulo.split(' ').slice(-2).join(' ')} />
+          {novo.data.resumo && <p class="qp-texto">{novo.data.resumo}</p>}
+          <div class="qp-acoes">
+            <a class="qp-btn" href={`/vista/${novo.id}`}>{playerDe(novo.data) ? '▶ Assistir ao vídeo' : 'Saiba mais'}</a>
           </div>
-        ))}
-      </div>
-    </section>
+        </section>
+      )}
+
+      <section class="qp-secao">
+        <header><div><h2>Distribuição de avulsos</h2><p class="qp-secao-desc">{DESCRICOES['/avulsos']}</p></div><a href="/avulsos">Todos os textos</a></header>
+        <div class="qp-grade qp-grade-home qp-avulsos-home">
+          {destaques.map((a) => <CartaoAnalise item={a} />)}
+          {manchetes.map((a) => (
+            <div class="qp-manchete">
+              <h3><a href={`/avulsos/${a.id}`}>{a.data.titulo}</a></h3>
+              <p>{a.data.atualizado ? `Atualizado em ${dataBR(a.data.atualizado)}` : dataBR(a.data.data)}</p>
+            </div>
+          ))}
+        </div>
+      </section>
+    </div>
 
     {obiter[0] && (
       <aside class="qp-obiter" aria-label="Obiter dictum">
@@ -79,7 +81,11 @@ const [novo, ...outros] = videos;
           <div class="qp-anteriores">
             <h3>Colunas anteriores</h3>
             {obiter.slice(1, 3).map((coluna) => (
-              <a href={`/obiter-dictum/${coluna.id}`}>{coluna.data.titulo}</a>
+              <a href={`/obiter-dictum/${coluna.id}`}>
+                {coluna.data.imagem && <img src={coluna.data.imagem} alt="" width="640" height="360" loading="lazy" />}
+                <span>{coluna.data.titulo}</span>
+                <small>{dataBR(coluna.data.data)}</small>
+              </a>
             ))}
           </div>
         )}
@@ -136,9 +142,11 @@ const [novo, ...outros] = videos;
     grid-template-columns: minmax(0, 1fr);
     align-items: start;
     gap: var(--s6);
-    margin: clamp(40px, 6vw, var(--s8)) 0 var(--s6);
+    margin-bottom: var(--s6);
   }
-  .qp-capa > .qp-secao, .qp-capa > .qp-obiter { margin: 0; min-width: 0; }
+  .qp-principal { min-width: 0; }
+  .qp-principal > .qp-secao { margin: clamp(40px, 6vw, var(--s8)) 0 0; }
+  .qp-capa > .qp-obiter { margin: 0; min-width: 0; }
   .qp-capa .qp-obiter { padding: var(--s4); overflow-wrap: anywhere; }
   .qp-capa .qp-chapeu { line-height: 1.4; }
   .qp-capa .qp-obiter :global(h2) { font-size: 28px; }
@@ -148,15 +156,23 @@ const [novo, ...outros] = videos;
   .qp-anteriores h3 { font-size: 18px; }
   .qp-anteriores a {
     display: block;
-    border-top: 1px solid var(--rule);
-    padding: var(--s3) 0;
+    border: 1px solid var(--rule);
+    padding: var(--s3);
+    margin-top: var(--s3);
     font: 700 17px/1.25 var(--f-titulo);
     color: inherit;
     text-decoration: none;
   }
-  .qp-anteriores a:hover { text-decoration: underline; }
+  .qp-anteriores a:has(img) { display: grid; grid-template-columns: 30% 1fr; column-gap: var(--s2); }
+  .qp-anteriores img { grid-row: 1 / 3; width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; }
+  .qp-anteriores small { display: block; margin-top: var(--s2); color: var(--mute); font: 400 var(--t-peq)/1.3 var(--f-mono); }
+  .qp-anteriores a:hover span { text-decoration: underline; }
   @media (min-width: 1024px) {
     .qp-capa-com-coluna { grid-template-columns: minmax(0, 72fr) minmax(0, 28fr); }
+    .qp-capa-com-coluna > .qp-obiter {
+      align-self: stretch;
+      margin-top: var(--s7);
+    }
   }
   @media (min-width: 900px) {
     .qp-avulsos-home { grid-template-columns: repeat(3, minmax(0, 1fr)); }
