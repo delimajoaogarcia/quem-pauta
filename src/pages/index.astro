@@ -28,7 +28,11 @@ for (const a of avulsos) {
   if (!destaques.some(b => b.data.poder === a.data.poder)) destaques.push(a);
   if (destaques.length === PODERES.length) break;
 }
-const manchetes = avulsos.filter(a => !destaques.includes(a)).slice(0, 9 - destaques.length);
+// Agrupa as chamadas pelo Poder do destaque, em ordem de publicação.
+const colunas = destaques.map(destaque => ({
+  destaque,
+  manchetes: analises.filter(a => a.data.poder === destaque.data.poder && a.id !== destaque.id).slice(0, 2),
+}));
 const notas = (await getCollection('notas', (e) => !e.data.rascunho)).sort(porData);
 const decisis = ordenarDecisis(await getCollection('decisis', (e) => !e.data.rascunho));
 const iura = (await getCollection('iura', (e) => !e.data.rascunho)).sort(porData);
@@ -52,11 +56,15 @@ const [novo, ...outros] = videos;
       <section class="qp-secao">
         <header><div><h2>Distribuição de avulsos</h2><p class="qp-secao-desc">{DESCRICOES['/avulsos']}</p></div><a href="/avulsos">Todos os textos</a></header>
         <div class="qp-grade qp-grade-home qp-avulsos-home">
-          {destaques.map((a) => <CartaoAnalise item={a} />)}
-          {manchetes.map((a) => (
-            <div class="qp-manchete">
-              <h3><a href={`/avulsos/${a.id}`}>{a.data.titulo}</a></h3>
-              <p>{a.data.atualizado ? `Atualizado em ${dataBR(a.data.atualizado)}` : dataBR(a.data.data)}</p>
+          {colunas.map(({ destaque, manchetes }) => (
+            <div class="qp-poder-home" role="group" aria-label={destaque.data.poder}>
+              <CartaoAnalise item={destaque} />
+              {manchetes.map((a) => (
+                <div class="qp-manchete">
+                  <h3><a href={`/avulsos/${a.id}`}>{a.data.titulo}</a></h3>
+                  <p>{a.data.atualizado ? `Atualizado em ${dataBR(a.data.atualizado)}` : dataBR(a.data.data)}</p>
+                </div>
+              ))}
             </div>
           ))}
         </div>
@@ -174,7 +182,11 @@ const [novo, ...outros] = videos;
       margin-top: var(--s7);
     }
   }
+  .qp-poder-home { min-width: 0; }
   @media (min-width: 900px) {
+    @supports (grid-template-rows: subgrid) {
+      .qp-poder-home { display: grid; grid-row: span 3; grid-template-rows: subgrid; }
+    }
     .qp-avulsos-home { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   }
   .qp-manchete {
@@ -187,7 +199,8 @@ const [novo, ...outros] = videos;
   .qp-manchete a { display: block; color: inherit; text-decoration: none; }
   .qp-manchete a:hover { text-decoration: underline; text-decoration-color: var(--accent); }
   @media (max-width: 899px) {
-    .qp-avulsos-home .qp-manchete { grid-column: 1 / -1; margin-top: 0; }
+    .qp-avulsos-home { grid-template-columns: minmax(0, 1fr); }
+    .qp-avulsos-home .qp-manchete { margin-top: 0; }
     .qp-avulsos-home .qp-manchete:first-of-type { margin-top: var(--s5); }
   }
 </style>
