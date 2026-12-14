@@ -1,14 +1,20 @@
 ---
-titulo: Congresso pauta LDO, Orçamento de 2027 e 36 vetos para 17 de dezembro
-destaque: Congresso
+titulo: Congresso pauta LDO e LOA de 2027 e 36 vetos para 17 de dezembro
+destaque: LDO e LOA de 2027
 resumo: >-
-  A agenda do Congresso registra sessão conjunta em 17 de dezembro de 2026 com
-  a LDO e o Orçamento de 2027 e 36 vetos. É a terceira data anunciada para a
-  LDO em uma semana, e o relatório final do Orçamento ainda não tinha sido
-  votado na comissão em 14 de dezembro.
+  A agenda do Congresso registra sessão conjunta em 17 de dezembro de 2026 com a
+  LDO e o Orçamento de 2027 e 36 vetos. É a terceira data anunciada para a LDO
+  em uma semana, e o relatório final do Orçamento ainda não tinha sido votado na
+  comissão em 14 de dezembro.
+imagem: /imagens/textos/cmo-ldo-2027.jpg
+credito_imagem: "Foto: Ton Molina/Agência Senado"
+descricao_imagem: >-
+  Reunião da Comissão Mista de Orçamento que aprovou o relatório da LDO de 2027,
+  em 9 de dezembro de 2026
 editoria: Análise
 poder: Legislativo
 data: 2026-12-14T10:00
+atualizado: 2026-12-14
 fontes:
   - nome: Congresso Nacional, pauta da sessão conjunta de 17 de dezembro de 2026
     url: https://www.congressonacional.leg.br/sessoes/agenda-do-congresso-nacional/-/pauta/609730
@@ -20,16 +26,15 @@ fontes:
       Agência Senado, LDO de 2027 e vetos presidenciais estão na pauta do
       Congresso na terça (11 de dezembro de 2026)
     url: https://www12.senado.leg.br/noticias/materias/2026/12/11/ldo-de-2027-e-vetos-presidenciais-estao-na-pauta-do-congresso-na-terca
-  - nome: Agência Senado, Davi cancela sessão do Congresso prevista para quinta-feira
+  - nome: >-
+      Agência Senado, Davi cancela sessão do Congresso prevista para
+      quinta-feira
     url: https://www12.senado.leg.br/noticias/materias/2026/12/10/davi-cancela-sessao-do-congresso-prevista-para-quinta-feira
   - nome: Agência Senado (texto da Agência Câmara), CMO aprova a LDO de 2027
     url: https://www12.senado.leg.br/noticias/materias/2026/12/09/comissao-mista-de-orcamento-aprova-lei-de-diretrizes-orcamentarias
   - nome: Planalto, Constituição Federal (arts. 57 e 66)
     url: https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm
 rascunho: true
-imagem: /imagens/textos/cmo-ldo-2027.jpg
-credito_imagem: 'Foto: Ton Molina/Agência Senado'
-descricao_imagem: 'Reunião da Comissão Mista de Orçamento que aprovou o relatório da LDO de 2027, em 9 de dezembro de 2026'
 ---
 A agenda oficial do Congresso Nacional registrava, em 14 de dezembro de 2026, uma [sessão conjunta](https://quempauta.com.br/glossario/sessao-conjunta/) de deputados e senadores convocada para 17 de dezembro, ao meio-dia, com 46 itens. Entre eles estão os dois projetos que organizam as contas federais do ano que vem: o da [Lei de Diretrizes Orçamentárias](https://quempauta.com.br/glossario/lei-de-diretrizes-orcamentarias/) (LDO) de 2027, que fixa a meta fiscal e as regras para montar o Orçamento, e o da [Lei Orçamentária Anual](https://quempauta.com.br/glossario/lei-orcamentaria-anual/) (LOA), o Orçamento em si. Antes deles, na ordem da pauta, vêm 36 vetos presidenciais. É a terceira data divulgada para votar a LDO em uma semana, e o recesso começa em 23 de dezembro.
 
