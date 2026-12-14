@@ -21,6 +21,9 @@ fontes:
   - nome: Planalto, Lei nº 12.464, de 4 de agosto de 2011 (ensino na Aeronáutica)
     url: https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12464.htm
 rascunho: true
+imagem: /imagens/textos/militares-mulheres-desfile.jpg
+credito_imagem: 'Foto: Fabio Rodrigues-Pozzebom/Agência Brasil'
+descricao_imagem: 'Mulheres militares do Exército desfilam no 7 de Setembro de 2024, na Esplanada dos Ministérios, em Brasília'
 ---
 O Supremo Tribunal Federal (STF) começou a julgar em 11 de dezembro de 2026, no [Plenário Virtual](https://quempauta.com.br/glossario/plenario-virtual/), a **ADI 7500**, em que a Procuradoria-Geral da República (PGR) pede que todas as vagas dos concursos da Aeronáutica sejam abertas a mulheres. A sessão vai até as 23h59 de 18 de dezembro. No Plenário Virtual, os ministros depositam os votos por escrito num sistema eletrônico, sem debate ao vivo. É a terceira vez em 2026 que o caso é marcado: nas duas anteriores, em abril e em junho, foi retirado de pauta antes de a sessão começar.
 

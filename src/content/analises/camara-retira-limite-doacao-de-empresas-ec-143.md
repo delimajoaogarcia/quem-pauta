@@ -33,6 +33,9 @@ fontes:
   - nome: Planalto, Constituição Federal (arts. 16, 17, 60 e 166)
     url: https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm
 rascunho: true
+imagem: /imagens/textos/camara-silvio-costa-filho-ec-143.jpg
+credito_imagem: 'Foto: Bruno Spada/Câmara dos Deputados'
+descricao_imagem: 'O deputado Silvio Costa Filho (Republicanos-PE), líder da Maioria, discursa no Plenário da Câmara durante a votação da PEC do ajuste fiscal, em 11 de dezembro de 2026'
 ---
 A Constituição passou a dizer, desde a promulgação da **Emenda Constitucional (EC) 143**, em 11 de dezembro de 2026, que é "permitido, nos termos da lei, o financiamento de campanhas eleitorais por meio de doações de pessoas físicas e jurídicas". Pessoas jurídicas são as empresas. Esse tipo de doação estava proibido desde 2015, quando o Supremo Tribunal Federal (STF) o declarou inconstitucional. A frase entrou no artigo 17 da Constituição dentro da emenda do ajuste fiscal, a antiga PEC 26. O Senado tinha aprovado a volta das doações com um limite. A Câmara retirou o limite no dia da promulgação.
 

@@ -26,6 +26,9 @@ fontes:
   - nome: Planalto, Constituição Federal (art. 52, IV)
     url: https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm
 rascunho: true
+imagem: /imagens/textos/cre-nelsinho-trad.jpg
+credito_imagem: 'Foto: Edilson Rodrigues/Agência Senado'
+descricao_imagem: 'O senador Nelsinho Trad (PSD-MS), presidente da Comissão de Relações Exteriores, conduz reunião da comissão'
 ---
 A Comissão de Relações Exteriores e Defesa Nacional (CRE) do Senado marcou para terça-feira, 15 de dezembro de 2026, às 9h, a análise de seis indicações do presidente Luiz Inácio Lula da Silva para chefiar embaixadas do Brasil: Venezuela, Paraguai, Itália, Egito, Paquistão e Costa do Marfim. Nenhum embaixador assume o posto sem passar pelo Senado. A reunião acontece na última semana de trabalho antes do recesso parlamentar, que começa em 23 de dezembro, e a menos de dois meses da posse dos senadores eleitos em outubro.
 

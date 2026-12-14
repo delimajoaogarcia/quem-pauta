@@ -27,6 +27,9 @@ fontes:
   - nome: Ministério do Turismo, Gustavo Feliciano assume o Ministério do Turismo
     url: https://www.gov.br/turismo/pt-br/assuntos/noticias/gustavo-feliciano-assume-o-ministerio-do-turismo
 rascunho: true
+imagem: /imagens/textos/aeroporto-brasilia-avioes.jpg
+credito_imagem: 'Foto: Rafa Neddermeyer/Agência Brasil'
+descricao_imagem: 'Aviões no pátio do Aeroporto Internacional de Brasília'
 ---
 O presidente Luiz Inácio Lula da Silva editou em 3 de dezembro de 2026 a **Medida Provisória (MP) 1.404**, que autoriza a União a emprestar até R$ 3 bilhões, em 2027, a companhias aéreas que operam voos regulares. É a segunda autorização do tipo no ano: em abril, outra medida provisória havia liberado até R$ 1 bilhão para 2026. A MP também adia o pagamento de tarifas de navegação aérea e mantém reduzido, até o fim de 2027, o imposto sobre o aluguel de aviões e motores no exterior. A [medida provisória](https://quempauta.com.br/glossario/medida-provisoria/) tem força de lei e foi publicada no Diário Oficial da União de 4 de dezembro.
 

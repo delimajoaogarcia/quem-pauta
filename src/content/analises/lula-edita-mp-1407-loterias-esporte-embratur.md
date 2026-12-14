@@ -29,6 +29,9 @@ fontes:
   - nome: Ministério do Turismo, Gustavo Feliciano assume o Ministério do Turismo
     url: https://www.gov.br/turismo/pt-br/assuntos/noticias/gustavo-feliciano-assume-o-ministerio-do-turismo
 rascunho: true
+imagem: /imagens/textos/loterias-mega-sena.jpg
+credito_imagem: 'Foto: Rafa Neddermeyer/Agência Brasil'
+descricao_imagem: 'Volantes da Mega-Sena preenchidos para apostas em casa lotérica'
 ---
 O presidente Luiz Inácio Lula da Silva editou em 10 de dezembro de 2026 a **Medida Provisória (MP) 1.407**, que muda a divisão do dinheiro arrecadado pelas loterias de prognósticos numéricos, aquelas em que o apostador tenta acertar números sorteados, como Mega-Sena, Lotofácil, Quina e Lotomania. A parcela reservada aos prêmios e ao Imposto de Renda cobrado sobre eles cai de 43,79% para 41,68% da arrecadação. Os 2,11 pontos percentuais de diferença passam a ir para entidades esportivas e para a Agência Brasileira de Promoção Internacional do Turismo (Embratur), que divulga destinos brasileiros no exterior. A [medida provisória](https://quempauta.com.br/glossario/medida-provisoria/) tem força de lei, saiu em edição extra do [Diário Oficial da União](https://quempauta.com.br/glossario/diario-oficial-da-uniao/) e vale desde a publicação.
 
