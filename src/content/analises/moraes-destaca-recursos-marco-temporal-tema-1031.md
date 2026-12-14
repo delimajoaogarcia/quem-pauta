@@ -32,7 +32,7 @@ fontes:
       STF, ADI 5911, andamentos do processo (descrição oficial do efeito do
       destaque)
     url: https://portal.stf.jus.br/processos/detalhe.asp?incidente=5368307
-rascunho: true
+rascunho: false
 ---
 O ministro Alexandre de Moraes pediu [destaque](https://quempauta.com.br/glossario/destaque-stf/), em 12 de dezembro de 2026, nos 15 recursos que o [Supremo Tribunal Federal](https://quempauta.com.br/glossario/supremo-tribunal-federal/) (STF) julgava em sessão virtual contra a decisão que rejeitou o marco temporal das terras indígenas. O julgamento tinha começado na véspera, 11 de dezembro, e terminaria em 18 de dezembro. O destaque é o pedido de um ministro para que o caso saia do sistema eletrônico, em que os votos são depositados por escrito, e seja julgado com os ministros reunidos. O andamento do processo registra o destaque em cada um dos 15 recursos. Até 14 de dezembro de 2026, não havia nova data.
 
