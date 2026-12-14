@@ -50,7 +50,10 @@ const [novo, ...outros] = videos;
     <div class="qp-grade qp-grade-home qp-avulsos-home">
       {analises.slice(0, 3).map((a) => <CartaoAnalise item={a} />)}
       {analises.slice(3, 9).map((a) => (
-        <h3 class="qp-manchete"><a href={`/avulsos/${a.id}`}>{a.data.titulo}</a></h3>
+        <div class="qp-manchete">
+          <h3><a href={`/avulsos/${a.id}`}>{a.data.titulo}</a></h3>
+          <p>{a.data.atualizado ? `Atualizado em ${dataBR(a.data.atualizado)}` : dataBR(a.data.data)}</p>
+        </div>
       ))}
     </div>
   </section>
@@ -105,9 +108,11 @@ const [novo, ...outros] = videos;
   .qp-manchete {
     margin: var(--s4) 0 0;
     border-top: 1px solid var(--mute);
-    font-size: 18px;
+    padding: var(--s3) 0;
   }
-  .qp-manchete a { display: block; padding: var(--s3) 0; color: inherit; text-decoration: none; }
+  .qp-manchete h3 { margin: 0 0 var(--s1); font-size: 18px; }
+  .qp-manchete p { margin: 0; font-size: var(--t-peq); color: var(--mute); }
+  .qp-manchete a { display: block; color: inherit; text-decoration: none; }
   .qp-manchete a:hover { text-decoration: underline; text-decoration-color: var(--accent); }
   @media (max-width: 899px) {
     .qp-avulsos-home .qp-manchete { grid-column: 1 / -1; margin-top: 0; }
