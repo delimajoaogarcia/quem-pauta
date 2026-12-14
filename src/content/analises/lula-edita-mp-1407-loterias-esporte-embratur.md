@@ -4,10 +4,10 @@ titulo: >-
   Embratur
 destaque: PR edita a MP 1.407
 resumo: >-
-  O presidente Lula editou em 10 de dezembro de 2026 a MP 1.407, que reduz de
-  43,79% para 41,68% a fatia das loterias destinada a prêmios. A diferença vai
-  para entidades esportivas e para a Embratur; a medida já vale e depende do
-  Congresso para virar lei.
+  O presidente da República editou em 10 de dezembro de 2026 a MP 1.407, que
+  reduz de 43,79% para 41,68% a fatia das loterias destinada a prêmios. A
+  diferença vai para entidades esportivas e para a Embratur; a medida já vale e
+  depende do Congresso para virar lei.
 imagem: /imagens/textos/loterias-mega-sena.jpg
 credito_imagem: "Foto: Rafa Neddermeyer/Agência Brasil"
 descricao_imagem: Volantes da Mega-Sena preenchidos para apostas em casa lotérica
