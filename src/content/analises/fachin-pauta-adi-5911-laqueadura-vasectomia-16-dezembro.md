@@ -1,14 +1,18 @@
 ---
 titulo: Fachin pauta para 16 de dezembro a ADI 5911, sobre laqueadura e vasectomia
-destaque: Fachin
+destaque: Fachin pauta
 resumo: >-
   O presidente do STF, Edson Fachin, marcou para 16 de dezembro de 2026 o
   julgamento presencial da ADI 5911, sobre as condições para laqueadura e
-  vasectomia. Cinco ministros já votaram para que baste ter 18 anos e
-  capacidade civil plena, e três para manter a lei.
+  vasectomia. Cinco ministros já votaram para que baste ter 18 anos e capacidade
+  civil plena, e três para manter a lei.
+imagem: /imagens/textos/sus-unidade-saude.jpg
+credito_imagem: "Foto: Marcello Casal Jr./Agência Brasil"
+descricao_imagem: Placa do Sistema Único de Saúde (SUS) em unidade de atendimento
 editoria: Análise
 poder: Judiciário
 data: 2026-12-14T11:10
+atualizado: 2026-12-14
 fontes:
   - nome: STF, ADI 5911, andamentos do processo
     url: https://portal.stf.jus.br/processos/detalhe.asp?incidente=5368307
@@ -16,14 +20,15 @@ fontes:
       STF, Pedido de vista suspende julgamento sobre requisitos para
       esterilização voluntária (13 de março de 2025)
     url: https://noticias.stf.jus.br/postsnoticias/pedido-de-vista-suspende-julgamento-sobre-requisitos-para-esterilizacao-voluntaria/
-  - nome: STF, Confira os destaques da pauta do Plenário do STF para dezembro (1º de dezembro de 2026)
+  - nome: >-
+      STF, Confira os destaques da pauta do Plenário do STF para dezembro (1º de
+      dezembro de 2026)
     url: https://noticias.stf.jus.br/postsnoticias/confira-os-destaques-da-pauta-do-plenario-do-stf-para-dezembro/
-  - nome: Planalto, Lei nº 9.263, de 12 de janeiro de 1996 (Lei do Planejamento Familiar, art. 10)
+  - nome: >-
+      Planalto, Lei nº 9.263, de 12 de janeiro de 1996 (Lei do Planejamento
+      Familiar, art. 10)
     url: https://www.planalto.gov.br/ccivil_03/leis/l9263.htm
-rascunho: true
-imagem: /imagens/textos/sus-unidade-saude.jpg
-credito_imagem: 'Foto: Marcello Casal Jr./Agência Brasil'
-descricao_imagem: 'Placa do Sistema Único de Saúde (SUS) em unidade de atendimento'
+rascunho: false
 ---
 O Supremo Tribunal Federal (STF) tem na pauta de quarta-feira, 16 de dezembro de 2026, a **ADI 5911**, que discute quem pode fazer laqueadura ou vasectomia no Brasil. Hoje a Lei do Planejamento Familiar só permite a esterilização voluntária a quem tem capacidade civil plena e mais de 21 anos, ou pelo menos dois filhos vivos. A ação pede que esses limites caiam. O julgamento começou em novembro de 2024, já foi interrompido por pedido de vista e por pedido de destaque, e chega ao plenário presencial na última semana de sessões do ano.
 
