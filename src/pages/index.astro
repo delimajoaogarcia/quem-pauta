@@ -47,7 +47,7 @@ const [novo, ...outros] = videos;
 
   <section class="qp-secao">
     <header><div><h2>Distribuição de avulsos</h2><p class="qp-secao-desc">{DESCRICOES['/avulsos']}</p></div><a href="/avulsos">Todos os textos</a></header>
-    <div class="qp-grade qp-grade-home">{analises.slice(0, 3).map((a) => <CartaoAnalise item={a} />)}</div>
+    <div class="qp-grade qp-grade-home qp-avulsos-home">{analises.slice(0, 9).map((a) => <CartaoAnalise item={a} />)}</div>
   </section>
 
   {notas.length > 0 && (
@@ -92,3 +92,9 @@ const [novo, ...outros] = videos;
     </section>
   )}
 </Base>
+
+<style>
+  @media (min-width: 900px) {
+    .qp-avulsos-home { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  }
+</style>
