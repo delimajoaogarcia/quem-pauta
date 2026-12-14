@@ -1,20 +1,30 @@
 ---
-titulo: Lula edita a MP 1.404 e autoriza até R$ 3 bilhões em crédito a companhias aéreas
-destaque: Lula
+titulo: >-
+  Lula edita a MP 1.404 e autoriza até R$ 3 bilhões em crédito a companhias
+  aéreas
+destaque: Lula edita a MP 1.404
 resumo: >-
-  O presidente Lula editou em 3 de dezembro de 2026 a MP 1.404, que autoriza
-  até R$ 3 bilhões em empréstimos a companhias aéreas em 2027, com risco da
-  União. A medida também adia tarifas de navegação aérea e mantém em 3% o
-  imposto sobre o aluguel de aviões; o Congresso recebeu 27 emendas.
+  O presidente Lula editou em 3 de dezembro de 2026 a MP 1.404, que autoriza até
+  R$ 3 bilhões em empréstimos a companhias aéreas em 2027, com risco da União. A
+  medida também adia tarifas de navegação aérea e mantém em 3% o imposto sobre o
+  aluguel de aviões; o Congresso recebeu 27 emendas.
+imagem: /imagens/textos/aeroporto-brasilia-avioes.jpg
+credito_imagem: "Foto: Rafa Neddermeyer/Agência Brasil"
+descricao_imagem: Aviões no pátio do Aeroporto Internacional de Brasília
 editoria: Análise
 poder: Executivo
 data: 2026-12-14T10:20
+atualizado: 2026-12-14
 fontes:
   - nome: Planalto, Medida Provisória nº 1.404, de 3 de dezembro de 2026
     url: https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/mpv/mpv1404.htm
-  - nome: Planalto, Medida Provisória nº 1.349, de 7 de abril de 2026 (arts. 21 e 22)
+  - nome: >-
+      Planalto, Medida Provisória nº 1.349, de 7 de abril de 2026 (arts. 21 e
+      22)
     url: https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/mpv/mpv1349.htm
-  - nome: Congresso Nacional, MPV 1404/2026 (tramitação, prazos, emendas e resumo da proposta)
+  - nome: >-
+      Congresso Nacional, MPV 1404/2026 (tramitação, prazos, emendas e resumo da
+      proposta)
     url: https://www.congressonacional.leg.br/materias/medidas-provisorias/-/mpv/176731
   - nome: Congresso Nacional, medidas provisórias em tramitação
     url: https://www.congressonacional.leg.br/materias/medidas-provisorias
@@ -26,10 +36,7 @@ fontes:
     url: https://www.gov.br/portos-e-aeroportos/pt-br/assuntos/noticias/2026/04/ministro-tome-franca-participa-da-abertura-da-10a-edicao-do-salao-do-turismo
   - nome: Ministério do Turismo, Gustavo Feliciano assume o Ministério do Turismo
     url: https://www.gov.br/turismo/pt-br/assuntos/noticias/gustavo-feliciano-assume-o-ministerio-do-turismo
-rascunho: true
-imagem: /imagens/textos/aeroporto-brasilia-avioes.jpg
-credito_imagem: 'Foto: Rafa Neddermeyer/Agência Brasil'
-descricao_imagem: 'Aviões no pátio do Aeroporto Internacional de Brasília'
+rascunho: false
 ---
 O presidente Luiz Inácio Lula da Silva editou em 3 de dezembro de 2026 a **Medida Provisória (MP) 1.404**, que autoriza a União a emprestar até R$ 3 bilhões, em 2027, a companhias aéreas que operam voos regulares. É a segunda autorização do tipo no ano: em abril, outra medida provisória havia liberado até R$ 1 bilhão para 2026. A MP também adia o pagamento de tarifas de navegação aérea e mantém reduzido, até o fim de 2027, o imposto sobre o aluguel de aviões e motores no exterior. A [medida provisória](https://quempauta.com.br/glossario/medida-provisoria/) tem força de lei e foi publicada no Diário Oficial da União de 4 de dezembro.
 
