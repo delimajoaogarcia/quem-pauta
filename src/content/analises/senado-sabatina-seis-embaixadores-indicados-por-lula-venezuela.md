@@ -1,13 +1,22 @@
 ---
-titulo: Senado sabatina seis embaixadores indicados por Lula, entre eles o da Venezuela
-destaque: Senado
+titulo: >-
+  Senado sabatina seis embaixadores indicados por Lula, entre eles o da
+  Venezuela
+destaque: Senado sabatina
 resumo: >-
-  A Comissão de Relações Exteriores do Senado sabatina em 15 de dezembro de
-  2026 seis embaixadores indicados por Lula, entre eles o da Venezuela. O indicado para Caracas, Guilherme Patriota, teve
-  outra indicação rejeitada pelo Plenário do Senado em 2015.
+  A Comissão de Relações Exteriores do Senado sabatina em 15 de dezembro de 2026
+  seis embaixadores indicados por Lula, entre eles o da Venezuela. O indicado
+  para Caracas, Guilherme Patriota, teve outra indicação rejeitada pelo Plenário
+  do Senado em 2015.
+imagem: /imagens/textos/cre-nelsinho-trad.jpg
+credito_imagem: "Foto: Edilson Rodrigues/Agência Senado"
+descricao_imagem: >-
+  O senador Nelsinho Trad (PSD-MS), presidente da Comissão de Relações
+  Exteriores, conduz reunião da comissão
 editoria: Análise
 poder: Legislativo
 data: 2026-12-14T09:40
+atualizado: 2026-12-14
 fontes:
   - nome: >-
       Agência Senado, Comissão de Relações Exteriores aprecia indicações para
@@ -25,10 +34,7 @@ fontes:
     url: https://www12.senado.leg.br/noticias/materias/2015/05/19/senado-rejeita-indicacao-de-guilherme-patriota-para-a-oea
   - nome: Planalto, Constituição Federal (art. 52, IV)
     url: https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm
-rascunho: true
-imagem: /imagens/textos/cre-nelsinho-trad.jpg
-credito_imagem: 'Foto: Edilson Rodrigues/Agência Senado'
-descricao_imagem: 'O senador Nelsinho Trad (PSD-MS), presidente da Comissão de Relações Exteriores, conduz reunião da comissão'
+rascunho: false
 ---
 A Comissão de Relações Exteriores e Defesa Nacional (CRE) do Senado marcou para terça-feira, 15 de dezembro de 2026, às 9h, a análise de seis indicações do presidente Luiz Inácio Lula da Silva para chefiar embaixadas do Brasil: Venezuela, Paraguai, Itália, Egito, Paquistão e Costa do Marfim. Nenhum embaixador assume o posto sem passar pelo Senado. A reunião acontece na última semana de trabalho antes do recesso parlamentar, que começa em 23 de dezembro, e a menos de dois meses da posse dos senadores eleitos em outubro.
 
@@ -39,11 +45,11 @@ A Comissão de Relações Exteriores e Defesa Nacional (CRE) do Senado marcou pa
 **Com parecer na comissão.** Cada indicação tem um [relator](https://quempauta.com.br/glossario/relator/), que apresenta um relatório sobre o currículo do diplomata. Trad relata três das seis:
 
 - **Venezuela:** Guilherme de Aguiar Patriota. Relator: senador Humberto Costa (PT-PE).
-- **Paraguai:** João Marcelo Galvão de Queiroz. Relator: Nelsinho Trad.
-- **Itália**, com Malta e San Marino: Fernando Luís Lemos Igreja. Relator: Nelsinho Trad.
-- **Egito**, com a Eritreia: Paula Alves de Souza. Relator: Nelsinho Trad.
-- **Paquistão**, com o Tajiquistão: André Luiz Azevedo dos Santos. Relator: senador Esperidião Amin.
-- **Costa do Marfim:** Antônio Augusto Martins Cesar. Relator: senador Hamilton Mourão.
+- **Paraguai:** João Marcelo Galvão de Queiroz. Relator: Nelsinho Trad (PSD-MS).
+- **Itália**, com Malta e San Marino: Fernando Luís Lemos Igreja. Relator: Nelsinho Trad (PSD-MS).
+- **Egito**, com a Eritreia: Paula Alves de Souza. Relator: Nelsinho Trad (PSD-MS).
+- **Paquistão**, com o Tajiquistão: André Luiz Azevedo dos Santos. Relator: senador Esperidião Amin (PP-SC).
+- **Costa do Marfim:** Antônio Augusto Martins Cesar. Relator: senador Hamilton Mourão (PRTB-RS).
 
 Quando a mesma embaixada responde por mais de um país, o embaixador acumula a representação: mora num deles e é credenciado nos demais.
 
