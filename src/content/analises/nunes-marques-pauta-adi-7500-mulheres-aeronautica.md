@@ -8,9 +8,7 @@ resumo: >-
   ano, e os votos ainda não são públicos.
 imagem: /imagens/textos/militares-mulheres-aeronautica.jpg
 credito_imagem: "Foto: FAB/Divulgação"
-descricao_imagem: >-
-  Mulheres militares da Aeronáutica, de uniforme branco, perfiladas com espadas
-  em cerimônia
+descricao_imagem: Mulheres militares da Aeronáutica, de uniforme branco, perfiladas com espadas em cerimônia
 editoria: Análise
 poder: Judiciário
 data: 2026-12-14T11:20
