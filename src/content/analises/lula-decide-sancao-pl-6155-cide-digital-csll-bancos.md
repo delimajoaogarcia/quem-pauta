@@ -1,13 +1,13 @@
 ---
 titulo: >-
-  Lula tem até 4 de janeiro para sancionar o PL 6.155, da Cide-Digital e da CSLL
+  PR tem até 4 de janeiro para sancionar o PL 6.155, da Cide-Digital e da CSLL
   dos bancos
 destaque: até 4 de janeiro para sancionar
 resumo: >-
-  Lula tem até 4 de janeiro de 2027 para sancionar ou vetar o PL 6.155, que cria
-  a Cide-Digital de 5% sobre big techs e eleva a CSLL dos bancos a 25%. O
-  projeto é do líder do governo na Câmara, Paulo Pimenta, e foi aprovado nas
-  duas Casas em quatro dias.
+  Presidente da República tem até 4 de janeiro de 2027 para sancionar ou vetar o
+  PL 6.155, que cria a Cide-Digital de 5% sobre big techs e eleva a CSLL dos
+  bancos a 25%. O projeto é do líder do governo na Câmara, Paulo Pimenta, e foi
+  aprovado nas duas Casas em quatro dias.
 imagem: /imagens/textos/senado-pl-6155-renan-filho.jpg
 credito_imagem: "Foto: Ton Molina/Agência Senado"
 descricao_imagem: >-
