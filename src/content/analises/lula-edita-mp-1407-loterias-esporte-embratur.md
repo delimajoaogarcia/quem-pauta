@@ -1,37 +1,42 @@
 ---
-titulo: Lula edita a MP 1.407 e reduz a fatia de prêmios das loterias para esporte e Embratur
-destaque: Lula
+titulo: >-
+  Lula edita a MP 1.407 e reduz a fatia de prêmios das loterias para esporte e
+  Embratur
+destaque: Lula edita a MP 1.407
 resumo: >-
   O presidente Lula editou em 10 de dezembro de 2026 a MP 1.407, que reduz de
   43,79% para 41,68% a fatia das loterias destinada a prêmios. A diferença vai
   para entidades esportivas e para a Embratur; a medida já vale e depende do
   Congresso para virar lei.
+imagem: /imagens/textos/loterias-mega-sena.jpg
+credito_imagem: "Foto: Rafa Neddermeyer/Agência Brasil"
+descricao_imagem: Volantes da Mega-Sena preenchidos para apostas em casa lotérica
 editoria: Análise
 poder: Executivo
 data: 2026-12-14T10:30
+atualizado: 2026-12-14
 fontes:
   - nome: Planalto, Medida Provisória nº 1.407, de 10 de dezembro de 2026
     url: https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/mpv/mpv1407.htm
   - nome: Planalto, Lei nº 13.756, de 12 de dezembro de 2018 (arts. 16 e 22)
     url: https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13756.htm
-  - nome: Congresso Nacional, MPV 1407/2026 (tramitação, prazos e resumo da proposta)
+  - nome: >-
+      Congresso Nacional, MPV 1407/2026 (tramitação, prazos e resumo da
+      proposta)
     url: https://www.congressonacional.leg.br/materias/medidas-provisorias/-/mpv/176942
   - nome: Congresso Nacional, MPV 1394/2026 (tramitação e prazos)
     url: https://www.congressonacional.leg.br/materias/medidas-provisorias/-/mpv/175871
   - nome: Congresso Nacional, medidas provisórias em tramitação
     url: https://www.congressonacional.leg.br/materias/medidas-provisorias
   - nome: >-
-      Agência Câmara, MP amplia repasses das loterias ao esporte e destina
-      parte da arrecadação à Embratur (11 de dezembro de 2026)
+      Agência Câmara, MP amplia repasses das loterias ao esporte e destina parte
+      da arrecadação à Embratur (11 de dezembro de 2026)
     url: https://www.camara.leg.br/noticias/1328781-mp-amplia-repasses-das-loterias-ao-esporte-e-destina-parte-da-arrecadacao-a-embratur
   - nome: Planalto, Constituição Federal (arts. 57 e 62)
     url: https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm
   - nome: Ministério do Turismo, Gustavo Feliciano assume o Ministério do Turismo
     url: https://www.gov.br/turismo/pt-br/assuntos/noticias/gustavo-feliciano-assume-o-ministerio-do-turismo
-rascunho: true
-imagem: /imagens/textos/loterias-mega-sena.jpg
-credito_imagem: 'Foto: Rafa Neddermeyer/Agência Brasil'
-descricao_imagem: 'Volantes da Mega-Sena preenchidos para apostas em casa lotérica'
+rascunho: false
 ---
 O presidente Luiz Inácio Lula da Silva editou em 10 de dezembro de 2026 a **Medida Provisória (MP) 1.407**, que muda a divisão do dinheiro arrecadado pelas loterias de prognósticos numéricos, aquelas em que o apostador tenta acertar números sorteados, como Mega-Sena, Lotofácil, Quina e Lotomania. A parcela reservada aos prêmios e ao Imposto de Renda cobrado sobre eles cai de 43,79% para 41,68% da arrecadação. Os 2,11 pontos percentuais de diferença passam a ir para entidades esportivas e para a Agência Brasileira de Promoção Internacional do Turismo (Embratur), que divulga destinos brasileiros no exterior. A [medida provisória](https://quempauta.com.br/glossario/medida-provisoria/) tem força de lei, saiu em edição extra do [Diário Oficial da União](https://quempauta.com.br/glossario/diario-oficial-da-uniao/) e vale desde a publicação.
 
