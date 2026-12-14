@@ -1,0 +1,16 @@
+---
+import { SITE } from '../lib';
+// Chamada para o boletim Ordem do Dia (Substack). Não aparece se SITE.substack estiver vazio.
+const { origem = 'site' } = Astro.props; // de onde veio a inscrição: home ou texto
+const sep = SITE.substack.includes('?') ? '&' : '?';
+const href = SITE.substack && `${SITE.substack}${sep}utm_source=quempauta.com.br&utm_medium=${origem}`;
+---
+{SITE.substack && (
+  <aside class="qp-boletim" aria-labelledby={`boletim-${origem}`} data-pagefind-ignore>
+    <div class="qp-chapeu">Ordem do Dia</div>
+    <h2 id={`boletim-${origem}`}>Comece a semana sabendo quem pauta o Brasil.</h2>
+    <p class="qp-texto">Toda segunda-feira, às 6h30, receba uma seleção dos principais acontecimentos previstos nos três Poderes e no cenário internacional.</p>
+    <p class="qp-boletim-nota">Gratuito. Uma edição por semana.</p>
+    <a class="qp-btn" href={href} rel="noopener">Assinar o boletim</a>
+  </aside>
+)}

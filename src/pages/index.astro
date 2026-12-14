@@ -3,6 +3,7 @@ import Base from '../layouts/Base.astro';
 import Titulo from '../components/Titulo.astro';
 import CartaoVideo from '../components/CartaoVideo.astro';
 import CartaoAnalise from '../components/CartaoAnalise.astro';
+import ChamadaBoletim from '../components/ChamadaBoletim.astro';
 import { getCollection } from 'astro:content';
 import { playerDe, dataBR, ordenarDecisis, DESCRICOES, PODERES } from '../lib';
 const porData = (a: any, b: any) => b.data.data.valueOf() - a.data.data.valueOf();
@@ -100,6 +101,8 @@ const [novo, ...outros] = videos;
       </aside>
     )}
   </div>
+
+  <ChamadaBoletim origem="home" />
 
   {notas.length > 0 && (
     <section class="qp-secao">
