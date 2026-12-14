@@ -30,6 +30,9 @@ fontes:
   - nome: Planalto, Constituição Federal (art. 66)
     url: https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm
 rascunho: true
+imagem: /imagens/textos/senado-pl-6155-renan-filho.jpg
+credito_imagem: 'Foto: Ton Molina/Agência Senado'
+descricao_imagem: 'O senador Renan Filho (MDB-AL), relator do PL 6.155, discursa na tribuna do Senado; no telão, o projeto em discussão em 10 de dezembro de 2026'
 ---
 O Congresso enviou à sanção, em 11 de dezembro de 2026, o **Projeto de Lei (PL) 6.155**, que cria uma contribuição de 5% sobre a receita de grandes empresas de tecnologia, a Cide-Digital, e eleva de 20% para 25% a Contribuição Social sobre o Lucro Líquido (CSLL) dos bancos. O texto é parte do pacote de ajuste fiscal do governo e passou pela Câmara e pelo Senado em quatro dias. A decisão agora é do presidente Luiz Inácio Lula da Silva: segundo a página do projeto no Senado, o prazo para [sanção](https://quempauta.com.br/glossario/sancao/) ou [veto](https://quempauta.com.br/glossario/veto/) vai até 4 de janeiro de 2027. O autógrafo, a versão enviada ao presidente, não foi lido para este texto; o que segue vem das fichas de tramitação e das agências de notícias das duas Casas.
 

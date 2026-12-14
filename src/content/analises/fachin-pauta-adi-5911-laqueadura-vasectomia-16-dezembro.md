@@ -21,6 +21,9 @@ fontes:
   - nome: Planalto, Lei nº 9.263, de 12 de janeiro de 1996 (Lei do Planejamento Familiar, art. 10)
     url: https://www.planalto.gov.br/ccivil_03/leis/l9263.htm
 rascunho: true
+imagem: /imagens/textos/sus-unidade-saude.jpg
+credito_imagem: 'Foto: Marcello Casal Jr./Agência Brasil'
+descricao_imagem: 'Placa do Sistema Único de Saúde (SUS) em unidade de atendimento'
 ---
 O Supremo Tribunal Federal (STF) tem na pauta de quarta-feira, 16 de dezembro de 2026, a **ADI 5911**, que discute quem pode fazer laqueadura ou vasectomia no Brasil. Hoje a Lei do Planejamento Familiar só permite a esterilização voluntária a quem tem capacidade civil plena e mais de 21 anos, ou pelo menos dois filhos vivos. A ação pede que esses limites caiam. O julgamento começou em novembro de 2024, já foi interrompido por pedido de vista e por pedido de destaque, e chega ao plenário presencial na última semana de sessões do ano.
 
