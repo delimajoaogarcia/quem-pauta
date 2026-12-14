@@ -1,13 +1,22 @@
 ---
-titulo: Lula tem até 4 de janeiro para sancionar o PL 6.155, da Cide-Digital e da CSLL dos bancos
-destaque: Lula
+titulo: >-
+  Lula tem até 4 de janeiro para sancionar o PL 6.155, da Cide-Digital e da CSLL
+  dos bancos
+destaque: até 4 de janeiro para sancionar
 resumo: >-
-  Lula tem até 4 de janeiro de 2027 para sancionar ou vetar o PL 6.155, que
-  cria a Cide-Digital de 5% sobre big techs e eleva a CSLL dos bancos a 25%. O projeto é do líder do governo na Câmara, Paulo Pimenta, e
-  foi aprovado nas duas Casas em quatro dias.
+  Lula tem até 4 de janeiro de 2027 para sancionar ou vetar o PL 6.155, que cria
+  a Cide-Digital de 5% sobre big techs e eleva a CSLL dos bancos a 25%. O
+  projeto é do líder do governo na Câmara, Paulo Pimenta, e foi aprovado nas
+  duas Casas em quatro dias.
+imagem: /imagens/textos/senado-pl-6155-renan-filho.jpg
+credito_imagem: "Foto: Ton Molina/Agência Senado"
+descricao_imagem: >-
+  O senador Renan Filho (MDB-AL), relator do PL 6.155, discursa na tribuna do
+  Senado; no telão, o projeto em discussão em 10 de dezembro de 2026
 editoria: Análise
 poder: Executivo
 data: 2026-12-14T10:10
+atualizado: 2026-12-14
 fontes:
   - nome: Senado Federal, PL 6155/2026 (tramitação, votações e prazo de sanção)
     url: https://www25.senado.leg.br/web/atividade/materias/-/materia/176914
@@ -30,15 +39,12 @@ fontes:
   - nome: Planalto, Constituição Federal (art. 66)
     url: https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm
 rascunho: true
-imagem: /imagens/textos/senado-pl-6155-renan-filho.jpg
-credito_imagem: 'Foto: Ton Molina/Agência Senado'
-descricao_imagem: 'O senador Renan Filho (MDB-AL), relator do PL 6.155, discursa na tribuna do Senado; no telão, o projeto em discussão em 10 de dezembro de 2026'
 ---
 O Congresso enviou à sanção, em 11 de dezembro de 2026, o **Projeto de Lei (PL) 6.155**, que cria uma contribuição de 5% sobre a receita de grandes empresas de tecnologia, a Cide-Digital, e eleva de 20% para 25% a Contribuição Social sobre o Lucro Líquido (CSLL) dos bancos. O texto é parte do pacote de ajuste fiscal do governo e passou pela Câmara e pelo Senado em quatro dias. A decisão agora é do presidente Luiz Inácio Lula da Silva: segundo a página do projeto no Senado, o prazo para [sanção](https://quempauta.com.br/glossario/sancao/) ou [veto](https://quempauta.com.br/glossario/veto/) vai até 4 de janeiro de 2027. O autógrafo, a versão enviada ao presidente, não foi lido para este texto; o que segue vem das fichas de tramitação e das agências de notícias das duas Casas.
 
 ## Quem pautou
 
-**Com poder formal.** O autor do projeto é o deputado Paulo Pimenta (PT-RS), líder do governo na Câmara, que o apresentou em 7 de dezembro de 2026. No dia seguinte, o Plenário aprovou o regime de [urgência](https://quempauta.com.br/glossario/urgencia/), que dispensa a passagem pelas comissões, a pedido de Pimenta e do deputado Rodrigo Gambale (Podemos). Em 9 de dezembro, a Câmara aprovou o [substitutivo](https://quempauta.com.br/glossario/substitutivo/), o texto alternativo do relator, por 361 votos a 122, com 2 abstenções. Em 10 de dezembro, o Senado aprovou o projeto com emendas, por 47 votos a 25; o presidente da sessão não votou. Na mesma data, a Câmara aceitou seis das nove emendas do Senado e rejeitou três. As fichas de tramitação não registram quem incluiu o projeto na pauta de cada Casa.
+**Com poder formal.** O autor do projeto é o deputado Paulo Pimenta (PT-RS), líder do governo na Câmara, que o apresentou em 7 de dezembro de 2026. No dia seguinte, o Plenário aprovou o regime de [urgência](https://quempauta.com.br/glossario/urgencia/), que dispensa a passagem pelas comissões, a pedido de Pimenta e do deputado Rodrigo Gambale (Podemos-SP). Em 9 de dezembro, a Câmara aprovou o [substitutivo](https://quempauta.com.br/glossario/substitutivo/), o texto alternativo do relator, por 361 votos a 122, com 2 abstenções. Em 10 de dezembro, o Senado aprovou o projeto com emendas, por 47 votos a 25; o presidente da sessão não votou. Na mesma data, a Câmara aceitou seis das nove emendas do Senado e rejeitou três. As fichas de tramitação não registram quem incluiu o projeto na pauta de cada Casa.
 
 **Com parecer em Plenário.** Na Câmara, o relator foi o deputado Claudio Cajado (PP-BA). No Senado, o senador Renan Filho (MDB-AL).
 
@@ -50,7 +56,7 @@ O Congresso enviou à sanção, em 11 de dezembro de 2026, o **Projeto de Lei (P
 - **Senador Efraim Filho (PL-PB).** É autor da emenda que permite reduzir em até 75% a alíquota da Cide-Digital para empresas que empregam muita mão de obra no Brasil ou conforme a essencialidade do serviço; ele citou aplicativos de entrega de comida e de transporte. A emenda foi incorporada, e não há posição oficial documentada contra ela nas fontes lidas.
 - **Senadores contrários ao aumento sobre o Sistema S.** O projeto dobra, de 3,5% para 7%, a parcela que a Receita Federal retém ao recolher as contribuições do Sistema S, conjunto de entidades como Sesi, Senai, Sesc e Senac. Izalci Lucas (PL-DF) pediu votação separada do trecho, com o argumento de que o dinheiro vai para um fundo da Receita e não faz parte do ajuste, e Carlos Portinho (PL-RJ) criticou a cobrança. Do lado oposto, o relator não acatou as duas emendas que dispensavam o aumento, e o Plenário do Senado manteve o trecho.
 
-Na Câmara, segundo a Agência Câmara, "alguns parlamentares", que a agência não nomeia, acusaram o texto de ter sido alterado para beneficiar Banco do Brasil e Bradesco. O relator Claudio Cajado negou.
+Na Câmara, segundo a Agência Câmara, "alguns parlamentares", que a agência não nomeia, acusaram o texto de ter sido alterado para beneficiar Banco do Brasil e Bradesco. O relator Claudio Cajado (PP-BA) negou.
 
 ## O que o texto prevê, segundo as agências da Câmara e do Senado
 
