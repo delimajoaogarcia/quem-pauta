@@ -9,6 +9,7 @@ on:
   schedule:
     - cron: '0 10 * * 1-5'   # 7h em Brasília, segunda a sexta
     - cron: '0 11 * * 1-5'   # 8h em Brasília: só coleta o lote da rodada das 7h, se ainda estiver pendente
+    - cron: '0 15 * * 1-5'   # 12h em Brasília: reserva com o Opus; só gera o que a rodada das 7h não conseguiu
   workflow_dispatch:
     inputs:
       modo:
@@ -16,6 +17,11 @@ on:
         default: gerar
         type: choice
         options: [gerar, verificar]
+      modelo:
+        description: 'fable (Fable 5.2, regra) ou opus (Opus 5.5)'
+        default: fable
+        type: choice
+        options: [fable, opus]
       depurar:
         description: 'mostrar no log o começo de cada página baixada'
         type: boolean
@@ -46,6 +52,7 @@ jobs:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           MODO: ${{ inputs.modo || 'gerar' }}
           DEPURAR: ${{ inputs.depurar && '1' || '' }}
+          MODELO: ${{ inputs.modelo || 'fable' }}
           AGENDA: ${{ github.event.schedule }}
         run: node gerar.mjs
       - name: Gravar rascunhos no repositório

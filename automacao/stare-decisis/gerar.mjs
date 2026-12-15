@@ -21,10 +21,17 @@ const PASTA_TEXTOS = path.join(RAIZ, 'src/content/decisis');
 const ARQ_ESTADO = path.join(AQUI, 'estado.json');
 const MODO = process.env.MODO ?? 'gerar';
 const MAX_POR_FONTE = 3;
-const MODELO = 'claude-fable-5-2';
-// Se o Fable devolver resposta vazia ou JSON inválido, tenta de novo uma vez e depois passa ao Opus
+// Regra: Fable 5.2. Reserva: Opus 5.5, usado
+//  - na rodada de reserva das 12h (cron '0 15 * * 1-5'), que só gera o que a rodada das 7h não conseguiu;
+//  - quando a rodada manual pede o Opus (MODELO=opus no Run workflow);
+//  - quando o Fable fica sem créditos ou sem limite de uso (erro de cobrança, cota ou 429);
+//  - quando o Fable devolve resposta vazia ou JSON inválido duas vezes.
 const MODELO_RESERVA = 'claude-opus-5-5';
+const RODADA_DE_RESERVA = (process.env.AGENDA ?? '') === '0 15 * * 1-5';
+const MODELO = RODADA_DE_RESERVA || process.env.MODELO === 'opus' ? MODELO_RESERVA : 'claude-fable-5-2';
 const TENTATIVAS = [MODELO, MODELO, MODELO_RESERVA];
+// Erro de crédito, cobrança ou cota do modelo: não adianta repetir com o mesmo modelo
+const semCredito = (e) => [402, 403, 429].includes(e?.status) || (e?.status === 400 && /credit|billing|balance|quota|limit/i.test(e?.message ?? ''));
 const UA = 'Mozilla/5.0 (compatible; QuemPautaBot/1.0; +https://quempauta.com.br/sobre)';
 
 // ---------- utilidades ----------
@@ -266,13 +273,21 @@ async function gerarTexto(client, sistema, edicao, doc) {
   const pedido = await montarPedido(sistema, edicao, doc);
   let ultimoErro;
   for (const [i, modelo] of TENTATIVAS.entries()) {
+    if (i > 0 && modelo !== MODELO_RESERVA && ultimoErro?.semCredito) continue; // sem crédito: vai direto ao Opus
     if (i > 0) console.log(`   nova tentativa com ${modelo} (${ultimoErro.message})`);
-    const resposta = await client.beta.messages.create({
-      ...pedido,
-      model: modelo,
-      betas: ['server-side-fallback-2026-07-01'],
-      fallbacks: 'default',
-    });
+    let resposta;
+    try {
+      resposta = await client.beta.messages.create({
+        ...pedido,
+        model: modelo,
+        betas: ['server-side-fallback-2026-07-01'],
+        fallbacks: 'default',
+      });
+    } catch (e) {
+      if (modelo === MODELO_RESERVA || !semCredito(e)) throw e;
+      ultimoErro = Object.assign(new Error(`${modelo} sem crédito ou sem limite (${e.status})`), { semCredito: true });
+      continue;
+    }
     try { return lerJson(resposta); } catch (e) {
       if (/^recusa|cortada/.test(e.message)) throw e;
       ultimoErro = e;
