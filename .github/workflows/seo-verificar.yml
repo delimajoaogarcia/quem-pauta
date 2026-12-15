@@ -7,11 +7,15 @@ on:
       - 'scripts/*seo.mjs'
       - 'astro.config.mjs'
       - '.github/workflows/seo-verificar.yml'
+  push:
+    branches: [main]
+    paths: ['.github/workflows/seo-verificar.yml', 'scripts/seo.mjs', 'astro.config.mjs']
   workflow_dispatch:
 permissions:
   contents: read
 jobs:
   validar:
+    if: github.event_name != 'push'
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
@@ -22,3 +26,28 @@ jobs:
       - run: npm ci
       - run: npm run build
       - run: node scripts/verificar-seo.mjs
+  conferir-publicacao:
+    if: github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - name: Conferir sitemap e respostas HTTP após publicação
+        shell: bash
+        run: |
+          set -eu
+          site=https://quempauta.com.br
+          for tentativa in {1..15}; do
+            if curl -fsS --max-time 8 "$site/sitemap-0.xml" -o mapa.xml && grep -q '/autor/joao-pedro-carvalho-garcia-de-lima/' mapa.xml; then
+              break
+            fi
+            sleep 12
+          done
+          for url in "$site/glossario/ministerio" "$site/glossario/ministerio/" "$site/avulsos" "http://quempauta.com.br/glossario/ministerio/" "https://www.quempauta.com.br/glossario/ministerio/" "https://frc.quempauta.com.br/glossario/ministerio/" "$site/busca/" "$site/sitemap-index.xml"; do
+            echo "$url"
+            curl --max-time 10 -sS -o /dev/null -w '%{http_code} %{redirect_url}\n' "$url" || echo 'Falha de conexão'
+          done
+          grep -q '/autor/joao-pedro-carvalho-garcia-de-lima/' mapa.xml
+          if grep -Eq '/(busca|vista)/</loc>|/tribunal/tse/</loc>' mapa.xml; then exit 1; fi
+          curl -fsS "$site/glossario/ministerio/" -o pagina.html
+          grep -q 'rel="canonical" href="https://quempauta.com.br/glossario/ministerio/"' pagina.html
+          grep -q 'DefinedTerm' pagina.html
