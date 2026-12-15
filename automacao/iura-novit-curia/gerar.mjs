@@ -270,24 +270,36 @@ async function ilustrar(arquivo) {
     console.log(`Imagem para ${path.basename(arquivo)}…`);
     const client = new Anthropic();
     const { buscas } = await chamar(client, SISTEMA_BUSCA, `Título: ${titulo}\nResumo: ${resumo}`, ESQUEMA_BUSCA, 1000);
-    // Candidatas: primeiro as três agências (preferência de João), depois outros acervos públicos
-    const vistas = new Set(), agencias = [], acervos = [];
-    for (const b of [...buscas, 'Congresso Nacional Brasília', 'Esplanada dos Ministérios', 'Palácio do Planalto fachada']) {
-      for (const q of [`${b} Agência Brasil`, `${b} Agência Senado`, `${b} Câmara dos Deputados`, b]) {
-        const lista = await buscarImagens(q).catch((e) => { console.log(`   busca "${q}": ${e.message}`); return []; });
-        for (const i of lista) {
-          if (vistas.has(i.titulo)) continue; vistas.add(i.titulo);
-          if (AGENCIAS.test(autoria(i))) agencias.push(i); else if (ACERVO_PUBLICO.test(autoria(i))) acervos.push(i);
+    // Candidatas: primeiro as três agências (preferência de João), depois outros acervos públicos.
+    // Se nenhuma servir ao tema, uma segunda rodada só com fotos genéricas de Brasília.
+    const vistas = new Set();
+    const juntar = async (termos) => {
+      const agencias = [], acervos = [];
+      for (const b of termos) {
+        for (const q of [`${b} Agência Brasil`, `${b} Agência Senado`, `${b} Câmara dos Deputados`, b]) {
+          const lista = await buscarImagens(q).catch((e) => { console.log(`   busca "${q}": ${e.message}`); return []; });
+          for (const i of lista) {
+            if (vistas.has(i.titulo)) continue; vistas.add(i.titulo);
+            if (AGENCIAS.test(autoria(i))) agencias.push(i); else if (ACERVO_PUBLICO.test(autoria(i))) acervos.push(i);
+          }
         }
+        if (agencias.length >= 15) break;
       }
-      if (agencias.length >= 15) break;
+      return [...agencias, ...acervos].slice(0, 25);
+    };
+    const escolher = async (candidatas) => {
+      if (!candidatas.length) return null;
+      const lista = candidatas.map((c, n) => `[${n}] ${c.titulo} | data: ${textoPlanoHtml(c.extmetadata?.DateTimeOriginal?.value).slice(0, 20)} | autoria: ${textoPlanoHtml(autoria(c)).slice(0, 80)} | legenda: ${textoPlanoHtml(c.extmetadata?.ImageDescription?.value).slice(0, 300)}`).join('\n');
+      const e = await chamar(client, SISTEMA_ESCOLHA, `Texto — Título: ${titulo}\nResumo: ${resumo}\n\nCandidatas (as primeiras são das agências preferidas: Agência Brasil, Agência Senado e Agência Câmara):\n${lista}`, ESQUEMA_ESCOLHA, 1500);
+      return candidatas[e.n] ? { foto: candidatas[e.n], descricao: e.descricao } : null;
+    };
+    let escolha = await escolher(await juntar(buscas));
+    if (!escolha) {
+      console.log('   nenhuma candidata do tema serviu; tentando fotos genéricas de Brasília.');
+      escolha = await escolher(await juntar(['Congresso Nacional fachada', 'Esplanada dos Ministérios', 'Palácio do Planalto', 'Praça dos Três Poderes']));
     }
-    const candidatas = [...agencias, ...acervos].slice(0, 25);
-    if (!candidatas.length) { console.log('   nenhuma foto de acervo público com licença aberta; o rascunho fica sem imagem.'); return; }
-    const lista = candidatas.map((c, n) => `[${n}] ${c.titulo} | data: ${textoPlanoHtml(c.extmetadata?.DateTimeOriginal?.value).slice(0, 20)} | autoria: ${textoPlanoHtml(autoria(c)).slice(0, 80)} | legenda: ${textoPlanoHtml(c.extmetadata?.ImageDescription?.value).slice(0, 300)}`).join('\n');
-    const escolha = await chamar(client, SISTEMA_ESCOLHA, `Texto — Título: ${titulo}\nResumo: ${resumo}\n\nCandidatas (as primeiras são das agências preferidas: Agência Brasil, Agência Senado e Agência Câmara):\n${lista}`, ESQUEMA_ESCOLHA, 1500);
-    const foto = candidatas[escolha.n];
-    if (!foto) { console.log('   nenhuma candidata serviu; o rascunho fica sem imagem.'); return; }
+    if (!escolha) { console.log('   nenhuma foto de acervo público serviu; o rascunho fica sem imagem.'); return; }
+    const { foto } = escolha;
     console.log(`   escolhida: ${foto.titulo}`);
     const m = foto.extmetadata;
     const ext = /\.png$/i.test(foto.thumburl) ? 'png' : 'jpg';
