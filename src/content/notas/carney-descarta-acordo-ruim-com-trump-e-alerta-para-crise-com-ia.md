@@ -1,27 +1,47 @@
 ---
-titulo: Carney descarta acordo ruim com Trump e alerta para o risco de uma crise com a IA
-destaque: Carney
+titulo: >-
+  Carney descarta acordo ruim com Trump e alerta para o risco de uma crise com a
+  IA
+destaque: Carney descarta acordo
 resumo: >-
-  No G20, o primeiro-ministro canadense disse que ainda faltam rodadas de negociação com os Estados Unidos. Para enfrentar os riscos da inteligência artificial, quer reunir os governos em um conselho inspirado no que presidiu após a crise financeira de 2008.
+  No G20, o primeiro-ministro canadense disse que ainda faltam rodadas de
+  negociação com os Estados Unidos. Para enfrentar os riscos da inteligência
+  artificial, quer reunir os governos em um conselho inspirado no que presidiu
+  após a crise financeira de 2008.
 imagem: /imagens/130410.webp
 credito_imagem: Ricardo Stuckert/PR, via Agência Brasil.
 descricao_imagem: >-
-  Mark Carney, de gravata azul, aparece atrás e à direita de Donald Trump na imagem, na foto oficial dos líderes do G20 em Miami, em 14 de dezembro de 2026.
+  Mark Carney, de gravata azul, aparece atrás e à direita de Donald Trump na
+  imagem, na foto oficial dos líderes do G20 em Miami, em 14 de dezembro de
+  2026.
 editoria: Análise
 regiao: América do Norte e Central
 data: 2026-12-15T19:30
+atualizado: 2026-12-15
 fontes:
-  - nome: Associated Press, entrevista de Mark Carney na cúpula do G20 em Miami (15 de dezembro de 2026)
+  - nome: >-
+      Associated Press, entrevista de Mark Carney na cúpula do G20 em Miami (15
+      de dezembro de 2026)
     url: https://apnews.com/article/d947651beeab52169dc6be331c646f90
-  - nome: Reuters, negociações comerciais entre Canadá e Estados Unidos (15 de dezembro de 2026)
+  - nome: >-
+      Reuters, negociações comerciais entre Canadá e Estados Unidos (15 de
+      dezembro de 2026)
     url: https://www.reuters.com/world/americas/canadas-carney-says-he-wont-make-bad-deal-with-us-2026-12-15/
-  - nome: Conselho de Estabilidade Financeira, nomeação de Mark Carney para a presidência (4 de novembro de 2011)
+  - nome: >-
+      Conselho de Estabilidade Financeira, nomeação de Mark Carney para a
+      presidência (4 de novembro de 2011)
     url: https://www.fsb.org/uploads/pr_111104bb.pdf
-  - nome: Reuters, negociações comerciais entre Brasil e Canadá (15 de dezembro de 2026)
+  - nome: >-
+      Reuters, negociações comerciais entre Brasil e Canadá (15 de dezembro de
+      2026)
     url: https://www.reuters.com/world/americas/brazil-canada-push-ahead-with-bilateral-trade-deal-talks-2026-12-15/
-  - nome: Folha de S.Paulo, abertura das negociações e possível extensão do acordo ao Mercosul (15 de dezembro de 2026)
+  - nome: >-
+      Folha de S.Paulo, abertura das negociações e possível extensão do acordo
+      ao Mercosul (15 de dezembro de 2026)
     url: https://www1.folha.uol.com.br/mundo/2026/12/brasil-e-canada-anunciam-abertura-de-negociacoes-para-acordo-comercial.shtml
-  - nome: Agência Brasil, fotografia oficial dos líderes do G20 em Miami (14 de dezembro de 2026)
+  - nome: >-
+      Agência Brasil, fotografia oficial dos líderes do G20 em Miami (14 de
+      dezembro de 2026)
     url: https://agenciabrasil.ebc.com.br/foto/2026-12/14122026-fotografia-de-familia-dos-lideres-do-g-20-1797266975
 rascunho: true
 ---
