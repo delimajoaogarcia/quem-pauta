@@ -1,27 +1,32 @@
 ---
-titulo: "PR pode mudar os 5% da Cide-Digital ao sancionar o projeto?"
-destaque: "PR"
-resumo: "O presidente da República tem até 4 de janeiro para decidir sobre o projeto. O texto permite ao Executivo reduzir a alíquota depois da sanção. Quanto incidiria sobre uma venda de R$ 100?"
-imagem: "/imagens/textos/senado-pl-6155-renan-filho.jpg"
+titulo: PR pode mudar os 5% da Cide-Digital ao sancionar o projeto?
+destaque: PR
+resumo: >-
+  O presidente da República tem até 4 de janeiro para decidir sobre o projeto. O
+  texto permite ao Executivo reduzir a alíquota depois da sanção. Quanto
+  incidiria sobre uma venda de R$ 100?
+imagem: /imagens/textos/senado-pl-6155-renan-filho.jpg
 credito_imagem: "Foto: Ton Molina/Agência Senado"
-descricao_imagem: "O senador Renan Filho, relator do PL 6.155, na tribuna do Senado em 10 de dezembro de 2026, com o projeto no painel."
-editoria: "Explica"
-poder: "Executivo"
-data: "2026-12-15T10:30"
+descricao_imagem: >-
+  O senador Renan Filho, relator do PL 6.155, na tribuna do Senado em 10 de
+  dezembro de 2026, com o projeto no painel.
+editoria: Explica
+poder: Executivo
+data: 2026-12-15T10:30
+atualizado: 2026-12-15
 fontes:
-  - nome: "Senado Federal, PL 6.155/2026, prazo para veto ou sanção"
-    url: "https://www25.senado.leg.br/web/atividade/materias/-/materia/176914"
-  - nome: "Agência Senado — aprovação do PL 6.155/2026 e encaminhamento para sanção"
-    url: "https://www12.senado.leg.br/noticias/materias/2026/12/11/ajuste-fiscal-que-taxa-big-techs-vai-a-sancao"
-  - nome: "Texto da Câmara recebido pelo Senado — especialmente arts. 2º, 5º, 7º e 9º"
-    url: "https://legis.senado.gov.br/sdleg-getter/documento/download/5c3e8673-8309-463d-9a25-e2f65f907303?disposition=inline&ts=1797021433989"
-  - nome: "Emendas do Senado — redação sobre a redução de até 75%"
-    url: "https://legis.senado.gov.br/sdleg-getter/documento/download/da9866fc-b164-4735-9dbd-cfa710f82896?disposition=inline&rendition_principal=S&ts=1797021434512"
-  - nome: "Constituição Federal — art. 66, sanção e veto"
-    url: "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
-rascunho: true
+  - nome: Senado Federal, PL 6.155/2026, prazo para veto ou sanção
+    url: https://www25.senado.leg.br/web/atividade/materias/-/materia/176914
+  - nome: Agência Senado — aprovação do PL 6.155/2026 e encaminhamento para sanção
+    url: https://www12.senado.leg.br/noticias/materias/2026/12/11/ajuste-fiscal-que-taxa-big-techs-vai-a-sancao
+  - nome: Texto da Câmara recebido pelo Senado — especialmente arts. 2º, 5º, 7º e 9º
+    url: https://legis.senado.gov.br/sdleg-getter/documento/download/5c3e8673-8309-463d-9a25-e2f65f907303?disposition=inline&ts=1797021433989
+  - nome: Emendas do Senado — redação sobre a redução de até 75%
+    url: https://legis.senado.gov.br/sdleg-getter/documento/download/da9866fc-b164-4735-9dbd-cfa710f82896?disposition=inline&rendition_principal=S&ts=1797021434512
+  - nome: Constituição Federal — art. 66, sanção e veto
+    url: https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm
+rascunho: false
 ---
-
 ## Quem pautou
 
 **Com poder formal.** O presidente da República, Luiz Inácio Lula da Silva, tem até 4 de janeiro de 2027 para sancionar ou vetar o [projeto de ajuste fiscal](https://quempauta.com.br/avulsos/lula-decide-sancao-pl-6155-cide-digital-csll-bancos/). O deputado Paulo Pimenta (PT-RS), líder do governo na Câmara, apresentou o PL 6.155/2026. O Congresso concluiu a votação em 10 de dezembro.
