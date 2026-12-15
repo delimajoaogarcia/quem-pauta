@@ -5,7 +5,13 @@ const { origem = 'site' } = Astro.props; // de onde veio a inscrição: home ou 
 const sep = SITE.substack.includes('?') ? '&' : '?';
 const href = SITE.substack && `${SITE.substack}${sep}utm_source=quempauta.com.br&utm_medium=${origem}`;
 ---
-{SITE.substack && (
+{SITE.substack && (origem === 'home' ? (
+  <aside class="qp-faixa" aria-labelledby="boletim-home" data-pagefind-ignore>
+    <h2 id="boletim-home">Ordem do Dia</h2>
+    <p>A agenda da semana nos três Poderes e no cenário internacional. Toda segunda-feira, às 6h30.</p>
+    <a class="qp-btn" href={href} rel="noopener">Assinar gratuitamente</a>
+  </aside>
+) : (
   <aside class="qp-boletim" aria-labelledby={`boletim-${origem}`} data-pagefind-ignore>
     <div class="qp-chapeu">Ordem do Dia</div>
     <h2 id={`boletim-${origem}`}>Comece a semana sabendo quem pauta o Brasil.</h2>
@@ -13,4 +19,23 @@ const href = SITE.substack && `${SITE.substack}${sep}utm_source=quempauta.com.br
     <p class="qp-boletim-nota">Gratuito. Uma edição por semana.</p>
     <a class="qp-btn" href={href} rel="noopener">Assinar o boletim</a>
   </aside>
-)}
+))}
+<style>
+  .qp-faixa {
+    display: flex;
+    align-items: center;
+    gap: var(--s5);
+    margin-top: var(--s4);
+    padding: var(--s4) var(--s5);
+    background: color-mix(in srgb, var(--accent) 6%, var(--bg));
+    border-block: 1px solid var(--accent);
+  }
+  .qp-faixa h2 { margin: 0; font-size: 27px; white-space: nowrap; }
+  .qp-faixa p { margin: 0; font-size: 16px; line-height: 1.45; }
+  .qp-faixa a { white-space: nowrap; }
+  @media (max-width: 850px) {
+    .qp-faixa { flex-direction: column; align-items: start; gap: var(--s2); padding: var(--s3) var(--s4); }
+    .qp-faixa h2 { font-size: 23px; }
+    .qp-faixa p { font-size: 14px; }
+  }
+</style>

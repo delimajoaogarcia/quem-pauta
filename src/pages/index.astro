@@ -43,7 +43,8 @@ const [novo, ...outros] = videos;
 <Base descricao="Acompanhe a agenda dos três Poderes, o processo legislativo, a jurisprudência e as relações institucionais. Notícias e análises com fontes oficiais.">
   {!novo && <h1 class="qp-titulo-portal">Quem Pauta — Política, processo legislativo e instituições</h1>}
   <style>.qp-titulo-portal { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }</style>
-  <div class:list={['qp-capa', { 'qp-capa-com-coluna': obiter.length > 0 }]}>
+  <ChamadaBoletim origem="home" />
+  <div class="qp-capa">
     <div class="qp-principal">
       {novo && (
         <section class="qp-abre">
@@ -59,14 +60,24 @@ const [novo, ...outros] = videos;
       <section class="qp-secao">
         <header><div><h2>Distribuição de avulsos</h2><p class="qp-secao-desc">{DESCRICOES['/avulsos']}</p></div><a href="/avulsos/">Todos os textos</a></header>
         <div class="qp-grade qp-grade-home qp-avulsos-home">
-          {colunas.map(({ destaque, manchetes }) => (
-            <div class="qp-poder-home" role="group" aria-label={destaque.data.poder}>
-              <CartaoAnalise item={destaque} />
+          {colunas.map(({ destaque }) => (
+            <div class="qp-destaque"><CartaoAnalise item={destaque} /></div>
+          ))}
+          {colunas.map(({ destaque, manchetes }, indice) => manchetes.length > 0 && (
+            <div class="qp-poder-home" style={`--coluna: ${indice + 1}`} role="group" aria-label={destaque.data.poder}>
+              <div class="qp-chapeu">{destaque.data.poder}</div>
               {manchetes.map((a) => (
-                <div class="qp-manchete">
-                  <h3><a href={`/avulsos/${a.id}/`}>{a.data.titulo}</a></h3>
-                  <p>{a.data.atualizado ? `Atualizado em ${dataBR(a.data.atualizado)}` : dataBR(a.data.data)}</p>
-                </div>
+                <article class="qp-manchete">
+                  {a.data.imagem && (
+                    <a href={`/avulsos/${a.id}/`} tabindex="-1" aria-hidden="true">
+                      <img src={a.data.imagem} alt="" width="96" height="80" loading="lazy" />
+                    </a>
+                  )}
+                  <div>
+                    <h3><a href={`/avulsos/${a.id}/`}>{a.data.titulo}</a></h3>
+                    <p>{a.data.atualizado ? `Atualizado em ${dataBR(a.data.atualizado)}` : dataBR(a.data.data)}</p>
+                  </div>
+                </article>
               ))}
             </div>
           ))}
@@ -76,18 +87,20 @@ const [novo, ...outros] = videos;
 
     {obiter[0] && (
       <aside class="qp-obiter" aria-label="Obiter dictum">
-        <div class="qp-chapeu"><a href="/obiter-dictum/"><em>Obiter dictum</em></a> · Colunas e ensaios</div>
         {obiter[0].data.imagem && (
           <a class="qp-obiter-figura" href={`/obiter-dictum/${obiter[0].id}/`} tabindex="-1" aria-hidden="true">
             <img src={obiter[0].data.imagem} alt="" width="1600" height="900" loading="lazy" />
           </a>
         )}
-        <a class="qp-obiter-link" href={`/obiter-dictum/${obiter[0].id}/`}>
-          <Titulo texto={obiter[0].data.titulo} destaque={obiter[0].data.destaque} nivel="h2" />
-        </a>
-        <p class="qp-texto">{obiter[0].data.resumo}</p>
-        <p class="qp-obiter-assina">João Pedro Carvalho Garcia de Lima · {dataBR(obiter[0].data.data)}</p>
-        <a class="qp-obiter-mais" href={`/obiter-dictum/${obiter[0].id}/`}>Ler a coluna</a>
+        <div class="qp-ensaio">
+          <div class="qp-chapeu"><a href="/obiter-dictum/"><em>Obiter dictum</em></a> · Colunas e ensaios</div>
+          <a class="qp-obiter-link" href={`/obiter-dictum/${obiter[0].id}/`}>
+            <Titulo texto={obiter[0].data.titulo} destaque={obiter[0].data.destaque} nivel="h2" />
+          </a>
+          <p class="qp-texto">{obiter[0].data.resumo}</p>
+          <p class="qp-obiter-assina">João Pedro Carvalho Garcia de Lima · {dataBR(obiter[0].data.data)}</p>
+          <a class="qp-obiter-mais" href={`/obiter-dictum/${obiter[0].id}/`}>Ler a coluna</a>
+        </div>
         {obiter.length > 1 && (
           <div class="qp-anteriores">
             <h3>Colunas anteriores</h3>
@@ -104,7 +117,20 @@ const [novo, ...outros] = videos;
     )}
   </div>
 
-  <ChamadaBoletim origem="home" />
+  {iura.length > 0 && (
+    <section class="qp-secao">
+      <header><div><h2><em>Iura Novit Curia</em></h2><p class="qp-secao-desc">{DESCRICOES['/iura-novit-curia']}</p></div><a href="/iura-novit-curia/">Todas as edições</a></header>
+      <div class="qp-indice">{iura.slice(0, 3).map((item) => (
+        <article>
+          <div class="qp-edicao">{item.data.edicao || dataBR(item.data.data)}</div>
+          <div>
+            <h3><a href={`/iura-novit-curia/${item.id}/`}>{item.data.titulo}</a></h3>
+            {item.data.atualizado && <small>Atualizado em {dataBR(item.data.atualizado)}</small>}
+          </div>
+        </article>
+      ))}</div>
+    </section>
+  )}
 
   {notas.length > 0 && (
     <section class="qp-secao">
@@ -127,20 +153,6 @@ const [novo, ...outros] = videos;
     </section>
   )}
 
-  {iura.length > 0 && (
-    <section class="qp-secao">
-      <header><div><h2><em>Iura Novit Curia</em></h2><p class="qp-secao-desc">{DESCRICOES['/iura-novit-curia']}</p></div><a href="/iura-novit-curia/">Todas as edições</a></header>
-      <div class="qp-grade qp-grade-home">{iura.slice(0, 3).map((item) => (
-        <article class="qp-card">
-          {item.data.imagem && <a class="qp-card-foto" href={`/iura-novit-curia/${item.id}/`} tabindex="-1" aria-hidden="true"><img src={item.data.imagem} alt="" width="640" height="360" loading="lazy" /></a>}
-          <small><span class="qp-etiqueta">{item.data.edicao ?? 'DOU'}</span></small>
-          <a href={`/iura-novit-curia/${item.id}/`}><h3>{item.data.titulo}</h3></a>
-          <p>{item.data.atualizado ? `Atualizado em ${dataBR(item.data.atualizado)}` : dataBR(item.data.data)}</p>
-        </article>
-      ))}</div>
-    </section>
-  )}
-
   {outros.length > 0 && (
     <section class="qp-secao">
       <header><div><h2>Pedido de vista</h2><p class="qp-secao-desc">{DESCRICOES['/vista']}</p></div><a href="/vista/">Todos os vídeos</a></header>
@@ -150,62 +162,62 @@ const [novo, ...outros] = videos;
 </Base>
 
 <style>
-  .qp-capa {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr);
-    align-items: start;
-    gap: var(--s6);
-    margin-bottom: var(--s6);
-  }
-  .qp-principal { min-width: 0; }
-  .qp-principal > .qp-secao { margin: clamp(40px, 6vw, var(--s8)) 0 0; }
-  .qp-capa > .qp-obiter { margin: 0; min-width: 0; }
-  .qp-capa .qp-obiter { padding: var(--s4); overflow-wrap: anywhere; }
-  .qp-capa .qp-chapeu { line-height: 1.4; }
-  .qp-capa .qp-obiter :global(h2) { font-size: 28px; }
-  .qp-capa .qp-obiter .qp-texto { font-size: 17px; line-height: 1.5; }
-  .qp-capa .qp-obiter-assina { font-size: 16px; }
-  .qp-anteriores { margin-top: var(--s5); }
-  .qp-anteriores h3 { font-size: 18px; }
-  .qp-anteriores a {
-    display: block;
-    border: 1px solid var(--rule);
-    padding: var(--s3);
-    margin-top: var(--s3);
-    font: 700 17px/1.25 var(--f-titulo);
-    color: inherit;
-    text-decoration: none;
-  }
-  .qp-anteriores a:has(img) { display: grid; grid-template-columns: 30% 1fr; column-gap: var(--s2); }
-  .qp-anteriores img { grid-row: 1 / 3; width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; }
-  .qp-anteriores small { display: block; margin-top: var(--s2); color: var(--mute); font: 400 var(--t-peq)/1.3 var(--f-mono); }
-  .qp-anteriores a:hover span { text-decoration: underline; }
-  @media (min-width: 1024px) {
-    .qp-capa-com-coluna { grid-template-columns: minmax(0, 72fr) minmax(0, 28fr); }
-    .qp-capa-com-coluna > .qp-obiter {
-      align-self: stretch;
-      margin-top: var(--s7);
-    }
-  }
-  .qp-poder-home { min-width: 0; }
-  @media (min-width: 900px) {
-    @supports (grid-template-rows: subgrid) {
-      .qp-poder-home { display: grid; grid-row: span 3; grid-template-rows: subgrid; }
-    }
-    .qp-avulsos-home { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .qp-principal > .qp-secao { margin: var(--s6) 0 var(--s7); }
+  .qp-avulsos-home { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .qp-destaque, .qp-poder-home { min-width: 0; }
+  .qp-poder-home { grid-column: var(--coluna); margin-top: var(--s4); }
+  .qp-poder-home .qp-chapeu { display: none; }
+  @supports (grid-template-rows: subgrid) {
+    .qp-poder-home { display: grid; grid-row: 2 / span 2; grid-template-rows: subgrid; }
   }
   .qp-manchete {
-    margin: var(--s4) 0 0;
-    border-top: 1px solid var(--mute);
-    padding: var(--s3) 0;
+    display: flex;
+    gap: var(--s3);
+    border-top: 1px solid var(--rule);
+    padding: var(--s4) 0;
   }
+  .qp-manchete img { display: block; width: clamp(72px, 7vw, 96px); height: auto; aspect-ratio: 6/5; object-fit: cover; }
   .qp-manchete h3 { margin: 0 0 var(--s1); font-size: 18px; }
   .qp-manchete p { margin: 0; font-size: var(--t-peq); color: var(--mute); }
-  .qp-manchete a { display: block; color: inherit; text-decoration: none; }
-  .qp-manchete a:hover { text-decoration: underline; text-decoration-color: var(--accent); }
+  .qp-manchete a, .qp-indice a { text-decoration: none; }
+  .qp-manchete a:hover, .qp-indice a:hover { text-decoration: underline var(--accent); }
+  .qp-capa .qp-obiter {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    align-items: center;
+    gap: var(--s5);
+    padding: var(--s5);
+    margin: 0;
+    overflow-wrap: anywhere;
+  }
+  .qp-capa .qp-obiter:has(.qp-obiter-figura) { grid-template-columns: 38% minmax(0, 1fr); }
+  .qp-capa .qp-obiter-figura { order: 0; }
+  .qp-ensaio :global(h2) { font-size: clamp(26px, 3vw, 36px); max-width: none; }
+  .qp-ensaio .qp-texto { font-size: 17px; line-height: 1.5; max-width: 66ch; }
+  .qp-ensaio .qp-obiter-assina { font-size: 16px; margin-bottom: var(--s2); }
+  .qp-anteriores { grid-column: 1 / -1; border-top: 1px solid var(--rule); padding-top: var(--s4); display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s3); }
+  .qp-anteriores h3 { grid-column: 1 / -1; font-size: 18px; margin: 0; }
+  .qp-anteriores a { text-decoration: none; font: 700 18px/1.2 var(--f-titulo); }
+  .qp-anteriores img { float: left; width: 80px; height: 64px; margin-right: var(--s3); object-fit: cover; }
+  .qp-anteriores small { display: block; margin-top: var(--s1); color: var(--mute); font: 400 13px/1.3 var(--f-mono); }
+  .qp-anteriores a:hover span { text-decoration: underline; }
+  .qp-indice article { display: grid; grid-template-columns: 24% 1fr; gap: var(--s5); padding: var(--s4) 0; border-bottom: 1px solid var(--rule); }
+  .qp-edicao { font: 700 13px/1.5 var(--f-mono); text-transform: uppercase; color: var(--accent); }
+  .qp-indice h3 { margin: 0; }
   @media (max-width: 899px) {
-    .qp-avulsos-home { grid-template-columns: minmax(0, 1fr); }
-    .qp-avulsos-home .qp-manchete { margin-top: 0; }
-    .qp-avulsos-home .qp-manchete:first-of-type { margin-top: var(--s5); }
+    .qp-avulsos-home { grid-template-columns: 1fr; row-gap: var(--s3); }
+    .qp-poder-home { display: block; grid-area: auto; margin: 0; }
+    .qp-poder-home .qp-chapeu { display: block; }
+    .qp-manchete img { width: clamp(72px, 22vw, 112px); }
+    .qp-destaque :global(.qp-card) { margin-top: var(--s3); }
+    .qp-destaque :global(.qp-card:has(.qp-card-foto)) { display: grid; grid-template-columns: 32% 1fr; column-gap: var(--s3); }
+    .qp-destaque :global(.qp-card-foto) { grid-row: 1 / span 3; margin: 0; }
+    .qp-destaque :global(.qp-card-foto img) { aspect-ratio: 1; }
+  }
+  @media (max-width: 700px) {
+    .qp-capa .qp-obiter:has(.qp-obiter-figura), .qp-anteriores, .qp-indice article { grid-template-columns: 1fr; }
+    .qp-capa .qp-obiter { padding: var(--s4); gap: var(--s4); }
+    .qp-indice article { gap: var(--s2); }
+    .qp-manchete, .qp-destaque { overflow-wrap: anywhere; }
   }
 </style>
