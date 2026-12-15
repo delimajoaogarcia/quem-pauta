@@ -3,6 +3,7 @@
 // Uso:  node gerar.mjs                      DOU de hoje (horário de Brasília); se o texto do dia
 //                                           já existe, só a edição extra
 //       DATA=2026-12-10 node gerar.mjs      DOU de um dia específico (o INLABS guarda uns 4 meses)
+//       MODO=imagem DATA=... node gerar.mjs  só acrescenta a foto aos rascunhos já gravados do dia
 //       MODO=verificar node gerar.mjs       só baixa, filtra e lista; não chama a API nem grava nada
 //
 // Precisa de INLABS_EMAIL e INLABS_SENHA (cadastro gratuito em inlabs.in.gov.br) e, no modo gerar,
@@ -223,6 +224,74 @@ const ESQUEMA_TEXTO = {
   properties: { titulo: { type: 'string' }, resumo: { type: 'string' }, texto: { type: 'string' }, lacunas: { type: 'string' } },
 };
 
+// ---------- imagem de acervo público ----------
+// Todo rascunho sai com uma foto de licença aberta do Wikimedia Commons, de preferência de acervo
+// público (Agência Brasil, Agência Senado, Câmara, Planalto, ministérios), com crédito e descrição.
+const PASTA_IMAGENS = path.join(RAIZ, 'public/imagens/iura');
+const LICENCA_ABERTA = /^(CC BY(-SA)? [\d.]+( br)?|CC0|Public domain|PD\b|Domínio público)/i;
+// Preferência de João: Agência Brasil, Agência Senado e Agência Câmara; depois, outros acervos públicos
+const AGENCIAS = /Ag[êe]ncia Brasil|\bABr\b|Ag[êe]ncia Senado|Senado Federal|Ag[êe]ncia C[âa]mara|C[âa]mara dos Deputados/i;
+const ACERVO_PUBLICO = /Ag[êe]ncia Brasil|Ag[êe]ncia Senado|Senado Federal|C[âa]mara dos Deputados|Pal[áa]cio do Planalto|Planalto|Presid[êe]ncia da Rep[úu]blica|Minist[ée]rio|Governo|gov\.br|Banco Central|Ag[êe]ncia Nacional|STF|Supremo/i;
+const ESQUEMA_BUSCA = {
+  type: 'object', additionalProperties: false, required: ['buscas'],
+  properties: { buscas: { type: 'array', items: { type: 'string' } } },
+};
+const SISTEMA_BUSCA = 'Você escolhe termos de busca no Wikimedia Commons para ilustrar um texto sobre atos normativos federais do Brasil. Devolva de 4 a 6 buscas curtas (2 a 5 palavras), da mais específica para a mais genérica, pensando em fotos de acervo público: prédios e sessões (Congresso Nacional, Palácio do Planalto, Esplanada dos Ministérios, sede do órgão), o setor regulado (usinas, linhas de transmissão, posto de combustível, escola, hospital) ou o tema do ato. Sem nomes de pessoas. Pode misturar português e inglês.';
+const textoPlanoHtml = (h) => (h ? parse(String(h)).text.replace(/\s+/g, ' ').trim() : '');
+
+async function buscarImagem(busca) {
+  const url = new URL('https://commons.wikimedia.org/w/api.php');
+  Object.entries({ action: 'query', format: 'json', generator: 'search', gsrnamespace: '6', gsrlimit: '25',
+    gsrsearch: `${busca} filetype:bitmap`, prop: 'imageinfo', iiprop: 'url|size|mime|extmetadata',
+    iiurlwidth: '1600', iiextmetadatalanguage: 'pt' }).forEach(([k, v]) => url.searchParams.set(k, v));
+  const r = await fetch(url, { headers: { 'user-agent': UA } });
+  if (!r.ok) throw new Error(`Commons ${r.status}`);
+  const paginas = Object.values((await r.json()).query?.pages ?? {}).sort((a, b) => a.index - b.index);
+  const validas = paginas.map((p) => ({ titulo: p.title, ...p.imageinfo?.[0] })).filter((i) => {
+    const m = i.extmetadata ?? {};
+    const lic = m.LicenseShortName?.value ?? '';
+    return /jpeg|png/.test(i.mime ?? '') && i.width >= 1200 && i.width >= i.height * 1.25
+      && LICENCA_ABERTA.test(lic) && !/NC|ND/.test(lic) && i.thumburl;
+  });
+  const autoria = (i) => `${i.extmetadata?.Artist?.value ?? ''} ${i.extmetadata?.Credit?.value ?? ''}`;
+  return { agencia: validas.find((i) => AGENCIAS.test(autoria(i))) ?? null, acervo: validas.find((i) => ACERVO_PUBLICO.test(autoria(i))) ?? null };
+}
+
+async function ilustrar(arquivo) {
+  try {
+    const md = await fs.readFile(arquivo, 'utf8');
+    if (/^imagem:/m.test(md)) { console.log(`   ${path.basename(arquivo)} já tem imagem.`); return; }
+    const titulo = /^titulo: (.*)$/m.exec(md)?.[1] ?? '';
+    const resumo = /^resumo: (.*)$/m.exec(md)?.[1] ?? '';
+    console.log(`Imagem para ${path.basename(arquivo)}…`);
+    const { buscas } = await chamar(new Anthropic(), SISTEMA_BUSCA, `Título: ${titulo}\nResumo: ${resumo}`, ESQUEMA_BUSCA, 1000);
+    // Primeiro as três agências; outro acervo público só se nenhuma busca achar foto delas
+    let foto = null, reserva = null;
+    procura: for (const b of buscas) for (const q of [`${b} Agência Brasil`, `${b} Agência Senado`, `${b} Câmara dos Deputados`, b]) {
+      const achou = await buscarImagem(q).catch((e) => { console.log(`   busca "${q}": ${e.message}`); return {}; });
+      if (achou.agencia) { foto = achou.agencia; console.log(`   busca "${q}": ${foto.titulo}`); break procura; }
+      reserva ??= achou.acervo;
+    }
+    foto ??= reserva;
+    if (!foto) { console.log('   nenhuma foto de acervo público com licença aberta; o rascunho fica sem imagem.'); return; }
+    const m = foto.extmetadata;
+    const ext = /\.png$/i.test(foto.thumburl) ? 'png' : 'jpg';
+    const nome = `${path.basename(arquivo, '.md')}.${ext}`;
+    const resp = await fetch(foto.thumburl, { headers: { 'user-agent': UA } });
+    if (!resp.ok) throw new Error(`download ${resp.status}`);
+    await fs.mkdir(PASTA_IMAGENS, { recursive: true });
+    await fs.writeFile(path.join(PASTA_IMAGENS, nome), new Uint8Array(await resp.arrayBuffer()));
+    const autor = textoPlanoHtml(m.Artist?.value) || textoPlanoHtml(m.Credit?.value) || 'autor não identificado';
+    const credito = `Foto: ${autor} (${m.LicenseShortName.value}), via Wikimedia Commons`;
+    const descricao = (textoPlanoHtml(m.ImageDescription?.value) || foto.titulo.replace(/^File:|\.\w+$/g, '')).slice(0, 300);
+    const campos = [`imagem: ${JSON.stringify(`/imagens/iura/${nome}`)}`, `descricao_imagem: ${JSON.stringify(descricao)}`, `credito_imagem: ${JSON.stringify(credito)}`];
+    const novo = md.replace(/^(resumo: .*)$/m, (l) => [l, ...campos].join('\n'));
+    const aviso = `\nIMAGEM (para o revisor): ${foto.descriptionurl}. Conferir se a foto combina com o texto e se a descrição está boa.\n`;
+    await fs.writeFile(arquivo, novo.replace(/<!--\n/, `<!--\n${aviso}\n`));
+    console.log(`   gravada public/imagens/iura/${nome}`);
+  } catch (e) { console.log(`   imagem não gravada (${e.message}); o rascunho segue sem imagem.`); }
+}
+
 // ---------- rodada ----------
 
 // Rodada das 10h: Seção 1 do dia (e edição extra, se já saiu) -> AAAA-MM-DD-dou.md.
@@ -231,6 +300,11 @@ const ESQUEMA_TEXTO = {
 const arquivoDia = path.join(PASTA_TEXTOS, `${DATA}-dou.md`);
 const arquivoExtra = path.join(PASTA_TEXTOS, `${DATA}-dou-extra.md`);
 const textoDoDia = await fs.readFile(arquivoDia, 'utf8').catch(() => null);
+// MODO=imagem: só ilustra os rascunhos já gravados do dia (DATA), sem ler o DOU
+if (MODO === 'imagem') {
+  for (const a of [arquivoDia, arquivoExtra]) if (await fs.stat(a).catch(() => null)) await ilustrar(a);
+  process.exit(0);
+}
 const SO_EXTRA = textoDoDia !== null;
 const arquivoFinal = SO_EXTRA ? arquivoExtra : arquivoDia;
 if (SO_EXTRA && await fs.stat(arquivoExtra).catch(() => null)) { console.log(`Já existem os rascunhos de ${DATA_BR} (dia e edição extra); nada a fazer.`); process.exit(0); }
@@ -329,3 +403,4 @@ const md = [
 await fs.mkdir(PASTA_TEXTOS, { recursive: true });
 await fs.writeFile(arquivoFinal, md);
 console.log(`Gravado src/content/iura/${path.basename(arquivoFinal)}`);
+await ilustrar(arquivoFinal);

@@ -19,7 +19,7 @@ on:
         description: 'gerar (chama a API e grava o rascunho) ou verificar (só lista os atos que passaram no filtro)'
         default: gerar
         type: choice
-        options: [gerar, verificar]
+        options: [gerar, verificar, imagem]
       data:
         description: 'dia do DOU, AAAA-MM-DD (vazio = hoje)'
         type: string
@@ -55,11 +55,11 @@ jobs:
           AGENDA: ${{ github.event.schedule }}
         run: node gerar.mjs
       - name: Gravar rascunho no repositório
-        if: ${{ (inputs.modo || 'gerar') == 'gerar' }}
+        if: ${{ (inputs.modo || 'gerar') != 'verificar' }}
         run: |
           git config user.name "Iura Novit Curia (automação)"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add src/content/iura
+          git add src/content/iura public/imagens/iura 2>/dev/null || git add src/content/iura
           if git diff --cached --quiet; then echo "Nada novo."; exit 0; fi
           git commit -m "Iura Novit Curia: rascunho do DOU"
           git pull --rebase origin "${GITHUB_REF_NAME}"
