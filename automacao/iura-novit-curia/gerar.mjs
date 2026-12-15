@@ -33,7 +33,9 @@ const MODO = process.env.MODO ?? 'gerar';
 // Dias (horário de Brasília) em que o Opus é excepcionalmente o modelo principal, a pedido de João
 const DIAS_COM_OPUS = ['2026-12-15'];
 const HOJE_BRASILIA = new Date(Date.now() - 3 * 3600e3).toISOString().slice(0, 10);
-const MODELO = DIAS_COM_OPUS.includes(HOJE_BRASILIA) ? 'claude-opus-5-5' : 'claude-fable-5-2';
+// Rodadas de reserva (12h e 22h), que só fazem texto quando a rodada principal falhou, usam o Opus
+const RODADA_DE_RESERVA = ['0 15 * * 1-5', '0 1 * * *'].includes(process.env.AGENDA ?? '');
+const MODELO = DIAS_COM_OPUS.includes(HOJE_BRASILIA) || RODADA_DE_RESERVA ? 'claude-opus-5-5' : 'claude-fable-5-2';
 // Se o Fable devolver resposta vazia ou JSON inválido, tenta de novo uma vez e depois passa ao Opus
 const MODELO_RESERVA = 'claude-opus-5-5';
 const TENTATIVAS = [MODELO, MODELO, MODELO_RESERVA];
@@ -44,10 +46,14 @@ const UA = 'Mozilla/5.0 (compatible; QuemPautaBot/1.0; +https://quempauta.com.br
 // A rodada das 20h (cron das 23h UTC) é sempre sobre o DOU daquele dia, mesmo que o GitHub
 // atrase o disparo para depois da meia-noite.
 function dataPadrao() {
-  if ((process.env.AGENDA ?? '').startsWith('0 23')) {
-    const agora = new Date();
-    if (agora.getUTCHours() < 23) agora.setUTCDate(agora.getUTCDate() - 1);
-    return agora.toISOString().slice(0, 10);
+  // Rodada agendada: o DOU é o do dia (em Brasília) do horário agendado, mesmo que o GitHub
+  // atrase o disparo para depois da meia-noite.
+  const m = /^(\d+) (\d+) /.exec(process.env.AGENDA ?? '');
+  if (m) {
+    const agendado = new Date();
+    agendado.setUTCHours(Number(m[2]), Number(m[1]), 0, 0);
+    if (agendado > new Date()) agendado.setUTCDate(agendado.getUTCDate() - 1);
+    return new Date(agendado.getTime() - 3 * 3600e3).toISOString().slice(0, 10);
   }
   return new Date(Date.now() - 3 * 3600e3).toISOString().slice(0, 10);
 }
