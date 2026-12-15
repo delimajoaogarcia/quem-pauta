@@ -9,6 +9,10 @@ on:
   schedule:
     - cron: '0 13 * * 1-5'   # 10h em Brasília, segunda a sexta: texto do dia
     - cron: '0 23 * * *'     # 20h em Brasília, todos os dias: edição extra, se houver
+    # Reservas, para quando o GitHub perde o agendamento: se o texto do dia já existe,
+    # só procuram edição extra; se não existe, fazem o texto completo.
+    - cron: '0 15 * * 1-5'   # 12h em Brasília, reserva da rodada das 10h
+    - cron: '0 1 * * *'      # 22h em Brasília, reserva da rodada das 20h
   workflow_dispatch:
     inputs:
       modo:
