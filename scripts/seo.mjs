@@ -1,5 +1,5 @@
 // Aplica o mesmo padrão aos links dos componentes e aos textos antigos do CMS.
-import { readFileSync, writeFileSync, readdirSync, existsSync } from 'node:fs';
+import { readFileSync, writeFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 const raiz = 'dist';
 const site = 'https://quempauta.com.br';
@@ -33,11 +33,4 @@ for (const rota of publicas) {
     for (const [,json] of html.matchAll(/<script[^>]*type="application\/ld\+json"[^>]*>(.*?)<\/script>/gs)) JSON.parse(json);
   }
 }
-// O Worker usa auto-trailing-slash como fallback. Reserve regras para as URLs estáveis.
-const fixas = publicas.filter(p => /^\/[a-z0-9-]+\/$/.test(p) || /^\/glossario\/[a-z0-9-]+\/$/.test(p)).sort();
-const redirects = join(raiz,'_redirects');
-const anteriores = existsSync(redirects) ? readFileSync(redirects,'utf8').split('# SEO Quem Pauta')[0].trim() : '';
-const limite = Math.max(0, 2000 - (anteriores ? anteriores.split('\n').length : 0));
-const regras = fixas.slice(0,limite).map(p => p.slice(0,-1)+' '+p+' 301');
-writeFileSync(redirects, [anteriores,'# SEO Quem Pauta', ...regras,''].filter((s,i)=>i || s).join('\n'));
-console.log('SEO:',publicas.length,'páginas,',regras.length,'redirecionamentos permanentes');
+console.log('SEO:',publicas.length,'páginas normalizadas');

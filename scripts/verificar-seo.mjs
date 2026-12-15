@@ -28,6 +28,5 @@ for (const u of urls) {
 assert.match(ler('glossario/ministerio/index.html'),/DefinedTerm/);
 assert.match(ler('glossario/index.html'),/DefinedTermSet/);
 assert.match(ler('autor/joao-pedro-carvalho-garcia-de-lima/index.html'),/ProfilePage/);
-assert.match(ler('_redirects'),/\/glossario\/ministerio \/glossario\/ministerio\/ 301/);
 console.log('Verbetes com leituras relacionadas:',comMencoes);
 console.log('Verificação concluída:',urls.length,'URLs');
