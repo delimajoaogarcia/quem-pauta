@@ -414,12 +414,15 @@ for (const nome of await fs.readdir(PASTA_TEXTOS).catch(() => [])) {
   existentes.push({ tribunal: campo('tribunal'), edicao: campo('edicao') });
 }
 
-for (const [nome, buscar] of Object.entries(FONTES)) {
+// Os portais às vezes recusam ou derrubam a conexão vinda dos servidores do GitHub, e o bloqueio
+// costuma passar em minutos. Quem falhar entra de novo depois de 3 e de 6 minutos (no máximo 3 tentativas).
+const ESPERAS_MIN = [3, 6];
+async function processarFonte(nome, buscar) {
   const est = (estado[nome] ??= { vistos: [] });
   console.log(`\n== ${nome.toUpperCase()}`);
   let disponiveis;
   try { disponiveis = await buscar(est); }
-  catch (e) { console.log(`   não consegui verificar: ${e.message}`); falhas++; continue; }
+  catch (e) { console.log(`   não consegui verificar: ${e.message}`); return false; }
   if (process.env.DEPURAR) disponiveis.slice(0, 3).forEach((d) => console.log(`   · ${JSON.stringify({ edicao: d.edicao, url: d.url, pagina: d.pagina })}`));
   const primeiraVez = est.vistos.length === 0 && !est.ultimo;
   // Só edições mais novas que a última já vista: a lista vem da mais recente para a mais antiga,
@@ -428,11 +431,13 @@ for (const [nome, buscar] of Object.entries(FONTES)) {
   let novas = [];
   for (const d of disponiveis) {
     if (est.vistos.includes(d.id) || jaTemTexto(d)) break;
+    if (pedidos.some((p) => p.ed.id === d.id)) continue; // já entrou no lote numa tentativa anterior
     novas.push(d);
   }
   novas = novas.slice(0, primeiraVez ? 1 : MAX_POR_FONTE);
   console.log(`   ${disponiveis.length} edições na fonte, ${novas.length} para gerar${novas.length ? ': ' + novas.map((n) => n.edicao || n.id).join(', ') : ''}`);
-  if (MODO !== 'gerar') continue;
+  if (MODO !== 'gerar') return true;
+  let ok = true;
   if (primeiraVez) est.vistos.push(...disponiveis.slice(1).map((d) => d.id)); // não volta ao passado
   for (const ed of novas.reverse()) {
     // Já existe texto desta edição (inclusive feito à mão, com outro nome de arquivo)? Não gera de novo.
@@ -449,10 +454,21 @@ for (const [nome, buscar] of Object.entries(FONTES)) {
       if (nome === 'stf') est.ultimo = Math.max(est.ultimo ?? 0, Number(ed.edicao));
     } catch (e) {
       console.log(`   falhou a edição ${ed.edicao || ed.id}: ${e.message}`);
-      falhas++;
+      ok = false;
     }
   }
   est.vistos = est.vistos.slice(-60);
+  return ok;
+}
+
+let pendentes = Object.entries(FONTES);
+for (let rodada = 0; pendentes.length; rodada++) {
+  const falharam = [];
+  for (const [nome, buscar] of pendentes) if (!(await processarFonte(nome, buscar))) falharam.push([nome, buscar]);
+  if (!falharam.length || rodada >= ESPERAS_MIN.length) { falhas += falharam.length; break; }
+  console.log(`\n${falharam.map(([n]) => n.toUpperCase()).join(', ')} falharam; nova tentativa em ${ESPERAS_MIN[rodada]} minutos.`);
+  await new Promise((ok) => setTimeout(ok, ESPERAS_MIN[rodada] * 60e3));
+  pendentes = falharam;
 }
 
 if (pedidos.length) {
