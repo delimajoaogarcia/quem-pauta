@@ -1,21 +1,33 @@
 ---
-titulo: "STJ deixa para 2027 a decisão sobre aluguel por Airbnb em condomínios residenciais"
-destaque: "STJ deixa para 2027"
-resumo: "A Segunda Seção adiou o julgamento do Tema 1.443, previsto para 9 de dezembro. Os ministros vão decidir se a destinação residencial do prédio basta para impedir estadias curtas ou se a convenção precisa proibi-las expressamente."
+titulo: >-
+  STJ deixa para 2027 a decisão sobre aluguel por Airbnb em condomínios
+  residenciais
+destaque: STJ deixa para 2027
+resumo: >-
+  A Segunda Seção adiou o julgamento do Tema 1.443, previsto para 9 de dezembro.
+  Os ministros vão decidir se a destinação residencial do prédio basta para
+  impedir estadias curtas ou se a convenção precisa proibi-las expressamente.
 imagem: /imagens/textos/stj-predio-aereo.jpg
-credito_imagem: 'Foto: Rafa Neddermeyer/Agência Brasil'
-descricao_imagem: 'Vista aérea do prédio do Superior Tribunal de Justiça, em Brasília'
+credito_imagem: "Foto: Rafa Neddermeyer/Agência Brasil"
+descricao_imagem: Vista aérea do prédio do Superior Tribunal de Justiça, em Brasília
 editoria: Análise
 poder: Judiciário
 data: 2026-12-15T09:10
+atualizado: 2026-12-15
 fontes:
-  - nome: "STJ, retrospectiva de direito privado e previsão para 2027 (13 de dezembro de 2026)"
+  - nome: >-
+      STJ, retrospectiva de direito privado e previsão para 2027 (13 de dezembro
+      de 2026)
     url: https://www.stj.jus.br/sites/portalp/paginas/comunicacao/noticias/2026/13122026-relacoes-familiares-e-mundo-digital-decisoes-que-marcaram-o-direito-privado-no-stj-em-2026.aspx
-  - nome: "STJ, adiamento, controvérsia e votos do julgamento de maio (4 de dezembro de 2026)"
+  - nome: >-
+      STJ, adiamento, controvérsia e votos do julgamento de maio (4 de dezembro
+      de 2026)
     url: https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/04122026-Airbnb-volta-a-pauta-do-STJ-entenda-a-discussao-sobre-aluguel-de-curta-temporada-em-condominios.aspx
-  - nome: "STJ, escolha dos recursos e suspensão nacional dos processos (17 de setembro de 2026)"
+  - nome: >-
+      STJ, escolha dos recursos e suspensão nacional dos processos (17 de
+      setembro de 2026)
     url: https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/17092026-Airbnb-afetacao-de-repetitivo-sobre-locacao-de-curta-temporada-em-condominios-suspende-processos-em-todo-o-pais.aspx
-rascunho: true
+rascunho: false
 ---
 A convenção de um condomínio diz que os apartamentos se destinam exclusivamente a moradia. Não há uma linha sobre aluguel por poucos dias. Para anunciar o imóvel em plataformas como o Airbnb, o proprietário precisa primeiro obter autorização da assembleia? Ou cabe aos vizinhos aprovar uma proibição expressa?
 
