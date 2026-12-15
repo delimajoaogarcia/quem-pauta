@@ -1,5 +1,6 @@
 ---
 termo: "Congresso Nacional"
+tituloSeo: "Congresso Nacional: como funcionam Câmara e Senado?"
 area: "Legislativo"
 definicao: "O Poder Legislativo da União, formado pela Câmara dos Deputados e pelo Senado Federal."
 relacionados:

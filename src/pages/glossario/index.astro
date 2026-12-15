@@ -12,7 +12,7 @@ const letras = [...new Set(itens.map((i) => inicial(i.data.termo)))];
   <section class="qp-abre">
     <div class="qp-chapeu">Referência</div>
     <h1><span class="qp-pauta">Glossário</span></h1>
-    <p class="qp-texto">As palavras que aparecem nos nossos textos e vídeos, explicadas em linguagem simples. Cada verbete indica a regra da Constituição, da lei ou do regimento em que se apoia.</p>
+    <p class="qp-texto">As palavras que aparecem nos nossos textos, explicadas em linguagem simples. Cada verbete indica a regra da Constituição, da lei ou do regimento em que se apoia.</p>
     <div class="qp-glossario-busca">
       <label for="busca-glossario">Buscar termo</label>
       <input id="busca-glossario" type="search" placeholder="Ex.: medida provisória, PEC, vista" autocomplete="off" />
@@ -32,7 +32,7 @@ const letras = [...new Set(itens.map((i) => inicial(i.data.termo)))];
         <dl>
           {itens.filter((i) => inicial(i.data.termo) === l).map((i) => (
             <div class="qp-verbete" data-area={slugDaArea(i.data.area)} data-busca={`${i.data.termo} ${i.data.sigla ?? ''}`.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase()}>
-              <dt><a href={`/glossario/${i.id}`}>{i.data.termo}</a>{i.data.sigla && <abbr> ({i.data.sigla})</abbr>} <small>{i.data.area}</small></dt>
+              <dt><a href={`/glossario/${i.id}/`}>{i.data.termo}</a>{i.data.sigla && <abbr> ({i.data.sigla})</abbr>} <small>{i.data.area}</small></dt>
               <dd>{i.data.definicao}</dd>
             </div>
           ))}

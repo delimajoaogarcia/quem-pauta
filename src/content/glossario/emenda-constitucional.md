@@ -1,5 +1,6 @@
 ---
 termo: "Emenda constitucional"
+tituloSeo: "Emenda constitucional: quem promulga e qual é o rito?"
 sigla: "EC"
 area: "Constituição"
 definicao: "Mudança no texto da Constituição aprovada pelo Congresso a partir de uma PEC."

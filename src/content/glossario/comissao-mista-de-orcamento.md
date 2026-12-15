@@ -1,5 +1,6 @@
 ---
 termo: "Comissão Mista de Orçamento"
+tituloSeo: "CMO: o que faz a Comissão Mista de Orçamento?"
 sigla: "CMO"
 area: "Orçamento"
 definicao: "A comissão permanente de deputados e senadores que analisa o PPA, a LDO, a LOA e os créditos extras."

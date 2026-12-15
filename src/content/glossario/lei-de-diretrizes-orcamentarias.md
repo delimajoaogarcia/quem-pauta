@@ -1,5 +1,6 @@
 ---
 termo: "Lei de Diretrizes Orçamentárias"
+tituloSeo: "LDO: para que serve a Lei de Diretrizes Orçamentárias?"
 sigla: "LDO"
 area: "Orçamento"
 definicao: "A lei anual que define as metas e prioridades do governo e as regras para fazer o orçamento do ano seguinte."

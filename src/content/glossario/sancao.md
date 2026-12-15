@@ -1,5 +1,6 @@
 ---
 termo: "Sanção"
+tituloSeo: "Sanção presidencial: prazo e sanção tácita"
 area: "Legislativo"
 definicao: "A concordância do presidente da República com um projeto aprovado pelo Congresso, que o transforma em lei."
 relacionados:

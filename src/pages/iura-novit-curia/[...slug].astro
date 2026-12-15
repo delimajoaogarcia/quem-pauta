@@ -14,7 +14,7 @@ const { Content } = await render(item);
 ---
 <Base titulo={a.titulo} descricao={a.resumo} imagem={imagemDe('iura', item.id)} artigo={{ secao: 'Iura Novit Curia', publicado: a.data, atualizado: a.atualizado }}>
   <article class="qp-artigo">
-    <div class="qp-chapeu"><a href="/iura-novit-curia"><em>Iura Novit Curia</em></a>{a.edicao && <> · <span class="qp-etiqueta">{a.edicao}</span></>}</div>
+    <div class="qp-chapeu"><a href="/iura-novit-curia/"><em>Iura Novit Curia</em></a>{a.edicao && <> · <span class="qp-etiqueta">{a.edicao}</span></>}</div>
     <Titulo texto={a.titulo} />
     <p class="qp-texto" style="font-size:19px">{a.resumo}</p>
     <div class="qp-meta">Publicado em {dataBR(a.data)}{a.atualizado && ` · atualizado em ${dataBR(a.atualizado)}`}</div>

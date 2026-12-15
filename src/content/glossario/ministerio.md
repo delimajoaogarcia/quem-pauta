@@ -1,5 +1,6 @@
 ---
 termo: "Ministério"
+tituloSeo: "O que é um ministério e como ele é criado?"
 area: "Executivo"
 definicao: "Órgão do Executivo federal que cuida de uma área do governo, chefiado por um ministro de Estado."
 relacionados:

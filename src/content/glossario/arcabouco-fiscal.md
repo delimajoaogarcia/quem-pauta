@@ -1,5 +1,6 @@
 ---
 termo: "Arcabouço fiscal"
+tituloSeo: "Arcabouço fiscal: como funciona o limite de despesas?"
 area: "Orçamento"
 definicao: "O conjunto de regras que limita o crescimento das despesas da União, criado pela Lei Complementar 200/2023. O nome oficial é Regime Fiscal Sustentável."
 relacionados:

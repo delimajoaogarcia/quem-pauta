@@ -1,5 +1,6 @@
 ---
 termo: "Projeto de decreto legislativo"
+tituloSeo: "O que é um projeto de decreto legislativo (PDL)?"
 area: "Legislativo"
 definicao: "Proposta para que o Legislativo exerça competência própria por meio de decreto legislativo."
 relacionados:

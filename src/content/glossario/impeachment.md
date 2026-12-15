@@ -1,5 +1,6 @@
 ---
 termo: "Impeachment"
+tituloSeo: "Impeachment: quem autoriza e quem julga?"
 area: "Legislativo"
 definicao: "Processo pelo qual o Congresso pode afastar o presidente da República por crime de responsabilidade."
 relacionados:

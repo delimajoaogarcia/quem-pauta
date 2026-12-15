@@ -1,5 +1,6 @@
 ---
 termo: "Medida provisória"
+tituloSeo: "Medida provisória (MP): quando pode ser editada?"
 sigla: "MP"
 area: "Legislativo"
 definicao: "Ato do presidente da República com força de lei desde a publicação, que depois precisa ser aprovado pelo Congresso."

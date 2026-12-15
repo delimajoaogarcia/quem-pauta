@@ -1,5 +1,6 @@
 ---
 termo: "Regimento interno"
+tituloSeo: "Regimento interno: o que ele define no Legislativo?"
 area: "Legislativo"
 definicao: "O conjunto de regras que organiza o funcionamento de uma Casa legislativa ou de um tribunal."
 relacionados:

@@ -1,5 +1,6 @@
 ---
 termo: "Arguição de descumprimento de preceito fundamental"
+tituloSeo: "ADPF: o que é e quando cabe essa ação?"
 sigla: "ADPF"
 area: "Judiciário"
 definicao: "Ação no STF para evitar ou reparar lesão a um preceito fundamental da Constituição por ato do poder público."

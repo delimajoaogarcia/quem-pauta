@@ -3,39 +3,66 @@ import { SITE, DESCRICOES } from '../lib';
 import { SECOES } from '../og/secoes';
 // artigo: só nas páginas de texto; liga og:type article e os dados estruturados para o Google
 interface Artigo { secao: string; publicado: Date; atualizado?: Date; autor?: 'joao' }
-interface Props { titulo?: string; descricao?: string; imagem?: string; imagemPropria?: boolean; artigo?: Artigo; buscavel?: boolean; secaoBusca?: string }
+interface Props { noindex?: boolean; termo?: string; titulo?: string; descricao?: string; imagem?: string; imagemPropria?: boolean; artigo?: Artigo; buscavel?: boolean; secaoBusca?: string }
 const { titulo, descricao = SITE.descricao, imagem = '/marca/banner-2560x1440.png', imagemPropria = false, artigo, secaoBusca } = Astro.props;
 // buscavel: a página entra no índice da busca (Pagefind). Por padrão, só as páginas de texto.
 const buscavel = Astro.props.buscavel ?? !!artigo;
 const rotuloBusca = secaoBusca ?? artigo?.secao;
-const tituloPagina = titulo ? `${titulo} · ${SITE.nome}` : `${SITE.nome}: ${SITE.assinatura}`;
+const tituloPagina = titulo ? `${titulo} · ${SITE.nome}` : 'Quem Pauta | Política, processo legislativo e instituições';
 const atual = Astro.url.pathname.replace(/\/$/, '') || '/';
 const menu = [
   ['/avulsos', 'Distribuição de avulsos'], ...(SITE.pedidoDeVista ? [['/vista', 'Pedido de vista']] : []), ['/obiter-dictum', 'Obiter dictum'], ['/notas-verbais', 'Notas verbais'],
   ['/stare-decisis', 'Stare decisis'], ['/iura-novit-curia', 'Iura Novit Curia'],
   ['/glossario', 'Glossário'], ['/sobre', 'Sobre'],
 ];
-const canonical = new URL(Astro.url.pathname, Astro.site);
+const canonical = new URL(atual === '/' ? '/' : atual + '/', Astro.site);
 const imagemURL = new URL(imagem, Astro.site);
 // Feed da seção atual, além do feed geral
 const secaoFeed = Object.values(SECOES).find((x) => atual.startsWith(`/${x.caminho}`));
 // Dados estruturados (schema.org): o portal em todas as páginas e, nos textos, o artigo
+const perfil = '/autor/joao-pedro-carvalho-garcia-de-lima/';
+const autor = {
+  '@type': 'Person', '@id': new URL(perfil + '#autor', Astro.site).href,
+  name: 'João Pedro Carvalho Garcia de Lima', alternateName: 'João Garcia de Lima',
+  url: new URL(perfil, Astro.site).href, image: new URL('/imagens/sobre/joao-garcia-de-lima.webp', Astro.site).href,
+  sameAs: ['https://www.linkedin.com/in/garciadelima']
+};
 const portal = {
   '@type': 'NewsMediaOrganization', '@id': `${Astro.site}#portal`, name: SITE.nome, url: `${Astro.site}`,
   slogan: SITE.assinatura, description: SITE.descricao,
   logo: { '@type': 'ImageObject', url: `${new URL('/marca/avatar-800.png', Astro.site)}`, width: 800, height: 800 },
   email: SITE.email, contactPoint: { '@type': 'ContactPoint', contactType: 'editorial', email: SITE.email, availableLanguage: 'pt-BR' },
-  publishingPrinciples: `${new URL('/sobre', Astro.site)}`, correctionsPolicy: `${new URL('/sobre#correcoes', Astro.site)}`,
-  founder: { '@type': 'Person', name: 'João Garcia de Lima', url: `${new URL('/sobre', Astro.site)}` },
+  publishingPrinciples: `${new URL('/sobre/', Astro.site)}`, correctionsPolicy: `${new URL('/sobre/#correcoes', Astro.site)}`,
+  founder: autor,
   sameAs: [SITE.dailymotion, SITE.youtube].filter(Boolean),
 };
+const rotas = new Map<string, string>(menu.map(([url, nome]) => [url, nome] as [string, string]));
+const raiz = '/' + atual.split('/')[1];
+const nomeSecao = rotas.get(raiz);
+const trilha = [
+  ['Início', '/'],
+  ...(nomeSecao && raiz !== atual ? [[nomeSecao, raiz + '/']] : []),
+  [Astro.props.termo || titulo || SITE.nome, canonical.href],
+];
+const migalhas = {
+  '@context': 'https://schema.org', '@type': 'BreadcrumbList',
+  itemListElement: trilha.map(([name, url], i) => ({
+    '@type': 'ListItem', position: i + 1, name, item: new URL(url, Astro.site).href
+  }))
+};
+const conjunto = { '@type': 'DefinedTermSet', '@id': new URL('/glossario/#termos', Astro.site).href, name: 'Glossário do Quem Pauta', url: new URL('/glossario/', Astro.site).href };
+const entidade = Astro.props.termo
+  ? { '@type': 'DefinedTerm', name: Astro.props.termo, description: descricao, url: canonical.href, inDefinedTermSet: conjunto }
+  : atual === '/glossario' ? conjunto
+  : canonical.pathname === perfil ? { '@type': 'ProfilePage', url: canonical.href, mainEntity: autor }
+  : nomeSecao && raiz === atual && raiz !== '/sobre' ? { '@type': 'CollectionPage', name: nomeSecao, url: canonical.href, description: descricao } : null;
 const ld = artigo ? {
   '@context': 'https://schema.org', '@type': 'NewsArticle',
   headline: titulo, description: descricao, image: [`${imagemURL}`], url: `${canonical}`,
   mainEntityOfPage: `${canonical}`, inLanguage: 'pt-BR', articleSection: artigo.secao, isAccessibleForFree: true,
   datePublished: artigo.publicado.toISOString(), dateModified: (artigo.atualizado ?? artigo.publicado).toISOString(),
   author: artigo.autor === 'joao' ? portal.founder : { '@type': 'Organization', name: SITE.nome, url: `${Astro.site}` }, publisher: portal,
-} : { '@context': 'https://schema.org', '@graph': [portal, { '@type': 'WebSite', name: SITE.nome, url: `${Astro.site}`, inLanguage: 'pt-BR', publisher: { '@id': portal['@id'] } }] };
+} : { '@context': 'https://schema.org', '@graph': [portal, ...(entidade ? [entidade] : []), { '@type': 'WebSite', name: SITE.nome, url: `${Astro.site}`, inLanguage: 'pt-BR', publisher: { '@id': portal['@id'] } }] };
 ---
 <!doctype html>
 <html lang="pt-BR">
@@ -45,8 +72,8 @@ const ld = artigo ? {
   <title>{tituloPagina}</title>
   <meta name="description" content={descricao} />
   <!-- Libera o Google a mostrar a imagem em tamanho grande (Discover) e trechos completos -->
-  <meta name="robots" content="max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
-  <link rel="canonical" href={canonical} />
+  <meta name="robots" content={Astro.props.noindex ? "noindex, follow" : "max-image-preview:large, max-snippet:-1, max-video-preview:-1"} />
+  {!Astro.props.noindex && <link rel="canonical" href={canonical} />}
   <!-- Ícone quadrado em PNG: o Google usa ele ao lado do link na busca (mínimo 48x48) -->
   <link rel="icon" href="/favicon.ico" sizes="48x48" />
   <link rel="icon" href="/icone-192.png" sizes="192x192" type="image/png" />
@@ -65,7 +92,8 @@ const ld = artigo ? {
     {artigo.atualizado && <meta property="article:modified_time" content={artigo.atualizado.toISOString()} />}
     <meta property="article:section" content={artigo.secao} />
   </>}
-  <script type="application/ld+json" set:html={JSON.stringify(ld)} />
+  <script type="application/ld+json" set:html={JSON.stringify(ld).replace(/</g, '\\u003c')} />
+  {atual !== '/' && !Astro.props.noindex && <script type="application/ld+json" set:html={JSON.stringify(migalhas).replace(/</g, '\\u003c')} />}
   <meta name="twitter:card" content="summary_large_image" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -85,12 +113,12 @@ const ld = artigo ? {
         <p class="qp-proposta">{SITE.proposta}</p>
       </div>
       <div class="qp-topo-acoes">
-      <a class="qp-busca-link" href="/busca" aria-current={atual === '/busca' ? 'page' : undefined}><svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><circle cx="8.5" cy="8.5" r="6" fill="none" stroke="currentColor" stroke-width="2"/><path d="M13 13l5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span>Buscar</span></a>
+      <a class="qp-busca-link" href="/busca/" aria-current={atual === '/busca' ? 'page' : undefined}><svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><circle cx="8.5" cy="8.5" r="6" fill="none" stroke="currentColor" stroke-width="2"/><path d="M13 13l5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span>Buscar</span></a>
       <details class="qp-gaveta">
         <summary><span class="qp-gaveta-rotulo">Menu</span><span class="qp-gaveta-icone" aria-hidden="true"></span></summary>
         <nav class="qp-menu" aria-label="Principal">
           {menu.map(([href, nome]) => (
-            <a href={href} aria-current={atual.startsWith(href) ? 'page' : undefined}><span class="qp-menu-nome">{href === '/stare-decisis' || href === '/iura-novit-curia' ? <em>{nome}</em> : nome}</span>{DESCRICOES[href] && <small>{DESCRICOES[href]}</small>}</a>
+            <a href={href + '/'} aria-current={atual.startsWith(href) ? 'page' : undefined}><span class="qp-menu-nome">{href === '/stare-decisis' || href === '/iura-novit-curia' ? <em>{nome}</em> : nome}</span>{DESCRICOES[href] && <small>{DESCRICOES[href]}</small>}</a>
           ))}
         </nav>
       </details>
@@ -108,8 +136,8 @@ const ld = artigo ? {
       <div>
         <a class="qp-logo" href="/"><u>Quem</u> pauta</a>
       </div>
-      <p class="qp-texto">Canal apartidário sobre quem define a agenda do país. Toda afirmação vem com a fonte. Achou um erro? Escreva para <a href={`mailto:${SITE.email}`}>{SITE.email}</a> e <a href="/sobre#correcoes">veja como corrigimos</a>.</p>
-      <nav aria-label="Rodapé">{SITE.dailymotion && <><a href={SITE.dailymotion}>Dailymotion</a> · </>}{SITE.youtube && <><a href={SITE.youtube}>YouTube</a> · </>}{SITE.substack && <><a href={SITE.substack}>Ordem do Dia (boletim)</a> · </>}<a href="/rss.xml">RSS</a> · <a href="/sobre">Sobre</a></nav>
+      <p class="qp-texto">Canal apartidário sobre quem define a agenda do país. Toda afirmação vem com a fonte. Achou um erro? Escreva para <a href={`mailto:${SITE.email}`}>{SITE.email}</a> e <a href="/sobre/#correcoes">veja como corrigimos</a>.</p>
+      <nav aria-label="Rodapé">{SITE.dailymotion && <><a href={SITE.dailymotion}>Dailymotion</a> · </>}{SITE.youtube && <><a href={SITE.youtube}>YouTube</a> · </>}{SITE.substack && <><a href={SITE.substack}>Ordem do Dia (boletim)</a> · </>}<a href="/rss.xml">RSS</a> · <a href="/sobre/">Sobre</a></nav>
     </footer>
   </div>
   <script is:inline>

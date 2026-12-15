@@ -4,8 +4,9 @@ import ListaDecisis from '../../../components/ListaDecisis.astro';
 import { getCollection } from 'astro:content';
 import { ordenarDecisis } from '../../../lib';
 import { TRIBUNAIS } from '../../../lib';
-export function getStaticPaths() {
-  return TRIBUNAIS.map((t) => ({ params: { tribunal: t.slug }, props: { t } }));
+export async function getStaticPaths() {
+  const publicados = await getCollection('decisis', e => !e.data.rascunho);
+  return TRIBUNAIS.filter(t => publicados.some(e => e.data.tribunal === t.nome)).map((t) => ({ params: { tribunal: t.slug }, props: { t } }));
 }
 const { t } = Astro.props;
 const itens = ordenarDecisis(await getCollection('decisis', (e) => !e.data.rascunho && e.data.tribunal === t.nome));
