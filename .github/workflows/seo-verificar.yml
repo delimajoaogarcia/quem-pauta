@@ -1,7 +1,12 @@
 name: Verificar SEO
 on:
-  push:
-    branches: ['codex/seo-quempauta-1512']
+  pull_request:
+    paths:
+      - 'src/layouts/Base.astro'
+      - 'src/pages/glossario/**'
+      - 'scripts/*seo.mjs'
+      - 'astro.config.mjs'
+      - '.github/workflows/seo-verificar.yml'
   workflow_dispatch:
 permissions:
   contents: read

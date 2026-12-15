@@ -113,12 +113,12 @@ const ld = artigo ? {
         <p class="qp-proposta">{SITE.proposta}</p>
       </div>
       <div class="qp-topo-acoes">
-      <a class="qp-busca-link" href="/busca" aria-current={atual === '/busca' ? 'page' : undefined}><svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><circle cx="8.5" cy="8.5" r="6" fill="none" stroke="currentColor" stroke-width="2"/><path d="M13 13l5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span>Buscar</span></a>
+      <a class="qp-busca-link" href="/busca/" aria-current={atual === '/busca' ? 'page' : undefined}><svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><circle cx="8.5" cy="8.5" r="6" fill="none" stroke="currentColor" stroke-width="2"/><path d="M13 13l5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><span>Buscar</span></a>
       <details class="qp-gaveta">
         <summary><span class="qp-gaveta-rotulo">Menu</span><span class="qp-gaveta-icone" aria-hidden="true"></span></summary>
         <nav class="qp-menu" aria-label="Principal">
           {menu.map(([href, nome]) => (
-            <a href={href} aria-current={atual.startsWith(href) ? 'page' : undefined}><span class="qp-menu-nome">{href === '/stare-decisis' || href === '/iura-novit-curia' ? <em>{nome}</em> : nome}</span>{DESCRICOES[href] && <small>{DESCRICOES[href]}</small>}</a>
+            <a href={href + '/'} aria-current={atual.startsWith(href) ? 'page' : undefined}><span class="qp-menu-nome">{href === '/stare-decisis' || href === '/iura-novit-curia' ? <em>{nome}</em> : nome}</span>{DESCRICOES[href] && <small>{DESCRICOES[href]}</small>}</a>
           ))}
         </nav>
       </details>
@@ -136,8 +136,8 @@ const ld = artigo ? {
       <div>
         <a class="qp-logo" href="/"><u>Quem</u> pauta</a>
       </div>
-      <p class="qp-texto">Canal apartidário sobre quem define a agenda do país. Toda afirmação vem com a fonte. Achou um erro? Escreva para <a href={`mailto:${SITE.email}`}>{SITE.email}</a> e <a href="/sobre#correcoes">veja como corrigimos</a>.</p>
-      <nav aria-label="Rodapé">{SITE.dailymotion && <><a href={SITE.dailymotion}>Dailymotion</a> · </>}{SITE.youtube && <><a href={SITE.youtube}>YouTube</a> · </>}{SITE.substack && <><a href={SITE.substack}>Ordem do Dia (boletim)</a> · </>}<a href="/rss.xml">RSS</a> · <a href="/sobre">Sobre</a></nav>
+      <p class="qp-texto">Canal apartidário sobre quem define a agenda do país. Toda afirmação vem com a fonte. Achou um erro? Escreva para <a href={`mailto:${SITE.email}`}>{SITE.email}</a> e <a href="/sobre/#correcoes">veja como corrigimos</a>.</p>
+      <nav aria-label="Rodapé">{SITE.dailymotion && <><a href={SITE.dailymotion}>Dailymotion</a> · </>}{SITE.youtube && <><a href={SITE.youtube}>YouTube</a> · </>}{SITE.substack && <><a href={SITE.substack}>Ordem do Dia (boletim)</a> · </>}<a href="/rss.xml">RSS</a> · <a href="/sobre/">Sobre</a></nav>
     </footer>
   </div>
   <script is:inline>

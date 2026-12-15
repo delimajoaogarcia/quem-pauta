@@ -31,14 +31,14 @@ const relacionados = g.relacionados
 ---
 <Base termo={g.termo} titulo={g.tituloSeo?.trim() || (g.sigla ? `${g.termo} (${g.sigla}): o que é` : `${g.termo}: o que é`)} descricao={g.definicao} buscavel secaoBusca="Glossário">
   <article class="qp-artigo qp-verbete-pagina">
-    <div class="qp-chapeu"><a href="/glossario">Glossário</a> · {g.area}</div>
+    <div class="qp-chapeu"><a href="/glossario/">Glossário</a> · {g.area}</div>
     <h1>{g.termo}{g.sigla && <span class="qp-verbete-sigla"> ({g.sigla})</span>}</h1>
     <p class="qp-verbete-definicao">{g.definicao}</p>
     <Content />
     {relacionados.length > 0 && (
       <section class="qp-verbete-rel">
         <h2>Veja também</h2>
-        <ul>{relacionados.map((r) => <li><a href={`/glossario/${r.id}`}>{r.data.termo}</a></li>)}</ul>
+        <ul>{relacionados.map((r) => <li><a href={`/glossario/${r.id}/`}>{r.data.termo}</a></li>)}</ul>
       </section>
     )}
     {g.fontes.length > 0 && (
@@ -53,6 +53,6 @@ const relacionados = g.relacionados
         <ul>{mencoes.map(m => <li><a href={m.href}>{m.titulo}</a></li>)}</ul>
       </section>
     )}
-    <p class="qp-verbete-volta"><a href="/glossario">← Todos os termos</a></p>
+    <p class="qp-verbete-volta"><a href="/glossario/">← Todos os termos</a></p>
   </article>
 </Base>
