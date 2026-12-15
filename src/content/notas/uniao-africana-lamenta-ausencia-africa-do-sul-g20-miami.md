@@ -1,27 +1,42 @@
 ---
 titulo: União Africana lamenta ausência da África do Sul no G20 de Miami
 destaque: União Africana
-resumo: A África do Sul presidiu o G20 em 2025 e ficou fora da cúpula de 2026 por decisão dos Estados Unidos. A União Africana, que tem assento próprio desde 2023, levou a questão ao plenário.
-imagem: /imagens/textos/g20-miami-lideres-20261214.webp
-credito_imagem: "Foto de família dos líderes do G20 em Miami, em 14 de dezembro de 2026. Foto: Ricardo Stuckert/PR, via Agência Brasil."
-descricao_imagem: Líderes do G20 posam em fileiras sobre uma escadaria com tapete vermelho em Miami.
+resumo: >-
+  A África do Sul presidiu o G20 em 2025 e ficou fora da cúpula de 2026 por
+  decisão dos Estados Unidos. A União Africana, que tem assento próprio desde
+  2023, levou a questão ao plenário.
+imagem: /imagens/130410.webp
+credito_imagem: Ricardo Stuckert/PR, via Agência Brasil.
+descricao_imagem: >-
+  Líderes do G20 posam em fileiras sobre uma escadaria com tapete vermelho,
+  durante a fotografia oficial da cúpula de Miami, nos Estados Unidos, em 14 de
+  dezembro de 2026.
 editoria: Análise
 regiao: Multilateral
 data: 2026-12-15T12:00
+atualizado: 2026-12-15
 fontes:
-  - nome: Associated Press, cobertura da abertura da cúpula do G20 e da intervenção de Évariste Ndayishimiye (14 de dezembro de 2026)
+  - nome: >-
+      Associated Press, cobertura da abertura da cúpula do G20 e da intervenção
+      de Évariste Ndayishimiye (14 de dezembro de 2026)
     url: https://apnews.com/article/c8c425776213ff2c2cdde0eba92aeed1
-  - nome: União Africana, composição do G20 e regras de representação do bloco na cúpula de Miami (14 e 15 de dezembro de 2026)
+  - nome: >-
+      União Africana, composição do G20 e regras de representação do bloco na
+      cúpula de Miami (14 e 15 de dezembro de 2026)
     url: https://www.au.int/en/newsevents/20261214/african-union-g20-leaders-summit
   - nome: União Africana, chegada da delegação a Miami (14 de dezembro de 2026)
     url: https://www.au.int/en/pressreleases/20261214/au-leadership-arrives-miami-advance-africas-common-priorities-g20
-  - nome: Presidência da África do Sul, resposta de Cyril Ramaphosa ao anúncio de Donald Trump (26 de novembro de 2025)
+  - nome: >-
+      Presidência da África do Sul, resposta de Cyril Ramaphosa ao anúncio de
+      Donald Trump (26 de novembro de 2025)
     url: https://dirco.gov.za/president-ramaphosa-notes-us-statement-on-south-africas-g20-participation/
-  - nome: Ministério das Relações Exteriores da África do Sul, entrevista coletiva de Ronald Lamola sobre a agenda de 2027 (11 de dezembro de 2026)
+  - nome: >-
+      Ministério das Relações Exteriores da África do Sul, entrevista coletiva
+      de Ronald Lamola sobre a agenda de 2027 (11 de dezembro de 2026)
     url: https://dirco.gov.za/media-statement-delivered-by-minister-ronald-lamola-during-the-media-briefing-on-international-developments-and-foreign-policy-highlights-for-2027-at-the-or-tambo-building-in-pretoria-south-africa/
   - nome: Presidência brasileira do G20, atribuições dos sherpas
     url: https://www.gov.br/g20/pt-br/trilhas/trilha-de-sherpas
-rascunho: true
+rascunho: false
 ---
 Em novembro de 2025, a África do Sul recebeu os líderes do G20 em Joanesburgo. Em 14 de dezembro de 2026, na abertura da cúpula seguinte, em Miami, coube ao presidente do Burundi, Évariste Ndayishimiye, levar ao plenário a ausência do país que havia organizado o encontro anterior.
 
