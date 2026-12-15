@@ -1,23 +1,31 @@
 ---
-titulo: "Banco Central divulga a ata do Copom às 8h de 15 de dezembro. Quem define a Selic?"
-destaque: "Banco Central"
-resumo: "A meta da Selic já está em 13,75% ao ano. A ata pode esclarecer como o comitê pesou a pressão do petróleo no exterior e os sinais de desaceleração da economia brasileira."
-imagem: "/imagens/textos/senado-galipolo-cae-20250422.jpg"
+titulo: >-
+  Banco Central divulga a ata do Copom às 8h de 15 de dezembro. Quem define a
+  Selic?
+destaque: Banco Central
+resumo: >-
+  A meta da Selic já está em 13,75% ao ano. A ata pode esclarecer como o comitê
+  pesou a pressão do petróleo no exterior e os sinais de desaceleração da
+  economia brasileira.
+imagem: /imagens/textos/senado-galipolo-cae-20250422.jpg
 credito_imagem: "Foto: Saulo Cruz/Agência Senado"
-descricao_imagem: "Gabriel Galípolo, presidente do Banco Central, fala ao lado do senador Renan Calheiros em audiência da Comissão de Assuntos Econômicos em 22 de abril de 2025."
-editoria: "Explica"
-poder: "Executivo"
-data: "2026-12-15T07:30"
+descricao_imagem: >-
+  Gabriel Galípolo, presidente do Banco Central, fala ao lado do senador Renan
+  Calheiros em audiência da Comissão de Assuntos Econômicos em 22 de abril de
+  2025.
+editoria: Explica
+poder: Executivo
+data: 2026-12-15T07:30
+atualizado: 2026-12-15
 fontes:
-  - nome: "Banco Central — Calendário do Copom para 2026"
-    url: "https://www.bcb.gov.br/detalhenoticia/20739/nota/https%3A/www3.bcb.gov.br/sgspub"
-  - nome: "Banco Central — Comunicado nº 46.470, de 9 de dezembro de 2026"
-    url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?numero=46470&tipo=Comunicado"
-  - nome: "Lei Complementar nº 179, de 2021 — objetivos, autonomia e mandatos"
-    url: "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp179.htm"
-rascunho: true
+  - nome: Banco Central — Calendário do Copom para 2026
+    url: https://www.bcb.gov.br/detalhenoticia/20739/nota/https%3A/www3.bcb.gov.br/sgspub
+  - nome: Banco Central — Comunicado nº 46.470, de 9 de dezembro de 2026
+    url: https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?numero=46470&tipo=Comunicado
+  - nome: Lei Complementar nº 179, de 2021 — objetivos, autonomia e mandatos
+    url: https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp179.htm
+rascunho: false
 ---
-
 ## Quem pautou
 
 **Quem decidiu os juros.** O Comitê de Política Monetária (Copom) do Banco Central fixou em **13,75% ao ano** a meta para a Selic, a taxa básica de juros da economia. A decisão é de 9 de dezembro de 2026 e vale desde o dia 10. Para esta terça-feira, 15 de dezembro, às 8h, o Banco Central marcou a divulgação da ata da reunião.
