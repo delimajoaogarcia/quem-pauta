@@ -5,9 +5,9 @@ import CartaoVideo from '../components/CartaoVideo.astro';
 import CartaoAnalise from '../components/CartaoAnalise.astro';
 import ChamadaBoletim from '../components/ChamadaBoletim.astro';
 import { getCollection } from 'astro:content';
-import { playerDe, dataBR, ordenarDecisis, DESCRICOES, PODERES } from '../lib';
+import { playerDe, dataBR, ordenarDecisis, DESCRICOES, PODERES, SITE } from '../lib';
 const porData = (a: any, b: any) => b.data.data.valueOf() - a.data.data.valueOf();
-const videos = (await getCollection('videos')).sort(porData);
+const videos = SITE.pedidoDeVista ? (await getCollection('videos')).sort(porData) : [];
 const analises = (await getCollection('analises', (e) => !e.data.rascunho)).sort(porData);
 // Trocas editoriais de 14/12, válidas apenas enquanto o trio original abrir a lista.
 const avulsos = [...analises];

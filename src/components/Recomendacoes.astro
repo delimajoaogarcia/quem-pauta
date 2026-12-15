@@ -1,11 +1,11 @@
 ---
 import { getCollection } from 'astro:content';
-import { dataBR, capaDe, playerDe } from '../lib';
+import { dataBR, capaDe, playerDe, SITE } from '../lib';
 const { atual } = Astro.props; // id do item aberto, para não recomendá-lo
 const publicados = (e) => !e.data.rascunho && e.id !== atual;
 const recentes = (a, b) => b.data.data.valueOf() - a.data.data.valueOf();
 // só entram vídeos já publicados (com player); o mais recente vai em destaque
-const publicadosV = await getCollection('videos', (e) => playerDe(e.data));
+const publicadosV = SITE.pedidoDeVista ? await getCollection('videos', (e) => playerDe(e.data)) : [];
 // a coluna inteira só aparece quando houver pelo menos 3 vídeos publicados
 const MINIMO_VIDEOS = 3;
 const ativa = publicadosV.length >= MINIMO_VIDEOS;

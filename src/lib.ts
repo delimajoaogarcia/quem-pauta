@@ -15,6 +15,10 @@ export const SITE = {
   email: 'contato@quempauta.com.br',
   // Ordem do Dia, boletim semanal no Substack. Vazio = a chamada de assinatura some do site inteiro.
   substack: 'https://quempauta.substack.com/subscribe',
+  // Pedido de vista (vídeos): suspenso em dez/2026. Com false, a seção some da home, do menu, do Sobre e das
+  // recomendações, e as páginas /vista não são geradas. O código, a coleção do CMS e os arquivos ficam preservados;
+  // o .mp4 publicado foi guardado em acervo/pedido-de-vista/ (voltar para public/midia/ ao reativar).
+  pedidoDeVista: false,
 };
 
 type Video = { dailymotion?: string; youtube?: string; capa?: string; arquivo?: string };
