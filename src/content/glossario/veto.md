@@ -1,5 +1,6 @@
 ---
 termo: "Veto"
+tituloSeo: "Veto presidencial: o que é e como funciona?"
 area: "Legislativo"
 definicao: "A recusa do presidente da República, total ou parcial, a um projeto aprovado pelo Congresso."
 relacionados:

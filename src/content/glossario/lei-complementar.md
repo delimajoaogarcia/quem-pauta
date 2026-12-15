@@ -1,5 +1,6 @@
 ---
 termo: "Lei complementar"
+tituloSeo: "Lei complementar: quando é exigida e qual é o quórum?"
 sigla: "LC"
 area: "Legislativo"
 definicao: "Lei sobre assuntos que a Constituição manda tratar dessa forma, aprovada por maioria absoluta."

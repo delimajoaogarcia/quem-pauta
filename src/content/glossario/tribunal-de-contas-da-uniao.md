@@ -1,5 +1,6 @@
 ---
 termo: "Tribunal de Contas da União"
+tituloSeo: "TCU: o que faz o Tribunal de Contas da União?"
 sigla: "TCU"
 area: "Orçamento"
 definicao: "Órgão que auxilia o Congresso no controle externo dos gastos da União."

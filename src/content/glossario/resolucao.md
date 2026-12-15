@@ -1,5 +1,6 @@
 ---
 termo: "Resolução"
+tituloSeo: "Resolução legislativa: o que é e para que serve?"
 area: "Legislativo"
 definicao: "Ato do Congresso ou de uma de suas Casas sobre assuntos internos ou de competência privativa, sem sanção do presidente."
 relacionados:

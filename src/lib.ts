@@ -61,7 +61,6 @@ export const slugDaRegiao = (nome?: string) => REGIOES.find((r) => r.nome === no
 export const TRIBUNAIS = [
   { nome: 'STF', slug: 'stf', extenso: 'Supremo Tribunal Federal' },
   { nome: 'STJ', slug: 'stj', extenso: 'Superior Tribunal de Justiça' },
-  { nome: 'TSE', slug: 'tse', extenso: 'Tribunal Superior Eleitoral' },
   { nome: 'TCU', slug: 'tcu', extenso: 'Tribunal de Contas da União' },
   { nome: 'CJF', slug: 'cjf', extenso: 'Conselho da Justiça Federal' },
   { nome: 'CNJ', slug: 'cnj', extenso: 'Conselho Nacional de Justiça' },

@@ -40,7 +40,9 @@ const iura = (await getCollection('iura', (e) => !e.data.rascunho)).sort(porData
 const obiter = (await getCollection('obiter', (e) => !e.data.rascunho)).sort(porData);
 const [novo, ...outros] = videos;
 ---
-<Base>
+<Base descricao="Acompanhe a agenda dos três Poderes, o processo legislativo, a jurisprudência e as relações institucionais. Notícias e análises com fontes oficiais.">
+  {!novo && <h1 class="qp-titulo-portal">Quem Pauta — Política, processo legislativo e instituições</h1>}
+  <style>.qp-titulo-portal { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }</style>
   <div class:list={['qp-capa', { 'qp-capa-com-coluna': obiter.length > 0 }]}>
     <div class="qp-principal">
       {novo && (

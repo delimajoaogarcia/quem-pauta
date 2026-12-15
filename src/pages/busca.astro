@@ -1,11 +1,11 @@
 ---
 import Base from '../layouts/Base.astro';
 ---
-<Base titulo="Busca" descricao="Busque nos textos, vídeos, informativos e verbetes do Quem pauta.">
+<Base noindex titulo="Busca" descricao="Busque nos textos, informativos e verbetes do Quem pauta.">
   <section class="qp-abre">
     <div class="qp-chapeu">Busca</div>
     <h1>O que você <span class="qp-pauta">procura</span>?</h1>
-    <p class="qp-texto">A busca cobre os avulsos, as notas verbais, as colunas, os informativos de jurisprudência, as atualizações normativas, os vídeos e o glossário.</p>
+    <p class="qp-texto">A busca cobre os avulsos, as notas verbais, as colunas, os informativos de jurisprudência, as atualizações normativas e o glossário.</p>
   </section>
   <div id="busca" class="qp-busca"></div>
   <noscript><p class="qp-aviso">A busca precisa de JavaScript ativado no navegador.</p></noscript>
@@ -21,7 +21,6 @@ import Base from '../layouts/Base.astro';
         resetStyles: false,
         pageSize: 10,
         translations: { placeholder: 'Digite um tema, nome ou número de norma', zero_results: 'Nenhum resultado para [SEARCH_TERM]' },
-        processResult: (r) => { r.url = r.url.replace(/\/$/, ''); return r; },
       });
       const q = new URLSearchParams(location.search).get('q');
       if (q) ui.triggerSearch(q);

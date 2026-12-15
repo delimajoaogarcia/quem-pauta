@@ -1,5 +1,6 @@
 ---
 termo: "Recurso especial"
+tituloSeo: "Recurso especial (REsp): quando cabe no STJ?"
 sigla: "REsp"
 area: "Judiciário"
 definicao: "Recurso ao STJ contra decisão de tribunal que contraria lei federal ou a interpreta de forma diferente de outro tribunal."

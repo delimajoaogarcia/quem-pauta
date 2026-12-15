@@ -255,7 +255,7 @@ content:
         label: Tribunal ou conselho
         type: select
         options:
-          values: [STF, STJ, TSE, TCU, CJF, CNJ, CNMP]
+          values: [STF, STJ, TCU, CJF, CNJ, CNMP]
       - name: publicacao
         label: Publicação
         description: 'Nome do informativo, como o tribunal publica (ex.: Informativo STF, Boletim de Jurisprudência).'
@@ -484,6 +484,10 @@ content:
         required: true
         options:
           values: [Legislativo, Orçamento, Judiciário, Executivo, Constituição, Eleições, Ciência política, Internacional]
+      - name: tituloSeo
+        label: Título para buscadores
+        type: string
+        description: 'Opcional. Sem o nome do site. O título visível continua sendo o termo.'
       - name: definicao
         label: Definição curta
         description: Uma ou duas frases, em linguagem simples. Aparece na lista do glossário e na busca do Google.

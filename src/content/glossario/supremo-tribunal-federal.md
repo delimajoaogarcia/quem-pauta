@@ -1,5 +1,6 @@
 ---
 termo: "Supremo Tribunal Federal"
+tituloSeo: "STF: função e composição do Supremo Tribunal Federal"
 sigla: "STF"
 area: "Judiciário"
 definicao: "O tribunal mais alto do país, encarregado de guardar a Constituição."

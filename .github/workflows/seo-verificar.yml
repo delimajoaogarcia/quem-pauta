@@ -1,0 +1,19 @@
+name: Verificar SEO
+on:
+  push:
+    branches: ['codex/seo-quempauta-1512']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: npm ci
+      - run: npm run build
+      - run: node scripts/verificar-seo.mjs
