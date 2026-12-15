@@ -6,6 +6,9 @@ editoria: Análise
 poder: Legislativo
 data: 2026-12-15T07:00
 rascunho: true
+imagem: /imagens/textos/supermercado-atacadista.jpg
+credito_imagem: 'Foto: Rafa Neddermeyer/Agência Brasil'
+descricao_imagem: 'Carrinho de compras e consumidores nos caixas de um supermercado atacadista em Brasília'
 fontes:
   - nome: "Câmara dos Deputados, audiência, requerimentos e convidados"
     url: "https://www.camara.leg.br/evento-legislativo/83404"

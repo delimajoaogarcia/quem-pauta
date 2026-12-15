@@ -6,6 +6,9 @@ editoria: Análise
 poder: Legislativo
 data: 2026-12-15T07:05
 rascunho: true
+imagem: /imagens/textos/banco-central-logo.jpg
+credito_imagem: 'Foto: Marcello Casal Jr./Agência Brasil'
+descricao_imagem: 'Símbolo do Banco Central na fachada da sede em Brasília'
 fontes:
   - nome: "Senado, projeto, requerimento de urgência e Ordem do Dia"
     url: "https://www25.senado.leg.br/web/atividade/materias/-/materia/158351"

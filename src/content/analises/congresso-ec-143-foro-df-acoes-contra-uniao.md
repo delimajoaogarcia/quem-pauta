@@ -8,7 +8,7 @@ data: 2026-12-15T07:10
 rascunho: true
 imagem: /imagens/textos/promulgacao-ec-ajuste-fiscal.jpg
 credito_imagem: 'Foto: Waldemir Barreto/Agência Senado'
-descricao_imagem: 'Parlamentares exibem a emenda constitucional do ajuste fiscal na sessão de promulgação no Congresso'
+descricao_imagem: 'Parlamentares exibem o texto de uma emenda constitucional na Mesa do Congresso Nacional'
 fontes:
   - nome: "Planalto, EC 143, arts. 1º e 9º"
     url: "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm"
