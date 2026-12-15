@@ -2,9 +2,9 @@
 titulo: União Africana lamenta ausência da África do Sul no G20 de Miami
 destaque: União Africana
 resumo: A África do Sul presidiu o G20 em 2025 e ficou fora da cúpula de 2026 por decisão dos Estados Unidos. A União Africana, que tem assento próprio desde 2023, levou a questão ao plenário.
-imagem: https://upload.wikimedia.org/wikipedia/commons/b/bd/President_Donald_Trump_meets_with_President_of_South_Africa_Cyril_Ramaphosa_%2854537828648%29.jpg
-credito_imagem: "Donald Trump e Cyril Ramaphosa na Casa Branca, em 21 de maio de 2025. Foto de arquivo: The White House, via Wikimedia Commons (domínio público)."
-descricao_imagem: Donald Trump e Cyril Ramaphosa apertam as mãos no Salão Oval da Casa Branca, em Washington.
+imagem: /imagens/textos/g20-miami-lideres-20261214.webp
+credito_imagem: "Foto de família dos líderes do G20 em Miami, em 14 de dezembro de 2026. Foto: Ricardo Stuckert/PR, via Agência Brasil."
+descricao_imagem: Líderes do G20 posam em fileiras sobre uma escadaria com tapete vermelho em Miami.
 editoria: Análise
 regiao: Multilateral
 data: 2026-12-15T12:00
