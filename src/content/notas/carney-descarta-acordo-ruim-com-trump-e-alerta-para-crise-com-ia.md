@@ -8,12 +8,11 @@ resumo: >-
   negociação com os Estados Unidos. Para enfrentar os riscos da inteligência
   artificial, quer reunir os governos em um conselho inspirado no que presidiu
   após a crise financeira de 2008.
-imagem: /imagens/130410.webp
-credito_imagem: Ricardo Stuckert/PR, via Agência Brasil.
+imagem: /imagens/carney-trump-salao-oval-2025.jpg
+credito_imagem: Daniel Torok/Casa Branca, via Wikimedia Commons. Arquivo de 6 de maio de 2025.
 descricao_imagem: >-
-  Mark Carney, de gravata azul, aparece atrás e à direita de Donald Trump na
-  imagem, na foto oficial dos líderes do G20 em Miami, em 14 de dezembro de
-  2026.
+  Mark Carney, à esquerda, e Donald Trump, à direita, sorriem sentados diante da
+  lareira do Salão Oval da Casa Branca, em Washington, em 6 de maio de 2025.
 editoria: Análise
 regiao: América do Norte e Central
 data: 2026-12-15T19:30
@@ -39,10 +38,8 @@ fontes:
       Folha de S.Paulo, abertura das negociações e possível extensão do acordo
       ao Mercosul (15 de dezembro de 2026)
     url: https://www1.folha.uol.com.br/mundo/2026/12/brasil-e-canada-anunciam-abertura-de-negociacoes-para-acordo-comercial.shtml
-  - nome: >-
-      Agência Brasil, fotografia oficial dos líderes do G20 em Miami (14 de
-      dezembro de 2026)
-    url: https://agenciabrasil.ebc.com.br/foto/2026-12/14122026-fotografia-de-familia-dos-lideres-do-g-20-1797266975
+  - nome: Casa Branca, fotografia de Daniel Torok no Salão Oval (6 de maio de 2025), via Wikimedia Commons
+    url: https://commons.wikimedia.org/wiki/File:President_Donald_Trump_meets_with_Canadian_Prime_Minister_Mark_Carney_in_the_Oval_Office_(54502217369).jpg
 rascunho: true
 ---
 Uma peça de automóvel pode cruzar várias vezes a fronteira entre o Canadá e os Estados Unidos antes que o carro saia da fábrica. Foi o custo de uma tarifa mais alta para as montadoras do outro lado da fronteira que o primeiro-ministro canadense, **Mark Carney**, invocou em 15 de dezembro de 2026, na cúpula do G20, em Miami.
