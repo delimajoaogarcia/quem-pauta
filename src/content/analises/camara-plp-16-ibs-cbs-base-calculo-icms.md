@@ -1,27 +1,33 @@
 ---
-titulo: "Câmara debate PLP 16, que exclui IBS e CBS da base de cálculo do ICMS"
-destaque: "Câmara"
-resumo: "A Câmara debate em 15 de dezembro o PLP 16/2025, que deixa os novos tributos sobre o consumo fora do cálculo do ICMS. A proposta também alcança o imposto municipal sobre serviços e o federal sobre produtos industrializados."
+titulo: Câmara debate PLP 16, que exclui IBS e CBS da base de cálculo do ICMS
+destaque: Câmara
+resumo: >-
+  A Câmara debate em 15 de dezembro o PLP 16/2025, que deixa os novos tributos
+  sobre o consumo fora do cálculo do ICMS. A proposta também alcança o imposto
+  municipal sobre serviços e o federal sobre produtos industrializados.
+imagem: /imagens/textos/supermercado-atacadista.jpg
+credito_imagem: "Foto: Rafa Neddermeyer/Agência Brasil"
+descricao_imagem: >-
+  Carrinho de compras e consumidores nos caixas de um supermercado atacadista em
+  Brasília
 editoria: Análise
 poder: Legislativo
 data: 2026-12-15T07:00
-rascunho: true
-imagem: /imagens/textos/supermercado-atacadista.jpg
-credito_imagem: 'Foto: Rafa Neddermeyer/Agência Brasil'
-descricao_imagem: 'Carrinho de compras e consumidores nos caixas de um supermercado atacadista em Brasília'
+atualizado: 2026-12-15
 fontes:
-  - nome: "Câmara dos Deputados, audiência, requerimentos e convidados"
-    url: "https://www.camara.leg.br/evento-legislativo/83404"
-  - nome: "Câmara dos Deputados, ficha do PLP 16/2025 e despacho às comissões"
-    url: "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2483205"
-  - nome: "Câmara dos Deputados, íntegra do projeto e justificação"
-    url: "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2852506"
-  - nome: "Agência Câmara, objeto da audiência e posição de Kim Kataguiri"
-    url: "https://www.camara.leg.br/noticias/1328250-comissao-debate-transicao-da-reforma-tributaria-e-impacto-na-base-de-calculo-do-icms"
-  - nome: "Agência Câmara, alcance do projeto e posição dos autores"
-    url: "https://www.camara.leg.br/noticias/1136686-projeto-exclui-ibs-e-cbs-da-base-de-calculo-de-impostos-sobre-o-consumo"
-  - nome: "Constituição Federal, arts. 65 e 69"
-    url: "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+  - nome: Câmara dos Deputados, audiência, requerimentos e convidados
+    url: https://www.camara.leg.br/evento-legislativo/83404
+  - nome: Câmara dos Deputados, ficha do PLP 16/2025 e despacho às comissões
+    url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2483205
+  - nome: Câmara dos Deputados, íntegra do projeto e justificação
+    url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2852506
+  - nome: Agência Câmara, objeto da audiência e posição de Kim Kataguiri
+    url: https://www.camara.leg.br/noticias/1328250-comissao-debate-transicao-da-reforma-tributaria-e-impacto-na-base-de-calculo-do-icms
+  - nome: Agência Câmara, alcance do projeto e posição dos autores
+    url: https://www.camara.leg.br/noticias/1136686-projeto-exclui-ibs-e-cbs-da-base-de-calculo-de-impostos-sobre-o-consumo
+  - nome: Constituição Federal, arts. 65 e 69
+    url: https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm
+rascunho: false
 ---
 A Comissão de Finanças e Tributação da [Câmara dos Deputados](https://quempauta.com.br/glossario/camara-dos-deputados/) discute em 15 de dezembro de 2026, às 14h, se o valor de dois novos tributos sobre o consumo deve entrar na conta do imposto estadual cobrado sobre a venda de mercadorias. A [audiência pública](https://quempauta.com.br/glossario/audiencia-publica/) será no plenário 4 do Anexo II. A comissão convocou a reunião para ouvir os convidados, sem votação do projeto.
 
