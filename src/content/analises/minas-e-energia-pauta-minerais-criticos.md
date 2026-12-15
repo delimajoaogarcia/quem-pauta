@@ -1,23 +1,30 @@
 ---
-titulo: "Minas e Energia vai preparar a pauta dos minerais críticos. Quem decide?"
-destaque: "Minas e Energia"
-resumo: "A pasta vai coordenar o comitê que escolhe os projetos prioritários. A Casa Civil segue à frente do colegiado que define os critérios para essa escolha."
-imagem: "/imagens/textos/senado-minerais-criticos-ci-20260527.jpg"
+titulo: Minas e Energia vai preparar a pauta dos minerais críticos. Quem decide?
+destaque: Minas e Energia
+resumo: >-
+  A pasta vai coordenar o comitê que escolhe os projetos prioritários. A Casa
+  Civil segue à frente do colegiado que define os critérios para essa escolha.
+imagem: /imagens/textos/senado-minerais-criticos-ci-20260527.jpg
 credito_imagem: "Foto: Carlos Moura/Agência Senado"
-descricao_imagem: "Ana Paula Lima Vieira Bittencourt, do Ministério de Minas e Energia, à esquerda, em audiência sobre minerais críticos na Comissão de Infraestrutura do Senado em 27 de maio de 2026."
-editoria: "Análise"
-poder: "Executivo"
-data: "2026-12-15T10:20"
+descricao_imagem: >-
+  Ana Paula Lima Vieira Bittencourt, do Ministério de Minas e Energia, à
+  esquerda, em audiência sobre minerais críticos na Comissão de Infraestrutura
+  do Senado em 27 de maio de 2026.
+editoria: Análise
+poder: Executivo
+data: 2026-12-15T10:20
+atualizado: 2026-12-15
 fontes:
-  - nome: "Decreto nº 13.203, de 11 de dezembro de 2026 — transferência e vigência"
-    url: "https://planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13203.htm"
-  - nome: "Decreto nº 13.118, de 16 de setembro de 2026 — composição, competências e votações"
-    url: "https://planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13118.htm"
-  - nome: "Planalto — publicação dos decretos de 2026 no Diário Oficial"
-    url: "https://planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/_decretos2026.htm"
-rascunho: true
+  - nome: Decreto nº 13.203, de 11 de dezembro de 2026 — transferência e vigência
+    url: https://planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13203.htm
+  - nome: >-
+      Decreto nº 13.118, de 16 de setembro de 2026 — composição, competências e
+      votações
+    url: https://planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13118.htm
+  - nome: Planalto — publicação dos decretos de 2026 no Diário Oficial
+    url: https://planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/_decretos2026.htm
+rascunho: false
 ---
-
 ## Quem pautou
 
 **Com poder formal.** O Ministério de Minas e Energia vai reunir duas funções na escolha dos projetos de minerais críticos e estratégicos do país. A pasta vai abrigar a equipe que prepara os assuntos para votação e coordenar o comitê que decide quais projetos terão prioridade. Em caso de empate nesse comitê, o coordenador tem o voto decisivo.
