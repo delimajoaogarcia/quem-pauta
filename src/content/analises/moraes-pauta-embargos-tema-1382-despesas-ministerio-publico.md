@@ -1,27 +1,34 @@
 ---
-titulo: "Moraes pauta embargos sobre despesas do Ministério Público quando perde uma ação"
-destaque: "Moraes pauta"
-resumo: "O STF incluiu na sessão virtual de 11 a 18 de dezembro os embargos do Tema 1.382. Em abril, o Plenário decidiu que, ao perder uma ação, o Ministério Público não pode ser condenado a pagar as despesas do processo e os honorários do advogado da parte vencedora."
+titulo: >-
+  Moraes pauta embargos sobre despesas do Ministério Público quando perde uma
+  ação
+destaque: Moraes pauta
+resumo: >-
+  O STF incluiu na sessão virtual de 11 a 18 de dezembro os embargos do Tema
+  1.382. Em abril, o Plenário decidiu que, ao perder uma ação, o Ministério
+  Público não pode ser condenado a pagar as despesas do processo e os honorários
+  do advogado da parte vencedora.
 imagem: /imagens/textos/stf-fachada-3.jpg
-credito_imagem: 'Foto: Fabio Rodrigues-Pozzebom/Agência Brasil'
-descricao_imagem: 'Fachada do Supremo Tribunal Federal, em Brasília'
+credito_imagem: "Foto: Fabio Rodrigues-Pozzebom/Agência Brasil"
+descricao_imagem: Fachada do Supremo Tribunal Federal, em Brasília
 editoria: Análise
 poder: Judiciário
 data: 2026-12-15T09:20
+atualizado: 2026-12-15
 fontes:
-  - nome: "STF, Tema 1.382, tese e calendário dos embargos"
+  - nome: STF, Tema 1.382, tese e calendário dos embargos
     url: https://portal.stf.jus.br/jurisprudenciaRepercussao/verAndamentoProcesso.asp?classeProcesso=ARE&incidente=7089251&numeroProcesso=1524619&numeroTema=1382
-  - nome: "STF, ARE 1524619, partes e andamento"
+  - nome: STF, ARE 1524619, partes e andamento
     url: https://portal.stf.jus.br/processos/detalhe.asp?incidente=7089251
-  - nome: "STF, destaques do Plenário Virtual (11 de dezembro de 2026)"
+  - nome: STF, destaques do Plenário Virtual (11 de dezembro de 2026)
     url: https://noticias.stf.jus.br/postsnoticias/confira-os-destaques-do-plenario-virtual-desta-semana-12/
-  - nome: "STF, julgamento do recurso paulista e da ACO 1560 (29 de abril de 2026)"
+  - nome: STF, julgamento do recurso paulista e da ACO 1560 (29 de abril de 2026)
     url: https://noticias.stf.jus.br/postsnoticias/ministerio-publico-nao-tem-de-pagar-despesas-processuais-e-honorarios-advocaticios-decide-stf/
-  - nome: "STF, acórdão da ACO 1560, terceiro agravo regimental"
+  - nome: STF, acórdão da ACO 1560, terceiro agravo regimental
     url: https://portal.stf.jus.br/jurisprudencia/obterInteiroTeor.asp?idDocumento=799242314
-  - nome: "Código de Processo Civil, art. 1.022"
+  - nome: Código de Processo Civil, art. 1.022
     url: https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm
-rascunho: true
+rascunho: false
 ---
 Quando o [Ministério Público](https://quempauta.com.br/glossario/ministerio-publico/) (MP) perde uma ação, pode ser condenado a pagar os honorários do advogado de quem venceu? Em abril, o Supremo Tribunal Federal (STF) decidiu que não. Agora, o [Plenário Virtual](https://quempauta.com.br/glossario/plenario-virtual/) tem na pauta de 11 a 18 de dezembro de 2026 um pedido de esclarecimento sobre essa decisão, que vale para casos semelhantes em todo o país.
 
