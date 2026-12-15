@@ -32,7 +32,7 @@ const letras = [...new Set(itens.map((i) => inicial(i.data.termo)))];
         <dl>
           {itens.filter((i) => inicial(i.data.termo) === l).map((i) => (
             <div class="qp-verbete" data-area={slugDaArea(i.data.area)} data-busca={`${i.data.termo} ${i.data.sigla ?? ''}`.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase()}>
-              <dt><a href={`/glossario/${i.id}`}>{i.data.termo}</a>{i.data.sigla && <abbr> ({i.data.sigla})</abbr>} <small>{i.data.area}</small></dt>
+              <dt><a href={`/glossario/${i.id}/`}>{i.data.termo}</a>{i.data.sigla && <abbr> ({i.data.sigla})</abbr>} <small>{i.data.area}</small></dt>
               <dd>{i.data.definicao}</dd>
             </div>
           ))}

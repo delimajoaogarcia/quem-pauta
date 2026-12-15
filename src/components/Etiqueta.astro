@@ -5,7 +5,7 @@ import { slugDoPoder, slugDaRegiao } from '../lib';
 const { poder, regiao, link = true } = Astro.props;
 const rotulo = regiao ?? poder;
 const slug = regiao ? slugDaRegiao(regiao) : slugDoPoder(poder);
-const href = regiao ? `/notas-verbais/regiao/${slug}` : `/avulsos/poder/${slug}`;
+const href = regiao ? `/notas-verbais/regiao/${slug}/` : `/avulsos/poder/${slug}/`;
 ---
 {slug && <span class="qp-etiqueta">{link
   ? <a class="qp-poder" href={href}>{rotulo}</a>
