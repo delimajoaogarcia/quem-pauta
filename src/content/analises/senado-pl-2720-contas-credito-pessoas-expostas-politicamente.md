@@ -1,27 +1,33 @@
 ---
-titulo: "Senado pauta PL 2.720 sobre recusa de conta e crédito a pessoas expostas politicamente"
-destaque: "Senado"
-resumo: "O Senado pautou para 15 de dezembro o PL 2.720/2023, que proíbe negar conta ou crédito a alguém só pelo cargo que ocupa. O relator propõe retirar a pena de prisão e dar ao cliente o direito de recorrer no próprio banco."
+titulo: >-
+  Senado pauta PL 2.720 sobre recusa de conta e crédito a pessoas expostas
+  politicamente
+destaque: Senado
+resumo: >-
+  O Senado pautou para 15 de dezembro o PL 2.720/2023, que proíbe negar conta ou
+  crédito a alguém só pelo cargo que ocupa. O relator propõe retirar a pena de
+  prisão e dar ao cliente o direito de recorrer no próprio banco.
+imagem: /imagens/textos/banco-central-logo.jpg
+credito_imagem: "Foto: Marcello Casal Jr./Agência Brasil"
+descricao_imagem: Símbolo do Banco Central na fachada da sede em Brasília
 editoria: Análise
 poder: Legislativo
 data: 2026-12-15T07:05
-rascunho: true
-imagem: /imagens/textos/banco-central-logo.jpg
-credito_imagem: 'Foto: Marcello Casal Jr./Agência Brasil'
-descricao_imagem: 'Símbolo do Banco Central na fachada da sede em Brasília'
+atualizado: 2026-12-15
 fontes:
-  - nome: "Senado, projeto, requerimento de urgência e Ordem do Dia"
-    url: "https://www25.senado.leg.br/web/atividade/materias/-/materia/158351"
-  - nome: "Senado, relatório de Cid Gomes e substitutivo, arts. 2º a 6º"
-    url: "https://legis.senado.gov.br/sdleg-getter/documento/download/1f811cb5-d7b5-45e6-a78f-ef35f25dd137?disposition=inline&rendition_principal=S&ts=1797214595364"
-  - nome: "Agência Senado, pauta de 15 de dezembro e diferenças entre os textos"
-    url: "https://www12.senado.leg.br/noticias/materias/2026/12/14/plenario-vota-na-terca-sancao-a-bancos-que-recusarem-contas-de-politicos"
-  - nome: "Senado, Regimento Interno, art. 48, VI"
-    url: "https://legis.senado.leg.br/norma/563958/publicacao/16433779"
-  - nome: "Senado, sessão presidida por Davi Alcolumbre"
-    url: "https://legis.senado.leg.br/escriba-servicosweb/sessao/pdf/603105"
-  - nome: "Constituição Federal, arts. 47 e 65"
-    url: "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+  - nome: Senado, projeto, requerimento de urgência e Ordem do Dia
+    url: https://www25.senado.leg.br/web/atividade/materias/-/materia/158351
+  - nome: Senado, relatório de Cid Gomes e substitutivo, arts. 2º a 6º
+    url: https://legis.senado.gov.br/sdleg-getter/documento/download/1f811cb5-d7b5-45e6-a78f-ef35f25dd137?disposition=inline&rendition_principal=S&ts=1797214595364
+  - nome: Agência Senado, pauta de 15 de dezembro e diferenças entre os textos
+    url: https://www12.senado.leg.br/noticias/materias/2026/12/14/plenario-vota-na-terca-sancao-a-bancos-que-recusarem-contas-de-politicos
+  - nome: Senado, Regimento Interno, art. 48, VI
+    url: https://legis.senado.leg.br/norma/563958/publicacao/16433779
+  - nome: Senado, sessão presidida por Davi Alcolumbre
+    url: https://legis.senado.leg.br/escriba-servicosweb/sessao/pdf/603105
+  - nome: Constituição Federal, arts. 47 e 65
+    url: https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm
+rascunho: false
 ---
 Um banco que negasse crédito a um vereador teria cinco dias úteis para explicar a decisão por escrito. Poderia levar em conta o risco de emprestar dinheiro àquele cliente. O mandato, sozinho, não serviria de justificativa. É o que propõe o senador Cid Gomes (PSB-CE) para o [projeto de lei](https://quempauta.com.br/glossario/projeto-de-lei/) (PL) 2.720/2023.
 
