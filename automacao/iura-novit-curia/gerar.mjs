@@ -30,7 +30,10 @@ const AQUI = path.dirname(fileURLToPath(import.meta.url));
 const RAIZ = path.resolve(AQUI, '../..');
 const PASTA_TEXTOS = path.join(RAIZ, 'src/content/iura');
 const MODO = process.env.MODO ?? 'gerar';
-const MODELO = 'claude-fable-5-2';
+// Dias (horário de Brasília) em que o Opus é excepcionalmente o modelo principal, a pedido de João
+const DIAS_COM_OPUS = ['2026-12-15'];
+const HOJE_BRASILIA = new Date(Date.now() - 3 * 3600e3).toISOString().slice(0, 10);
+const MODELO = DIAS_COM_OPUS.includes(HOJE_BRASILIA) ? 'claude-opus-5-5' : 'claude-fable-5-2';
 // Se o Fable devolver resposta vazia ou JSON inválido, tenta de novo uma vez e depois passa ao Opus
 const MODELO_RESERVA = 'claude-opus-5-5';
 const TENTATIVAS = [MODELO, MODELO, MODELO_RESERVA];
