@@ -1,5 +1,5 @@
 ---
-titulo: Carney rejeita acordo ruim com os EUA, propõe conselho para IA e acelera negociações com o Brasil
+titulo: Carney rejeita mau acordo com EUA e acelera negociações com o Brasil
 destaque: negociações com o Brasil
 resumo: >-
   No G20, o primeiro-ministro canadense disse que ainda faltam rodadas de
