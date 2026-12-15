@@ -1,33 +1,39 @@
 ---
-titulo: "Congresso retira da Constituição a livre escolha do DF para processar a União"
-destaque: "Congresso"
-resumo: "O Congresso retirou, com a EC 143, a opção de processar a União no Distrito Federal sem vínculo com a causa. A mudança já constava da PEC do ajuste fiscal. O Código de Processo Civil ainda prevê a escolha do DF."
+titulo: Congresso retira da Constituição a livre escolha do DF para processar a União
+destaque: Congresso
+resumo: >-
+  O Congresso retirou, com a EC 143, a opção de processar a União no Distrito
+  Federal sem vínculo com a causa. A mudança já constava da PEC do ajuste
+  fiscal. O Código de Processo Civil ainda prevê a escolha do DF.
+imagem: /imagens/textos/promulgacao-ec-ajuste-fiscal.jpg
+credito_imagem: "Foto: Waldemir Barreto/Agência Senado"
+descricao_imagem: >-
+  Parlamentares exibem o texto de uma emenda constitucional na Mesa do Congresso
+  Nacional
 editoria: Análise
 poder: Legislativo
 data: 2026-12-15T07:10
-rascunho: true
-imagem: /imagens/textos/promulgacao-ec-ajuste-fiscal.jpg
-credito_imagem: 'Foto: Waldemir Barreto/Agência Senado'
-descricao_imagem: 'Parlamentares exibem o texto de uma emenda constitucional na Mesa do Congresso Nacional'
+atualizado: 2026-12-15
 fontes:
-  - nome: "Planalto, EC 143, arts. 1º e 9º"
-    url: "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm"
-  - nome: "Constituição Federal, art. 109, § 2º, redações anterior e atual"
-    url: "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
-  - nome: "Senado, proposta inicial e justificação, pp. 6 e 19 a 22"
-    url: "https://legis.senado.gov.br/sdleg-getter/documento/download/6aebea91-9b5a-4fda-b34d-5ebd1ff7724f?disposition=inline&ts=1797280777469"
-  - nome: "Senado, relatório de Camilo Santana, pp. 3 e 22"
-    url: "https://legis.senado.gov.br/sdleg-getter/documento/download/9a21bec8-01f9-4c23-95a7-c7ce1095877a?disposition=inline&rendition_principal=S&ts=1797280779739"
-  - nome: "Senado, PEC 26/2026, autoria e votações"
-    url: "https://www25.senado.leg.br/web/atividade/materias/-/materia/176820"
-  - nome: "Câmara, PEC 26/2026, preferência e votação"
-    url: "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664325"
-  - nome: "Justiça Federal do Distrito Federal, alcance da mudança"
-    url: "https://www.trf1.jus.br/sjdf/noticias/aprovada-pec-que-altera-competencia-territorial-da-justica-federal-no-distrito-federal-"
-  - nome: "Código de Processo Civil, arts. 43 e 51"
-    url: "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm"
-  - nome: "STF, tese do Tema 374, RE 627.709"
-    url: "https://portal.stf.jus.br/jurisprudenciaRepercussao/verAndamentoProcesso.asp?classeProcesso=RE&incidente=3924696&numeroProcesso=627709&numeroTema=374"
+  - nome: Planalto, EC 143, arts. 1º e 9º
+    url: https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm
+  - nome: Constituição Federal, art. 109, § 2º, redações anterior e atual
+    url: https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm
+  - nome: Senado, proposta inicial e justificação, pp. 6 e 19 a 22
+    url: https://legis.senado.gov.br/sdleg-getter/documento/download/6aebea91-9b5a-4fda-b34d-5ebd1ff7724f?disposition=inline&ts=1797280777469
+  - nome: Senado, relatório de Camilo Santana, pp. 3 e 22
+    url: https://legis.senado.gov.br/sdleg-getter/documento/download/9a21bec8-01f9-4c23-95a7-c7ce1095877a?disposition=inline&rendition_principal=S&ts=1797280779739
+  - nome: Senado, PEC 26/2026, autoria e votações
+    url: https://www25.senado.leg.br/web/atividade/materias/-/materia/176820
+  - nome: Câmara, PEC 26/2026, preferência e votação
+    url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2664325
+  - nome: Justiça Federal do Distrito Federal, alcance da mudança
+    url: https://www.trf1.jus.br/sjdf/noticias/aprovada-pec-que-altera-competencia-territorial-da-justica-federal-no-distrito-federal-
+  - nome: Código de Processo Civil, arts. 43 e 51
+    url: https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm
+  - nome: STF, tese do Tema 374, RE 627.709
+    url: https://portal.stf.jus.br/jurisprudenciaRepercussao/verAndamentoProcesso.asp?classeProcesso=RE&incidente=3924696&numeroProcesso=627709&numeroTema=374
+rascunho: false
 ---
 Até 12 de dezembro, uma pessoa domiciliada em Belo Horizonte podia escolher Brasília para processar a União mesmo que todos os fatos da causa tivessem ocorrido em Minas Gerais. Desde o dia 13, para levar a ação à [Justiça Federal](https://quempauta.com.br/glossario/justica-federal/) do Distrito Federal, é preciso apontar qual vínculo da causa ou do autor com o DF justifica a escolha.
 
