@@ -1,5 +1,5 @@
 ---
-titulo: Carney rejeita mau acordo com EUA e acelera negociações com o Brasil
+titulo: Carney rejeita mau acordo com os EUA e acelera negociações com o Brasil
 destaque: negociações com o Brasil
 resumo: >-
   No G20, o primeiro-ministro canadense disse que ainda faltam rodadas de
@@ -36,9 +36,11 @@ fontes:
       Folha de S.Paulo, abertura das negociações e possível extensão do acordo
       ao Mercosul (15 de dezembro de 2026)
     url: https://www1.folha.uol.com.br/mundo/2026/12/brasil-e-canada-anunciam-abertura-de-negociacoes-para-acordo-comercial.shtml
-  - nome: Casa Branca, fotografia de Daniel Torok no Salão Oval (6 de maio de 2025), via Wikimedia Commons
+  - nome: >-
+      Casa Branca, fotografia de Daniel Torok no Salão Oval (6 de maio de 2025),
+      via Wikimedia Commons
     url: https://commons.wikimedia.org/wiki/File:President_Donald_Trump_meets_with_Canadian_Prime_Minister_Mark_Carney_in_the_Oval_Office_(54502217369).jpg
-rascunho: true
+rascunho: false
 ---
 Uma peça de automóvel pode cruzar várias vezes a fronteira entre o Canadá e os Estados Unidos antes que o carro saia da fábrica. Foi o custo de uma tarifa mais alta para as montadoras do outro lado da fronteira que o primeiro-ministro canadense, **Mark Carney**, invocou em 15 de dezembro de 2026, na cúpula do G20, em Miami.
 
