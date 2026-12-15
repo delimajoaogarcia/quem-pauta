@@ -15,7 +15,7 @@ const { Content } = await render(item);
 ---
 <Base titulo={a.titulo} descricao={a.resumo} imagem={imagemDe('decisis', item.id)} artigo={{ secao: 'Stare decisis', publicado: a.data, atualizado: a.atualizado }}>
   <article class="qp-artigo">
-    <div class="qp-chapeu"><a href="/stare-decisis"><em>Stare decisis</em></a> · <span class="qp-etiqueta"><a class="qp-poder" href={`/stare-decisis/tribunal/${t?.slug}`}>{a.tribunal}</a></span></div>
+    <div class="qp-chapeu"><a href="/stare-decisis/"><em>Stare decisis</em></a> · <span class="qp-etiqueta"><a class="qp-poder" href={`/stare-decisis/tribunal/${t?.slug}/`}>{a.tribunal}</a></span></div>
     <Titulo texto={a.titulo} />
     <p class="qp-texto" style="font-size:19px">{a.resumo}</p>
     <div class="qp-meta">{[a.publicacao && a.edicao ? `${a.publicacao} nº ${a.edicao}` : a.publicacao, a.periodo].filter(Boolean).join(' · ')}{(a.publicacao || a.periodo) && ' · '}Publicado em {dataBR(a.data)}{a.atualizado && ` · atualizado em ${dataBR(a.atualizado)}`}</div>

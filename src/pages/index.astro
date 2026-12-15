@@ -47,24 +47,24 @@ const [novo, ...outros] = videos;
     <div class="qp-principal">
       {novo && (
         <section class="qp-abre">
-          <div class="qp-chapeu"><a href="/vista">Pedido de vista</a> · {playerDe(novo.data) ? <>Vídeo{novo.data.duracao && ` · ${novo.data.duracao}`}</> : 'Vídeo em breve'}</div>
+          <div class="qp-chapeu"><a href="/vista/">Pedido de vista</a> · {playerDe(novo.data) ? <>Vídeo{novo.data.duracao && ` · ${novo.data.duracao}`}</> : 'Vídeo em breve'}</div>
           <Titulo texto={novo.data.titulo} destaque={novo.data.titulo.split(' ').slice(-2).join(' ')} />
           {novo.data.resumo && <p class="qp-texto">{novo.data.resumo}</p>}
           <div class="qp-acoes">
-            <a class="qp-btn" href={`/vista/${novo.id}`}>{playerDe(novo.data) ? '▶ Assistir ao vídeo' : 'Saiba mais'}</a>
+            <a class="qp-btn" href={`/vista/${novo.id}/`}>{playerDe(novo.data) ? '▶ Assistir ao vídeo' : 'Saiba mais'}</a>
           </div>
         </section>
       )}
 
       <section class="qp-secao">
-        <header><div><h2>Distribuição de avulsos</h2><p class="qp-secao-desc">{DESCRICOES['/avulsos']}</p></div><a href="/avulsos">Todos os textos</a></header>
+        <header><div><h2>Distribuição de avulsos</h2><p class="qp-secao-desc">{DESCRICOES['/avulsos']}</p></div><a href="/avulsos/">Todos os textos</a></header>
         <div class="qp-grade qp-grade-home qp-avulsos-home">
           {colunas.map(({ destaque, manchetes }) => (
             <div class="qp-poder-home" role="group" aria-label={destaque.data.poder}>
               <CartaoAnalise item={destaque} />
               {manchetes.map((a) => (
                 <div class="qp-manchete">
-                  <h3><a href={`/avulsos/${a.id}`}>{a.data.titulo}</a></h3>
+                  <h3><a href={`/avulsos/${a.id}/`}>{a.data.titulo}</a></h3>
                   <p>{a.data.atualizado ? `Atualizado em ${dataBR(a.data.atualizado)}` : dataBR(a.data.data)}</p>
                 </div>
               ))}
@@ -76,23 +76,23 @@ const [novo, ...outros] = videos;
 
     {obiter[0] && (
       <aside class="qp-obiter" aria-label="Obiter dictum">
-        <div class="qp-chapeu"><a href="/obiter-dictum"><em>Obiter dictum</em></a> · Colunas e ensaios</div>
+        <div class="qp-chapeu"><a href="/obiter-dictum/"><em>Obiter dictum</em></a> · Colunas e ensaios</div>
         {obiter[0].data.imagem && (
-          <a class="qp-obiter-figura" href={`/obiter-dictum/${obiter[0].id}`} tabindex="-1" aria-hidden="true">
+          <a class="qp-obiter-figura" href={`/obiter-dictum/${obiter[0].id}/`} tabindex="-1" aria-hidden="true">
             <img src={obiter[0].data.imagem} alt="" width="1600" height="900" loading="lazy" />
           </a>
         )}
-        <a class="qp-obiter-link" href={`/obiter-dictum/${obiter[0].id}`}>
+        <a class="qp-obiter-link" href={`/obiter-dictum/${obiter[0].id}/`}>
           <Titulo texto={obiter[0].data.titulo} destaque={obiter[0].data.destaque} nivel="h2" />
         </a>
         <p class="qp-texto">{obiter[0].data.resumo}</p>
         <p class="qp-obiter-assina">João Pedro Carvalho Garcia de Lima · {dataBR(obiter[0].data.data)}</p>
-        <a class="qp-obiter-mais" href={`/obiter-dictum/${obiter[0].id}`}>Ler a coluna</a>
+        <a class="qp-obiter-mais" href={`/obiter-dictum/${obiter[0].id}/`}>Ler a coluna</a>
         {obiter.length > 1 && (
           <div class="qp-anteriores">
             <h3>Colunas anteriores</h3>
             {obiter.slice(1, 3).map((coluna) => (
-              <a href={`/obiter-dictum/${coluna.id}`}>
+              <a href={`/obiter-dictum/${coluna.id}/`}>
                 {coluna.data.imagem && <img src={coluna.data.imagem} alt="" width="640" height="360" loading="lazy" />}
                 <span>{coluna.data.titulo}</span>
                 <small>{dataBR(coluna.data.data)}</small>
@@ -108,19 +108,19 @@ const [novo, ...outros] = videos;
 
   {notas.length > 0 && (
     <section class="qp-secao">
-      <header><div><h2>Notas verbais</h2><p class="qp-secao-desc">{DESCRICOES['/notas-verbais']}</p></div><a href="/notas-verbais">Todas as notas</a></header>
+      <header><div><h2>Notas verbais</h2><p class="qp-secao-desc">{DESCRICOES['/notas-verbais']}</p></div><a href="/notas-verbais/">Todas as notas</a></header>
       <div class="qp-grade qp-grade-home">{notas.slice(0, 3).map((a) => <CartaoAnalise item={a} base="/notas-verbais" />)}</div>
     </section>
   )}
 
   {decisis.length > 0 && (
     <section class="qp-secao">
-      <header><div><h2><em>Stare decisis</em></h2><p class="qp-secao-desc">{DESCRICOES['/stare-decisis']}</p></div><a href="/stare-decisis">Todos os informativos</a></header>
+      <header><div><h2><em>Stare decisis</em></h2><p class="qp-secao-desc">{DESCRICOES['/stare-decisis']}</p></div><a href="/stare-decisis/">Todos os informativos</a></header>
       <div class="qp-grade qp-grade-home">{decisis.slice(0, 3).map((item) => (
         <article class="qp-card">
-          {item.data.imagem && <a class="qp-card-foto" href={`/stare-decisis/${item.id}`} tabindex="-1" aria-hidden="true"><img src={item.data.imagem} alt="" width="640" height="360" loading="lazy" /></a>}
-          <small><span class="qp-etiqueta"><a class="qp-poder" href={`/stare-decisis/tribunal/${item.data.tribunal.toLowerCase()}`}>{item.data.tribunal}</a></span></small>
-          <a href={`/stare-decisis/${item.id}`}><h3>{item.data.titulo}</h3></a>
+          {item.data.imagem && <a class="qp-card-foto" href={`/stare-decisis/${item.id}/`} tabindex="-1" aria-hidden="true"><img src={item.data.imagem} alt="" width="640" height="360" loading="lazy" /></a>}
+          <small><span class="qp-etiqueta"><a class="qp-poder" href={`/stare-decisis/tribunal/${item.data.tribunal.toLowerCase()}/`}>{item.data.tribunal}</a></span></small>
+          <a href={`/stare-decisis/${item.id}/`}><h3>{item.data.titulo}</h3></a>
           <p>{item.data.atualizado ? `Atualizado em ${dataBR(item.data.atualizado)}` : dataBR(item.data.data)}</p>
         </article>
       ))}</div>
@@ -129,12 +129,12 @@ const [novo, ...outros] = videos;
 
   {iura.length > 0 && (
     <section class="qp-secao">
-      <header><div><h2><em>Iura Novit Curia</em></h2><p class="qp-secao-desc">{DESCRICOES['/iura-novit-curia']}</p></div><a href="/iura-novit-curia">Todas as edições</a></header>
+      <header><div><h2><em>Iura Novit Curia</em></h2><p class="qp-secao-desc">{DESCRICOES['/iura-novit-curia']}</p></div><a href="/iura-novit-curia/">Todas as edições</a></header>
       <div class="qp-grade qp-grade-home">{iura.slice(0, 3).map((item) => (
         <article class="qp-card">
-          {item.data.imagem && <a class="qp-card-foto" href={`/iura-novit-curia/${item.id}`} tabindex="-1" aria-hidden="true"><img src={item.data.imagem} alt="" width="640" height="360" loading="lazy" /></a>}
+          {item.data.imagem && <a class="qp-card-foto" href={`/iura-novit-curia/${item.id}/`} tabindex="-1" aria-hidden="true"><img src={item.data.imagem} alt="" width="640" height="360" loading="lazy" /></a>}
           <small><span class="qp-etiqueta">{item.data.edicao ?? 'DOU'}</span></small>
-          <a href={`/iura-novit-curia/${item.id}`}><h3>{item.data.titulo}</h3></a>
+          <a href={`/iura-novit-curia/${item.id}/`}><h3>{item.data.titulo}</h3></a>
           <p>{item.data.atualizado ? `Atualizado em ${dataBR(item.data.atualizado)}` : dataBR(item.data.data)}</p>
         </article>
       ))}</div>
@@ -143,7 +143,7 @@ const [novo, ...outros] = videos;
 
   {outros.length > 0 && (
     <section class="qp-secao">
-      <header><div><h2>Pedido de vista</h2><p class="qp-secao-desc">{DESCRICOES['/vista']}</p></div><a href="/vista">Todos os vídeos</a></header>
+      <header><div><h2>Pedido de vista</h2><p class="qp-secao-desc">{DESCRICOES['/vista']}</p></div><a href="/vista/">Todos os vídeos</a></header>
       <div class="qp-grade qp-grade-home">{outros.slice(0, 3).map((v) => <CartaoVideo video={v} />)}</div>
     </section>
   )}

@@ -9,8 +9,8 @@ const { itens, atual } = Astro.props; // atual: slug do Poder ou undefined
   <h1>Distribuição de <span class="qp-pauta">avulsos</span></h1>
   <p class="qp-texto">No Congresso, o avulso é a cópia de uma proposta distribuída para quem vai votar. Aqui são os nossos textos: o que está em pauta, quem colocou e o que fica de fora, com as fontes no fim.</p>
   <nav class="qp-filtro" aria-label="Filtrar por Poder">
-    <a href="/avulsos" aria-current={!atual ? 'page' : undefined}>Todos</a>
-    {PODERES.map((p) => <a href={`/avulsos/poder/${p.slug}`} aria-current={atual === p.slug ? 'page' : undefined}>{p.nome}</a>)}
+    <a href="/avulsos/" aria-current={!atual ? 'page' : undefined}>Todos</a>
+    {PODERES.map((p) => <a href={`/avulsos/poder/${p.slug}/`} aria-current={atual === p.slug ? 'page' : undefined}>{p.nome}</a>)}
   </nav>
 </section>
 {itens.length

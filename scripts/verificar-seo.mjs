@@ -9,9 +9,11 @@ assert.equal(urls.length,new Set(urls).size);
 assert.match(ler('busca/index.html'), /noindex/);
 assert(!urls.some(u=>/\/(busca|vista|videos|analises)\/|\/tribunal\/tse\//.test(u)));
 const caminhos = new Set(urls.map(u=>new URL(u).pathname));
+let comMencoes = 0;
 for (const u of urls) {
   assert(u.startsWith(site+'/') && u.endsWith('/'),u);
   const html = ler(u.slice(site.length+1)+'index.html');
+  if (u.includes('/glossario/') && html.includes('>Na pauta</h2>')) comMencoes++;
   assert(html.includes('rel="canonical" href="'+u+'"'),u+' canonical');
   assert(html.includes('property="og:url" content="'+u+'"'),u+' og:url');
   assert(!html.includes('content="noindex'),u);
@@ -27,4 +29,5 @@ assert.match(ler('glossario/ministerio/index.html'),/DefinedTerm/);
 assert.match(ler('glossario/index.html'),/DefinedTermSet/);
 assert.match(ler('autor/joao-pedro-carvalho-garcia-de-lima/index.html'),/ProfilePage/);
 assert.match(ler('_redirects'),/\/glossario\/ministerio \/glossario\/ministerio\/ 301/);
+console.log('Verbetes com leituras relacionadas:',comMencoes);
 console.log('Verificação concluída:',urls.length,'URLs');

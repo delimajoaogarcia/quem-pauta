@@ -73,7 +73,7 @@ const ld = artigo ? {
   <meta name="description" content={descricao} />
   <!-- Libera o Google a mostrar a imagem em tamanho grande (Discover) e trechos completos -->
   <meta name="robots" content={Astro.props.noindex ? "noindex, follow" : "max-image-preview:large, max-snippet:-1, max-video-preview:-1"} />
-  <link rel="canonical" href={canonical} />
+  {!Astro.props.noindex && <link rel="canonical" href={canonical} />}
   <!-- Ícone quadrado em PNG: o Google usa ele ao lado do link na busca (mínimo 48x48) -->
   <link rel="icon" href="/favicon.ico" sizes="48x48" />
   <link rel="icon" href="/icone-192.png" sizes="192x192" type="image/png" />
