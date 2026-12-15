@@ -1,25 +1,31 @@
 ---
-titulo: "Fachin pauta no CNJ a criação de um painel nacional de processos estruturais"
-destaque: "Fachin pauta"
-resumo: "O CNJ tem na pauta de 15 de dezembro uma proposta para acompanhar processos que exigem mudanças em políticas públicas e serviços. O relator é o conselheiro Ilan Presser. A sessão começa às 10h."
+titulo: Fachin pauta no CNJ a criação de um painel nacional de processos estruturais
+destaque: Fachin pauta
+resumo: >-
+  O CNJ tem na pauta de 15 de dezembro uma proposta para acompanhar processos
+  que exigem mudanças em políticas públicas e serviços. O relator é o
+  conselheiro Ilan Presser. A sessão começa às 10h.
 imagem: /imagens/textos/cnj-fachada.jpg
-credito_imagem: 'Foto: Rafa Neddermeyer/Agência Brasil'
-descricao_imagem: 'Prédio do Conselho Nacional de Justiça, em Brasília'
+credito_imagem: "Foto: Rafa Neddermeyer/Agência Brasil"
+descricao_imagem: Prédio do Conselho Nacional de Justiça, em Brasília
 editoria: Análise
 poder: Judiciário
 data: 2026-12-15T09:30
+atualizado: 2026-12-15
 fontes:
-  - nome: "CNJ, pauta da 20ª sessão ordinária de 2026, item 2"
+  - nome: CNJ, pauta da 20ª sessão ordinária de 2026, item 2
     url: https://www.cnj.jus.br/pauta-de-julgamentos-de-15-de-dezembro-de-2026-20a-sessao-ordinaria-de-2026/
-  - nome: "CNJ, políticas judiciárias na pauta de 15 de dezembro (11 de dezembro de 2026)"
+  - nome: >-
+      CNJ, políticas judiciárias na pauta de 15 de dezembro (11 de dezembro de
+      2026)
     url: https://www.cnj.jus.br/politicas-judiciarias-entram-na-pauta-da-20a-sessao-ordinaria-do-cnj/
-  - nome: "CNJ, Recomendação 163, de 16 de junho de 2025, arts. 5º a 7º"
+  - nome: CNJ, Recomendação 163, de 16 de junho de 2025, arts. 5º a 7º
     url: https://atos.cnj.jus.br/atos/detalhar/6200
-  - nome: "CNJ, plano Pena Justa, monitoramento das metas estaduais e distritais"
+  - nome: CNJ, plano Pena Justa, monitoramento das metas estaduais e distritais
     url: https://www.cnj.jus.br/sistema-carcerario/plano-pena-justa/perguntas-frequentes-sobre-o-pena-justa/
-  - nome: "STF, homologação dos planos estaduais para o sistema prisional"
+  - nome: STF, homologação dos planos estaduais para o sistema prisional
     url: https://noticias.stf.jus.br/postsnoticias/stf-homologa-planos-estaduais-contra-violacoes-de-direitos-no-sistema-prisional
-rascunho: true
+rascunho: false
 ---
 O [Conselho Nacional de Justiça](https://quempauta.com.br/glossario/conselho-nacional-de-justica/) (CNJ) incluiu na pauta desta terça-feira, 15 de dezembro de 2026, a criação de um painel nacional de **processos estruturais**. São ações em que, para cumprir uma decisão judicial, várias instituições precisam mudar a forma como prestam um serviço ou executam uma política pública. É o caso da ação que levou a União e os estados a elaborar planos para enfrentar as violações de direitos nas prisões brasileiras.
 
