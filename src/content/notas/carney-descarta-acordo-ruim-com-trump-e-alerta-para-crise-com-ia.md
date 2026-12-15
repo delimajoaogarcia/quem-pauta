@@ -1,8 +1,6 @@
 ---
-titulo: >-
-  Carney descarta acordo ruim com Trump e alerta para o risco de uma crise com a
-  IA
-destaque: Carney descarta acordo
+titulo: Carney rejeita acordo ruim com os EUA, propõe conselho para IA e acelera negociações com o Brasil
+destaque: negociações com o Brasil
 resumo: >-
   No G20, o primeiro-ministro canadense disse que ainda faltam rodadas de
   negociação com os Estados Unidos. Para enfrentar os riscos da inteligência
