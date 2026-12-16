@@ -1,0 +1,32 @@
+# Relógio do Iura Novit Curia no Cloudflare
+
+O agendamento do GitHub Actions atrasa (em 15 e 16/12/2026, até 17 horas). Este Worker dispara a
+rotina às 10h (segunda a sexta) e às 20h (todos os dias), horário de Brasília, pela API do GitHub.
+Os agendamentos do próprio GitHub continuam no workflow como reserva: quando chegam atrasados e o
+texto do dia já existe, só procuram edição extra.
+
+## Instalação (uma vez)
+
+1. **Token do GitHub.** Em github.com › Settings › Developer settings › Personal access tokens ›
+   Fine-grained tokens › Generate new token:
+   - Repository access: *Only select repositories* › `quem-pauta`.
+   - Permissions › Repository permissions › **Actions: Read and write** (o resto fica sem acesso).
+   - Validade: até 1 ano. Anote a data para renovar.
+2. **Worker.** No painel do Cloudflare: Workers & Pages › Create › Worker › nome
+   `iura-novit-curia-cron` › Deploy. Depois, Edit code: apague o exemplo, cole o conteúdo de
+   `worker.js` e clique em Deploy.
+3. **Segredo.** No Worker: Settings › Variables and Secrets › Add › tipo *Secret*, nome
+   `GITHUB_TOKEN`, valor = o token do passo 1.
+4. **Horários.** No Worker: Settings › Trigger Events › Add › Cron Triggers. Crie dois:
+   `0 13 * * MON-FRI` e `0 23 * * *`.
+5. **Teste.** Em Settings › Trigger Events, use o botão de testar o cron (ou espere o próximo
+   horário) e confira em github.com/delimajoaogarcia/quem-pauta/actions se apareceu uma rodada
+   "Iura Novit Curia" disparada por workflow_dispatch.
+
+Quem preferir linha de comando pode, nesta pasta, rodar `npx wrangler deploy` e
+`npx wrangler secret put GITHUB_TOKEN`: o `wrangler.jsonc` já traz os dois horários.
+
+## Quando o token vencer
+
+O GitHub avisa por e-mail. Gere outro igual ao do passo 1 e troque o segredo `GITHUB_TOKEN`
+no Worker. Se o Worker falhar, o erro aparece em Workers › iura-novit-curia-cron › Logs.
