@@ -132,13 +132,6 @@ const [novo, ...outros] = videos;
     </section>
   )}
 
-  {notas.length > 0 && (
-    <section class="qp-secao">
-      <header><div><h2>Notas verbais</h2><p class="qp-secao-desc">{DESCRICOES['/notas-verbais']}</p></div><a href="/notas-verbais/">Todas as notas</a></header>
-      <div class="qp-grade qp-grade-home">{notas.slice(0, 3).map((a) => <CartaoAnalise item={a} base="/notas-verbais" />)}</div>
-    </section>
-  )}
-
   {decisis.length > 0 && (
     <section class="qp-secao">
       <header><div><h2><em>Stare decisis</em></h2><p class="qp-secao-desc">{DESCRICOES['/stare-decisis']}</p></div><a href="/stare-decisis/">Todos os informativos</a></header>
@@ -150,6 +143,13 @@ const [novo, ...outros] = videos;
           <p>{item.data.atualizado ? `Atualizado em ${dataBR(item.data.atualizado)}` : dataBR(item.data.data)}</p>
         </article>
       ))}</div>
+    </section>
+  )}
+
+  {notas.length > 0 && (
+    <section class="qp-secao">
+      <header><div><h2>Notas verbais</h2><p class="qp-secao-desc">{DESCRICOES['/notas-verbais']}</p></div><a href="/notas-verbais/">Todas as notas</a></header>
+      <div class="qp-grade qp-grade-home">{notas.slice(0, 3).map((a) => <CartaoAnalise item={a} base="/notas-verbais" />)}</div>
     </section>
   )}
 
