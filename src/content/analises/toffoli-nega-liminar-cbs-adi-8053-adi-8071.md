@@ -1,5 +1,7 @@
 ---
-titulo: "Toffoli nega liminar e mantém CBS em 1º de janeiro; ADIs 8053 e 8071 vão a referendo"
+titulo: >-
+  Toffoli nega liminar e mantém CBS em 1º de janeiro; ADIs 8053 e 8071 vão a
+  referendo
 destaque: Toffoli nega liminar
 resumo: >-
   O ministro Dias Toffoli, do STF, negou em 16 de dezembro de 2026 a liminar das
@@ -8,30 +10,47 @@ resumo: >-
   Plenário.
 imagem: /imagens/textos/toffoli-sessao-plenaria-stf.jpg
 credito_imagem: "Foto: Rosinei Coutinho/STF"
-descricao_imagem: Ministro Dias Toffoli, de toga, fala ao microfone durante sessão plenária do Supremo Tribunal Federal
+descricao_imagem: >-
+  Ministro Dias Toffoli, de toga, fala ao microfone durante sessão plenária do
+  Supremo Tribunal Federal
 editoria: Análise
 poder: Judiciário
-data: 2026-12-16T09:10
+data: 2026-12-16T12:10
+atualizado: 2026-12-16
 fontes:
-  - nome: STF, decisão do ministro Dias Toffoli nas medidas cautelares das ADIs 8053 e 8071 (16 de dezembro de 2026)
+  - nome: >-
+      STF, decisão do ministro Dias Toffoli nas medidas cautelares das ADIs 8053
+      e 8071 (16 de dezembro de 2026)
     url: https://portal.stf.jus.br/processos/downloadPeca.asp?id=15393158552&ext=.pdf
   - nome: STF, ADI 8053, andamentos do processo
     url: https://portal.stf.jus.br/processos/detalhe.asp?incidente=7761308
   - nome: STF, ADI 8071, andamentos do processo
     url: https://portal.stf.jus.br/processos/detalhe.asp?incidente=7773512
-  - nome: STF, Confederações pedem ao STF adiamento de nova etapa da Reforma Tributária (27 de novembro de 2026)
+  - nome: >-
+      STF, Confederações pedem ao STF adiamento de nova etapa da Reforma
+      Tributária (27 de novembro de 2026)
     url: https://noticias.stf.jus.br/postsnoticias/confederacoes-pedem-ao-stf-adiamento-de-nova-etapa-da-reforma-tributaria/
-  - nome: "STF, Reforma Tributária: setor de serviços pede adiamento da cobrança da CBS (11 de dezembro de 2026)"
+  - nome: >-
+      STF, Reforma Tributária: setor de serviços pede adiamento da cobrança da
+      CBS (11 de dezembro de 2026)
     url: https://noticias.stf.jus.br/postsnoticias/reforma-tributaria-setor-de-servicos-pede-adiamento-da-cobranca-da-cbs/
-  - nome: Agência Senado, Senado fixa em 10,5% a alíquota de referência da CBS, novo tributo, para 2027 (9 de dezembro de 2026)
+  - nome: >-
+      Agência Senado, Senado fixa em 10,5% a alíquota de referência da CBS, novo
+      tributo, para 2027 (9 de dezembro de 2026)
     url: https://www12.senado.leg.br/noticias/materias/2026/12/09/senado-fixa-em-10-5-a-aliquota-de-referencia-da-cbs-novo-tributo-para-2027
-  - nome: STF, Confira os destaques do Plenário Virtual desta semana (11 de dezembro de 2026)
+  - nome: >-
+      STF, Confira os destaques do Plenário Virtual desta semana (11 de dezembro
+      de 2026)
     url: https://noticias.stf.jus.br/postsnoticias/confira-os-destaques-do-plenario-virtual-desta-semana-12/
   - nome: Planalto, Constituição Federal (arts. 150, III, c, e 195, § 6º)
     url: https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm
-  - nome: Planalto, Emenda Constitucional nº 132, de 20 de dezembro de 2023 (ADCT, arts. 125 a 130)
+  - nome: >-
+      Planalto, Emenda Constitucional nº 132, de 20 de dezembro de 2023 (ADCT,
+      arts. 125 a 130)
     url: https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc132.htm
-  - nome: Planalto, Lei Complementar nº 214, de 16 de janeiro de 2025 (arts. 346, 348 e 349)
+  - nome: >-
+      Planalto, Lei Complementar nº 214, de 16 de janeiro de 2025 (arts. 346,
+      348 e 349)
     url: https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm
   - nome: Planalto, Lei nº 9.868, de 10 de novembro de 1999 (Lei das ADIs, art. 10)
     url: https://www.planalto.gov.br/ccivil_03/leis/l9868.htm
