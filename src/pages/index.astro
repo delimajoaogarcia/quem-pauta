@@ -204,6 +204,35 @@ const [novo, ...outros] = videos;
   .qp-indice article { display: grid; grid-template-columns: 24% 1fr; gap: var(--s5); padding: var(--s4) 0; border-bottom: 1px solid var(--rule); }
   .qp-edicao { font: 700 13px/1.5 var(--f-mono); text-transform: uppercase; color: var(--accent); }
   .qp-indice h3 { margin: 0; }
+  /* Capa editorial: coluna vertical à direita, sem alterar a leitura em telas menores. */
+  @media (min-width: 1024px) {
+    .qp-capa:has(> .qp-obiter) {
+      display: grid;
+      grid-template-columns: minmax(0, 72fr) minmax(0, 28fr);
+      gap: var(--s5);
+      align-items: stretch;
+      margin: var(--s6) 0 var(--s7);
+    }
+    .qp-capa:has(> .qp-obiter) .qp-principal { min-width: 0; }
+    .qp-capa:has(> .qp-obiter) .qp-principal > .qp-secao { margin: 0; }
+    .qp-capa:has(> .qp-obiter) .qp-avulsos-home { column-gap: var(--s4); }
+    .qp-capa:has(> .qp-obiter) .qp-manchete > a { flex: 0 0 auto; }
+    .qp-capa:has(> .qp-obiter) .qp-manchete > div { min-width: 0; overflow-wrap: anywhere; }
+    .qp-capa:has(> .qp-obiter) .qp-manchete img { width: clamp(60px, 5.6vw, 76px); }
+    .qp-capa:has(> .qp-obiter) .qp-destaque { overflow-wrap: anywhere; }
+    .qp-capa .qp-obiter, .qp-capa .qp-obiter:has(.qp-obiter-figura) {
+      grid-template-columns: minmax(0, 1fr);
+      align-content: start;
+      align-items: start;
+      gap: var(--s4);
+      padding: var(--s4);
+      min-width: 0;
+    }
+    .qp-capa .qp-obiter .qp-chapeu { line-height: 1.4; }
+    .qp-capa .qp-ensaio :global(h2) { font-size: 28px; }
+    .qp-capa .qp-anteriores { grid-template-columns: minmax(0, 1fr); }
+    .qp-capa .qp-anteriores a { padding: var(--s3) 0; border-top: 1px solid var(--rule); }
+  }
   @media (max-width: 899px) {
     .qp-avulsos-home { grid-template-columns: 1fr; row-gap: var(--s3); }
     .qp-poder-home { display: block; grid-area: auto; margin: 0; }
