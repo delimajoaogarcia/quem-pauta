@@ -45,7 +45,7 @@ fontes:
     url: https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html
   - nome: Congresso Nacional, pauta da sessão conjunta de 17 de dezembro de 2026
     url: https://www.congressonacional.leg.br/sessoes/agenda-do-congresso-nacional/-/pauta/609730
-rascunho: true
+rascunho: false
 ---
 O Senado pode votar nesta quarta-feira, 16 de dezembro de 2026, a [proposta de emenda à Constituição](https://quempauta.com.br/glossario/proposta-de-emenda-a-constituicao/) (PEC) 12/2022, que proíbe a [reeleição](https://quempauta.com.br/glossario/reeleicao/) de presidente da República, governadores e prefeitos. Quem disse isso foi o presidente da Casa, na noite de terça-feira, 15. A proposta está pronta para o Plenário desde maio de 2025.
 
