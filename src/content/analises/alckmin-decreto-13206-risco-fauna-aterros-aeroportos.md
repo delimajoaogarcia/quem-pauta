@@ -5,9 +5,9 @@ titulo: >-
 destaque: Alckmin
 resumo: >-
   O presidente em exercício, Geraldo Alckmin, editou o Decreto 13.206/2026, que
-  proíbe novos aterros a até 5 ou 10 km de aeroportos, conforme o porte. O decreto regulamenta uma lei de 2012 sobre o
-  risco de colisão entre aviões e animais e depende de prefeituras e órgãos
-  ambientais para ser aplicado.
+  proíbe novos aterros a até 5 ou 10 km de aeroportos, conforme o porte. O
+  decreto regulamenta uma lei de 2012 sobre o risco de colisão entre aviões e
+  animais e depende de prefeituras e órgãos ambientais para ser aplicado.
 imagem: /imagens/textos/aeroporto-santos-dumont-embarque.jpg
 credito_imagem: "Foto: Fernando Frazão/Agência Brasil"
 descricao_imagem: >-
@@ -28,7 +28,7 @@ fontes:
     url: https://www.gov.br/portos-e-aeroportos/pt-br/assuntos/noticias/2026/03/presidente-lula-anuncia-tome-franca-como-novo-ministro-de-portos-e-aeroportos
   - nome: Planalto, Ministros e ministras
     url: https://www.gov.br/planalto/pt-br/conheca-a-presidencia/ministros-e-ministras
-rascunho: true
+rascunho: false
 ---
 O vice-presidente Geraldo Alckmin, no exercício do cargo de presidente da República, editou em 15 de dezembro de 2026 o **Decreto 13.206**, que define a que distância de um aeroporto podem funcionar aterros sanitários, abatedouros, curtumes e outras atividades que atraem animais. O [decreto](https://quempauta.com.br/glossario/decreto/) regulamenta a Lei 12.725, de 2012, que trata do risco de colisão entre aeronaves e animais, sobretudo aves, e institui o Programa Nacional de Gerenciamento do Risco da Fauna. Ele saiu no [Diário Oficial da União](https://quempauta.com.br/glossario/diario-oficial-da-uniao/) de 16 de dezembro, catorze anos depois da lei, e vale desde a publicação.
 
