@@ -5,15 +5,15 @@ titulo: >-
 destaque: Alckmin sanciona sem vetos
 resumo: >-
   O vice-presidente Geraldo Alckmin, no exercício da Presidência, sancionou sem
-  vetos a Lei 15.588/2026, que cria a Cide-Digital e eleva a CSLL dos bancos.
-  As duas cobranças começam em 1º de abril de 2027, e o Executivo já pode
-  reduzir a alíquota de 5% da Cide-Digital por ato próprio.
+  vetos a Lei 15.588/2026, que cria a Cide-Digital e eleva a CSLL dos bancos. As
+  duas cobranças começam em 1º de abril de 2027, e o Executivo já pode reduzir a
+  alíquota de 5% da Cide-Digital por ato próprio.
 imagem: /imagens/textos/receita-federal.jpg
 credito_imagem: "Foto: Marcelo Camargo/Agência Brasil"
 descricao_imagem: Placa na fachada de superintendência da Receita Federal
 editoria: Análise
 poder: Executivo
-data: 2026-12-16T12:10
+data: 2026-12-16T12:00
 atualizado: 2026-12-16
 fontes:
   - nome: Planalto, Lei nº 15.588, de 15 de dezembro de 2026
