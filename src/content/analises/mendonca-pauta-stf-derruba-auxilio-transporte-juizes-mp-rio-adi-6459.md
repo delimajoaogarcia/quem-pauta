@@ -1,31 +1,40 @@
 ---
-titulo: "Mendonça pauta e STF derruba auxílio-transporte de juízes e MP do Rio nas ADIs 6459 e 6480"
+titulo: >-
+  Mendonça pauta e STF derruba auxílio-transporte de juízes e MP do Rio nas ADIs
+  6459 e 6480
 destaque: Mendonça pauta
 resumo: >-
   O STF, em julgamento pautado pelo relator, André Mendonça, proibiu o
   auxílio-transporte mensal a juízes e membros do MP do Rio, nas ADIs 6459 e
-  6480. A decisão foi unânime. Quem recebeu de boa-fé não devolve, e os pagamentos cessam
-  no marco fixado pelo tribunal no Tema 966.
+  6480. A decisão foi unânime. Quem recebeu de boa-fé não devolve, e os
+  pagamentos cessam no marco fixado pelo tribunal no Tema 966.
 imagem: /imagens/textos/tjrj-forum-central.jpg
 credito_imagem: "Foto: Diego Carvalho/TJ-RJ"
-descricao_imagem: Fachada do Fórum Central do Tribunal de Justiça do Rio de Janeiro, com o letreiro "Tribunal de Justiça"
+descricao_imagem: >-
+  Fachada do Fórum Central do Tribunal de Justiça do Rio de Janeiro, com o
+  letreiro "Tribunal de Justiça"
 editoria: Análise
 poder: Judiciário
 data: 2026-12-16T09:20
+atualizado: 2026-12-16
 fontes:
   - nome: STF, ADI 6459, andamentos e decisão de julgamento
     url: https://portal.stf.jus.br/processos/detalhe.asp?incidente=5934996
   - nome: STF, ADI 6480, andamentos e decisão de julgamento
     url: https://portal.stf.jus.br/processos/detalhe.asp?incidente=5952992
-  - nome: STF, STF proíbe pagamento de auxílio-transporte a juízes e membros do MP do Rio de Janeiro (15 de dezembro de 2026)
+  - nome: >-
+      STF, STF proíbe pagamento de auxílio-transporte a juízes e membros do MP
+      do Rio de Janeiro (15 de dezembro de 2026)
     url: https://noticias.stf.jus.br/postsnoticias/stf-proibe-pagamento-de-auxilio-transporte-mensal-a-juizes-e-membros-do-mp-do-rio-de-janeiro/
-  - nome: STF, PGR questiona indenização de transporte a membros do Ministério Público do Rio de Janeiro (18 de junho de 2020)
+  - nome: >-
+      STF, PGR questiona indenização de transporte a membros do Ministério
+      Público do Rio de Janeiro (18 de junho de 2020)
     url: https://portal.stf.jus.br/noticias/verNoticiaDetalhe.asp?idConteudo=445833&ori=1
   - nome: Planalto, Constituição Federal (arts. 39, § 4º, 95 e 128)
     url: https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm
   - nome: Planalto, Lei nº 9.868, de 10 de novembro de 1999 (Lei das ADIs, art. 27)
     url: https://www.planalto.gov.br/ccivil_03/leis/l9868.htm
-rascunho: true
+rascunho: false
 ---
 Juízes e membros do Ministério Público do Rio de Janeiro não podem mais receber uma parcela mensal para pagar o trajeto entre a casa e o trabalho. O Supremo Tribunal Federal (STF) decidiu assim, por unanimidade, em duas ações propostas pela [Procuradoria-Geral da República](https://quempauta.com.br/glossario/procuradoria-geral-da-republica/) (PGR) em 2020. O julgamento terminou em 4 de dezembro de 2026, a ata foi publicada em 15 de dezembro e o tribunal divulgou o resultado no mesmo dia.
 
