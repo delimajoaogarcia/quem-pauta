@@ -22,7 +22,7 @@ fontes:
     url: https://www25.senado.leg.br/web/atividade/materias/-/materia/176914
   - nome: Planalto, Constituição Federal (arts. 66, 149 e 150)
     url: https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm
-rascunho: true
+rascunho: false
 ---
 O vice-presidente Geraldo Alckmin, no exercício do cargo de presidente da República, sancionou em 15 de dezembro de 2026 a **Lei 15.588**, que cria a Cide-Digital, uma contribuição de 5% sobre a receita de grandes empresas de serviços digitais, e eleva para 25% a Contribuição Social sobre o Lucro Líquido (CSLL) dos bancos. A lei saiu no [Diário Oficial da União](https://quempauta.com.br/glossario/diario-oficial-da-uniao/) de 16 de dezembro sem nenhum dispositivo vetado. O prazo para [sanção](https://quempauta.com.br/glossario/sancao/) ou [veto](https://quempauta.com.br/glossario/veto/) ia até 4 de janeiro de 2027, como mostrou [texto anterior](https://quempauta.com.br/avulsos/lula-decide-sancao-pl-6155-cide-digital-csll-bancos/) sobre o PL 6.155/2026, que deu origem à lei.
 
