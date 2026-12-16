@@ -1,8 +1,6 @@
 ---
-titulo: >-
-  Decreto 13.207/2026: Alckmin mantém Aldir Blanc aferida até 2026 a entes sem
-  fundo
-destaque: Alckmin
+titulo: "Decreto 13.207/2026: mantém Aldir Blanc aferida até 2026 a entes sem fundo"
+destaque: "Decreto 13.207/2026:"
 resumo: >-
   O vice-presidente Geraldo Alckmin, no exercício da Presidência, editou o
   Decreto 13.207/2026, sobre os repasses da Política Nacional Aldir Blanc.
