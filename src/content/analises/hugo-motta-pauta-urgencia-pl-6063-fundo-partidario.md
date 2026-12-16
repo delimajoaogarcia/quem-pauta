@@ -1,5 +1,5 @@
 ---
-titulo: Hugo Motta pauta urgência do PL 6063, que tira o Fundo Partidário do orçamento do TSE
+titulo: Hugo Motta pauta urgência do PL 6063/2026, que tira o Fundo Partidário do orçamento do TSE
 destaque: Hugo Motta
 resumo: >-
   Hugo Motta mantém na pauta da Câmara de 16 de dezembro de 2026 a urgência do

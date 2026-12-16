@@ -1,5 +1,5 @@
 ---
-titulo: Hugo Motta pauta urgência do PL 2338, da inteligência artificial, sem parecer da comissão
+titulo: Hugo Motta pauta PL 2338/2023, da inteligência artificial, sem parecer da comissão
 destaque: Hugo Motta
 resumo: >-
   Hugo Motta, presidente da Câmara, pôs na pauta de 16 de dezembro de 2026 a
