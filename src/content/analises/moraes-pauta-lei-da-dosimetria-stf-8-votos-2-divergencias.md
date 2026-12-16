@@ -48,7 +48,7 @@ fontes:
     url: https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/L15402.htm
   - nome: Planalto, Lei nº 9.868, de 10 de novembro de 1999 (Lei das ADIs, art. 10)
     url: https://www.planalto.gov.br/ccivil_03/leis/l9868.htm
-rascunho: true
+rascunho: false
 ---
 O Supremo Tribunal Federal (STF) encerrou às 23h59 de terça-feira, 15 de dezembro de 2026, o julgamento das quatro ações contra a **Lei da Dosimetria** (Lei 15.402, de 2026). A lei mudou o cálculo e o cumprimento das penas por crimes contra o Estado Democrático de Direito e alcança os condenados pelos atos de 8 de janeiro de 2023 e pela tentativa de golpe de Estado. O sistema de votação do tribunal registra oito votos pela validade integral da lei e dois divergentes. Na manhã de 16 de dezembro, o andamento do processo ainda não trazia a proclamação do resultado.
 
