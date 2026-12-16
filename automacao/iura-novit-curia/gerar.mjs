@@ -143,10 +143,12 @@ const ESPECIES = [
 // Órgãos com poder regulatório cujos atos normativos interessam à seção
 const REGULADORES = /ag[êe]ncia nacional|ANEEL|ANATEL|ANVISA|ANAC\b|ANTT|ANTAQ|ANCINE|ANPD|Ag[êe]ncia Nacional de Minera|Banco Central|Conselho Monet[áa]rio|Comiss[ãa]o de Valores Mobili[áa]rios|Superintend[êe]ncia de Seguros Privados|Previd[êe]ncia Complementar|Receita Federal|Tesouro Nacional|Conselho Administrativo de Defesa Econ[ôo]mica|Tribunal de Contas da Uni[ãa]o|Conselho Nacional de Justi[çc]a|Conselho Nacional do Minist[ée]rio P[úu]blico|Comit[êe] Gestor do Imposto|CONAMA|Conselho Nacional do Meio Ambiente|CONTRAN/i;
 const TIPOS_NORMATIVOS = /resolu[çc][ãa]o|instru[çc][ãa]o normativa|portaria normativa|delibera[çc][ãa]o|circular|s[úu]mula/i;
-// Rotina de baixo interesse: crédito orçamentário, nomeação, atos individuais
-const ROTINA = /cr[ée]dito (suplementar|especial|extraordin)|abre ao or[çc]amento|nomea|exonera|aposenta|declara de utilidade p[úu]blica|desapropria|concede (a medalha|a ordem)|indulto|transforma cargos|plano de gest[ãa]o anual|autoriza[çc][ãa]o de funcionamento|pesquisa cl[íi]nica|recurso administrativo|conhecer o recurso/i;
+// Rotina e mero expediente (fora do texto e da lista "Também no DOU do dia"): crédito orçamentário,
+// nomeação, atos individuais como extinção ou expedição de outorga a uma empresa e regime especial
+// numa operadora. O foco são atos normativos, de alcance geral.
+const ROTINA = /cr[ée]dito (suplementar|especial|extraordin)|abre ao or[çc]amento|nomea|exonera|aposenta|declara de utilidade p[úu]blica|desapropria|concede (a medalha|a ordem)|indulto|transforma cargos|plano de gest[ãa]o anual|autoriza[çc][ãa]o de funcionamento|pesquisa cl[íi]nica|recurso administrativo|conhecer o recurso|declara(?:r)? extint[ao]|expedir termo de autoriza|em favor d[ao] empresa|regime especial de dire[çc][ãa]o|liquida[çc][ãa]o extrajudicial|cancela(?:r|mento d[oa])? (?:o )?registro/i;
 // Atos individuais de agências (registros, autorizações) e atos internos
-const ROTINA_TIPO = /RESOLU[ÇC][ÃA]O[- ]RE\b|RESOLU[ÇC][ÃA]O AUTORIZATIVA|RESOLU[ÇC][ÃA]O HOMOLOGAT[ÓO]RIA|RESOLU[ÇC][ÃA]O INTERNA|ATO DECLARAT[ÓO]RIO EXECUTIVO|DESPACHO/i;
+const ROTINA_TIPO = /RESOLU[ÇC][ÃA]O[- ]RE\b|RESOLU[ÇC][ÃA]O AUTORIZATIVA|RESOLU[ÇC][ÃA]O HOMOLOGAT[ÓO]RIA|RESOLU[ÇC][ÃA]O INTERNA|RESOLU[ÇC][ÃA]O OPERACIONAL|ATO DECLARAT[ÓO]RIO EXECUTIVO|DESPACHO/i;
 
 function especieDe(ato) {
   const base = `${ato.tipo} ${ato.identifica}`;

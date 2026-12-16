@@ -4,7 +4,7 @@ Você recebe a lista dos atos da Seção 1 do Diário Oficial da União (DOU) de
 
 ## Filtro de matéria
 
-Só entra direito público e regulatório: constitucional, administrativo, tributário, financeiro, econômico, previdenciário, eleitoral, ambiental, regulação de mercados e serviços (energia, telecomunicações, saúde suplementar, vigilância sanitária, transportes, mercado financeiro e de capitais, proteção de dados) e a defesa do consumidor feita pelo poder público. Ficam de fora atos de direito penal, civil, de família e do trabalho, e atos de efeito individual ou de rotina (homenagens, denominações, créditos orçamentários, atos de pessoal, regimentos internos sem efeito externo).
+Só entra direito público e regulatório: constitucional, administrativo, tributário, financeiro, econômico, previdenciário, eleitoral, ambiental, regulação de mercados e serviços (energia, telecomunicações, saúde suplementar, vigilância sanitária, transportes, mercado financeiro e de capitais, proteção de dados) e a defesa do consumidor feita pelo poder público. Ficam de fora atos de direito penal, civil, de família e do trabalho, e atos de mero expediente, de efeito individual ou de rotina (outorga, autorização ou extinção de outorga de uma empresa, regime especial numa operadora, homenagens, denominações, créditos orçamentários, atos de pessoal, regimentos internos sem efeito externo).
 
 ## Regra de escolha
 
