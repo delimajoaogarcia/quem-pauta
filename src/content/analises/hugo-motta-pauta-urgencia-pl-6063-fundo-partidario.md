@@ -1,13 +1,15 @@
 ---
-titulo: Hugo Motta pauta urgência do PL 6063/2026, que tira o Fundo Partidário do orçamento do TSE
-destaque: Hugo Motta
+titulo: >-
+  Hugo Motta pauta urgência do PL 6063/2026, que tira o Fundo Partidário do
+  orçamento do TSE
+destaque: Hugo Motta pauta
 resumo: >-
   Hugo Motta mantém na pauta da Câmara de 16 de dezembro de 2026 a urgência do
   PL 6063/2026, que tira o Fundo Partidário do orçamento do TSE. O projeto leva
-  a verba para a parte do Executivo no Orçamento. Segundo o autor, Augusto Coutinho, líder do
-  Republicanos, o fundo hoje disputa com a Justiça Eleitoral o mesmo limite de
-  gastos; o pedido de urgência já esteve na pauta de nove sessões sem ser
-  votado.
+  a verba para a parte do Executivo no Orçamento. Segundo o autor, Augusto
+  Coutinho, líder do Republicanos, o fundo hoje disputa com a Justiça Eleitoral
+  o mesmo limite de gastos; o pedido de urgência já esteve na pauta de nove
+  sessões sem ser votado.
 imagem: /imagens/textos/camara-plenario-sessao-20261215.jpg
 credito_imagem: "Foto: Thiago Cristino/Câmara dos Deputados"
 descricao_imagem: >-
@@ -16,6 +18,7 @@ descricao_imagem: >-
 editoria: Análise
 poder: Legislativo
 data: 2026-12-16T09:20
+atualizado: 2026-12-16
 fontes:
   - nome: Câmara dos Deputados, pauta do Plenário de 16 de dezembro de 2026
     url: https://www.camara.leg.br/evento-legislativo/85774
@@ -23,9 +26,13 @@ fontes:
     url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2661298
   - nome: Câmara dos Deputados, texto e justificação do PL 6063/2026 (PDF)
     url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3208619&filename=PL%206063/2026
-  - nome: Câmara dos Deputados, REQ 4603/2026, requerimento de urgência para o PL 6063/2026
+  - nome: >-
+      Câmara dos Deputados, REQ 4603/2026, requerimento de urgência para o PL
+      6063/2026
     url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2661355
-  - nome: Planalto, Lei nº 9.096, de 1995, Lei dos Partidos Políticos (arts. 38, 40 e 41-A)
+  - nome: >-
+      Planalto, Lei nº 9.096, de 1995, Lei dos Partidos Políticos (arts. 38, 40
+      e 41-A)
     url: https://www.planalto.gov.br/ccivil_03/leis/l9096.htm
   - nome: Planalto, Lei Complementar nº 200, de 2023 (art. 3º)
     url: https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp200.htm
@@ -50,7 +57,7 @@ fontes:
     url: https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html
   - nome: Congresso Nacional, pauta da sessão conjunta de 17 de dezembro de 2026
     url: https://www.congressonacional.leg.br/sessoes/agenda-do-congresso-nacional/-/pauta/609730
-rascunho: true
+rascunho: false
 ---
 O dinheiro que a União repassa todo ano aos partidos políticos entra hoje no orçamento do Tribunal Superior Eleitoral (TSE). Um projeto apresentado em 2 de dezembro de 2026 muda essa conta de lugar, e o pedido para votá-lo com [urgência](https://quempauta.com.br/glossario/urgencia/), sem passar pelas comissões, está na pauta do Plenário da Câmara dos Deputados desta quarta-feira, 16 de dezembro, às 12h.
 
@@ -70,11 +77,11 @@ O dinheiro que a União repassa todo ano aos partidos políticos entra hoje no o
 - **Augusto Coutinho, autor.** Na justificativa, de dezembro de 2026, ele afirma que o custeio da Justiça Eleitoral e os repasses a partidos "disputam o mesmo espaço fiscal". Diz que a proposta mantém os critérios de cálculo e de divisão do fundo e a distribuição pelo TSE. Na tramitação do projeto, que tem um único andamento, não há posição oficial documentada contra.
 - **Poder Executivo.** Não se manifestou sobre o projeto nas fontes lidas. Em outra discussão, a da Lei de Diretrizes Orçamentárias (LDO) de 2026, o presidente Lula vetou em dezembro de 2025 um reajuste do Fundo Partidário aprovado pelo Congresso, estimado em R$ 160 milhões. Segundo a Agência Senado, o governo argumentou que o aumento reduziria o dinheiro das demais despesas da Justiça Eleitoral. Do lado oposto, o Congresso havia aprovado o reajuste; a agência não informa se o veto foi votado.
 
-Nenhuma manifestação do TSE sobre o projeto foi lida.
+Nenhuma manifestação do TSE sobre o projeto foi lida até o fechamento dessa matéria.
 
 ## O que a lei diz hoje e o que o projeto muda
 
-O **[Fundo Partidário](https://quempauta.com.br/glossario/fundo-partidario/)** é formado por multas eleitorais, doações e verbas do Orçamento da União, e paga a manutenção dos partidos. A Lei dos Partidos Políticos manda dividir 5% do total em partes iguais entre os partidos e 95% conforme os votos de cada um na última eleição para a Câmara. Em 2026, o fundo foi previsto em cerca de R$ 1 bilhão, segundo a Agência Senado.
+O [**Fundo Partidário**](https://quempauta.com.br/glossario/fundo-partidario/) é formado por multas eleitorais, doações e verbas do Orçamento da União, e paga a manutenção dos partidos. A Lei dos Partidos Políticos manda dividir 5% do total em partes iguais entre os partidos e 95% conforme os votos de cada um na última eleição para a Câmara. Em 2026, o fundo foi previsto em cerca de R$ 1 bilhão, segundo a Agência Senado.
 
 O artigo 40 dessa lei determina que a previsão do fundo conste do Orçamento na parte do Poder Judiciário, no TSE. O Tesouro Nacional deposita o dinheiro todo mês numa conta à disposição do tribunal.
 
