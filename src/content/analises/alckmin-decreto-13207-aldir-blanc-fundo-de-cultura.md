@@ -28,7 +28,7 @@ fontes:
     url: https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/l14835.htm
   - nome: Planalto, Lei nº 15.584, de 14 de dezembro de 2026
     url: https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15584.htm
-rascunho: true
+rascunho: false
 ---
 O vice-presidente Geraldo Alckmin, no exercício do cargo de presidente da República, editou em 15 de dezembro de 2026 o **Decreto 13.207**, que muda a regra de repasse da Política Nacional Aldir Blanc de Fomento à Cultura para estados e municípios que não têm fundo de cultura. A duas semanas de 1º de janeiro de 2027, data em que esses governos deixariam de receber o dinheiro, o [decreto](https://quempauta.com.br/glossario/decreto/) estabelece que a parcela apurada até 2026 continua a ser paga, mesmo que o pagamento ocorra depois. Ele saiu no [Diário Oficial da União](https://quempauta.com.br/glossario/diario-oficial-da-uniao/) de 16 de dezembro e vale desde a publicação.
 
