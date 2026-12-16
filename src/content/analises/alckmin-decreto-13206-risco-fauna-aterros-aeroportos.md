@@ -1,11 +1,11 @@
 ---
 titulo: >-
-  Alckmin edita o Decreto 13.206/2026 e proíbe novos aterros a até 10 km
-  de aeroportos
+  Alckmin edita o Decreto 13.206/2026 e restringe novos aterros perto de
+  aeroportos
 destaque: Alckmin
 resumo: >-
   O presidente em exercício, Geraldo Alckmin, editou o Decreto 13.206/2026, que
-  proíbe novos aterros a até 10 km de aeroportos com voos regulares. O decreto regulamenta uma lei de 2012 sobre o
+  proíbe novos aterros a até 5 ou 10 km de aeroportos, conforme o porte. O decreto regulamenta uma lei de 2012 sobre o
   risco de colisão entre aviões e animais e depende de prefeituras e órgãos
   ambientais para ser aplicado.
 imagem: /imagens/textos/aeroporto-santos-dumont-embarque.jpg

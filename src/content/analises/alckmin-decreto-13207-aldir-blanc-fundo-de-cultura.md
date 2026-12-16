@@ -1,7 +1,7 @@
 ---
 titulo: >-
-  Decreto 13.207/2026: Alckmin mantém repasse da Aldir Blanc a entes sem fundo
-  de cultura
+  Decreto 13.207/2026: Alckmin mantém Aldir Blanc aferida até 2026 a entes sem
+  fundo
 destaque: Alckmin
 resumo: >-
   O vice-presidente Geraldo Alckmin, no exercício da Presidência, editou o
@@ -43,7 +43,7 @@ O vice-presidente Geraldo Alckmin, no exercício do cargo de presidente da Repú
 
 A Política Nacional Aldir Blanc é um programa de transferência de dinheiro federal para a cultura. Pela Lei 14.399, de 2022, a [União](https://quempauta.com.br/glossario/uniao/) entrega R$ 15 bilhões a partir de 2023, com programação de até R$ 3 bilhões por ano. Metade vai para os estados e o Distrito Federal e metade para os municípios, que aplicam os recursos em editais, prêmios, bolsas e outras ações culturais.
 
-O fundo de cultura é a conta pública pela qual o governo local financia a área. O artigo alterado trata de quem não tem um fundo apto a receber o dinheiro federal:
+O fundo de cultura é o mecanismo pelo qual, segundo a lei do Sistema Nacional de Cultura, de 2024, estados e municípios financiam a área. O artigo alterado trata de quem não tem um fundo apto a receber o dinheiro federal:
 
 - **Como era.** Na redação de 2025, o repasse podia ir, até 31 de dezembro de 2026, para uma estrutura definida pelo próprio governo local. A partir de 1º de janeiro de 2027, só receberiam os recursos os estados e municípios com fundo de cultura.
 - **Como ficou.** O repasse da "parcela decorrente de aferição realizada até o exercício de 2026" continua a ir para a estrutura definida pelo governo local, "ainda que efetuado em exercício posterior". A exigência do fundo vale para a parcela ligada à aferição feita em 2027 e nos anos seguintes.
@@ -58,6 +58,6 @@ O decreto de 2023 condiciona o repasse anual a dois requisitos: o estado ou muni
 
 A exigência do fundo está na própria Lei 14.399, em dois parágrafos incluídos em 2025. Um diz que, "até 2026", na falta de fundo, o repasse vai para a estrutura definida pelo governo local. O outro diz que, "a partir de 2027", só recebem os recursos previstos na lei os entes que tiverem fundo de cultura. O decreto não altera a lei: ele detalha como o Executivo vai aplicar esses dois parágrafos às parcelas apuradas antes da virada. Este texto não localizou, nas fontes lidas, a justificativa do governo para a mudança.
 
-Há uma segunda condição a caminho. A Lei 15.584, que instituiu o Plano Nacional de Cultura e foi sancionada em 14 de dezembro de 2026, acrescentou que, a partir de 2028, só receberão os recursos da Aldir Blanc os governos que tiverem aderido ao Sistema Nacional de Cultura, nos termos do regulamento. A lei que organiza esse sistema, de 2024, lista o fundo de cultura, o conselho e o plano de cultura entre os requisitos da adesão plena.
+Há uma segunda condição a caminho. A Lei 15.584, que instituiu o Plano Nacional de Cultura e foi sancionada em 14 de dezembro de 2026, acrescentou que, a partir de 2028, só receberão os recursos da Aldir Blanc os governos que tiverem aderido ao Sistema Nacional de Cultura, nos termos do regulamento. A lei de 2024 que organiza esse sistema lista o fundo de cultura, o conselho e o plano de cultura entre os requisitos da adesão plena.
 
 Este texto não encontrou, nas fontes lidas, o número de estados e municípios que ainda não têm fundo de cultura nem o valor das parcelas alcançadas pelo decreto.
