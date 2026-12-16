@@ -43,7 +43,7 @@ O Supremo Tribunal Federal (STF) encerrou às 23h59 de terça-feira, 15 de dezem
 
 **Quem propôs as ações.** A Associação Brasileira de Imprensa (ABI), na ADI 7966; a Federação PSOL-Rede, na ADI 7967; o Partido Democrático Trabalhista (PDT), na ADI 7968; e a Federação Brasil da Esperança (PT, PCdoB e PV), na ADI 7969. São [ações diretas de inconstitucionalidade](https://quempauta.com.br/glossario/acao-direta-de-inconstitucionalidade/) (ADIs), o tipo de processo em que o STF decide se uma lei é compatível com a Constituição.
 
-**De onde veio a lei.** Do Congresso Nacional. O presidente Luiz Inácio Lula da Silva [vetou](https://quempauta.com.br/glossario/veto/) integralmente o Projeto de Lei 2.162, de 2023. O Congresso rejeitou o veto, e a lei foi [promulgada](https://quempauta.com.br/glossario/promulgacao/) pelo presidente do Senado, Davi Alcolumbre (União-AP). No texto publicado, sete incisos do artigo sobre progressão de regime continuam vetados.
+**De onde veio a lei.** Do Congresso Nacional. O presidente Luiz Inácio Lula da Silva [vetou](https://quempauta.com.br/glossario/veto/) integralmente o Projeto de Lei (PL) 2.162/2023. O Congresso rejeitou o veto, e a lei foi [promulgada](https://quempauta.com.br/glossario/promulgacao/) pelo presidente do Senado, Davi Alcolumbre (União-AP). No texto publicado, sete incisos do artigo sobre progressão de regime continuam vetados.
 
 ## A quem interessa
 
