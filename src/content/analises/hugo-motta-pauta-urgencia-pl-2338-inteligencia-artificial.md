@@ -50,6 +50,8 @@ fontes:
       Câmara dos Deputados, Constituição Federal, texto atualizado (arts. 57,
       65 e 66)
     url: https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html
+  - nome: Congresso Nacional, pauta da sessão conjunta de 17 de dezembro de 2026
+    url: https://www.congressonacional.leg.br/sessoes/agenda-do-congresso-nacional/-/pauta/609730
 rascunho: true
 ---
 O projeto de lei (PL) 2338/2023, que cria regras para o desenvolvimento e o uso de sistemas de inteligência artificial (IA) no Brasil, está na pauta do Plenário da Câmara dos Deputados desta quarta-feira, 16 de dezembro de 2026, às 12h. Aprovado pelo Senado em dezembro de 2024, ele espera há um ano e meio o parecer de uma comissão da Câmara. O pedido para votá-lo com [urgência](https://quempauta.com.br/glossario/urgencia/), regime que dispensa etapas da tramitação, foi apresentado na véspera.
@@ -70,11 +72,11 @@ O projeto de lei (PL) 2338/2023, que cria regras para o desenvolvimento e o uso 
 
 **De onde veio o texto**
 
-- **Senado.** O projeto foi apresentado em 2023 por Rodrigo Pacheco (PSD-MG), então presidente da Casa, com base no trabalho de uma comissão de juristas. Os senadores aprovaram em 10 de dezembro de 2024 o substitutivo do relator, Eduardo Gomes (PL-TO).
+- **Senado.** O projeto foi apresentado em 2023 por Rodrigo Pacheco (PSD-MG), então presidente da Casa. Os senadores aprovaram em 10 de dezembro de 2024 o substitutivo do relator, Eduardo Gomes (PL-TO).
 
 ## A quem interessa
 
-As posições abaixo foram tomadas em fases diferentes. As do Senado se referem ao texto aprovado lá em 2024; a Câmara ainda não tem parecer.
+As posições abaixo foram tomadas em fases diferentes. As do Senado se referem ao texto aprovado lá em 2024, que é o que está na pauta; a Câmara ainda não tem parecer sobre ele.
 
 - **Rodrigo Gambale, autor do pedido de urgência.** Quer a votação direta no Plenário. Do lado oposto, **Sóstenes Cavalcante (PL-RJ), líder do PL**, apresentou no mesmo dia requerimentos para adiar a discussão e a votação e para que a votação seja nominal, com o registro de cada voto. Os requerimentos constam da tramitação e não foram lidos; a ficha não traz os motivos.
 - **Poder Executivo.** Enviou em dezembro de 2025 um projeto próprio, o PL 6237/2025, que cria o Sistema Nacional para Desenvolvimento, Regulação e Governança de Inteligência Artificial. Ele tramita junto com o do Senado desde 2026, por [apensação](https://quempauta.com.br/glossario/apensacao/). Não há posição oficial documentada contra esse projeto nas fontes lidas.
@@ -83,7 +85,7 @@ As posições abaixo foram tomadas em fases diferentes. As do Senado se referem 
 
 ## O que o texto do Senado prevê
 
-A descrição é a da Agência Senado sobre o texto aprovado em 2024. O texto que a Câmara vai votar ainda não existe: depende do parecer.
+O texto que está na pauta é o aprovado pelo Senado em 2024, e a descrição abaixo é a da Agência Senado. O relator que for designado em Plenário pode propor mudanças no parecer, que ainda não foi apresentado.
 
 - **Usos proibidos**, de "risco excessivo": armas autônomas, técnicas subliminares e sistemas de classificação social, entre outros.
 - **Usos de alto risco**, com mais obrigações: veículos autônomos, diagnósticos médicos, seleção de trabalhadores e controle de fronteiras, entre outros.
@@ -95,8 +97,8 @@ Na Câmara, 45 projetos tramitavam junto com o do Senado em 16 de dezembro de 20
 
 ## O que falta
 
-Primeiro, o Plenário decide sobre a urgência. Se ela for aprovada, o Regimento permite votar o projeto mesmo sem o parecer da comissão: o presidente designa um relator, que apresenta o parecer no próprio Plenário. Cabe a Motta escolher esse nome e manter ou não o projeto nas sessões seguintes.
+Primeiro, o Plenário decide sobre a urgência. Se ela for aprovada, o Regimento permite votar o projeto mesmo sem o parecer da comissão: o presidente designa um relator, que apresenta o parecer no próprio Plenário. Cabe a Motta escolher esse nome.
 
 Se a Câmara mudar o texto, ele volta ao Senado, que decide sobre as mudanças. Depois, o projeto vai à sanção ou ao veto do presidente da República.
 
-O Congresso entra em recesso em 23 de dezembro. O que não for votado até lá fica para 2027.
+Pela Constituição, a sessão legislativa vai até 22 de dezembro e não é interrompida sem a aprovação da Lei de Diretrizes Orçamentárias, na pauta do Congresso de 17 de dezembro. Depois disso, votar antes de fevereiro de 2027 depende de convocação extraordinária.
