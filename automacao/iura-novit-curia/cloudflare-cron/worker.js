@@ -13,7 +13,9 @@
 
 const REPO = 'delimajoaogarcia/quem-pauta';
 const WORKFLOW = 'iura-novit-curia.yml';
-const STARE_DECISIS = '0 10,11,15 * * MON-FRI';
+// A rotina é escolhida pela hora (UTC) do disparo, e não pela grafia do gatilho no painel
+const HORAS_STARE_DECISIS = [10, 11, 15]; // 7h, 8h e 12h em Brasília
+const HORAS_IURA = [13, 23];               // 10h e 20h em Brasília
 
 async function chamarGitHub(env, workflow, inputs) {
   const resp = await fetch(`https://api.github.com/repos/${REPO}/actions/workflows/${workflow}/dispatches`, {
@@ -60,11 +62,13 @@ async function disparar(env, quando) {
 
 export default {
   async scheduled(evento, env) {
-    if (evento.cron === STARE_DECISIS) {
+    const hora = new Date(evento.scheduledTime).getUTCHours();
+    if (HORAS_STARE_DECISIS.includes(hora)) {
       const agenda = await dispararStareDecisis(env, evento.scheduledTime);
       console.log(`Stare decisis disparado (agenda ${agenda})`);
       return;
     }
+    if (!HORAS_IURA.includes(hora)) throw new Error(`Gatilho ${evento.cron} às ${hora}h UTC não corresponde a nenhuma rotina`);
     const data = await disparar(env, evento.scheduledTime);
     console.log(`Rotina do Iura disparada para o DOU de ${data}`);
   },
