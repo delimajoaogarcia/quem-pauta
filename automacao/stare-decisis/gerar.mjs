@@ -2,6 +2,7 @@
 //
 // Uso:  node gerar.mjs            verifica e gera (precisa de ANTHROPIC_API_KEY)
 //       MODO=verificar node gerar.mjs   só lista o que encontraria, sem chamar a API nem gravar nada
+//       MODO=imagem node gerar.mjs      só acrescenta foto aos rascunhos (rascunho: true) que ainda não têm
 //
 // Na primeira vez (estado vazio), pega só a edição mais recente de cada fonte.
 // Depois, só gera edições mais novas que a última já vista ou já publicada (no máximo 3 por fonte por rodada).
@@ -13,6 +14,7 @@ import { fileURLToPath } from 'node:url';
 import Anthropic from '@anthropic-ai/sdk';
 import { parse } from 'node-html-parser';
 import { extractText, getDocumentProxy } from 'unpdf';
+import { ilustrar } from './imagem.mjs';
 import { carregarVerbetes, instrucaoGlossario, ajustarLinksGlossario, termosSemLink, semLinks, ehLinkDoGlossario } from '../glossario.mjs';
 
 const AQUI = path.dirname(fileURLToPath(import.meta.url));
@@ -296,6 +298,30 @@ async function gerarTexto(client, sistema, edicao, doc) {
   throw ultimoErro;
 }
 
+// Chamada curta com saída JSON (busca e escolha da foto), com a mesma reserva de modelos
+async function chamarJson(sistema, texto, esquema, maxTokens) {
+  let ultimoErro;
+  for (const [i, modelo] of TENTATIVAS.entries()) {
+    if (i > 0 && modelo !== MODELO_RESERVA && ultimoErro?.semCredito) continue;
+    if (i > 0) console.log(`   nova tentativa com ${modelo} (${ultimoErro.message})`);
+    try {
+      return lerJson(await client.beta.messages.create({
+        model: modelo,
+        max_tokens: maxTokens,
+        betas: ['server-side-fallback-2026-07-01'],
+        fallbacks: 'default',
+        system: [{ type: 'text', text: sistema, cache_control: { type: 'ephemeral' } }],
+        output_config: { effort: 'medium', format: { type: 'json_schema', schema: esquema } },
+        messages: [{ role: 'user', content: texto }],
+      }));
+    } catch (e) {
+      if (/^recusa|cortada/.test(e.message) || modelo === MODELO_RESERVA) throw e;
+      ultimoErro = semCredito(e) ? Object.assign(e, { semCredito: true }) : e;
+    }
+  }
+  throw ultimoErro;
+}
+
 // Remove links que não estão no documento oficial (o modelo não pode inventar endereço).
 // Links de glossário passam, depois de conferidos em ajustarLinksGlossario (../glossario.mjs).
 function limparLinks(texto, permitidos) {
@@ -310,7 +336,7 @@ async function gravarRascunho(edicao, r, doc) {
   const pub = r.publicacao || edicao.publicacao;
   const nome = slugify(`${pub.includes(edicao.tribunal) ? pub : `${edicao.tribunal} ${pub}`} ${num || hojeBR()}`);
   const arquivo = path.join(PASTA_TEXTOS, `${nome}.md`);
-  try { await fs.access(arquivo); console.log(`   já existe ${nome}.md, não sobrescrevo`); return; } catch {}
+  try { await fs.access(arquivo); console.log(`   já existe ${nome}.md, não sobrescrevo`); return null; } catch {}
   const fontes = [{ nome: `${edicao.tribunal}, ${r.publicacao || edicao.publicacao}${num ? ` nº ${num}` : ''}`, url: edicao.pagina }];
   if (edicao.url !== edicao.pagina) fontes.push({ nome: 'Documento da edição (PDF)', url: edicao.url });
   const glossario = ajustarLinksGlossario(r.texto, verbetes);
@@ -341,6 +367,7 @@ ${texto}
   await fs.mkdir(PASTA_TEXTOS, { recursive: true });
   await fs.writeFile(arquivo, md);
   console.log(`   gravado src/content/decisis/${nome}.md`);
+  return arquivo;
 }
 
 // ---------- rodada ----------
@@ -348,7 +375,7 @@ ${texto}
 const estado = JSON.parse(await fs.readFile(ARQ_ESTADO, 'utf8').catch(() => '{}'));
 const verbetes = await carregarVerbetes(RAIZ);
 const sistema = (await fs.readFile(path.join(AQUI, 'sistema.md'), 'utf8')) + instrucaoGlossario(verbetes);
-const client = MODO === 'gerar' ? new Anthropic() : null;
+const client = MODO === 'gerar' || MODO === 'imagem' ? new Anthropic() : null;
 let falhas = 0;
 const salvarEstado = async () => { if (MODO === 'gerar') await fs.writeFile(ARQ_ESTADO, JSON.stringify(estado, null, 2) + '\n'); };
 
@@ -360,7 +387,10 @@ const SO_COLETAR = (process.env.AGENDA ?? '').startsWith('0 11');
 
 async function gravarResultado(ed, r, links) {
   if (/SEM JULGADOS DE DIREITO P[ÚU]BLICO/i.test(r.texto)) console.log(`   ${ed.edicao || ed.id}: sem julgados de direito público; nenhum rascunho gravado`);
-  else await gravarRascunho(ed, r, { links });
+  else {
+    const arquivo = await gravarRascunho(ed, r, { links });
+    if (arquivo) await ilustrar(arquivo, chamarJson, RAIZ); // todo rascunho sai com foto de acervo público
+  }
 }
 
 async function coletarLote() {
@@ -395,6 +425,15 @@ async function coletarLote() {
   delete estado._lote;
   await salvarEstado();
   return true;
+}
+
+// MODO=imagem: só ilustra os rascunhos que ainda não têm foto, sem ler os informativos
+if (MODO === 'imagem') {
+  for (const nome of await fs.readdir(PASTA_TEXTOS)) {
+    const arquivo = path.join(PASTA_TEXTOS, nome);
+    if (nome.endsWith('.md') && /^rascunho: true$/m.test(await fs.readFile(arquivo, 'utf8'))) await ilustrar(arquivo, chamarJson, RAIZ);
+  }
+  process.exit(0);
 }
 
 if (MODO === 'gerar' && estado._lote && !(await coletarLote())) {
