@@ -2,6 +2,8 @@
 # e grava um rascunho por edição nova em src/content/decisis/ (aparece no Pages CMS).
 # Os pedidos à API vão num lote da Batch API (metade do preço). Se o lote não terminar
 # em 20 minutos, a rodada das 8h só coleta o resultado e grava os rascunhos.
+# O relógio do Cloudflare (automacao/iura-novit-curia/cloudflare-cron/) dispara as três rodadas na hora
+# certa; os agendamentos abaixo ficam como reserva, porque o GitHub chega a atrasá-los por horas.
 # Para rodar na hora: aba Actions › Stare decisis › Run workflow.
 name: Stare decisis
 
@@ -22,6 +24,10 @@ on:
         default: fable
         type: choice
         options: [fable, opus]
+      agenda:
+        description: 'uso do relógio do Cloudflare: horário equivalente do agendamento (vazio = rodada comum)'
+        type: string
+        default: ''
       depurar:
         description: 'mostrar no log o começo de cada página baixada'
         type: boolean
@@ -53,7 +59,7 @@ jobs:
           MODO: ${{ inputs.modo || 'gerar' }}
           DEPURAR: ${{ inputs.depurar && '1' || '' }}
           MODELO: ${{ inputs.modelo || 'fable' }}
-          AGENDA: ${{ github.event.schedule }}
+          AGENDA: ${{ github.event.schedule || inputs.agenda }}
         run: node gerar.mjs
       - name: Gravar rascunhos no repositório
         # roda mesmo se o passo anterior falhar, para não perder o lote anotado em estado.json
