@@ -1,19 +1,26 @@
 ---
-titulo: "Moraes pauta e STF fecha julgamento da Lei da Dosimetria: 8 votos pela lei, 2 divergem"
+titulo: >-
+  Moraes pauta e STF fecha julgamento da Lei da Dosimetria: 8 votos pela lei, 2
+  divergem
 destaque: Moraes pauta
 resumo: >-
   O STF encerrou em 15 de dezembro de 2026 o julgamento da Lei da Dosimetria,
   pautado pelo relator, Alexandre de Moraes, com oito votos pela validade da
-  lei. Fachin e Fux divergiram, e o resultado ainda não tinha sido proclamado
-  no andamento do processo na manhã de 16 de dezembro.
+  lei. Fachin e Fux divergiram, e o resultado ainda não tinha sido proclamado no
+  andamento do processo na manhã de 16 de dezembro.
 imagem: /imagens/textos/atos-8-de-janeiro-congresso.jpg
 credito_imagem: "Foto: Marcelo Camargo/Agência Brasil"
-descricao_imagem: Manifestantes diante do Congresso Nacional, em Brasília, durante a invasão das sedes dos três Poderes, em 8 de janeiro de 2023
+descricao_imagem: >-
+  Manifestantes diante do Congresso Nacional, em Brasília, durante a invasão das
+  sedes dos três Poderes, em 8 de janeiro de 2023
 editoria: Análise
 poder: Judiciário
-data: 2026-12-16T09:00
+data: 2026-12-16T12:00
+atualizado: 2026-12-16
 fontes:
-  - nome: STF, ADI 7966, andamentos e votos da sessão virtual de 4 a 15 de dezembro de 2026
+  - nome: >-
+      STF, ADI 7966, andamentos e votos da sessão virtual de 4 a 15 de dezembro
+      de 2026
     url: https://portal.stf.jus.br/processos/detalhe.asp?incidente=7587580
   - nome: STF, voto do ministro Edson Fachin nas ADIs 7966, 7967, 7968 e 7969
     url: https://digital.stf.jus.br/decisoes-monocraticas/api/public/votos/687817/conteudo.pdf
@@ -21,13 +28,21 @@ fontes:
     url: https://digital.stf.jus.br/decisoes-monocraticas/api/public/votos/690437/conteudo.pdf
   - nome: STF, voto do ministro André Mendonça nas ADIs 7966, 7967, 7968 e 7969
     url: https://digital.stf.jus.br/decisoes-monocraticas/api/public/votos/690594/conteudo.pdf
-  - nome: STF, STF tem maioria para validar Lei da Dosimetria (6 de dezembro de 2026)
+  - nome: >-
+      STF, STF tem maioria para validar Lei da Dosimetria (6 de dezembro de
+      2026)
     url: https://noticias.stf.jus.br/postsnoticias/stf-tem-maioria-para-validar-lei-da-dosimetria/
-  - nome: "STF, Entenda: STF vai julgar ações contra Lei da Dosimetria (4 de dezembro de 2026)"
+  - nome: >-
+      STF, Entenda: STF vai julgar ações contra Lei da Dosimetria (4 de dezembro
+      de 2026)
     url: https://noticias.stf.jus.br/postsnoticias/entenda-stf-vai-julgar-acoes-contra-lei-da-dosimetria/
-  - nome: STF, Relator suspende aplicação da Lei da Dosimetria a execuções penais no STF (9 de maio de 2026)
+  - nome: >-
+      STF, Relator suspende aplicação da Lei da Dosimetria a execuções penais no
+      STF (9 de maio de 2026)
     url: https://noticias.stf.jus.br/postsnoticias/relator-suspende-aplicacao-da-lei-da-dosimetria-a-execucoes-penais-no-stf/
-  - nome: STF, Associação Nacional dos Prefeitos questiona Lei da Dosimetria no STF (14 de julho de 2026)
+  - nome: >-
+      STF, Associação Nacional dos Prefeitos questiona Lei da Dosimetria no STF
+      (14 de julho de 2026)
     url: https://noticias.stf.jus.br/postsnoticias/associacao-nacional-dos-prefeitos-questiona-lei-da-dosimetria-no-stf/
   - nome: Planalto, Lei nº 15.402, de 8 de maio de 2026 (Lei da Dosimetria)
     url: https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/L15402.htm
