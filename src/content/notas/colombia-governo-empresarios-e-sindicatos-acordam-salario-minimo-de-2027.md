@@ -1,33 +1,33 @@
 ---
 titulo: >-
-  Colômbia: governo, empresários e sindicatos acordam salário mínimo de 2027
-  sem a CUT
+  Colômbia: governo, empresários e sindicatos acordam salário mínimo de 2027 sem
+  a CUT
 destaque: governo, empresários e sindicatos
 resumo: >-
-  Na Colômbia, governo, empresários e parte das centrais sindicais acordaram
-  em 15 de dezembro de 2026 um aumento de 10,10% no salário mínimo de 2027. É
-  o primeiro acordo desde dezembro de 2022, segundo o jornal La República, e a
+  Na Colômbia, governo, empresários e parte das centrais sindicais acordaram em
+  15 de dezembro de 2026 um aumento de 10,10% no salário mínimo de 2027. É o
+  primeiro acordo desde dezembro de 2022, segundo o jornal La República, e a
   CUT, uma das centrais sindicais, ficou de fora.
 imagem: /imagens/textos/bogota-casa-de-narino.jpg
 credito_imagem: "Foto: Miguel Olaya/Wikimedia Commons (CC BY-SA 2.0)"
 descricao_imagem: >-
-  Casa de Nariño, sede da Presidência da Colômbia, em Bogotá, vista do alto,
-  com a bandeira colombiana hasteada à frente
+  Casa de Nariño, sede da Presidência da Colômbia, em Bogotá, vista do alto, com
+  a bandeira colombiana hasteada à frente
 editoria: Análise
 regiao: América do Sul
 data: 2026-12-16T11:50
+atualizado: 2026-12-16
 fontes:
   - nome: >-
-      La República, Alza del salario mínimo se acordó en 10,10% para el
-      próximo año y llegará a $1.927.746 (15 de dezembro de 2026)
+      La República, Alza del salario mínimo se acordó en 10,10% para el próximo
+      año y llegará a $1.927.746 (15 de dezembro de 2026)
     url: https://www.larepublica.co/economia/salario-minimo-en-colombia-subira-un-10-10-para-2027-y-llegara-a-1-927-746-4547429
   - nome: >-
-      La FM, CUT y Confederación de Pensionados se apartan del acuerdo sobre
-      el salario mínimo de 2027 (15 de dezembro de 2026)
+      La FM, CUT y Confederación de Pensionados se apartan del acuerdo sobre el
+      salario mínimo de 2027 (15 de dezembro de 2026)
     url: https://www.lafm.com.co/sociedad/salario-confederacion-pensionados-trabajadores-cut-minimo-acuerdo-cifra-420324
-rascunho: true
+rascunho: false
 ---
-
 O salário mínimo da Colômbia subirá 10,10% em 2027, para 1.927.746 pesos colombianos por mês. O valor foi acordado em 15 de dezembro de 2026 entre o governo, as entidades empresariais e parte das centrais sindicais, na mesa em que os três lados negociam o reajuste todos os anos.
 
 É o primeiro acordo desde dezembro de 2022, informou o jornal colombiano La República. Os reajustes de 2024, 2025 e 2026 foram fixados por decreto do governo, por falta de consenso. A Central Unitária de Trabalhadores (CUT), uma das centrais sindicais do país, não aderiu.
