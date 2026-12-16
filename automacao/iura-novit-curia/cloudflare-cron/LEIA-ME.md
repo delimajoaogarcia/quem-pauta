@@ -1,4 +1,4 @@
-# Relógio do Iura Novit Curia no Cloudflare
+# Relógio do Iura Novit Curia e do Stare decisis no Cloudflare
 
 O agendamento do GitHub Actions atrasa (em 15 e 16/12/2026, até 17 horas). Este Worker dispara a
 rotina às 10h (segunda a sexta) e às 20h (todos os dias), horário de Brasília, pela API do GitHub.
@@ -25,6 +25,19 @@ texto do dia já existe, só procuram edição extra.
 
 Quem preferir linha de comando pode, nesta pasta, rodar `npx wrangler deploy` e
 `npx wrangler secret put GITHUB_TOKEN`: o `wrangler.jsonc` já traz os dois horários.
+
+## Stare decisis no mesmo Worker
+
+O mesmo Worker e o mesmo token disparam o *Stare decisis* às 7h (gera), 8h (coleta o lote) e 12h
+(reserva com o Opus), de segunda a sexta. É um só gatilho com três horas, porque o plano gratuito
+do Cloudflare permite 5 gatilhos por conta. Para ligar:
+
+1. No Worker: Edit code › apague tudo › cole o `worker.js` novo › Deploy.
+2. Settings › Trigger Events › Add › Cron Triggers: `0 10,11,15 * * MON-FRI`.
+3. O token não muda: a permissão "Actions: Read and write" no `quem-pauta` vale para todos os workflows.
+
+Os agendamentos do próprio GitHub continuam no workflow como reserva. Uma rodada atrasada não
+duplica nada: a rotina pula as edições já vistas ou que já têm texto.
 
 ## Quando o token vencer
 

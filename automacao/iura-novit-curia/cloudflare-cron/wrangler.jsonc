@@ -1,11 +1,11 @@
 {
-  // Worker separado do site: só agenda a rotina do Iura Novit Curia no GitHub Actions
+  // Worker separado do site: só agenda as rotinas do Iura Novit Curia e do Stare decisis no GitHub Actions
   "name": "iura-novit-curia-cron",
   "main": "worker.js",
   "compatibility_date": "2026-12-01",
   "workers_dev": false,
   "triggers": {
-    "crons": ["0 13 * * MON-FRI", "0 23 * * *"]
+    "crons": ["0 13 * * MON-FRI", "0 23 * * *", "0 10,11,15 * * MON-FRI"]
   },
   "observability": { "enabled": true }
 }
