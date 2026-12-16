@@ -83,6 +83,26 @@ export function ordenarDecisis<T extends Decisao>(itens: T[]): T[] {
   return [...itens].sort((a, b) => efetiva.get(b)! - efetiva.get(a)! || num(b) - num(a));
 }
 
+// Iura Novit Curia: ordem decrescente da edição do DOU (e não da publicação no portal).
+// Na mesma data, a edição extra vem acima da regular. A data de publicação fica como desempate.
+type EdicaoIura = { id?: string; data: { edicao?: string; data: Date } };
+export function ordenarIura<T extends EdicaoIura>(itens: T[]): T[] {
+  const chave = (item: T) => {
+    const edicao = item.data.edicao ?? '';
+    const br = edicao.match(/\b(\d{1,2})\/(\d{1,2})\/(\d{4})\b/);
+    const iso = item.id?.match(/^(\d{4})-(\d{2})-(\d{2})(?:-|$)/);
+    const dia = br ? Date.UTC(+br[3], +br[2] - 1, +br[1])
+      : iso ? Date.UTC(+iso[1], +iso[2] - 1, +iso[3])
+      : Date.UTC(item.data.data.getUTCFullYear(), item.data.data.getUTCMonth(), item.data.data.getUTCDate());
+    const extra = /\bextra\b/i.test(edicao) || /\bextra\b/i.test(item.id ?? '') ? 1 : 0;
+    const letra = edicao.match(/\bextra\s+([a-z])\b/i)?.[1]?.toUpperCase() ?? '';
+    return { dia, extra, letra, publicacao: item.data.data.valueOf() };
+  };
+  return itens.map(item => ({ item, ...chave(item) })).sort((a, b) =>
+    b.dia - a.dia || b.extra - a.extra || b.letra.localeCompare(a.letra) || b.publicacao - a.publicacao
+  ).map(({ item }) => item);
+}
+
 // Glossário: áreas (filtro da página) e endereço de cada verbete a partir do termo
 export const AREAS_GLOSSARIO = ['Legislativo', 'Orçamento', 'Judiciário', 'Executivo', 'Constituição', 'Eleições', 'Ciência política', 'Internacional'] as const;
 export const slugDaArea = (a: string) => a.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/\s+/g, '-');
