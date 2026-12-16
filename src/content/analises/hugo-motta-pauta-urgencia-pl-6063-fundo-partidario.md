@@ -48,6 +48,8 @@ fontes:
       Câmara dos Deputados, Constituição Federal, texto atualizado (arts. 47,
       57, 65 e 66)
     url: https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html
+  - nome: Congresso Nacional, pauta da sessão conjunta de 17 de dezembro de 2026
+    url: https://www.congressonacional.leg.br/sessoes/agenda-do-congresso-nacional/-/pauta/609730
 rascunho: true
 ---
 O dinheiro que a União repassa todo ano aos partidos políticos entra hoje no orçamento do Tribunal Superior Eleitoral (TSE). Um projeto apresentado em 2 de dezembro de 2026 muda essa conta de lugar, e o pedido para votá-lo com [urgência](https://quempauta.com.br/glossario/urgencia/), sem passar pelas comissões, está na pauta do Plenário da Câmara dos Deputados desta quarta-feira, 16 de dezembro, às 12h.
@@ -65,20 +67,20 @@ O dinheiro que a União repassa todo ano aos partidos políticos entra hoje no o
 
 ## A quem interessa
 
-- **Augusto Coutinho, autor.** Na justificativa, de dezembro de 2026, ele afirma que o custeio da Justiça Eleitoral e os repasses a partidos "disputam o mesmo espaço fiscal". Diz que a proposta mantém os critérios de cálculo e de divisão do fundo e a tarefa do TSE de distribuir o dinheiro. Na tramitação do projeto, que tem um único andamento, não há posição oficial documentada contra.
+- **Augusto Coutinho, autor.** Na justificativa, de dezembro de 2026, ele afirma que o custeio da Justiça Eleitoral e os repasses a partidos "disputam o mesmo espaço fiscal". Diz que a proposta mantém os critérios de cálculo e de divisão do fundo e a distribuição pelo TSE. Na tramitação do projeto, que tem um único andamento, não há posição oficial documentada contra.
 - **Poder Executivo.** Não se manifestou sobre o projeto nas fontes lidas. Em outra discussão, a da Lei de Diretrizes Orçamentárias (LDO) de 2026, o presidente Lula vetou em dezembro de 2025 um reajuste do Fundo Partidário aprovado pelo Congresso, estimado em R$ 160 milhões. Segundo a Agência Senado, o governo argumentou que o aumento reduziria o dinheiro das demais despesas da Justiça Eleitoral. Do lado oposto, o Congresso havia aprovado o reajuste; a agência não informa se o veto foi votado.
 
-O TSE não aparece na tramitação, e nenhuma manifestação do tribunal sobre o projeto foi lida.
+Nenhuma manifestação do TSE sobre o projeto foi lida.
 
 ## O que a lei diz hoje e o que o projeto muda
 
-O **[Fundo Partidário](https://quempauta.com.br/glossario/fundo-partidario/)** é formado por multas eleitorais, doações e verbas do Orçamento da União, e paga a manutenção dos partidos. Não é o fundo das campanhas. A Lei dos Partidos Políticos manda dividir 5% do total em partes iguais entre os partidos e 95% conforme os votos de cada um na última eleição para a Câmara. Em 2026, o fundo foi previsto em cerca de R$ 1 bilhão, segundo a Agência Senado.
+O **[Fundo Partidário](https://quempauta.com.br/glossario/fundo-partidario/)** é formado por multas eleitorais, doações e verbas do Orçamento da União, e paga a manutenção dos partidos. A Lei dos Partidos Políticos manda dividir 5% do total em partes iguais entre os partidos e 95% conforme os votos de cada um na última eleição para a Câmara. Em 2026, o fundo foi previsto em cerca de R$ 1 bilhão, segundo a Agência Senado.
 
 O artigo 40 dessa lei determina que a previsão do fundo conste do Orçamento na parte do Poder Judiciário, no TSE. O Tesouro Nacional deposita o dinheiro todo mês numa conta à disposição do tribunal.
 
 A Lei Complementar 200, de 2023, que criou o atual limite para o crescimento dos gastos federais, fixa um teto separado para cada Poder e órgão. A Justiça Eleitoral tem o seu. A lei deixa fora desse teto as despesas não recorrentes com a realização de eleições e não cita o Fundo Partidário.
 
-O projeto tem um artigo de conteúdo. Ele reescreve o artigo 40 para dizer que a previsão do fundo "deve ser consignada no Anexo do Poder Executivo". O texto não trata dos limites de gasto de nenhum dos dois Poderes nem dos depósitos mensais, que hoje estão nos parágrafos do mesmo artigo.
+O projeto reescreve o artigo 40 para dizer que a previsão do fundo "deve ser consignada no Anexo do Poder Executivo". O texto não trata dos limites de gasto de nenhum dos dois Poderes nem dos depósitos mensais, que hoje estão nos parágrafos do mesmo artigo.
 
 Segundo a justificativa, a regra de 1995 é anterior aos limites por órgão, criados em 2016, e por isso o fundo "acabou incorporado ao limite da Justiça Eleitoral". Coutinho afirma que o problema cresceu quando as leis de diretrizes orçamentárias fixaram para o fundo critérios de cálculo diferentes da regra geral, "sem margem correspondente" no limite da Justiça Eleitoral.
 
@@ -90,4 +92,4 @@ Primeiro, o Plenário decide sobre a urgência, que precisa do voto de 257 dos 5
 
 Aprovado na Câmara, o texto segue para o Senado e depois para a sanção ou o veto do presidente da República.
 
-O Congresso entra em recesso em 23 de dezembro. O que não for votado até lá fica para 2027.
+Pela Constituição, a sessão legislativa vai até 22 de dezembro e não é interrompida sem a aprovação da Lei de Diretrizes Orçamentárias, na pauta do Congresso de 17 de dezembro. Depois disso, votar antes de fevereiro de 2027 depende de convocação extraordinária.

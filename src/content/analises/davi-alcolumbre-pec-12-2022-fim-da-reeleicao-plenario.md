@@ -42,9 +42,11 @@ fontes:
       Câmara dos Deputados, Constituição Federal, texto atualizado (arts. 14, §
       5º, 57 e 60)
     url: https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html
+  - nome: Congresso Nacional, pauta da sessão conjunta de 17 de dezembro de 2026
+    url: https://www.congressonacional.leg.br/sessoes/agenda-do-congresso-nacional/-/pauta/609730
 rascunho: true
 ---
-O Senado pode votar nesta quarta-feira, 16 de dezembro de 2026, a [proposta de emenda à Constituição](https://quempauta.com.br/glossario/proposta-de-emenda-a-constituicao/) (PEC) 12/2022, que proíbe a [reeleição](https://quempauta.com.br/glossario/reeleicao/) de presidente da República, governadores e prefeitos. Quem disse isso foi o presidente da Casa, na noite de terça-feira, 15. A sessão legislativa termina em 22 de dezembro, e a proposta está pronta para o Plenário desde maio de 2025.
+O Senado pode votar nesta quarta-feira, 16 de dezembro de 2026, a [proposta de emenda à Constituição](https://quempauta.com.br/glossario/proposta-de-emenda-a-constituicao/) (PEC) 12/2022, que proíbe a [reeleição](https://quempauta.com.br/glossario/reeleicao/) de presidente da República, governadores e prefeitos. Quem disse isso foi o presidente da Casa, na noite de terça-feira, 15. A proposta está pronta para o Plenário desde maio de 2025.
 
 ## Quem pautou
 
@@ -81,7 +83,7 @@ Hoje a Constituição permite que presidente, governadores e prefeitos sejam ree
 - mantém a reeleição no Legislativo;
 - **unifica as eleições** municipais, estaduais e federais a partir de 2034, de cinco em cinco anos;
 - acaba com a renovação alternada do Senado: os 81 senadores passariam a ser eleitos na mesma votação a partir de 2039;
-- não se aplica a quem já está no cargo: quem cumpre o primeiro mandato no Executivo mantém o direito de disputar a reeleição.
+- tem regras de transição. Na aprovação, em maio de 2025, o relator disse que a mudança não valeria para os mandatários de então, que poderiam tentar a reeleição em 2026 se estivessem no primeiro mandato. A eleição de 2026 já ocorreu, e as fontes lidas não dizem como a regra alcança os eleitos neste ano.
 
 ## O que falta
 
@@ -89,4 +91,4 @@ No Senado, a PEC precisa de 49 dos 81 votos, três quintos da Casa, em dois turn
 
 Se os senadores aprovarem, o texto segue para a Câmara dos Deputados, onde precisa de 308 dos 513 votos, também em dois turnos. Emenda constitucional não passa por sanção nem veto do presidente da República: é promulgada pelas Mesas da Câmara e do Senado.
 
-O Congresso entra em recesso em 23 de dezembro. O que não for votado até lá fica para 2027.
+Pela Constituição, a sessão legislativa vai até 22 de dezembro e não é interrompida sem a aprovação da Lei de Diretrizes Orçamentárias, na pauta do Congresso de 17 de dezembro. Depois disso, votar antes de fevereiro de 2027 depende de convocação extraordinária.
