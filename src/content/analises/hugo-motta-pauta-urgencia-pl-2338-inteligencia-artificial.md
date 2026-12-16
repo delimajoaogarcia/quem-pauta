@@ -1,28 +1,35 @@
 ---
-titulo: Hugo Motta pauta PL 2338/2023, da inteligência artificial, sem parecer da comissão
-destaque: Hugo Motta
+titulo: >-
+  Hugo Motta pauta PL 2338/2023, da inteligência artificial, sem parecer da
+  comissão
+destaque: Hugo Motta pauta
 resumo: >-
   Hugo Motta, presidente da Câmara, pôs na pauta de 16 de dezembro de 2026 a
-  urgência e o próprio PL 2338/2023, que regula a inteligência artificial.
-  O pedido de urgência foi apresentado na véspera por Rodrigo Gambale, e a
+  urgência e o próprio PL 2338/2023, que regula a inteligência artificial. O
+  pedido de urgência foi apresentado na véspera por Rodrigo Gambale, e a
   comissão especial criada em 2025 para analisar o projeto ainda não votou
   parecer.
 imagem: /imagens/textos/camara-comissao-ia-luisa-canziani-20250520.jpg
 credito_imagem: "Foto: Vinicius Loures/Câmara dos Deputados"
 descricao_imagem: >-
-  A deputada Luisa Canziani fala ao microfone na instalação da Comissão
-  Especial sobre Inteligência Artificial da Câmara, em 20 de maio de 2025.
+  A deputada Luisa Canziani fala ao microfone na instalação da Comissão Especial
+  sobre Inteligência Artificial da Câmara, em 20 de maio de 2025.
 editoria: Análise
 poder: Legislativo
 data: 2026-12-16T09:10
+atualizado: 2026-12-16
 fontes:
   - nome: Câmara dos Deputados, pauta do Plenário de 16 de dezembro de 2026
     url: https://www.camara.leg.br/evento-legislativo/85774
   - nome: Câmara dos Deputados, ficha de tramitação do PL 2338/2023
     url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2487262
-  - nome: Câmara dos Deputados, REQ 4689/2026, requerimento de urgência para o PL 2338/2023
+  - nome: >-
+      Câmara dos Deputados, REQ 4689/2026, requerimento de urgência para o PL
+      2338/2023
     url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2665839
-  - nome: Câmara dos Deputados, requerimentos de Plenário apresentados ao PL 2338/2023
+  - nome: >-
+      Câmara dos Deputados, requerimentos de Plenário apresentados ao PL
+      2338/2023
     url: https://www.camara.leg.br/pplen/requerimentos-proposicao.html?codOrgao=180&codProposicao=2487262
   - nome: >-
       Câmara dos Deputados, ficha de tramitação do PL 6237/2025, do Poder
@@ -47,12 +54,12 @@ fontes:
       154, 155 e 157)
     url: https://www2.camara.leg.br/legin/fed/rescad/1989/resolucaodacamaradosdeputados-17-21-setembro-1989-320110-normaatualizada-pl.html
   - nome: >-
-      Câmara dos Deputados, Constituição Federal, texto atualizado (arts. 57,
-      65 e 66)
+      Câmara dos Deputados, Constituição Federal, texto atualizado (arts. 57, 65
+      e 66)
     url: https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html
   - nome: Congresso Nacional, pauta da sessão conjunta de 17 de dezembro de 2026
     url: https://www.congressonacional.leg.br/sessoes/agenda-do-congresso-nacional/-/pauta/609730
-rascunho: true
+rascunho: false
 ---
 O projeto de lei (PL) 2338/2023, que cria regras para o desenvolvimento e o uso de sistemas de inteligência artificial (IA) no Brasil, está na pauta do Plenário da Câmara dos Deputados desta quarta-feira, 16 de dezembro de 2026, às 12h. Aprovado pelo Senado em dezembro de 2024, ele espera há um ano e meio o parecer de uma comissão da Câmara. O pedido para votá-lo com [urgência](https://quempauta.com.br/glossario/urgencia/), regime que dispensa etapas da tramitação, foi apresentado na véspera.
 
