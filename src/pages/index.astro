@@ -5,7 +5,7 @@ import CartaoVideo from '../components/CartaoVideo.astro';
 import CartaoAnalise from '../components/CartaoAnalise.astro';
 import ChamadaBoletim from '../components/ChamadaBoletim.astro';
 import { getCollection } from 'astro:content';
-import { playerDe, dataBR, ordenarDecisis, DESCRICOES, PODERES, SITE } from '../lib';
+import { playerDe, dataBR, ordenarDecisis, ordenarIura, DESCRICOES, PODERES, SITE } from '../lib';
 const porData = (a: any, b: any) => b.data.data.valueOf() - a.data.data.valueOf();
 const videos = SITE.pedidoDeVista ? (await getCollection('videos')).sort(porData) : [];
 const analises = (await getCollection('analises', (e) => !e.data.rascunho)).sort(porData);
@@ -36,7 +36,7 @@ const colunas = destaques.map(destaque => ({
 }));
 const notas = (await getCollection('notas', (e) => !e.data.rascunho)).sort(porData);
 const decisis = ordenarDecisis(await getCollection('decisis', (e) => !e.data.rascunho));
-const iura = (await getCollection('iura', (e) => !e.data.rascunho)).sort(porData);
+const iura = ordenarIura(await getCollection('iura', (e) => !e.data.rascunho));
 const obiter = (await getCollection('obiter', (e) => !e.data.rascunho)).sort(porData);
 const [novo, ...outros] = videos;
 ---
