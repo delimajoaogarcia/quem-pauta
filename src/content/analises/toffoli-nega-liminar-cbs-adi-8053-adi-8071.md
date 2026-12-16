@@ -31,7 +31,7 @@ fontes:
     url: https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm
   - nome: Planalto, Emenda Constitucional nº 132, de 20 de dezembro de 2023 (ADCT, arts. 125 a 130)
     url: https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc132.htm
-  - nome: Planalto, Lei Complementar nº 214, de 16 de janeiro de 2025 (art. 349)
+  - nome: Planalto, Lei Complementar nº 214, de 16 de janeiro de 2025 (arts. 346, 348 e 349)
     url: https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm
   - nome: Planalto, Lei nº 9.868, de 10 de novembro de 1999 (Lei das ADIs, art. 10)
     url: https://www.planalto.gov.br/ccivil_03/leis/l9868.htm
@@ -41,11 +41,11 @@ A duas semanas do início da cobrança da Contribuição sobre Bens e Serviços 
 
 ## Quem pautou
 
-**Com poder formal.** Dias Toffoli, [relator](https://quempauta.com.br/glossario/relator-tribunais/) das duas ações. A ADI 8053 foi distribuída a ele por sorteio em 26 de novembro. A ADI 8071 chegou em 9 de dezembro e foi para ele por prevenção, a regra que reúne processos sobre o mesmo assunto. Em 2 de dezembro, Toffoli adotou o rito de urgência da Lei das ADIs, com prazos de cinco dias para informações e de três dias para a [Advocacia-Geral da União](https://quempauta.com.br/glossario/advocacia-geral-da-uniao/) (AGU) e para a [Procuradoria-Geral da República](https://quempauta.com.br/glossario/procuradoria-geral-da-republica/) (PGR). A [liminar](https://quempauta.com.br/glossario/liminar/) foi negada em [decisão monocrática](https://quempauta.com.br/glossario/decisao-monocratica/), tomada só pelo relator.
+**Com poder formal.** Dias Toffoli, [relator](https://quempauta.com.br/glossario/relator-tribunais/) das duas ações. A ADI 8053 foi distribuída a ele por sorteio em 26 de novembro. A ADI 8071 chegou em 9 de dezembro e foi para ele por prevenção. Em 2 de dezembro, Toffoli adotou o rito de urgência da Lei das ADIs, com prazos de cinco dias para informações e de três dias para a [Advocacia-Geral da União](https://quempauta.com.br/glossario/advocacia-geral-da-uniao/) (AGU) e para a [Procuradoria-Geral da República](https://quempauta.com.br/glossario/procuradoria-geral-da-republica/) (PGR). A [liminar](https://quempauta.com.br/glossario/liminar/) foi negada em [decisão monocrática](https://quempauta.com.br/glossario/decisao-monocratica/), tomada só pelo relator.
 
 **Quem propôs as ações.** A Confederação da Agricultura e Pecuária do Brasil (CNA), a Confederação Nacional do Comércio de Bens, Serviços e Turismo (CNC) e a Confederação Nacional do Transporte (CNT), na ADI 8053; e a Confederação Nacional de Serviços (CNS), na ADI 8071. São [ações diretas de inconstitucionalidade](https://quempauta.com.br/glossario/acao-direta-de-inconstitucionalidade/) (ADIs).
 
-**Quem decide agora.** O Plenário do STF, no [referendo](https://quempauta.com.br/glossario/referendo-stf/) da decisão. No caso da escala 5x2, na semana passada, a sessão extraordinária virtual foi convocada pelo presidente do tribunal, ministro Edson Fachin, a pedido do relator. A convocação para as ADIs da CBS não constava do andamento na manhã de 16 de dezembro.
+**Quem decide agora.** O Plenário do STF, no [referendo](https://quempauta.com.br/glossario/referendo-stf/) da decisão. No caso da escala 5x2, na semana passada, a sessão extraordinária virtual foi convocada pelo presidente do tribunal, ministro Edson Fachin, a pedido do relator. A convocação não constava do andamento na manhã de 16 de dezembro.
 
 ## A quem interessa
 
@@ -57,7 +57,7 @@ A duas semanas do início da cobrança da Contribuição sobre Bens e Serviços 
 
 A Constituição proíbe cobrar tributo novo ou aumentado antes de 90 dias da publicação da norma, a chamada **anterioridade nonagesimal** ou noventena. A Emenda Constitucional 132, de 2023, que criou a CBS e o Imposto sobre Bens e Serviços (IBS), abriu uma exceção: as alíquotas de referência dos dois tributos são fixadas pelo Senado "no ano anterior ao de sua vigência", sem a noventena. A Lei Complementar 214, de 2025, repetiu a regra.
 
-Para as confederações, isso permite definir a alíquota em dezembro e cobrá-la em janeiro. O Senado aprovou em 9 de dezembro a alíquota de referência de 10,5% para 2027, abaixo dos 11,3% calculados pelo Tribunal de Contas da União (TCU). Em 2026, ano de testes, a CBS foi cobrada a 0,9% e o IBS, a 0,1%.
+Para as confederações, isso permite definir a alíquota em dezembro e cobrá-la em janeiro. O Senado aprovou em 9 de dezembro a alíquota de referência de 10,5% para 2027, abaixo dos 11,3% calculados pelo Tribunal de Contas da União (TCU). Em 2026, ano de testes, as alíquotas foram de 0,9% para a CBS e de 0,1% para o IBS, mas a Lei Complementar 214 dispensou do recolhimento quem cumpriu as obrigações acessórias. Quem recolheu pôde compensar o valor com o PIS e a Cofins.
 
 ## O que Toffoli decidiu
 
@@ -71,4 +71,4 @@ Toffoli escreveu que as preocupações dos setores "são legítimas", mas que as
 
 ## O que pode mudar
 
-O Plenário pode confirmar ou derrubar a decisão no referendo, e o mérito das duas ações ainda será julgado. As confederações alegaram nos autos que o recesso do Judiciário começa em 20 de dezembro. A PGR recebeu a ADI 8053 em 14 de dezembro, e o andamento não registra manifestação dela até a decisão.
+O Plenário pode confirmar ou derrubar a decisão no referendo, e o mérito das duas ações ainda será julgado. A PGR recebeu a ADI 8053 em 14 de dezembro, e o andamento não registra manifestação dela até a decisão.
