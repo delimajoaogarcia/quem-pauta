@@ -54,7 +54,7 @@ fontes:
     url: https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm
   - nome: Planalto, Lei nº 9.868, de 10 de novembro de 1999 (Lei das ADIs, art. 10)
     url: https://www.planalto.gov.br/ccivil_03/leis/l9868.htm
-rascunho: true
+rascunho: false
 ---
 A duas semanas do início da cobrança da Contribuição sobre Bens e Serviços (**CBS**), o tributo federal que substitui o PIS e a Cofins, o ministro Dias Toffoli, do Supremo Tribunal Federal (STF), negou nesta quarta-feira, 16 de dezembro de 2026, os pedidos de quatro confederações empresariais para adiar a nova etapa da [reforma tributária do consumo](https://quempauta.com.br/glossario/reforma-tributaria-do-consumo/). A cobrança continua prevista para 1º de janeiro de 2027. O relator indicou que a decisão vá a referendo do Plenário, em sessão extraordinária virtual.
 
