@@ -13,7 +13,7 @@ credito_imagem: "Foto: Marcelo Camargo/Agência Brasil"
 descricao_imagem: Placa na fachada de superintendência da Receita Federal
 editoria: Análise
 poder: Executivo
-data: 2026-12-16T12:00
+data: 2026-12-16T11:50
 atualizado: 2026-12-16
 fontes:
   - nome: Planalto, Lei nº 15.588, de 15 de dezembro de 2026
