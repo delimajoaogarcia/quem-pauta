@@ -2,6 +2,7 @@
 import Base from '../../layouts/Base.astro';
 import { imagemDe } from '../../og/secoes';
 import Titulo from '../../components/Titulo.astro';
+import NoGlossario from '../../components/NoGlossario.astro';
 import Etiqueta from '../../components/Etiqueta.astro';
 import Recomendacoes from '../../components/Recomendacoes.astro';
 import ChamadaBoletim from '../../components/ChamadaBoletim.astro';
@@ -29,6 +30,7 @@ const { Content } = await render(item);
       </figure>
     )}
     <Content />
+    <NoGlossario colecao="analises" id={item.id} />
     {a.nota && (
       <aside class="qp-nota-atualizacao">
         <div class="qp-chapeu">Nota de atualização</div>

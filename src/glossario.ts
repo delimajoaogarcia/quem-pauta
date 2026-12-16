@@ -1,0 +1,85 @@
+// Ligações entre o glossário e os textos do site, calculadas no build.
+// Um verbete "aparece" num texto quando o termo (ou a sigla, com 3 letras ou mais, em maiúsculas) está escrito nele
+// como palavra inteira. Termos contidos num termo maior já encontrado não contam ("República" dentro de
+// "Presidente da República", "Emenda" dentro de "Emenda constitucional").
+import { getCollection, type CollectionEntry } from 'astro:content';
+import { SECOES, type Colecao } from './og/secoes';
+
+export type Verbete = CollectionEntry<'glossario'>;
+export type TextoComVerbetes = { colecao: Colecao; id: string; titulo: string; href: string; data: Date; verbetes: string[]; links: string[] };
+
+const L = 'A-Za-zÀ-ÿ0-9';
+const esc = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+const palavra = (s: string, flags: string) => new RegExp(`(?<![${L}])${esc(s)}(?![${L}])`, flags);
+
+type Padrao = { id: string; termo: RegExp; sigla?: RegExp; tamanho: number };
+const padroes = (verbetes: Verbete[]): Padrao[] =>
+  verbetes
+    .map((v) => ({
+      id: v.id,
+      termo: palavra(v.data.termo.trim(), 'gi'),
+      sigla: v.data.sigla && v.data.sigla.trim().length >= 3 ? palavra(v.data.sigla.trim(), 'g') : undefined,
+      tamanho: v.data.termo.length,
+    }))
+    .sort((a, b) => b.tamanho - a.tamanho);
+
+// Ids dos verbetes citados no texto, com o número de ocorrências, dos termos maiores para os menores
+function verbetesNoTexto(texto: string, lista: Padrao[]): Map<string, number> {
+  let resto = texto.replace(/\]\([^)]*\)/g, ']'); // ignora endereços de links do markdown
+  const achados = new Map<string, number>();
+  for (const p of lista) {
+    let n = 0;
+    for (const re of [p.termo, p.sigla]) {
+      if (!re) continue;
+      resto = resto.replace(re, (m) => { n++; return ' '.repeat(m.length); });
+    }
+    if (n) achados.set(p.id, n);
+  }
+  return achados;
+}
+
+let cache: Promise<{ verbetes: Verbete[]; textos: TextoComVerbetes[] }> | undefined;
+export function ligacoes() {
+  cache ??= (async () => {
+    const verbetes = await getCollection('glossario', (e) => !e.data.rascunho);
+    const lista = padroes(verbetes);
+    const textos: TextoComVerbetes[] = [];
+    for (const c of Object.keys(SECOES) as Colecao[]) {
+      for (const e of await getCollection(c)) {
+        if (e.data.rascunho) continue;
+        const corpo = e.body ?? '';
+        const links = Array.from(new Set(Array.from(corpo.matchAll(/\/glossario\/([a-z0-9-]+)(?=[/?#)"'\s]|$)/gi), (m) => m[1])));
+        const achados = verbetesNoTexto(`${e.data.titulo}\n${(e.data as any).resumo ?? ''}\n${corpo}`, lista);
+        // Ordem: termos compostos e siglas primeiro (mais específicos), depois os mais citados
+        const composto = (id: string) => { const v = verbetes.find((x) => x.id === id)!; return /\s/.test(v.data.termo.trim()) || !!v.data.sigla; };
+        const ids = [...achados.keys()].sort((a, b) => Number(composto(b)) - Number(composto(a)) || achados.get(b)! - achados.get(a)!);
+        textos.push({ colecao: c, id: e.id, titulo: e.data.titulo, href: `/${SECOES[c].caminho}/${e.id}/`, data: e.data.data, verbetes: ids, links });
+      }
+    }
+    textos.sort((a, b) => b.data.valueOf() - a.data.valueOf());
+    return { verbetes, textos };
+  })();
+  return cache;
+}
+
+// Verbetes do glossário citados num texto (para o quadro "No glossário" ao pé do texto)
+export async function verbetesDoTexto(colecao: Colecao, id: string, max = 6) {
+  const { verbetes, textos } = await ligacoes();
+  const t = textos.find((x) => x.colecao === colecao && x.id === id);
+  if (!t) return [];
+  const ids = [...new Set([...t.links, ...t.verbetes])];
+  return ids.map((i) => verbetes.find((v) => v.id === i)).filter((v): v is Verbete => Boolean(v)).slice(0, max);
+}
+
+// Textos que tratam do verbete: primeiro os que linkam para ele, depois os que citam o termo; os mais recentes antes
+export async function textosDoVerbete(id: string, max = 3) {
+  const { textos } = await ligacoes();
+  const linkam = textos.filter((t) => t.links.includes(id));
+  const citam = textos.filter((t) => !t.links.includes(id) && t.verbetes.includes(id));
+  return [...linkam, ...citam].slice(0, max);
+}
+
+// Os textos mais recentes do site, para o verbete que ainda não aparece em nenhum
+export async function textosRecentes(max = 3) {
+  return (await ligacoes()).textos.slice(0, max);
+}

@@ -201,3 +201,14 @@ body{overflow-x:clip}
 .qp-boletim h2{font:800 clamp(22px,2.4vw,28px)/1.2 var(--f-titulo);margin:0 0 var(--s3)}
 .qp-boletim .qp-texto{max-width:60ch;margin:0 0 var(--s2)}
 .qp-boletim-nota{font:600 14px/1.4 var(--f-texto);color:var(--mute);margin:0 0 var(--s4)}
+/* Glossário como porta de entrada: textos que tratam do verbete e, nos textos, os verbetes citados */
+.qp-verbete-pauta{margin-top:var(--s6)}
+.qp-verbete-pauta h2{font-size:22px}
+.qp-verbete-pauta ul{list-style:none;padding:0;margin:0;display:grid;gap:var(--s3)}
+.qp-verbete-pauta a{display:block;text-decoration:none}
+.qp-verbete-pauta small{display:block;color:var(--mute);font-size:13px}
+.qp-verbete-pauta strong{text-decoration:underline;text-underline-offset:3px}
+.qp-no-glossario{margin-top:var(--s6);padding:var(--s4) var(--s5);border-left:3px solid var(--accent)}
+.qp-no-glossario dl{margin:var(--s2) 0 0;display:grid;gap:var(--s3)}
+.qp-no-glossario dt{font-weight:700}
+.qp-no-glossario dd{margin:2px 0 0;font-size:15px;line-height:1.45}
