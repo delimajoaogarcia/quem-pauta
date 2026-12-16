@@ -1,22 +1,28 @@
 ---
-titulo: "STJ fixa prazo único de 10 anos para revisar benefício previdenciário e mais 5 julgados"
-resumo: "O Informativo de Jurisprudência n. 914 do STJ traz cinco teses de recurso repetitivo de direito público, sobre assistência médica de pensionistas militares, revisão de benefício previdenciário e tributação de empresas pelo IRPJ e pela CSLL. Traz também uma decisão sobre qual ramo da Justiça julga a recomposição da direção de sindicato de servidores."
-tribunal: STJ
-publicacao: "Informativo de Jurisprudência"
-edicao: "914"
-periodo: ""
-data: 2026-12-16
-fontes:
-  - nome: "STJ, Informativo de Jurisprudência nº 914"
-    url: "https://ww2.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0914.cod.&from=feed"
-  - nome: "Documento da edição (PDF)"
-    url: "https://scon.stj.jus.br/SCON/GetPDFINFJ?edicao=0914"
-rascunho: true
+titulo: >-
+  STJ fixa prazo único de 10 anos para revisar benefício previdenciário e mais 5
+  julgados
+resumo: >-
+  O Informativo de Jurisprudência n. 914 do STJ traz cinco teses de recurso
+  repetitivo de direito público, sobre assistência médica de pensionistas
+  militares, revisão de benefício previdenciário e tributação de empresas pelo
+  IRPJ e pela CSLL. Traz também uma decisão sobre qual ramo da Justiça julga a
+  recomposição da direção de sindicato de servidores.
 imagem: /imagens/textos/stj-predio-aereo.jpg
 credito_imagem: "Foto: Rafa Neddermeyer/Agência Brasil"
-descricao_imagem: "Vista aérea do prédio do Superior Tribunal de Justiça, em Brasília"
+descricao_imagem: Vista aérea do prédio do Superior Tribunal de Justiça, em Brasília
+tribunal: STJ
+publicacao: Informativo de Jurisprudência
+edicao: "914"
+data: 2026-12-16
+atualizado: 2026-12-16
+fontes:
+  - nome: STJ, Informativo de Jurisprudência nº 914
+    url: https://ww2.stj.jus.br/jurisprudencia/externo/informativo/?acao=pesquisarumaedicao&livre=0914.cod.&from=feed
+  - nome: Documento da edição (PDF)
+    url: https://scon.stj.jus.br/SCON/GetPDFINFJ?edicao=0914
+rascunho: false
 ---
-
 <!-- LACUNAS para o revisor (não aparece no site):
 1) O informativo traz só a data da edição (15 de dezembro de 2026), sem período coberto; o campo periodo ficou vazio. 2) No Tema 1080, para respeitar o limite de palavras, só o item 5 da tese (acrescentado na revisão) foi transcrito literalmente; os itens 1 a 4 foram resumidos, com omissão do item 2 (definição de rendimentos do trabalho assalariado). Na revisão cruzada, entrou a inaplicabilidade do prazo decadencial do art. 54 da Lei 9.784/1999 (item 3). FOTO: imagem de arquivo do prédio do STJ, posta na revisão; trocar se houver foto melhor ligada ao julgado em destaque. O informativo lista ainda quatro recursos julgados em 6/2/2025 no mesmo tema, não citados na linha de processo. 3) No Tema 1415, o destaque do informativo tem erro de digitação ("ade energia"); foi usada a redação do inteiro teor. 4) A contagem de 17 itens inclui 5 propostas de relevância apenas acolhidas, sem julgamento de mérito. 5) Julgados classificados só como direito processual civil (Temas de Relevância 1494 e 1495, AR 8.003) e a HDE 8.001 (penal, internacional e execução penal) foram tratados como fora do recorte; o revisor pode reavaliar. 6) O AREsp 3.361.521-GO foi contado como direito público por trazer o ramo tributário, embora o conteúdo seja processual penal; ficou fora da seleção dos seis. 7) As expansões das siglas IRPJ e CSLL não constam do informativo. 8) Manchetes do portal indisponíveis; o critério foi aplicado sem esse passo.
 
