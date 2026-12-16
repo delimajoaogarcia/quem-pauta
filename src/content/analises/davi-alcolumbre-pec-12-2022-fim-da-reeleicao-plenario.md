@@ -3,10 +3,10 @@ titulo: Davi Alcolumbre diz que Senado pode votar a PEC 12/2022, do fim da reele
 destaque: Davi Alcolumbre
 resumo: >-
   Davi Alcolumbre, presidente do Senado, disse que o Plenário pode votar em 16
-  de dezembro de 2026 a PEC 12/2022, que acaba com a reeleição no Executivo.
-  Na manhã do dia 16, a página da proposta ainda a registrava à espera de
-  inclusão na Ordem do Dia; o texto aprovado na comissão fixa mandatos de cinco
-  anos e unifica as eleições a partir de 2034, segundo a Agência Senado.
+  de dezembro de 2026 a PEC 12/2022, que acaba com a reeleição no Executivo. Na
+  manhã do dia 16, a página da proposta ainda a registrava à espera de inclusão
+  na Ordem do Dia; o texto aprovado na comissão fixa mandatos de cinco anos e
+  unifica as eleições a partir de 2034, segundo a Agência Senado.
 imagem: /imagens/textos/senado-davi-alcolumbre-plenario-20261215.jpg
 credito_imagem: "Foto: Carlos Moura/Agência Senado"
 descricao_imagem: >-
@@ -14,7 +14,8 @@ descricao_imagem: >-
   durante a sessão deliberativa de 15 de dezembro de 2026.
 editoria: Análise
 poder: Legislativo
-data: 2026-12-16T09:00
+data: 2026-12-16T12:00
+atualizado: 2026-12-16
 fontes:
   - nome: >-
       Agência Senado, PEC que acaba com reeleição pode ser votada nesta quarta,
