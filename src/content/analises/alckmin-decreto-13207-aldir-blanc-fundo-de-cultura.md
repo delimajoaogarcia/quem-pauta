@@ -1,9 +1,11 @@
 ---
-titulo: "Decreto 13.207/2026: mantém Aldir Blanc aferida até 2026 a entes sem fundo"
+titulo: >-
+  Decreto 13.207/2026: Governo mantém Aldir Blanc aferida até 2026 a entes sem
+  fundo
 destaque: "Decreto 13.207/2026:"
 resumo: >-
   O vice-presidente Geraldo Alckmin, no exercício da Presidência, editou o
-  Decreto 13.207/2026, assinado também pela Ministra da Cultura Margareth
+  Decreto 13.207/2026, assinado também pela ministra da Cultura, Margareth
   Menezes, sobre os repasses da Política Nacional Aldir Blanc. Estados e
   municípios sem fundo de cultura continuam a receber em 2027 a parcela apurada
   até 2026; a exigência do fundo passa a valer para o que for apurado de 2027 em
