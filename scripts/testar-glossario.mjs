@@ -78,7 +78,17 @@ for (const [prefixo, sim, nao] of casos) {
   verificar(prefixo, t.verbetes, sim, nao);
   if (prefixo.includes('5911')) assert.ok(t.links.includes('destaque-stf'));
 }
+verificar('tradições jurídicas nas Notas', [...verbetesNoTexto('O Canadá reúne common law e civil law.', lista, 'notas').keys()], 'common-law civil-law', '');
 const frases = [
+  ['No common law, o tribunal aplicou o precedente.', 'common-law precedente', 'civil-law'],
+  ['A tradição do civil law', 'civil-law', 'common-law'],
+  ['O Código Civil e o processo civil', '', 'common-law civil-law'],
+  ['O STJ aplicou o distinguishing.', 'distincao', 'superacao'],
+  ['O tribunal adotou a técnica de overruling.', 'superacao', 'distincao'],
+  ['A distinção entre o caso e o precedente', 'distincao', 'superacao'],
+  ['Superação do precedente', 'superacao', 'distincao'],
+  ['Foram publicados precedentes qualificados.', 'precedente', ''],
+  ['A distinção por sexo e a superação da crise.', '', 'distincao superacao'],
   ['A PGR se manifestou.', 'procuradoria-geral-da-republica', 'procurador-geral-da-republica'],
   ['O PGR se manifestou.', 'procurador-geral-da-republica', 'procuradoria-geral-da-republica'],
   ['PGR', '', 'procurador-geral-da-republica procuradoria-geral-da-republica'],

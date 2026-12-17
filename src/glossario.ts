@@ -12,6 +12,9 @@ const palavra = (s: string, flags: string) => new RegExp(`(?<![${L}])${esc(s)}(?
 // A ordem de preferência é a extensão da ocorrência, não a do título da página.
 // Mesmo uma expressão descartada protege seus componentes de associações indevidas.
 const variantes: Record<string, string[]> = {
+  'distincao': ['distinguishing', 'distinção de precedente', 'distinção do precedente', 'distinção entre o caso e o precedente'],
+  'superacao': ['overruling', 'superação de precedente', 'superação do precedente', 'superação da tese jurídica'],
+  'precedente': ['precedente qualificado', 'precedentes qualificados'],
   'comissao-de-constituicao-e-justica': ['Comissão de Constituição e Justiça e de Cidadania', 'CCJC'],
   'resolucao': ['resoluções'],
   'banco-central': ['Bacen', 'Banco Central brasileiro', 'BC'],
@@ -92,6 +95,11 @@ function sentido(id: string, termo: string, antes: string, depois: string, texto
   const regra = contextos.get(id);
   if (/^(?:EC|LC|PL|MP)$/.test(termo) && (notas || !/^\s+(?:n[º°.]?\s*)?\d/u.test(depois))) return;
   switch (id) {
+    case 'common-law':
+    case 'civil-law':
+    case 'distincao':
+    case 'superacao':
+      return id;
     case 'procurador-geral-da-republica':
       if (termo === 'PGR') {
         if (/\b(?:a|da|na|pela|Procuradoria-Geral da República)\s+\(?$/iu.test(antes)) return 'procuradoria-geral-da-republica';
