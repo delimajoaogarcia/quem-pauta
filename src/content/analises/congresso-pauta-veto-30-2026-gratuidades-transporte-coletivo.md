@@ -1,6 +1,6 @@
 ---
-titulo: Congresso pauta Veto 30/2026 e decide quem custeia gratuidades no transporte coletivo
-destaque: Congresso pauta
+titulo: Congresso pode rever veto ao custeio de gratuidades no transporte coletivo
+destaque: Congresso pode rever
 resumo: >-
   O Congresso pautou para 17 de dezembro de 2026 o Veto 30/2026, que barrou
   regras de custeio de gratuidades no marco do transporte coletivo. Se os
@@ -50,7 +50,7 @@ O Congresso Nacional pode decidir nesta quinta-feira, 17 de dezembro de 2026, se
 
 ## Quem pautou
 
-**Com poder formal.** As sessões conjuntas são dirigidas pela Mesa do Congresso, presidida pelo presidente do Senado, senador Davi Alcolumbre (União-AP). A Mesa incluiu o veto na pauta em 10 de dezembro, para uma sessão depois reagendada. O [veto](https://quempauta.com.br/glossario/veto/) chegou ao Congresso em 16 de junho e, sem votação em 30 dias, passou em 16 de julho a ter prioridade sobre as demais matérias das sessões conjuntas. A página do veto não registra pedido de parlamentar para incluí-lo em pauta.
+**Com poder formal.** As sessões conjuntas são dirigidas pela Mesa do Congresso, presidida pelo presidente do Senado, senador Davi Alcolumbre (União-AP). A Mesa incluiu o veto na pauta em 10 de dezembro. O [veto](https://quempauta.com.br/glossario/veto/) chegou ao Congresso em 16 de junho e, sem votação em 30 dias, passou em 16 de julho a ter prioridade sobre as demais matérias das sessões conjuntas. A página do veto não registra pedido de parlamentar para pautá-lo.
 
 **Quem vetou.** Lula, na Mensagem 529, de 13 de junho. Nos cinco dispositivos sobre gratuidades, a manifestação pelo veto foi do Ministério da Fazenda.
 
@@ -66,7 +66,7 @@ O Congresso Nacional pode decidir nesta quinta-feira, 17 de dezembro de 2026, se
 - **Compensação integral.** Quando o aporte decorresse de gratuidades e descontos, teria de ser suficiente para compensar o aumento dos custos e a perda de arrecadação com passagens (art. 23, parágrafo único).
 - **Cinco anos para adaptar.** União, estados, Distrito Federal e municípios teriam cinco anos, contados da publicação da lei, em 14 de junho de 2026, para adequar a essas regras as leis de gratuidade e desconto que já têm (art. 42).
 
-Com os trechos de volta, a conta de cada gratuidade ou desconto passaria ao orçamento do governo que o concedeu, ou a outra fonte indicada na norma que criou o benefício. O passageiro pagante deixaria de cobrir, no preço da passagem, a viagem de quem não paga.
+Cada dispositivo pode ter resultado próprio. Só se os trechos do artigo 27 forem restabelecidos, e depois de aplicados, a conta de cada gratuidade ou desconto passa ao orçamento do governo que o concedeu, ou a outra fonte indicada na norma que criou o benefício. Para os benefícios que já existem, a mudança depende também do artigo 42, que dá cinco anos de transição. Nesse caso, o passageiro pagante deixaria de cobrir, no preço da passagem, a viagem de quem não paga.
 
 ## O que o governo alegou
 
@@ -84,8 +84,8 @@ Até lá vale a Lei de Mobilidade Urbana, de 2012. Por ela, o poder público que
 
 ## O resto do veto e como se vota
 
-Os outros 15 dispositivos vetados tratam, entre outros pontos, de isenção de pedágio para ônibus em rodovias estaduais e municipais, subsídio federal às tarifas e uso de créditos de carbono como fonte de financiamento.
+Os outros 15 dispositivos vetados tratam, entre outros pontos, de isenção de pedágio para ônibus e de subsídio federal às tarifas.
 
-A página do veto lista os 20 dispositivos um a um, cada qual com resultado próprio. Para derrubar um deles é preciso a [maioria absoluta](https://quempauta.com.br/glossario/maioria-absoluta/) de cada Casa, 257 deputados e 41 senadores. O trecho restabelecido segue para [promulgação](https://quempauta.com.br/glossario/promulgacao/) e passa a integrar a lei.
+A página do veto lista os 20 dispositivos um a um. Para derrubar um deles é preciso a [maioria absoluta](https://quempauta.com.br/glossario/maioria-absoluta/) de cada Casa, 257 deputados e 41 senadores. O trecho restabelecido segue para [promulgação](https://quempauta.com.br/glossario/promulgacao/) e passa a integrar a lei.
 
 *Texto de véspera: será atualizado com o resultado da sessão.*
