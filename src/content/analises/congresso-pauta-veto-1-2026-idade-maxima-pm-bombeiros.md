@@ -1,6 +1,6 @@
 ---
 titulo: Congresso pode votar veto ao limite nacional de idade para PMs e bombeiros
-destaque: Congresso pode votar
+destaque: limite nacional de idade
 resumo: >-
   O Congresso pautou para 17 de dezembro de 2026 o Veto 1/2026, que barrou por
   inteiro a idade máxima nacional para ingresso nas PMs e nos bombeiros. O
@@ -27,13 +27,19 @@ fontes:
     url: https://legis.senado.leg.br/sdleg-getter/documento/download/8dcf61a1-3c5c-493b-a6d8-c5143d1ce15c?disposition=inline
   - nome: Câmara dos Deputados, ficha de tramitação do PL 1469/2020
     url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2242794
-  - nome: Câmara dos Deputados, redação final do PL 1469/2020 na CCJ (10 de setembro de 2024)
+  - nome: >-
+      Câmara dos Deputados, redação final do PL 1469/2020 na CCJ (10 de setembro
+      de 2024)
     url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=2475228
   - nome: Congresso Nacional, pauta da sessão conjunta de 17 de dezembro de 2026
     url: https://www.congressonacional.leg.br/sessoes/agenda-do-congresso-nacional/-/pauta/609730
-  - nome: Planalto, Lei nº 14.751, de 12 de dezembro de 2023 (Lei Orgânica Nacional das Polícias Militares e dos Corpos de Bombeiros Militares, art. 13)
+  - nome: >-
+      Planalto, Lei nº 14.751, de 12 de dezembro de 2023 (Lei Orgânica Nacional
+      das Polícias Militares e dos Corpos de Bombeiros Militares, art. 13)
     url: https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/L14751.htm
-  - nome: Planalto, Constituição Federal (arts. 22, XXI, 42, § 1º, 66 e 142, § 3º, X)
+  - nome: >-
+      Planalto, Constituição Federal (arts. 22, XXI, 42, § 1º, 66 e 142, § 3º,
+      X)
     url: https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm
   - nome: >-
       Agência Senado, Senado unifica limite de idade para concurso de policiais
