@@ -12,11 +12,12 @@ const L = 'A-Za-zÀ-ÿ0-9';
 const esc = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 const palavra = (s: string, flags: string) => new RegExp(`(?<![${L}])${esc(s)}(?![${L}])`, flags);
 
-type Padrao = { id: string; termo: RegExp; sigla?: RegExp; tamanho: number };
+type Padrao = { id: string; area: string; termo: RegExp; sigla?: RegExp; tamanho: number };
 const padroes = (verbetes: Verbete[]): Padrao[] =>
   verbetes
     .map((v) => ({
       id: v.id,
+      area: v.data.area,
       termo: palavra(v.data.termo.trim(), 'gi'),
       sigla: v.data.sigla && v.data.sigla.trim().length >= 3 ? palavra(v.data.sigla.trim(), 'g') : undefined,
       tamanho: v.data.termo.length,
@@ -40,6 +41,10 @@ const contextos = new Map<string, Contexto>([
 // Em notícias internacionais, só inferir instituições brasileiras com referência
 // local explícita. Nas demais seções também descartar usos estrangeiros ou genéricos.
 const instituicoes = new Map<string, { outroSentido: RegExp; brasileiro: RegExp }>([
+  ['congresso-nacional', {
+    outroSentido: /^\s+(?:indiano|africano|chinês|argentino|chileno|d[ao]\s+(?!Brasil\b))/iu,
+    brasileiro: /^\s+(?:brasileiro|do Brasil)\b/iu,
+  }],
   ['banco-central', {
     outroSentido: /^\s+(?:europeu|americano|chinês|japonês|inglês|argentino|d[ao]s?\s+(?!Brasil\b|governo\b)|de\s+(?:Portugal|Israel|Angola))\b/iu,
     brasileiro: /^\s+(?:do Brasil|brasileiro|\(BCB\))/iu,
@@ -54,7 +59,8 @@ const instituicoes = new Map<string, { outroSentido: RegExp; brasileiro: RegExp 
   }],
 ]);
 
-function contextoCompativel(id: string, texto: string, inicio: number, tamanho: number, colecao: Colecao) {
+function contextoCompativel(padrao: Padrao, texto: string, inicio: number, tamanho: number, colecao: Colecao) {
+  const { id, area } = padrao;
   const instituicao = instituicoes.get(id);
   if (instituicao) {
     const complemento = texto.slice(inicio + tamanho, inicio + tamanho + 90).split('\n')[0];
@@ -62,7 +68,14 @@ function contextoCompativel(id: string, texto: string, inicio: number, tamanho: 
     return colecao !== 'notas' || instituicao.brasileiro.test(complemento);
   }
   const regra = contextos.get(id);
-  if (!regra) return true;
+  if (!regra) {
+    // Nas Notas verbais, conceitos gerais e internacionais circulam entre países.
+    // Para os demais, procurar uma referência brasileira na mesma frase.
+    if (colecao !== 'notas' || area === 'Internacional' || area === 'Ciência política') return true;
+    const esquerda = texto.slice(Math.max(0, inicio - 100), inicio).split(/[.!?;\n]/).pop() ?? '';
+    const direita = texto.slice(inicio + tamanho, inicio + tamanho + 100).split(/[.!?;\n]/)[0];
+    return /\b(?:Brasil|brasileir[oa]s?|Brasília)\b/iu.test(esquerda + ' ' + direita);
+  }
   // Consultar o texto antes de ocultar os termos compostos, sem atravessar parágrafos.
   const antes = texto.slice(Math.max(0, inicio - 90), inicio).split('\n').pop() ?? '';
   const depois = texto.slice(inicio + tamanho, inicio + tamanho + 90).split('\n')[0];
@@ -80,7 +93,7 @@ function verbetesNoTexto(texto: string, lista: Padrao[], colecao: Colecao): Map<
     for (const re of [p.termo, p.sigla]) {
       if (!re) continue;
       resto = resto.replace(re, (m, inicio: number) => {
-        if (contextoCompativel(p.id, limpo, inicio, m.length, colecao)) n++;
+        if (contextoCompativel(p, limpo, inicio, m.length, colecao)) n++;
         return ' '.repeat(m.length);
       });
     }
