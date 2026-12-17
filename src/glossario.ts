@@ -37,7 +37,30 @@ const contextos = new Map<string, Contexto>([
   }],
 ]);
 
-function contextoCompativel(id: string, texto: string, inicio: number, tamanho: number) {
+// Em notícias internacionais, só inferir instituições brasileiras com referência
+// local explícita. Nas demais seções também descartar usos estrangeiros ou genéricos.
+const instituicoes = new Map<string, { outroSentido: RegExp; brasileiro: RegExp }>([
+  ['banco-central', {
+    outroSentido: /^\s+(?:europeu|americano|chinês|japonês|inglês|argentino|d[ao]s?\s+(?!Brasil\b|governo\b)|de\s+(?:Portugal|Israel|Angola))\b/iu,
+    brasileiro: /^\s+(?:do Brasil|brasileiro|\(BCB\))/iu,
+  }],
+  ['uniao', {
+    outroSentido: /^\s+(?:europeia|africana|soviética|aduaneira|monetária|estável|sindical|entre|de partidos|brasil)\b/iu,
+    brasileiro: /^(?:,\s*(?:os )?estados|\s+(?:federal|e (?:os )?estados))\b/iu,
+  }],
+  ['governador', {
+    outroSentido: /^\s+(?:d[ao]\s+(?:banco|BCE|Fed|banca)|geral)\b/iu,
+    brasileiro: /^\s+(?:brasileiro|do Distrito Federal|d[eo]\s+(?:um )?estado brasileiro)\b/iu,
+  }],
+]);
+
+function contextoCompativel(id: string, texto: string, inicio: number, tamanho: number, colecao: Colecao) {
+  const instituicao = instituicoes.get(id);
+  if (instituicao) {
+    const complemento = texto.slice(inicio + tamanho, inicio + tamanho + 90).split('\n')[0];
+    if (instituicao.outroSentido.test(complemento)) return false;
+    return colecao !== 'notas' || instituicao.brasileiro.test(complemento);
+  }
   const regra = contextos.get(id);
   if (!regra) return true;
   // Consultar o texto antes de ocultar os termos compostos, sem atravessar parágrafos.
@@ -47,7 +70,7 @@ function contextoCompativel(id: string, texto: string, inicio: number, tamanho: 
 }
 
 // Ids dos verbetes citados no texto, com o número de ocorrências, dos termos maiores para os menores
-function verbetesNoTexto(texto: string, lista: Padrao[]): Map<string, number> {
+function verbetesNoTexto(texto: string, lista: Padrao[], colecao: Colecao): Map<string, number> {
   const original = texto.replace(/\]\([^)]*\)/g, ']'); // ignora endereços de links do markdown
   const limpo = original.replace(/[*_\[\]`]/g, '');
   let resto = limpo;
@@ -57,7 +80,7 @@ function verbetesNoTexto(texto: string, lista: Padrao[]): Map<string, number> {
     for (const re of [p.termo, p.sigla]) {
       if (!re) continue;
       resto = resto.replace(re, (m, inicio: number) => {
-        if (contextoCompativel(p.id, limpo, inicio, m.length)) n++;
+        if (contextoCompativel(p.id, limpo, inicio, m.length, colecao)) n++;
         return ' '.repeat(m.length);
       });
     }
@@ -77,7 +100,7 @@ export function ligacoes() {
         if (e.data.rascunho) continue;
         const corpo = e.body ?? '';
         const links = Array.from(new Set(Array.from(corpo.matchAll(/\/glossario\/([a-z0-9-]+)(?=[/?#)"'\s]|$)/gi), (m) => m[1])));
-        const achados = verbetesNoTexto(`${e.data.titulo}\n${(e.data as any).resumo ?? ''}\n${corpo}`, lista);
+        const achados = verbetesNoTexto(`${e.data.titulo}\n${(e.data as any).resumo ?? ''}\n${corpo}`, lista, c);
         // Ordem: termos compostos e siglas primeiro (mais específicos), depois os mais citados
         const composto = (id: string) => { const v = verbetes.find((x) => x.id === id)!; return /\s/.test(v.data.termo.trim()) || !!v.data.sigla; };
         const ids = [...achados.keys()].sort((a, b) => Number(composto(b)) - Number(composto(a)) || achados.get(b)! - achados.get(a)!);
