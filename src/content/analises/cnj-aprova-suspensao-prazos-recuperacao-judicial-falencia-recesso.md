@@ -2,7 +2,7 @@
 titulo: >-
   CNJ aprova mudança para explicitar suspensão de prazos processuais em
   recuperações judiciais e falências
-destaque: "CNJ aprova mudança "
+destaque: "CNJ aprova mudança"
 resumo: >-
   O CNJ aprovou em 15 de dezembro uma alteração na Resolução 244/2016 para
   esclarecer que a suspensão de 20 de dezembro a 20 de janeiro também alcança os
