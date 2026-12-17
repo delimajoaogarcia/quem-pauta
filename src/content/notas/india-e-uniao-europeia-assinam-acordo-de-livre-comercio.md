@@ -2,23 +2,22 @@
 titulo: >-
   Índia e União Europeia assinam acordo de livre comércio. O que falta para a
   tarifa cair?
-destaque: Índia e União Europeia
+destaque: Índia e União Europeia assinam acordo
 resumo: >-
-  A Índia e a União Europeia assinaram em 16 de dezembro de 2026, em Bruxelas,
-  o acordo de livre comércio que negociavam desde 2007. Nenhuma tarifa cai
-  ainda. A aplicação provisória, já autorizada pelo Conselho da União
-  Europeia, depende de os dois lados notificarem que concluíram seus
-  procedimentos internos. A entrada em vigor plena depende do Parlamento
-  Europeu.
+  A Índia e a União Europeia assinaram em 16 de dezembro de 2026, em Bruxelas, o
+  acordo de livre comércio que negociavam desde 2007. Nenhuma tarifa cai ainda.
+  A aplicação provisória, já autorizada pelo Conselho da União Europeia, depende
+  de os dois lados notificarem que concluíram seus procedimentos internos. A
+  entrada em vigor plena depende do Parlamento Europeu.
 imagem: /imagens/textos/india-ue-assinatura-bruxelas-20261216.jpg
 credito_imagem: "Foto: Xavier Lejeune/Comissão Europeia. © União Europeia, 2026"
 descricao_imagem: >-
   O ministro do Comércio da Índia, Piyush Goyal, à esquerda, e o comissário
-  europeu de Comércio, Maroš Šefčovič, sentados lado a lado a uma mesa azul,
-  com canetas na mão e pastas de documentos abertas, na sede da Comissão
-  Europeia, em Bruxelas, em 16 de dezembro de 2026
+  europeu de Comércio, Maroš Šefčovič, sentados lado a lado a uma mesa azul, com
+  canetas na mão e pastas de documentos abertas, na sede da Comissão Europeia,
+  em Bruxelas, em 16 de dezembro de 2026
 editoria: Análise
-regiao: Ásia e Oceania
+regiao: Multilateral
 data: 2026-12-17T08:30
 atualizado: 2026-12-17
 fontes:
@@ -31,19 +30,19 @@ fontes:
       historic free trade agreement (comunicado de 9 de dezembro de 2026)
     url: https://www.consilium.europa.eu/en/press/press-releases/2026/12/09/eu-india-council-greenlights-signature-of-historic-free-trade-agreement/
   - nome: >-
-      Governo da Índia, Press Information Bureau, India-EU Free Trade
-      Agreement: Frequently Asked Questions (17 de dezembro de 2026)
+      Governo da Índia, Press Information Bureau, India-EU Free Trade Agreement:
+      Frequently Asked Questions (17 de dezembro de 2026)
     url: https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2350894&reg=48&lang=2
   - nome: >-
-      ANI, EU Parliament likely to vote on India-EU FTA in April-May 2027
-      (15 de dezembro de 2026)
+      ANI, EU Parliament likely to vote on India-EU FTA in April-May 2027 (15 de
+      dezembro de 2026)
     url: https://www.aninews.in/news/world/europe/eu-parliament-likely-to-vote-on-india-eu-fta-in-april-may-2027-eu-official-says-agreement-may-come-into-force-on-june-120261215142956/
   - nome: >-
       Shanghai Metals Market (SMM), India, EU sign free trade agreement;
       Congress says Indian steel, aluminium makers lack CBAM exemption (17 de
       dezembro de 2026)
     url: https://news.metal.com/newscontent/W6SDOF22F4VY7ZT3JIIUYFZCBMWNYOJ6RBGSQFQ-india-eu-sign-free-trade-agreement-congress-says-indian-steel-aluminium-makers-lack-cbam-exemption
-rascunho: true
+rascunho: false
 ---
 A Índia e a União Europeia assinaram em 16 de dezembro de 2026, em Bruxelas, o acordo de livre comércio que começaram a negociar em 2007. Assinaram o texto o comissário europeu de Comércio, Maroš Šefčovič, e o ministro do Comércio da Índia, Piyush Goyal, diante da presidente da Comissão Europeia, Ursula von der Leyen, do primeiro-ministro indiano, Narendra Modi, e do presidente do Conselho Europeu, António Costa.
 
