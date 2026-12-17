@@ -1,14 +1,14 @@
 ---
 titulo: >-
-  CNJ aprova mudar Resolução 244/2016: prazos de recuperação judicial param no
-  recesso
+  CNJ aprova mudança para explicitar suspensão de prazos processuais em
+  recuperações judiciais e falências
 destaque: CNJ aprova
 resumo: >-
-  O Plenário do CNJ aprovou em 15 de dezembro de 2026 mudar a Resolução
-  244/2016 para suspender no recesso os prazos processuais de recuperação e
-  falência. A suspensão vai de 20 de dezembro a 20 de janeiro e não alcança os
-  prazos materiais da Lei 11.101/2005; até a manhã de 17 de dezembro, o texto
-  novo não estava publicado.
+  O CNJ aprovou em 15 de dezembro uma alteração na Resolução 244/2016 para
+  esclarecer que a suspensão de 20 de dezembro a 20 de janeiro também alcança
+  os prazos processuais de recuperações judiciais e falências. Os prazos
+  materiais seguem correndo. A publicação do novo texto ainda aguardava
+  confirmação na manhã de 17 de dezembro.
 imagem: /imagens/textos/cnj-fachada.jpg
 credito_imagem: "Foto: Rafa Neddermeyer/Agência Brasil"
 descricao_imagem: Prédio do Conselho Nacional de Justiça, em Brasília

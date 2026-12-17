@@ -4,11 +4,10 @@ titulo: >-
   ir à Justiça
 destaque: Cueva vota
 resumo: >-
-  O ministro Villas Bôas Cueva, relator do Tema 1.396 no STJ, votou para exigir,
-  como regra, que o consumidor procure o fornecedor antes de ir à Justiça. Na
-  sessão de 16 de dezembro de 2026, o ministro Humberto Martins o acompanhou e a
-  ministra Nancy Andrighi pediu vista; não há tese fixada nem data para a
-  continuação.
+  No Tema 1.396, o relator propôs exigir, em regra, prova de tentativa de
+  solução com o fornecedor nas ações de consumo de natureza prestacional.
+  Humberto Martins acompanhou o voto de Cueva e Nancy Andrighi pediu vista.
+  A Corte Especial do STJ ainda não fixou tese.
 imagem: /imagens/textos/procon-sp-posto-metro.jpg
 credito_imagem: "Foto: Paulo Pinto/Agência Brasil"
 descricao_imagem: >-
@@ -18,6 +17,8 @@ editoria: Análise
 poder: Judiciário
 data: 2026-12-17T09:00
 fontes:
+  - nome: STJ, Tema Repetitivo 1.396, questão submetida a julgamento
+    url: https://processo.stj.jus.br/repetitivos/temas_repetitivos/pesquisa.jsp?cod_tema_final=1396&cod_tema_inicial=1396&novaConsulta=true&tipo_pesquisa=T
   - nome: >-
       STJ, Relator vota para exigir que consumidor comprove tentativa de solução
       com fornecedor antes de acionar a Justiça (16 de dezembro de 2026)
@@ -40,7 +41,7 @@ fontes:
     url: https://www.planalto.gov.br/ccivil_03/leis/l9099.htm
 rascunho: true
 ---
-O [Superior Tribunal de Justiça](https://quempauta.com.br/glossario/superior-tribunal-de-justica/) (STJ) começou a julgar, em 16 de dezembro de 2026, se o consumidor precisa provar que procurou o fornecedor antes de entrar com uma ação. O [relator](https://quempauta.com.br/glossario/relator-tribunais/), ministro Ricardo Villas Bôas Cueva, votou para que a tentativa seja exigida como regra, também nos juizados especiais. O ministro Humberto Martins o acompanhou, e a ministra Nancy Andrighi fez um [pedido de vista](https://quempauta.com.br/glossario/pedido-de-vista/), que interrompe o julgamento. São dois votos entre os 15 ministros da [Corte Especial](https://quempauta.com.br/glossario/corte-especial-do-stj/). Voto não é resultado: nenhuma regra nova está valendo.
+O [Superior Tribunal de Justiça](https://quempauta.com.br/glossario/superior-tribunal-de-justica/) (STJ) começou a julgar, em 16 de dezembro de 2026, se o consumidor precisa provar que procurou o fornecedor antes de propor uma ação de natureza prestacional. São casos em que o consumidor pede que o fornecedor cumpra uma obrigação, como devolver um valor cobrado indevidamente. O [relator](https://quempauta.com.br/glossario/relator-tribunais/), ministro Ricardo Villas Bôas Cueva, votou para que a tentativa seja exigida como regra, também nos juizados especiais. O ministro Humberto Martins o acompanhou, e a ministra Nancy Andrighi fez um [pedido de vista](https://quempauta.com.br/glossario/pedido-de-vista/), que interrompe o julgamento. São dois votos entre os 15 ministros da [Corte Especial](https://quempauta.com.br/glossario/corte-especial-do-stj/). Voto não é resultado: nenhuma regra nova está valendo.
 
 ## Quem pautou
 

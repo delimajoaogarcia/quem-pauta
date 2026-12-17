@@ -1,7 +1,7 @@
 ---
 titulo: >-
-  Banco Central eleva inflação de 2027 a 5,1% e corta PIB a 0,7% no Relatório
-  de Política Monetária
+  Banco Central eleva projeção de inflação para 5,1% e reduz previsão de
+  crescimento do PIB para 0,7% em 2027
 destaque: Banco Central
 resumo: >-
   O Banco Central elevou de 3,9% para 5,1% a projeção de inflação de 2027 e

@@ -4,11 +4,10 @@ titulo: >-
   mínimo de R$ 1
 destaque: ANTT leiloa
 resumo: >-
-  A ANTT leiloa nesta quinta-feira, 17 de dezembro, na B3, o Corredor
-  Ferroviário Minas–Rio, com uma só proposta, para um dos dois lotes. O vencedor
-  recebe autorização de 99 anos para operar 733 km hoje ligados à concessão da
-  Ferrovia Centro-Atlântica e tem dois anos para apresentar o projeto de
-  recuperação dos trilhos.
+  A ANTT recebeu uma única proposta para o leilão do Corredor Ferroviário
+  Minas–Rio, marcado para 17 de dezembro na B3. A oferta cobre o lote de
+  625,9 km. O vencedor poderá assumir também os 107 km até Angra dos Reis,
+  trecho que ficou sem proposta.
 imagem: /imagens/textos/ferrovia-trilhos-minfra.jpg
 credito_imagem: "Foto: Ricardo Botelho/MInfra (via Agência Câmara)"
 descricao_imagem: >-

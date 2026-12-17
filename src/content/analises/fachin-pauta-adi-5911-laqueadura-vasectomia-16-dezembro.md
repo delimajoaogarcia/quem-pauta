@@ -1,24 +1,18 @@
 ---
-titulo: Fachin remarca para 17 de dezembro a ADI 5911, sobre laqueadura e vasectomia
-destaque: Fachin remarca
+titulo: Fachin pauta para 16 de dezembro a ADI 5911, sobre laqueadura e vasectomia
+destaque: Fachin pauta
 resumo: >-
-  O presidente do STF, Edson Fachin, remarcou de 16 para 17 de dezembro de 2026
-  o julgamento da ADI 5911, sobre as condições para laqueadura e vasectomia.
-  Cinco ministros já votaram para que baste ter 18 anos e capacidade civil
-  plena, e três para manter a idade mínima de 21 anos ou os dois filhos vivos.
+  O presidente do STF, Edson Fachin, marcou para 16 de dezembro de 2026 o
+  julgamento presencial da ADI 5911, sobre as condições para laqueadura e
+  vasectomia. Cinco ministros já votaram para que baste ter 18 anos e capacidade
+  civil plena, e três para manter a lei.
 imagem: /imagens/textos/sus-unidade-saude.jpg
 credito_imagem: "Foto: Marcello Casal Jr./Agência Brasil"
 descricao_imagem: Placa do Sistema Único de Saúde (SUS) em unidade de atendimento
 editoria: Análise
 poder: Judiciário
-data: 2026-12-17T09:05
-atualizado: 2026-12-17
-nota: >-
-  Atualizado em 17 de dezembro de 2026: o julgamento previsto para 16 de
-  dezembro não ocorreu, e o presidente do STF incluiu o caso no calendário de 17
-  de dezembro. O texto também corrige a contagem sobre a expressão "com vistas a
-  desencorajar a esterilização precoce": sete ministros votaram contra ela, e
-  não três, como constava.
+data: 2026-12-14T11:10
+atualizado: 2026-12-14
 fontes:
   - nome: STF, ADI 5911, andamentos do processo
     url: https://portal.stf.jus.br/processos/detalhe.asp?incidente=5368307
@@ -30,25 +24,23 @@ fontes:
       STF, Confira os destaques da pauta do Plenário do STF para dezembro (1º de
       dezembro de 2026)
     url: https://noticias.stf.jus.br/postsnoticias/confira-os-destaques-da-pauta-do-plenario-do-stf-para-dezembro/
-  - nome: STF, Confira a pauta do STF desta quarta-feira (16) (16 de dezembro de 2026)
-    url: https://noticias.stf.jus.br/postsnoticias/confira-a-pauta-do-stf-desta-quarta-feira-16-2/
   - nome: >-
       Planalto, Lei nº 9.263, de 12 de janeiro de 1996 (Lei do Planejamento
       Familiar, art. 10)
     url: https://www.planalto.gov.br/ccivil_03/leis/l9263.htm
-rascunho: true
+rascunho: false
 ---
-O Supremo Tribunal Federal (STF) tem no calendário de quinta-feira, 17 de dezembro de 2026, a **ADI 5911**, que discute quem pode fazer laqueadura ou vasectomia no Brasil. O caso estava na pauta da véspera e não foi julgado. Hoje a Lei do Planejamento Familiar só permite a esterilização voluntária a quem tem capacidade civil plena e mais de 21 anos, ou pelo menos dois filhos vivos. A ação pede que esses limites caiam. O julgamento começou em novembro de 2024, já foi interrompido por pedido de vista e por pedido de destaque, e está na última semana de sessões do ano.
+O Supremo Tribunal Federal (STF) tem na pauta de quarta-feira, 16 de dezembro de 2026, a **ADI 5911**, que discute quem pode fazer laqueadura ou vasectomia no Brasil. Hoje a Lei do Planejamento Familiar só permite a esterilização voluntária a quem tem capacidade civil plena e mais de 21 anos, ou pelo menos dois filhos vivos. A ação pede que esses limites caiam. O julgamento começou em novembro de 2024, já foi interrompido por pedido de vista e por pedido de destaque, e chega ao plenário presencial na última semana de sessões do ano.
 
 ## Quem pautou
 
-**Com poder formal.** O andamento do processo registra, em 16 de dezembro de 2026, nova inclusão do caso "no calendário de julgamento pelo Presidente", agora com data de 17 de dezembro. A inclusão anterior, de 27 de novembro, marcava o dia 16. O presidente do STF é o ministro Edson Fachin. O andamento não informa o motivo da mudança. O relator é o ministro Nunes Marques, que liberou o processo para a pauta do plenário em agosto de 2025.
+**Com poder formal.** O andamento do processo registra, em 27 de novembro de 2026, a inclusão do caso "no calendário de julgamento pelo Presidente", com data de 16 de dezembro. O presidente do STF é o ministro Edson Fachin. O relator é o ministro Nunes Marques, que liberou o processo para a pauta do plenário em agosto de 2025.
 
 **Quem levou o caso ao plenário presencial.** O ministro Flávio Dino. Em junho de 2025, quando o julgamento corria em sessão virtual, ele pediu [destaque](https://quempauta.com.br/glossario/destaque-stf/). Na descrição oficial do andamento, isso significa que o processo "deve ser julgado na presença" dos ministros e sai do sistema eletrônico.
 
 **Quem propôs a ação.** O Partido Socialista Brasileiro (PSB), autor da [ação direta de inconstitucionalidade](https://quempauta.com.br/glossario/acao-direta-de-inconstitucionalidade/) (ADI), o tipo de processo em que o STF decide se uma lei é compatível com a Constituição.
 
-**Datas que não se confirmaram.** Em setembro de 2025, o caso entrou no calendário e saiu dele mais de uma vez: foi marcado para os dias 3, 4, 10, 17 e 24 daquele mês, sem que o andamento registre julgamento. O mesmo ocorreu em 16 de dezembro de 2026, quando o caso era o segundo item da pauta divulgada pelo STF. Um pedido de entidade para participar como *amicus curiae* foi protocolado em 10 de dezembro de 2026.
+**Datas que não se confirmaram.** Em setembro de 2025, o caso entrou no calendário e saiu dele mais de uma vez: foi marcado para os dias 3, 4, 10, 17 e 24 daquele mês, sem que o andamento registre julgamento. Um pedido de entidade para participar como *amicus curiae* foi protocolado em 10 de dezembro de 2026, seis dias antes da nova data.
 
 ## O que diz a lei
 
@@ -63,12 +55,10 @@ Voto não é resultado: até a proclamação, vale como posição de cada minist
 - **Basta a capacidade civil plena.** O relator, Nunes Marques, votou para que a única condição seja ter 18 anos e poder praticar os atos da vida civil. Ele mudou de posição durante o julgamento: em novembro de 2024 tinha defendido manter os critérios da lei, e depois adotou a proposta do ministro Cristiano Zanin. Também votou contra o trecho do aconselhamento "com vistas a desencorajar". Acompanharam o relator os ministros Zanin, Flávio Dino e Edson Fachin. Em junho de 2025, o ministro Dias Toffoli, que tinha pedido vista, votou no mesmo sentido.
 - **A lei fica como está.** O ministro André Mendonça abriu a divergência. Para ele, os critérios são razoáveis, porque a esterilização é irreversível e traz risco à saúde, e não ferem a liberdade nem a dignidade. Os ministros Alexandre de Moraes e Luiz Fux o acompanharam, com uma diferença: para os dois, a expressão "com vistas a desencorajar a esterilização precoce" é inconstitucional.
 
-São, portanto, cinco votos pela primeira corrente e três pela segunda, entre os oito ministros que votaram. Sobre a expressão "com vistas a desencorajar", as decisões de julgamento registram sete votos contra ela: os cinco da primeira corrente e os de Moraes e Fux. Só Mendonça votou para manter o artigo inteiro.
+São, portanto, cinco votos pela primeira corrente e três pela segunda, entre os oito ministros que votaram. Sobre a expressão "com vistas a desencorajar", o STF registra três votos contra ela: os do relator, de Moraes e de Fux. A posição dos demais nesse ponto não está nas fontes lidas.
 
-## O que pode acontecer em 17 de dezembro
+## O que pode acontecer em 16 de dezembro
 
 As fontes lidas não dizem se os votos dados antes do destaque serão mantidos ou refeitos no plenário presencial. Os ministros que já votaram podem mudar de posição até a proclamação do resultado, como o próprio relator fez.
 
-Depois de 17 de dezembro, resta a sessão de 18 de dezembro, convocada para o encerramento do ano. Se a ADI 5911 não for julgada nesta semana, fica para 2027.
-
-*Atualização de 17 de dezembro de 2026: o julgamento previsto para 16 de dezembro não ocorreu e foi remarcado para o dia 17. Correção: sete ministros, e não três, votaram contra a expressão "com vistas a desencorajar a esterilização precoce".*
+A pauta do dia tem outros casos. Segundo o STF, a última semana inclui a conclusão dos recursos do Tema 533, sobre o Marco Civil da Internet, e uma ação sobre agrotóxicos no Ceará. A sessão seguinte, em 18 de dezembro, é a de encerramento do ano, com julgamento de processos remanescentes. Se a ADI 5911 não for chamada, fica para 2027.
