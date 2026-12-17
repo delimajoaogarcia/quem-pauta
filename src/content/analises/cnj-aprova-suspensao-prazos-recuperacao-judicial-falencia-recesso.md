@@ -2,19 +2,20 @@
 titulo: >-
   CNJ aprova mudança para explicitar suspensão de prazos processuais em
   recuperações judiciais e falências
-destaque: CNJ aprova
+destaque: "CNJ aprova mudança "
 resumo: >-
   O CNJ aprovou em 15 de dezembro uma alteração na Resolução 244/2016 para
-  esclarecer que a suspensão de 20 de dezembro a 20 de janeiro também alcança
-  os prazos processuais de recuperações judiciais e falências. Os prazos
-  materiais seguem correndo. A publicação do novo texto ainda aguardava
-  confirmação na manhã de 17 de dezembro.
+  esclarecer que a suspensão de 20 de dezembro a 20 de janeiro também alcança os
+  prazos processuais de recuperações judiciais e falências. Os prazos materiais
+  seguem correndo. A publicação do novo texto ainda aguardava confirmação na
+  manhã de 17 de dezembro.
 imagem: /imagens/textos/cnj-fachada.jpg
 credito_imagem: "Foto: Rafa Neddermeyer/Agência Brasil"
 descricao_imagem: Prédio do Conselho Nacional de Justiça, em Brasília
 editoria: Análise
 poder: Judiciário
 data: 2026-12-17T09:10
+atualizado: 2026-12-17
 fontes:
   - nome: >-
       CNJ, Processos de recuperação judicial e falências terão prazos
@@ -28,9 +29,11 @@ fontes:
     url: https://www.migalhas.com.br/quentes/470730/cnj-suspende-prazos-processuais-de-recuperacao-e-falencia-no-recesso
   - nome: Planalto, Lei nº 11.101, de 9 de fevereiro de 2005 (arts. 7º, 53 e 189)
     url: https://www.planalto.gov.br/ccivil_03/_ato2004-2006/2005/lei/l11101.htm
-  - nome: Planalto, Lei nº 13.105, de 16 de março de 2015 (Código de Processo Civil, art. 220)
+  - nome: >-
+      Planalto, Lei nº 13.105, de 16 de março de 2015 (Código de Processo Civil,
+      art. 220)
     url: https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm
-rascunho: true
+rascunho: false
 ---
 O [Conselho Nacional de Justiça](https://quempauta.com.br/glossario/conselho-nacional-de-justica/) (CNJ) aprovou por unanimidade, em 15 de dezembro de 2026, uma mudança na norma que regula o recesso de fim de ano do Judiciário. O objetivo é deixar expresso que os prazos processuais das ações de recuperação judicial e de falência também ficam suspensos de 20 de dezembro a 20 de janeiro, como os dos demais processos. Os prazos que a Lei de Recuperação e Falências trata como materiais continuam correndo. A decisão saiu na última sessão ordinária do ano, cinco dias antes do início do período.
 
