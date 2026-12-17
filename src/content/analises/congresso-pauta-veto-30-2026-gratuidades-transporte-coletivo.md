@@ -5,9 +5,9 @@ resumo: >-
   O Congresso pautou para 17 de dezembro de 2026 o Veto 30/2026, que barrou
   regras de custeio de gratuidades no marco do transporte coletivo. Se os
   trechos voltarem à Lei 15.432/2026, o governo que conceder gratuidade ou
-  desconto terá de indicar a fonte do dinheiro e pôr a despesa no orçamento,
-  sem repassar o custo aos demais passageiros; o Executivo vetou por entender
-  que a regra cria despesa sem fonte e pode inviabilizar gratuidades em vigor.
+  desconto terá de indicar a fonte do dinheiro e pôr a despesa no orçamento, sem
+  repassar o custo aos demais passageiros; o Executivo vetou por entender que a
+  regra cria despesa sem fonte e pode inviabilizar gratuidades em vigor.
 imagem: /imagens/textos/onibus-tarifa-sao-paulo-20260106.jpg
 credito_imagem: "Foto: Paulo Pinto/Agência Brasil"
 descricao_imagem: >-
@@ -22,29 +22,35 @@ fontes:
     url: https://www.congressonacional.leg.br/materias/vetos/-/veto/detalhe/18369
   - nome: Planalto, Mensagem nº 529, de 13 de junho de 2026 (razões do veto)
     url: https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/Msg/Vep/VEP-529-26.htm
-  - nome: Planalto, Lei nº 15.432, de 13 de junho de 2026 (marco legal do transporte público coletivo urbano)
+  - nome: >-
+      Planalto, Lei nº 15.432, de 13 de junho de 2026 (marco legal do transporte
+      público coletivo urbano)
     url: https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/L15432.htm
   - nome: Congresso Nacional, pauta da sessão conjunta de 17 de dezembro de 2026
     url: https://www.congressonacional.leg.br/sessoes/agenda-do-congresso-nacional/-/pauta/609730
-  - nome: Planalto, Lei nº 12.587, de 3 de janeiro de 2012 (Lei de Mobilidade Urbana, art. 9º)
+  - nome: >-
+      Planalto, Lei nº 12.587, de 3 de janeiro de 2012 (Lei de Mobilidade
+      Urbana, art. 9º)
     url: https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2012/lei/l12587.htm
   - nome: Planalto, Lei nº 9.074, de 7 de julho de 1995 (art. 35)
     url: https://www.planalto.gov.br/ccivil_03/leis/l9074cons.htm
-  - nome: Planalto, Lei Complementar nº 101, de 4 de maio de 2000 (Lei de Responsabilidade Fiscal, arts. 16 e 17)
+  - nome: >-
+      Planalto, Lei Complementar nº 101, de 4 de maio de 2000 (Lei de
+      Responsabilidade Fiscal, arts. 16 e 17)
     url: https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp101.htm
   - nome: Planalto, Constituição Federal (arts. 66 e 167, § 7º, e art. 113 do ADCT)
     url: https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm
   - nome: Câmara dos Deputados, ficha de tramitação do PL 3278/2021
     url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2481715
   - nome: >-
-      Agência Senado, Sancionado marco do transporte público com novas regras
-      de financiamento (15 de junho de 2026)
+      Agência Senado, Sancionado marco do transporte público com novas regras de
+      financiamento (15 de junho de 2026)
     url: https://www12.senado.leg.br/noticias/materias/2026/06/15/sancionado-marco-do-transporte-publico-com-novas-regras-de-financiamento
   - nome: >-
       Agência Câmara, Congresso pode votar Orçamento de 2027 e vetos
       presidenciais nesta quinta-feira (16 de dezembro de 2026)
     url: https://www.camara.leg.br/noticias/1330191-congresso-pode-votar-orcamento-de-2027-e-vetos-presidenciais-nesta-quinta-feira
-rascunho: true
+rascunho: false
 ---
 O Congresso Nacional pode decidir nesta quinta-feira, 17 de dezembro de 2026, se devolve ao marco legal do transporte público coletivo urbano (Lei 15.432/2026) as regras sobre quem paga as gratuidades e os descontos nas passagens. O presidente Luiz Inácio Lula da Silva sancionou a lei em junho e vetou 20 dispositivos, cinco deles sobre esse custeio. O Veto 30/2026 é o item 31 da [sessão conjunta](https://quempauta.com.br/glossario/sessao-conjunta/) marcada para o meio-dia.
 
