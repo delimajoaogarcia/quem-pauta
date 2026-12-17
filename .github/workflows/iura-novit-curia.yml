@@ -2,17 +2,13 @@
 # (aparece no Pages CMS). De segunda a sexta, às 10h (Brasília), o texto do dia; às 20h, todos os
 # dias, a edição extra que o texto da manhã não trouxe. No sábado e no domingo só há a rodada das
 # 20h: se saiu edição extra, ela vira o texto do dia; sem ela, a rodada termina sem gravar nada.
+# Se o INLABS ainda não tem a Seção 1 do dia, a rodada termina sem erro e a seguinte tenta de novo.
 # Para rodar na hora ou para outro dia: aba Actions › Iura Novit Curia › Run workflow.
 name: Iura Novit Curia
 
 on:
-  schedule:
-    - cron: '0 13 * * 1-5'   # 10h em Brasília, segunda a sexta: texto do dia
-    - cron: '0 23 * * *'     # 20h em Brasília, todos os dias: edição extra, se houver
-    # Reservas, para quando o GitHub perde o agendamento: se o texto do dia já existe,
-    # só procuram edição extra; se não existe, fazem o texto completo.
-    - cron: '0 15 * * 1-5'   # 12h em Brasília, reserva da rodada das 10h
-    - cron: '0 1 * * *'      # 22h em Brasília, reserva da rodada das 20h
+  # Sem agendamento do GitHub: ele chegava a atrasar mais de 15 horas. Quem dispara as rodadas
+  # das 10h e das 20h é o Worker do Cloudflare (automacao/iura-novit-curia/cloudflare-cron/).
   workflow_dispatch:
     inputs:
       modo:

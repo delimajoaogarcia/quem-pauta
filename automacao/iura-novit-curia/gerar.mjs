@@ -83,6 +83,7 @@ async function entrarNoInlabs() {
   return sessao;
 }
 
+let DO1_INDISPONIVEL = false;
 async function baixarSecao(sessao, secao) {
   const url = `https://inlabs.in.gov.br/index.php?p=${DATA}&dl=${DATA}-${secao}.zip`;
   const r = await fetch(url, { headers: { cookie: `inlabs_session_cookie=${sessao}`, origem: '736372697074', 'user-agent': UA } });
@@ -93,7 +94,8 @@ async function baixarSecao(sessao, secao) {
   // a Seção 1 normal não sai, e a resposta pode vir do mesmo jeito: também conta como sem edição.
   const fimDeSemana = [0, 6].includes(new Date(`${DATA}T12:00:00Z`).getUTCDay());
   if (!(bytes[0] === 0x50 && bytes[1] === 0x4b) && (secao === 'DO1E' || fimDeSemana)) return null;
-  if (!(bytes[0] === 0x50 && bytes[1] === 0x4b)) throw new Error(`${secao}: o INLABS devolveu uma página em vez do zip (sessão expirada?)`);
+  // Dia útil sem a Seção 1 no INLABS: o DOU ainda não foi carregado lá. Não é erro da rotina.
+  if (!(bytes[0] === 0x50 && bytes[1] === 0x4b)) { DO1_INDISPONIVEL = true; return null; }
   return unzipSync(bytes);
 }
 
@@ -343,6 +345,12 @@ const secoesLidas = [];
 for (const secao of SO_EXTRA ? ['DO1E'] : ['DO1', 'DO1E']) { // DO1E: edição extra da Seção 1
   const arquivos = await baixarSecao(sessao, secao);
   if (arquivos) { atos.push(...lerAtos(arquivos)); secoesLidas.push(secao); }
+}
+// Dia útil em que o INLABS ainda não tem a Seção 1: termina sem erro (e sem e-mail de falha) e não
+// grava nada, nem a edição extra, para a próxima rodada fazer o texto completo do dia.
+if (DO1_INDISPONIVEL) {
+  console.log(`::warning::O DOU de ${DATA_BR} (Seção 1) ainda não está no INLABS. Nada gravado; a próxima rodada tenta de novo.`);
+  process.exit(0);
 }
 // Sábado (ou dia sem a Seção 1 normal) com edição extra: o texto diz que é edição extra
 const SO_EDICAO_EXTRA = SO_EXTRA || (secoesLidas.length > 0 && !secoesLidas.includes('DO1'));
