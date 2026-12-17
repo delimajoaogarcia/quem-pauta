@@ -1,6 +1,6 @@
 ---
-titulo: Congresso pauta Veto 1/2026 e decide se PMs e bombeiros terão idade máxima nacional
-destaque: Congresso pauta
+titulo: Congresso pode votar veto ao limite nacional de idade para PMs e bombeiros
+destaque: Congresso pode votar
 resumo: >-
   O Congresso pautou para 17 de dezembro de 2026 o Veto 1/2026, que barrou por
   inteiro a idade máxima nacional para ingresso nas PMs e nos bombeiros. O
@@ -23,6 +23,8 @@ fontes:
     url: https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/Msg/Vet/VET-008-26.htm
   - nome: Senado Federal, PL 1469/2020 (tramitação)
     url: https://www25.senado.leg.br/web/atividade/materias/-/materia/166507
+  - nome: Senado Federal, autógrafo do PL 1469/2020 (texto enviado à sanção)
+    url: https://legis.senado.leg.br/sdleg-getter/documento/download/8dcf61a1-3c5c-493b-a6d8-c5143d1ce15c?disposition=inline
   - nome: Câmara dos Deputados, ficha de tramitação do PL 1469/2020
     url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2242794
   - nome: Câmara dos Deputados, redação final do PL 1469/2020 na CCJ (10 de setembro de 2024)
@@ -74,19 +76,13 @@ A página do projeto no Senado registra uma consulta pública encerrada, com 468
 
 ## O que mudaria nos concursos
 
-Este texto não leu o autógrafo, a versão final enviada à sanção. A descrição abaixo vem da ementa do veto, das páginas oficiais da tramitação e das notícias da Agência Senado.
-
 **Hoje.** A Lei Orgânica Nacional das Polícias Militares e dos Corpos de Bombeiros Militares (Lei 14.751/2023) lista as condições básicas de ingresso, como concurso público, exame de saúde e curso superior, "além do previsto na lei do ente federado". Não há idade máxima nacional. Cada estado fixa a sua, em geral entre 25 e 35 anos, segundo a Agência Senado.
 
-**Com o projeto.** Segundo a ementa do veto, o texto altera essa lei para estabelecer as idades máximas "em âmbito nacional". Os limites, descritos pela Agência Senado e iguais aos da redação aprovada na Câmara, são três:
-
-- 35 anos para os quadros de oficiais;
-- 35 anos para os quadros de praças;
-- 40 anos para oficiais médicos, de saúde ou de outras especializações que existam no estado.
+**Com o projeto.** O autógrafo, o texto enviado à sanção, acrescenta uma condição à lista dessa lei: ter, "na data da publicação do edital do concurso público", no máximo 35 anos. Para oficiais médicos, de saúde ou de outras especializações que existam no estado, o limite é de 40 anos. A regra vale para oficiais e praças.
 
 O relator e a mensagem de veto descrevem o efeito como uniformização. Por essa descrição, nos estados que hoje barram candidatos antes dos 35 anos, o teto subiria. A lei estadual continuaria a definir os demais requisitos.
 
-**Quando a idade é conferida.** É o ponto que o relator no Senado mudou. Segundo a Agência Senado, uma emenda de redação de Jorge Seif passou a contar a idade na data de publicação do edital. A redação final da Câmara, lida para este texto, previa a data da posse. Com a regra do edital, o candidato dentro do limite na abertura do concurso não seria excluído por demora do estado em convocá-lo.
+**Quando a idade é conferida.** O texto final conta a idade na data de publicação do edital. É o ponto que o Senado mudou, por emenda de redação do relator, segundo a Agência Senado. A redação final da Câmara previa a data da posse. Com a regra do edital, o candidato dentro do limite na abertura do concurso não seria excluído por demora do estado em convocá-lo.
 
 ## A disputa sobre quem pode legislar
 
@@ -94,6 +90,6 @@ A mensagem de veto não cita artigos. A Constituição divide o assunto em dois 
 
 ## Como se vota
 
-O veto é total e tem um só dispositivo: ou cai inteiro, ou fica inteiro. Para derrubá-lo é preciso a [maioria absoluta](https://quempauta.com.br/glossario/maioria-absoluta/) de cada Casa, 257 deputados e 41 senadores. Se cair, o projeto segue para [promulgação](https://quempauta.com.br/glossario/promulgacao/) e vira lei. A redação da Câmara previa vigência na data da publicação. Se for mantido, os estados continuam a fixar o limite de idade nos próprios concursos.
+O veto é total e tem um só dispositivo: ou cai inteiro, ou fica inteiro. Para derrubá-lo é preciso a [maioria absoluta](https://quempauta.com.br/glossario/maioria-absoluta/) de cada Casa, 257 deputados e 41 senadores. Se cair, o projeto segue para [promulgação](https://quempauta.com.br/glossario/promulgacao/) e vira lei. O autógrafo prevê vigência na data da publicação. Se for mantido, os estados continuam a fixar o limite de idade nos próprios concursos.
 
 *Texto de véspera: será atualizado com o resultado da sessão.*
