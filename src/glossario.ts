@@ -28,6 +28,10 @@ const padroes = (verbetes: Verbete[]): Padrao[] =>
 // Os links escolhidos pela redação entram separadamente, em ligacoes().
 type Contexto = { antes: RegExp; depois: RegExp };
 const contextos = new Map<string, Contexto>([
+  ['destaque', {
+    antes: /(?:bancada|deputad[oa]|senadora?|Câmara|Senado|Congresso|partido)[^.!?;\n]{0,60}\b(?:apresentou|pediu|aprovou|rejeitou|votou|requereu)\s+(?:(?:um|o)\s+)?$/iu,
+    depois: /^\s+(?:para\s+(?:votar|votação|suprimir|(?:retirar|excluir|manter)\s+(?:(?:o|a|um|uma)\s+)?(?:trecho|emenda|artigo|dispositivo))|d[aeo]\s+(?:bancada|partido|deputad[oa]|senadora?|emenda)|supressivo|de\s+votação\s+em\s+separado)\b/iu,
+  }],
   ['resolucao', {
     antes: /(?:Congresso(?: Nacional)?|Senado(?: Federal)?|Câmara(?: dos Deputados)?)\s+(?:aprova|aprovou|edita|editou|promulga|promulgou)\s+(?:(?:uma|a|o)\s+)?(?:projeto de\s+)?$/iu,
     depois: /^\s+(?:(?:n[º°.]?\s*)?\d+(?:\/\d+|,\s*de\s*\d+)?\s+)?(?:legislativa\b|d[ao]\s+(?:Congresso|Senado|Câmara dos Deputados)\b|\(?(?:PRC|PRS|PRN)\b)/iu,
@@ -98,6 +102,16 @@ function verbetesNoTexto(texto: string, lista: Padrao[], colecao: Colecao): Map<
       });
     }
     if (n) achados.set(p.id, n);
+  }
+  // O título do verbete judicial contém "(STF)", em geral ausente no corpo.
+  if (lista.some(p => p.id === 'destaque-stf') && /\bSTF\b|Supremo Tribunal Federal/u.test(limpo)) {
+    for (const trecho of limpo.split(/[.!?;\n]/)) {
+      if (/\bdestaque\b/iu.test(trecho) &&
+          /(?:plenário|julgamento|sessão|ambiente)\s+(?:virtual|presencial)|(?:ministr[oa]|relator)\b.{0,50}\b(?:pediu|solicitou)\s+(?:o\s+)?destaque\b/iu.test(trecho)) {
+        achados.set('destaque-stf', 1);
+        break;
+      }
+    }
   }
   return achados;
 }
