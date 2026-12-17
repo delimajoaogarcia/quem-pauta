@@ -5,9 +5,9 @@ titulo: >-
 destaque: ANTT leiloa
 resumo: >-
   A ANTT recebeu uma única proposta para o leilão do Corredor Ferroviário
-  Minas–Rio, marcado para 17 de dezembro na B3. A oferta cobre o lote de
-  625,9 km. O vencedor poderá assumir também os 107 km até Angra dos Reis,
-  trecho que ficou sem proposta.
+  Minas–Rio, marcado para 17 de dezembro na B3. A oferta cobre o lote de 625,9
+  km. O vencedor poderá assumir também os 107 km até Angra dos Reis, trecho que
+  ficou sem proposta.
 imagem: /imagens/textos/ferrovia-trilhos-minfra.jpg
 credito_imagem: "Foto: Ricardo Botelho/MInfra (via Agência Câmara)"
 descricao_imagem: >-
@@ -18,7 +18,9 @@ poder: Executivo
 data: 2026-12-17T09:00
 atualizado: 2026-12-17
 fontes:
-  - nome: ANTT, Edital de Chamamento nº 001/2026 (Corredor Minas-Rio), com minuta do contrato e cronograma
+  - nome: >-
+      ANTT, Edital de Chamamento nº 001/2026 (Corredor Minas-Rio), com minuta do
+      contrato e cronograma
     url: https://www.gov.br/antt/pt-br/assuntos/ferrovias/novos-projetos-ferroviarios/chamamentos-publicos/sei_45377648_edital_de_chamamento_publico.pdf
   - nome: ANTT, Comunicado Relevante nº 01/2026, que mudou a sessão para as 12h
     url: https://www.gov.br/antt/pt-br/assuntos/ferrovias/novos-projetos-ferroviarios/chamamentos-publicos/comunicado-relevante-no-01-2026-de-02-de-serembro-de-2026.pdf
@@ -28,15 +30,21 @@ fontes:
     url: https://www.gov.br/antt/pt-br/assuntos/ferrovias/novos-projetos-ferroviarios/chamamentos-publicos/sei_48343335_outros__sem_formatacao__9677.pdf
   - nome: ANTT, página dos chamamentos públicos ferroviários
     url: https://www.gov.br/antt/pt-br/assuntos/ferrovias/novos-projetos-ferroviarios/chamamentos-publicos
-  - nome: ANTT realiza leilão do Corredor Ferroviário Minas-Rio nesta quinta-feira (17), na B3
+  - nome: >-
+      ANTT realiza leilão do Corredor Ferroviário Minas-Rio nesta quinta-feira
+      (17), na B3
     url: https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-realiza-leilao-do-corredor-ferroviario-minas-rio-nesta-quinta-feira-17-na-b3
   - nome: ANTT aprova edital do Corredor Minas-Rio
     url: https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-aprova-edital-do-corredor-minas-rio-e-destrava-primeiro-leilao-ferroviario-federal-em-cinco-anos
-  - nome: Ministério dos Transportes, notícia de dezembro de 2026 que identifica o ministro George Santoro
+  - nome: >-
+      Ministério dos Transportes, notícia de dezembro de 2026 que identifica o
+      ministro George Santoro
     url: https://www.gov.br/transportes/pt-br/assuntos/noticias/2026/12/na-bolivia-brasil-detalha-projetos-de-infraestrutura-que-vao-fortalecer-logistica-na-america-do-sul
-  - nome: Planalto, Lei nº 14.273, de 23 de dezembro de 2021 (Lei das Ferrovias), arts. 19 e 26
+  - nome: >-
+      Planalto, Lei nº 14.273, de 23 de dezembro de 2021 (Lei das Ferrovias),
+      arts. 19 e 26
     url: https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/L14273.htm
-rascunho: true
+rascunho: false
 ---
 A Agência Nacional de Transportes Terrestres (ANTT) leiloa nesta quinta-feira, 17 de dezembro de 2026, às 12h, na B3, em São Paulo, o **Corredor Ferroviário Minas–Rio**. São cerca de 733 quilômetros de trilhos entre Minas Gerais e o litoral do Rio de Janeiro, hoje ligados à concessão da Ferrovia Centro-Atlântica (FCA) e em processo de devolução. Quem vencer não recebe uma concessão, e sim uma **autorização** de 99 anos, e assume a tarefa de recuperar e reativar os trechos. Só uma proposta foi entregue, e para um dos dois lotes.
 
