@@ -3,14 +3,15 @@ titulo: Fachin remarca para 17 de dezembro a ADI 5911, sobre laqueadura e vasect
 destaque: Fachin remarca
 resumo: >-
   O presidente do STF, Edson Fachin, remarcou de 16 para 17 de dezembro de 2026
-  o julgamento da ADI 5911, sobre as condições para laqueadura e vasectomia.
-  O pedido de destaque de Flávio Dino levou o caso ao plenário presencial.
+  o julgamento da ADI 5911, sobre as condições para laqueadura e vasectomia. O
+  pedido de destaque de Flávio Dino levou o caso ao plenário presencial.
 imagem: /imagens/textos/sus-unidade-saude.jpg
 credito_imagem: "Foto: Marcello Casal Jr./Agência Brasil"
 descricao_imagem: Placa do Sistema Único de Saúde (SUS) em unidade de atendimento
 editoria: Análise
 poder: Judiciário
 data: 2026-12-17T09:05
+atualizado: 2026-12-17
 fontes:
   - nome: STF, Conheça o funcionamento do Plenário Virtual do STF
     url: https://noticias.stf.jus.br/postsnoticias/conheca-o-funcionamento-do-plenario-virtual-do-stf/
@@ -26,13 +27,15 @@ fontes:
       STF, Confira os destaques da pauta do Plenário do STF para dezembro (1º de
       dezembro de 2026)
     url: https://noticias.stf.jus.br/postsnoticias/confira-os-destaques-da-pauta-do-plenario-do-stf-para-dezembro/
-  - nome: STF, Confira a pauta do STF desta quarta-feira (16) (16 de dezembro de 2026)
+  - nome: >-
+      STF, Confira a pauta do STF desta quarta-feira (16) (16 de dezembro de
+      2026)
     url: https://noticias.stf.jus.br/postsnoticias/confira-a-pauta-do-stf-desta-quarta-feira-16-2/
   - nome: >-
       Planalto, Lei nº 9.263, de 12 de janeiro de 1996 (Lei do Planejamento
       Familiar, art. 10)
     url: https://www.planalto.gov.br/ccivil_03/leis/l9263.htm
-rascunho: true
+rascunho: false
 ---
 O presidente do Supremo Tribunal Federal (STF), Edson Fachin, remarcou para esta quinta-feira, 17 de dezembro de 2026, o julgamento da **ADI 5911**, sobre os requisitos para laqueadura e vasectomia. O caso estava na [pauta de 16 de dezembro, como mostrou o Quem Pauta](https://quempauta.com.br/avulsos/fachin-pauta-adi-5911-laqueadura-vasectomia-16-dezembro/), mas a sessão terminou sem que o Plenário o julgasse.
 
