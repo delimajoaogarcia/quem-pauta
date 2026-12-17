@@ -30,6 +30,10 @@ fontes:
       de 2026 (calendário)
     url: https://main.un.org/securitycouncil/en/content/programme-work
   - nome: >-
+      Nações Unidas, Journal of the United Nations, reuniões oficiais do
+      Conselho de Segurança em 17 de dezembro de 2026
+    url: https://journal.un.org/en/new-york/all/2026-12-17
+  - nome: >-
       Security Council Report, programa de trabalho provisório do Conselho de
       Segurança, versão de 15 de dezembro de 2026 (PDF, lido na revisão)
     url: https://www.securitycouncilreport.org/programme-of-work/2026/12/

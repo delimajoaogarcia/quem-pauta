@@ -40,14 +40,16 @@ Na mesma reunião, em Bruxelas, os líderes nomearam dois integrantes da Comiss�
 
 ## Quem pautou
 
-A escolha passa por quatro instâncias. Só uma decide.
+A escolha passa por quatro instâncias. Uma recomenda, duas são consultadas e só uma nomeia.
 
-**Com poder formal de decidir**
+**Quem nomeia**
 
-- **Conselho Europeu.** Reúne os chefes de Estado e de governo da União Europeia e é presidido por António Costa. É quem nomeia o presidente, o vice-presidente e os demais membros da Comissão Executiva do BCE, por maioria qualificada, como manda o artigo 283, parágrafo 2, do Tratado sobre o Funcionamento da União Europeia. Segundo o Parlamento Europeu, a maioria é contada entre os países da zona do euro. Em 26 de novembro, os líderes apresentaram os três nomes. Em 16 de dezembro, fizeram as nomeações.
-- **Conselho da União Europeia.** É a instância dos ministros dos governos nacionais. Cabe a ele recomendar os candidatos ao Conselho Europeu.
+- **Conselho Europeu.** Reúne os chefes de Estado e de governo da União Europeia e é presidido por António Costa. É quem nomeia o presidente, o vice-presidente e os demais membros da Comissão Executiva do BCE, por maioria qualificada, como manda o artigo 283, parágrafo 2, do Tratado sobre o Funcionamento da União Europeia. Segundo o Parlamento Europeu, a maioria é contada entre os países da zona do euro. Em 26 de novembro, os líderes apresentaram os três nomes, seguindo as recomendações do Conselho da União Europeia. Em 16 de dezembro, fizeram as nomeações.
+**Quem recomenda**
 
-**Consultados antes da decisão**
+- **Conselho da União Europeia.** É a instância dos ministros dos governos nacionais e não se confunde com o Conselho Europeu, dos chefes de Estado e de governo. Cabe a ele recomendar os candidatos. Não nomeia.
+
+**Quem é consultado**
 
 - **Parlamento Europeu.** Os candidatos passam por audiência pública na Comissão de Assuntos Econômicos e Monetários, e o plenário vota, em escrutínio secreto, se dá parecer favorável ou desfavorável. Em 15 de dezembro, Hernández de Cos recebeu 477 votos a favor, 89 contra e 37 abstenções.
 - **Conselho do BCE** (Governing Council). É o colegiado que define a política monetária do euro. Também foi consultado, segundo o comunicado do Conselho Europeu.
