@@ -4,6 +4,7 @@ sigla: "PGR"
 area: "Judiciário"
 definicao: "O chefe do Ministério Público da União, que atua perante o STF."
 relacionados:
+  - "Procuradoria-Geral da República"
   - "Ministério Público"
   - "Ação direta de inconstitucionalidade"
 fontes:

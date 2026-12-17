@@ -1,6 +1,6 @@
 # Revisão do glossário · 17 de dezembro de 2026
 
-Base `0eb5fff9e4698abc2790d7f364ba6dbe50dbabaf`. O inventário cobre 553 verbetes publicados. Foram alterados 149 arquivos existentes e incluídos 42. O total passa a 595. Os 55 verbetes que tinham apenas definição curta ganharam aprofundamento. Nenhum endereço de verbete foi removido. O PR não altera matérias, templates, estilos, fluxos de publicação nem configuração do CMS.
+Base `0eb5fff9e4698abc2790d7f364ba6dbe50dbabaf`. O inventário cobre 553 verbetes publicados. Foram alterados 152 arquivos existentes e incluídos 42. O total passa a 595. Os 55 verbetes que tinham apenas definição curta ganharam aprofundamento. Nenhum endereço de verbete foi removido. O PR preserva as matérias, os fluxos de publicação e a configuração do CMS. A página de índice passou a reconhecer variantes como Bacen. Em telas estreitas, o título do verbete pode encolher ou quebrar para caber na largura disponível.
 
 ## Principais decisões
 
@@ -18,9 +18,9 @@ Base `0eb5fff9e4698abc2790d7f364ba6dbe50dbabaf`. O inventário cobre 553 verbete
 
 Acordo de livre comércio, Aplicação provisória, Banco Central Europeu, Banco central, Banco de Compensações Internacionais, Cessar-fogo, Comissão Europeia, Comitê Federal de Mercado Aberto, Concertação salarial na Colômbia, Congresso Nacional Indiano, Conselho Constitucional da França, Conselho Europeu, Conselho Monetário Nacional, Conselho da Europa, Conselho da União Europeia, Conselho de Estabilidade Financeira, Conselho de Segurança da ONU, Conselho do BCE, Cúpula, Embaixada, Entrada em vigor de tratado, Grupo dos Vinte, Mandato de missão de paz, Mecanismo de ajuste de carbono na fronteira, Mercosul, Missão da ONU para a Estabilização na República Democrática do Congo, Operação de paz, Organização das Nações Unidas, Parlamento Europeu, Política monetária, Primeiro-ministro, Proteção de civis, Resolução da ONU, Resolução de continuidade, Sherpa, Tarifa de importação, Taxa dos fed funds, Tribunal Constitucional da Coreia do Sul, União Africana, União Europeia, Zona do euro, Índice de preços de consumo pessoal.
 
-### Texto, identificação ou remissões de verbetes existentes (89)
+### Texto, identificação ou remissões de verbetes existentes (92)
 
-Abuso de autoridade, Alistamento eleitoral, Apreciação conclusiva, Arcabouço fiscal, Arquivamento, Assembleia Nacional Constituinte, Assembleia constituinte, Ativismo, Banco Central do Brasil, Banimento, Candidatura avulsa, Candidatura sub judice, Cargo eletivo, Chapa eleitoral, Classificações das Constituições, Cláusula de desempenho, Comissão especial, Conselho da República, Contingenciamento, Copom, Corrupção, Câmara Legislativa do Distrito Federal, Cédula eleitoral, Deportação, Deputado distrital, Destaque, Destaque (STF), Dignidade da pessoa humana, Direito a certidões, Direito eleitoral, Direitos humanos, Ditadura, Domicílio eleitoral, Federal Reserve, Filiação partidária, Financiamento de campanha, Fundo de Garantia do Tempo de Serviço, Impugnação eleitoral, Impulsionamento, Inafastabilidade do Poder Judiciário, Inconstitucionalidade, Juiz eleitoral, Junta eleitoral, Justiça Militar, Knesset, Lei orgânica do município, Liberdade de manifestação do eleitor, Lista fechada, Maioria simples, Mandato, Mandato eletivo, Marketing eleitoral, Mesário, Ministério Público estadual, Nacionalidade, Objetivos fundamentais, Parlamentarismo, Pleito eleitoral, Pluralismo, Pluralismo político, Poder conclusivo das comissões, Populismo, Princípio da anualidade eleitoral, Pré-campanha, Reclamação, Reclamação constitucional, Recrutamento eleitoral, Referendo (STF), Reforma política, Reforma tributária do consumo, Relator (tribunais), Resolução, Salário-mínimo, Sessão virtual, Shutdown, Sistema Único de Saúde, Taxa Selic, Território federal, Terrorismo, Teto de gastos, Tratado internacional, União, Urgência, Voto anulado, Voto em legenda, Voto feminino, Voto nulo, Zerésima, Zona eleitoral.
+Abuso de autoridade, Alistamento eleitoral, Apreciação conclusiva, Arcabouço fiscal, Arquivamento, Assembleia Nacional Constituinte, Assembleia constituinte, Ativismo, Banco Central do Brasil, Banimento, Candidatura avulsa, Candidatura sub judice, Cargo eletivo, Chapa eleitoral, Classificações das Constituições, Cláusula de desempenho, Comissão especial, Conselho da República, Contingenciamento, Copom, Corrupção, Câmara Legislativa do Distrito Federal, Cédula eleitoral, Decreto legislativo, Deportação, Deputado distrital, Destaque, Destaque (STF), Dignidade da pessoa humana, Direito a certidões, Direito eleitoral, Direitos humanos, Ditadura, Domicílio eleitoral, Federal Reserve, Filiação partidária, Financiamento de campanha, Fundo de Garantia do Tempo de Serviço, Impugnação eleitoral, Impulsionamento, Inafastabilidade do Poder Judiciário, Inconstitucionalidade, Juiz eleitoral, Junta eleitoral, Justiça Militar, Knesset, Lei orgânica do município, Liberdade de manifestação do eleitor, Lista fechada, Maioria simples, Mandato, Mandato eletivo, Marketing eleitoral, Mesário, Ministério Público estadual, Nacionalidade, Objetivos fundamentais, Parlamentarismo, Pleito eleitoral, Pluralismo, Pluralismo político, Poder conclusivo das comissões, Populismo, Princípio da anualidade eleitoral, Procurador-geral da República, Projeto de decreto legislativo, Pré-campanha, Reclamação, Reclamação constitucional, Recrutamento eleitoral, Referendo (STF), Reforma política, Reforma tributária do consumo, Relator (tribunais), Resolução, Salário-mínimo, Sessão virtual, Shutdown, Sistema Único de Saúde, Taxa Selic, Território federal, Terrorismo, Teto de gastos, Tratado internacional, União, Urgência, Voto anulado, Voto em legenda, Voto feminino, Voto nulo, Zerésima, Zona eleitoral.
 
 ### Apenas referências (60)
 
@@ -28,11 +28,40 @@ Acórdão, Apensação, Audiência pública, Bancada, Base do governo, Bloco par
 
 ## Como foi feita a conferência
 
-O teste lê os arquivos Markdown e executa o código de `src/glossario.ts` com a coleção local no lugar do módulo virtual do Astro. Verifica títulos, siglas, definições, corpos, referências, destinos de remissões, prioridade de links, limite de seis itens e relação inversa. As 14 regressões usam as 12 Notas verbais e as duas matérias sobre a ADI 5911. Outras 33 frases incluem usos comuns, órgãos estrangeiros, siglas, expressões compostas e referências invisíveis.
+O teste lê os arquivos Markdown e executa o código de `src/glossario.ts` com a coleção local no lugar do módulo virtual do Astro. Verifica títulos, siglas, definições, corpos, referências, destinos de remissões, prioridade de links, limite de seis itens e relação inversa. As 14 regressões usam as 12 Notas verbais e as duas matérias sobre a ADI 5911. Outras 38 frases incluem usos comuns, órgãos estrangeiros, siglas, expressões compostas e referências invisíveis.
 
 O mecanismo mede a expressão encontrada, protege termos compostos e consulta o entorno de cada ocorrência antes de aceitar um sentido. Ignora comentários internos, código entre crases e destinos Markdown. Nas Notas, título e resumo têm prioridade, seguidos por termos relacionados que também aparecem no texto. Os links do corpo vêm primeiro. A tabela registra todos os destinos, inclusive os que ficam fora dos seis exibidos.
 
-Para repetir com Node 24 e Python 3 com PyYAML, execute na raiz do projeto `node scripts/testar-glossario.mjs --listar`.
+## Compilação, busca e inspeção visual
+
+Em 17/12/2026, a compilação local usou Node 24.24.0, Astro 7.4.14 e Pagefind 1.6.0 com o arquivo de dependências da branch. Antes dos ajustes, a comparação dos identificadores Git confirmou a correspondência dos 807 arquivos não vazios do código do site, recursos públicos, scripts e configuração de build. Nenhuma etapa de implantação foi executada.
+
+| Verificação final | Resultado |
+| --- | --- |
+| Astro | 698 páginas geradas |
+| Script de SEO | 696 páginas normalizadas |
+| Verificador de SEO | 695 URLs aprovadas, 262 verbetes com leituras relacionadas |
+| Pagefind | 671 páginas indexadas em português, 595 verbetes e 76 matérias |
+| Links do site para o glossário | 4.562 ocorrências verificadas, nenhum destino ausente |
+| HTML das matérias | 76 quadros iguais à lista esperada, inclusive a ordem dos links |
+| Layout a 320, 390 e 1.366 pixels | 595 verbetes e 76 quadros por largura, sem rolagem horizontal após os ajustes |
+
+Os 49 arquivos sem elemento HTML apontados pelo Pagefind eram redirecionamentos com noindex. O aviso sobre a interface clássica do Pagefind é informativo.
+
+A inspeção em Chromium local combinou capturas de tela de páginas representativas e medição automática da largura dos conteúdos compilados no respectivo modelo de página. Na primeira passagem a 320 pixels, ultrapassavam a tela os títulos Desincompatibilização, Inconstitucionalidade e as duas ações diretas de inconstitucionalidade (ADI e ADO). O teste foi repetido após o ajuste. Recursos externos, inclusive fontes remotas, foram bloqueados no teste local. A aparência pode variar entre navegadores.
+
+O filtro do glossário passou a localizar a autarquia por Bacen. A busca geral retornou os destinos esperados para Bacen, BCE, MONUSCO e ADI 5911. O teste também distingue a PGR como instituição do procurador-geral e associa PDL ao projeto. O [histórico do Senado](https://www25.senado.leg.br/web/atividade/materias/-/materia/165464) registra o PDL 136/2024 e a promulgação do Decreto Legislativo 269/2026.
+
+Para reproduzir a compilação e as verificações de conteúdo e HTML, com Node 24 e Python 3 com PyYAML, execute na raiz do repositório.
+
+```sh
+npm ci
+npm run build
+node scripts/verificar-seo.mjs
+node scripts/testar-glossario.mjs --dist
+```
+
+A opção `--listar` mostra os destinos por matéria. As medições em Chromium foram executadas localmente, separadas desses comandos.
 
 ## Limites e pendências
 
@@ -40,13 +69,13 @@ A cobertura estrutural inclui todo o inventário. A verificação jurídica e fa
 
 Continuam com referências bibliográficas sem URL os seguintes conceitos de ciência política e áreas afins, para os quais uma norma isolada não substitui a obra citada. Agenda, Ativismo, Capitalismo, Comunismo, Ditadura, Empreendedor de políticas públicas, Ideologia, Janela de oportunidade, Movimentos sociais, Populismo, Presidencialismo de coalizão, Socialismo, Totalitarismo.
 
-A comparação integral é automatizada. Os exemplos com expectativas explícitas não esgotam as interpretações possíveis. O mecanismo pode omitir citações indiretas, formas flexionadas e siglas sem contexto. Uma diferença na tabela não comprova, por si só, erro na associação anterior. Não houve compilação completa do Astro, validação visual ou execução do Pagefind. O vídeo foi conferido por título e resumo, sem transcrição, fora das cinco coleções que usam as associações.
+A comparação integral é automatizada. Os exemplos com expectativas explícitas não esgotam as interpretações possíveis. O mecanismo pode omitir citações indiretas, formas flexionadas e siglas sem contexto. Uma diferença na tabela não comprova, por si só, erro na associação anterior. O vídeo foi conferido por título e resumo, sem transcrição, fora das cinco coleções que usam as associações.
 
 **Observação editorial**. Na nota do Fed, convém explicitar que a meta de 2% se refere ao PCE cheio. O núcleo exclui alimentos e energia. A matéria permaneceu intacta. Ver [explicação do Federal Reserve](https://www.federalreserve.gov/faqs/economy_14419.htm).
 
 ## Comparação com a base por matéria
 
-Foram mantidos 226 pares de matéria e destino editorial. No conjunto de destinos distintos por matéria, há 112 inclusões e 133 retiradas. A comparação não conta mudanças de posição como inclusão ou retirada.
+Foram mantidos 226 pares de matéria e destino editorial. No conjunto de destinos distintos por matéria, há 112 inclusões e 138 retiradas. A comparação não conta mudanças de posição como inclusão ou retirada.
 
 ### Notas verbais (12)
 
@@ -78,9 +107,9 @@ Foram mantidos 226 pares de matéria e destino editorial. No conjunto de destino
 | [Tema 1.396: Cueva vota no STJ para que consumidor procure fornecedor antes de ir à Justiça](../src/content/analises/cueva-vota-tema-1396-stj-consumidor-fornecedor-antes-da-justica.md) | — | Federação, Reclamação, Relator, Urgência |
 | [Congresso pode votar veto ao limite nacional de idade para PMs e bombeiros](../src/content/analises/congresso-pauta-veto-1-2026-idade-maxima-pm-bombeiros.md) | Projeto de lei | — |
 | [Congresso pode rever veto ao custeio de gratuidades no transporte coletivo](../src/content/analises/congresso-pauta-veto-30-2026-gratuidades-transporte-coletivo.md) | Projeto de lei | Plenário |
-| [Toffoli nega liminar e mantém CBS em 1º de janeiro; ADIs 8053 e 8071 vão a referendo](../src/content/analises/toffoli-nega-liminar-cbs-adi-8053-adi-8071.md) | Plenário (tribunais) | Plenário, Referendo, Relator, Urgência |
+| [Toffoli nega liminar e mantém CBS em 1º de janeiro; ADIs 8053 e 8071 vão a referendo](../src/content/analises/toffoli-nega-liminar-cbs-adi-8053-adi-8071.md) | Plenário (tribunais) | Plenário, Procurador-geral da República, Referendo, Relator, Urgência |
 | [Davi Alcolumbre diz que Senado pode votar a PEC 12/2022, do fim da reeleição](../src/content/analises/davi-alcolumbre-pec-12-2022-fim-da-reeleicao-plenario.md) | Mandato | Relator |
-| [Moraes pauta e STF fecha julgamento da Lei da Dosimetria: 8 votos pela lei, 2 divergem](../src/content/analises/moraes-pauta-lei-da-dosimetria-stf-8-votos-2-divergencias.md) | Federação partidária | Federação, Relator |
+| [Moraes pauta e STF fecha julgamento da Lei da Dosimetria: 8 votos pela lei, 2 divergem](../src/content/analises/moraes-pauta-lei-da-dosimetria-stf-8-votos-2-divergencias.md) | Federação partidária | Federação, Procurador-geral da República, Relator |
 | [Alckmin sanciona sem vetos a Lei 15.588/2026, da Cide-Digital e da CSLL dos bancos](../src/content/analises/alckmin-sanciona-sem-vetos-lei-15588-cide-digital.md) | Projeto de lei | — |
 | [Decreto 13.207/2026: Governo mantém Aldir Blanc aferida até 2026 a entes sem fundo](../src/content/analises/alckmin-decreto-13207-aldir-blanc-fundo-de-cultura.md) | — | — |
 | [Alckmin edita o Decreto 13.206/2026 e restringe novos aterros perto de aeroportos](../src/content/analises/alckmin-decreto-13206-risco-fauna-aterros-aeroportos.md) | — | — |
@@ -97,7 +126,7 @@ Foram mantidos 226 pares de matéria e destino editorial. No conjunto de destino
 | [Senado pauta PL 2.720 sobre recusa de conta e crédito a pessoas expostas politicamente](../src/content/analises/senado-pl-2720-contas-credito-pessoas-expostas-politicamente.md) | — | — |
 | [Câmara debate PLP 16, que exclui IBS e CBS da base de cálculo do ICMS](../src/content/analises/camara-plp-16-ibs-cbs-base-calculo-icms.md) | — | Cidadania |
 | [Moraes destaca os 15 recursos do marco temporal e tira o Tema 1.031 do Plenário Virtual](../src/content/analises/moraes-destaca-recursos-marco-temporal-tema-1031.md) | Plenário (tribunais), Relator (tribunais) | Plenário, Relator |
-| [Nunes Marques pauta a ADI 7500, sobre a restrição a mulheres na Aeronáutica](../src/content/analises/nunes-marques-pauta-adi-7500-mulheres-aeronautica.md) | Plenário (tribunais), Relator (tribunais) | Plenário, Relator |
+| [Nunes Marques pauta a ADI 7500, sobre a restrição a mulheres na Aeronáutica](../src/content/analises/nunes-marques-pauta-adi-7500-mulheres-aeronautica.md) | Plenário (tribunais), Relator (tribunais) | Plenário, Procurador-geral da República, Relator |
 | [Fachin pauta para 16 de dezembro a ADI 5911, sobre laqueadura e vasectomia](../src/content/analises/fachin-pauta-adi-5911-laqueadura-vasectomia-16-dezembro.md) | Plenário (tribunais), Relator (tribunais) | Plenário, Relator |
 | [PR edita a MP 1.407 e reduz a fatia de prêmios das loterias para esporte e Embratur](../src/content/analises/lula-edita-mp-1407-loterias-esporte-embratur.md) | — | — |
 | [PR edita a MP 1.404 e autoriza até R$ 3 bilhões em crédito a companhias aéreas](../src/content/analises/lula-edita-mp-1404-credito-companhias-aereas.md) | Conselho Monetário Nacional | — |
@@ -111,9 +140,9 @@ Foram mantidos 226 pares de matéria e destino editorial. No conjunto de destino
 | [PEC do ajuste fiscal, pautada por Alcolumbre e Motta, muda precatórios; OAB contestou](../src/content/analises/pec-ajuste-fiscal-alcolumbre-motta-precatorios-oab.md) | Federação partidária | Cidadania, Federação |
 | [Hugo Motta pauta 82 cargos de juiz federal que o STJ pediu de volta](../src/content/analises/hugo-motta-pauta-82-cargos-de-juiz-que-stj-pediu-de-volta.md) | Comissão de Constituição e Justiça, Federação partidária, Plenário (tribunais) | Agenda, Cidadania, Federação |
 | [Supersalários: Governo anuncia projeto; lei dá 60 dias ao Congresso](../src/content/analises/governo-anuncia-projeto-supersalarios-prazo-60-dias.md) | — | Tema |
-| [Plenário do STF analisa PSV 150 sobre impacto orçamentário de leis](../src/content/analises/gilmar-mendes-e-fachin-levam-ao-plenario-sumula-impacto-fiscal-psv-150.md) | Plenário (tribunais) | Plenário, Tema |
+| [Plenário do STF analisa PSV 150 sobre impacto orçamentário de leis](../src/content/analises/gilmar-mendes-e-fachin-levam-ao-plenario-sumula-impacto-fiscal-psv-150.md) | Plenário (tribunais) | Plenário, Procurador-geral da República, Tema |
 | [Presidente do STF pauta embargos do Tema 533 do Marco Civil da Internet](../src/content/analises/stf-pauta-embargos-tema-533-marco-civil.md) | Plenário (tribunais), Relator (tribunais) | Plenário, Redação final, Relator |
-| [Congresso pauta a LDO de 2027 fora do prazo e atrás de 28 vetos](../src/content/analises/congresso-pauta-ldo-2027-e-vetos-sessao-10-dezembro.md) | — | Federação, República |
+| [Congresso pauta a LDO de 2027 fora do prazo e atrás de 28 vetos](../src/content/analises/congresso-pauta-ldo-2027-e-vetos-sessao-10-dezembro.md) | — | Federação, Procurador-geral da República, República |
 | [Por que o Executivo criou o Ministério da Segurança Pública por medida provisória?](../src/content/analises/executivo-cria-ministerio-seguranca-publica-mp-1405.md) | — | Relator, República, Tema, Urgência |
 
 ### Iura Novit Curia (8)

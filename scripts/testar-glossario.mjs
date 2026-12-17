@@ -34,10 +34,11 @@ for (const v of verbetes) {
 }
 for (const v of arquivos) if (v.data.data) v.data.data = new Date(v.data.data);
 const fonte = readFileSync('src/glossario.ts', 'utf8').replace(/^import .*$/gm, '').replace(/^export /gm, '');
-const {ligacoes, verbetesDoTexto, textosDoVerbete, padroes, verbetesNoTexto} =
+const {nomesParaBusca, ligacoes, verbetesDoTexto, textosDoVerbete, padroes, verbetesNoTexto} =
   new Function('getCollection', 'SECOES', stripTypeScriptTypes(fonte) +
-    '\nreturn {ligacoes, verbetesDoTexto, textosDoVerbete, padroes, verbetesNoTexto}')(colecao,
+    '\nreturn {nomesParaBusca, ligacoes, verbetesDoTexto, textosDoVerbete, padroes, verbetesNoTexto}')(colecao,
       Object.fromEntries(secoes.map(c => [c, {caminho: c}])));
+assert.match(nomesParaBusca(verbetes.find(v => v.id === 'banco-central')), /Bacen/);
 const {textos} = await ligacoes();
 const lista = padroes(verbetes);
 const ids = new Set(verbetes.map(v => v.id));
@@ -78,6 +79,11 @@ for (const [prefixo, sim, nao] of casos) {
   if (prefixo.includes('5911')) assert.ok(t.links.includes('destaque-stf'));
 }
 const frases = [
+  ['A PGR se manifestou.', 'procuradoria-geral-da-republica', 'procurador-geral-da-republica'],
+  ['O PGR se manifestou.', 'procurador-geral-da-republica', 'procuradoria-geral-da-republica'],
+  ['PGR', '', 'procurador-geral-da-republica procuradoria-geral-da-republica'],
+  ['O Senado aprovou o PDL 136/2024.', 'projeto-de-decreto-legislativo', 'decreto-legislativo'],
+  ['O Decreto Legislativo 269/2026 foi promulgado.', 'decreto-legislativo', 'projeto-de-decreto-legislativo'],
   ['Um banco central define juros.', 'banco-central-instituicao', 'banco-central'],
   ['Bacen e BCB', 'banco-central', 'banco-central-instituicao'],
   ['Banco Central do Brasil', 'banco-central', 'banco-central-instituicao'],
@@ -118,3 +124,22 @@ for (const v of colecao('videos')) {
   if (v.id.includes('especies')) verificar(v.id, [...encontrados.keys()], 'lei-complementar medida-provisoria decreto-legislativo', 'resolucao-onu');
 }
 console.log({verbetes: verbetes.length, textos: textos.length, videos: colecao('videos').length, casos: casos.length, frases: frases.length});
+
+// Após npm run build, compare os destinos do HTML com os do mecanismo.
+if (process.argv.includes('--dist')) {
+  const ler = rota => readFileSync('dist/' + rota + '/index.html', 'utf8');
+  const rotas = {analises:'avulsos', notas:'notas-verbais', decisis:'stare-decisis', iura:'iura-novit-curia', obiter:'obiter-dictum'};
+  const indice = ler('glossario');
+  for (const v of verbetes) {
+    assert.ok(indice.includes('href="/glossario/' + v.id + '/"'), v.id);
+    assert.match(ler('glossario/' + v.id), /class="qp-verbete-definicao"/, v.id);
+  }
+  assert.match(indice, /data-busca="[^"]*banco central do brasil[^"]*bacen/);
+  for (const t of textos) {
+    const pagina = ler(rotas[t.colecao] + '/' + t.id);
+    const quadro = pagina.match(/<aside class="qp-no-glossario"[^>]*>([\s\S]*?)<\/aside>/)?.[1] ?? '';
+    const destinos = [...quadro.matchAll(/href="\/glossario\/([^/"]+)\/"/g)].map(m => m[1]);
+    assert.deepEqual(destinos, [...new Set([...t.links, ...t.verbetes])].slice(0, 6), t.id);
+  }
+  console.log('HTML conferido para todos os verbetes e quadros No glossário.');
+}

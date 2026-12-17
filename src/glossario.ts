@@ -41,6 +41,11 @@ const variantes: Record<string, string[]> = {
   'medida-provisoria': ['MP'],
 };
 
+// O filtro da lista também reconhece formas alternativas como Bacen.
+export function nomesParaBusca(v: Verbete) {
+  return [v.data.termo, v.data.sigla, ...(variantes[v.id] ?? [])].filter(Boolean).join(' ');
+}
+
 type Padrao = { id: string; internacional: boolean; re: RegExp; tamanho: number };
 function padroes(verbetes: Verbete[]): Padrao[] {
   return verbetes.flatMap(({ id, data }) => {
@@ -87,6 +92,12 @@ function sentido(id: string, termo: string, antes: string, depois: string, texto
   const regra = contextos.get(id);
   if (/^(?:EC|LC|PL|MP)$/.test(termo) && (notas || !/^\s+(?:n[º°.]?\s*)?\d/u.test(depois))) return;
   switch (id) {
+    case 'procurador-geral-da-republica':
+      if (termo === 'PGR') {
+        if (/\b(?:a|da|na|pela|Procuradoria-Geral da República)\s+\(?$/iu.test(antes)) return 'procuradoria-geral-da-republica';
+        if (!/\b(?:o|do|no|pelo|procurador-geral da República)\s+\(?$/iu.test(antes)) return;
+      }
+      break;
     case 'banco-central-instituicao':
       if (/^bancos /iu.test(termo) || /\b(?:um|qualquer|cada)\s+$/iu.test(antes)) return id;
       if (/^\s+(?:do|da|de|dos|das|europeu|americano|argentino|chinês|japonês|inglês|canadense)\b/iu.test(depois)) return;
