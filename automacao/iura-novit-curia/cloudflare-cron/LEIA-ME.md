@@ -2,8 +2,9 @@
 
 O agendamento do GitHub Actions atrasa (em 15 e 16/12/2026, até 17 horas). Este Worker dispara a
 rotina às 10h (segunda a sexta) e às 20h (todos os dias), horário de Brasília, pela API do GitHub.
-Os agendamentos do próprio GitHub continuam no workflow como reserva: quando chegam atrasados e o
-texto do dia já existe, só procuram edição extra.
+Desde 17/12/2026 o workflow do Iura não tem mais agendamento no GitHub: só este Worker dispara
+as rodadas. Se o INLABS ainda não tem a Seção 1 do dia, a rodada termina sem erro e a das 20h faz o
+texto completo.
 
 ## Instalação (uma vez)
 
