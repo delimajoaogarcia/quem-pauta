@@ -1,6 +1,7 @@
 ---
 import Base from '../../layouts/Base.astro';
 import { getCollection } from 'astro:content';
+import { nomesParaBusca } from '../../glossario';
 import { AREAS_GLOSSARIO, slugDaArea } from '../../lib';
 const itens = (await getCollection('glossario', (e) => !e.data.rascunho))
   .sort((a, b) => a.data.termo.localeCompare(b.data.termo, 'pt-BR'));
@@ -8,11 +9,11 @@ const itens = (await getCollection('glossario', (e) => !e.data.rascunho))
 const inicial = (t: string) => t.normalize('NFD').replace(/[̀-ͯ]/g, '').charAt(0).toUpperCase();
 const letras = [...new Set(itens.map((i) => inicial(i.data.termo)))];
 ---
-<Base titulo="Glossário" descricao="Os termos do processo legislativo, do orçamento, da Justiça e das eleições explicados em linguagem simples, com a base na Constituição e nas leis.">
+<Base titulo="Glossário" descricao="Termos de política, direito, orçamento, eleições e relações internacionais explicados em linguagem simples, com fontes e leituras relacionadas.">
   <section class="qp-abre">
     <div class="qp-chapeu">Referência</div>
     <h1><span class="qp-pauta">Glossário</span></h1>
-    <p class="qp-texto">As palavras que aparecem nos nossos textos, explicadas em linguagem simples. Cada verbete indica a regra da Constituição, da lei ou do regimento em que se apoia.</p>
+    <p class="qp-texto">As palavras que aparecem nos nossos textos, explicadas em linguagem simples. Cada verbete indica as fontes usadas na explicação.</p>
     <div class="qp-glossario-busca">
       <label for="busca-glossario">Buscar termo</label>
       <input id="busca-glossario" type="search" placeholder="Ex.: medida provisória, PEC, vista" autocomplete="off" />
@@ -31,7 +32,7 @@ const letras = [...new Set(itens.map((i) => inicial(i.data.termo)))];
         <h2>{l}</h2>
         <dl>
           {itens.filter((i) => inicial(i.data.termo) === l).map((i) => (
-            <div class="qp-verbete" data-area={slugDaArea(i.data.area)} data-busca={`${i.data.termo} ${i.data.sigla ?? ''}`.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase()}>
+            <div class="qp-verbete" data-area={slugDaArea(i.data.area)} data-busca={nomesParaBusca(i).normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase()}>
               <dt><a href={`/glossario/${i.id}/`}>{i.data.termo}</a>{i.data.sigla && <abbr> ({i.data.sigla})</abbr>} <small>{i.data.area}</small></dt>
               <dd>{i.data.definicao}</dd>
             </div>

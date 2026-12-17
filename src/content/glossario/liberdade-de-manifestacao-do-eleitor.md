@@ -14,3 +14,5 @@ fontes:
   - nome: "André Rehbein Sathler e outros, 170 termos para entender eleições (Edições Câmara, 2022)"
 rascunho: false
 ---
+
+A lei permite o uso individual e silencioso de adesivos e broches. Até o encerramento da votação, proíbe a aglomeração com sinais de propaganda que caracterize manifestação coletiva (art. 39-A).

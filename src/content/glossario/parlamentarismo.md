@@ -1,15 +1,18 @@
 ---
 termo: "Parlamentarismo"
 area: "Internacional"
-definicao: "Sistema de governo em que o primeiro-ministro, chefe de governo, depende do apoio da maioria do Parlamento para ficar no cargo."
+definicao: "Sistema em que o governo precisa conservar a confiança do Parlamento ou de uma de suas Casas."
 relacionados:
   - "Presidencialismo"
   - "Moção de censura"
   - "Knesset"
+  - "Primeiro-ministro"
 fontes:
   - nome: "Constituição Federal de 1988"
     url: "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+  - nome: "Câmara dos Comuns do Canadá, sistema parlamentar"
+    url: "https://www.ourcommons.ca/procedure/our-procedure/parliamentaryFramework/c_g_parliamentaryframework-e.html"
 rascunho: false
 ---
 
-O chefe de Estado, um monarca ou um presidente, tem papel sobretudo representativo. Se perde a maioria, o governo pode cair por uma moção de censura, e muitas vezes são convocadas novas eleições. É o sistema do Reino Unido, da Alemanha e de Israel. O Brasil o adotou entre 1961 e 1963.
+Um partido pode governar sozinho ou formar uma coalizão. Também pode haver governo minoritário com apoio externo. A perda de uma votação de confiança pode levar à troca do governo ou à convocação de eleições, conforme as regras do país.

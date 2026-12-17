@@ -125,6 +125,8 @@ body{overflow-x:clip}
 .qp-verbete abbr{text-decoration:none;font-weight:600}
 .qp-verbete small{font:500 11px var(--f-mono);color:var(--mute);text-transform:uppercase;letter-spacing:.04em;margin-left:6px;white-space:nowrap}
 .qp-verbete dd{margin:4px 0 0;color:var(--ink)}
+.qp-verbete-pagina h1{hyphens:auto;overflow-wrap:anywhere}
+@media(max-width:390px){.qp-verbete-pagina h1{font-size:min(var(--t-h1),8.8vw)}}
 .qp-verbete-sigla{font-weight:600}
 .qp-verbete-definicao{font:italic 600 22px/1.35 var(--f-titulo);border-left:6px solid var(--accent);padding-left:var(--s4);margin:var(--s4) 0 var(--s5)}
 .qp-verbete-rel ul{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:8px 16px}

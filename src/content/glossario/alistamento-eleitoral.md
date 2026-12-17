@@ -14,3 +14,5 @@ fontes:
   - nome: "André Rehbein Sathler e outros, 170 termos para entender eleições (Edições Câmara, 2022)"
 rascunho: false
 ---
+
+A primeira inscrição é diferente da transferência de domicílio. Na transferência, quem já é eleitor pede a mudança do local onde vota e conserva seu número de inscrição.

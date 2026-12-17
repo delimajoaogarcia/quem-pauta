@@ -1,15 +1,17 @@
 ---
 termo: "Relator (tribunais)"
 area: "Judiciário"
-definicao: "O juiz ou ministro sorteado para conduzir um processo, preparar o voto e levá-lo a julgamento."
+definicao: "Magistrado responsável por conduzir o processo no tribunal e apresentar seu voto ao colegiado."
 relacionados:
   - "Decisão monocrática"
   - "Proclamação do resultado"
   - "Relator"
 fontes:
   - nome: "Regimento Interno do Supremo Tribunal Federal"
-    url: "https://www.stf.jus.br/arquivo/cms/legislacaoregimentointerno/anexo/ristf.pdf"
+    url: "https://portal.stf.jus.br/arquivo/livraria/RegimentoInternoSTF.pdf"
+  - nome: "Código de Processo Civil, texto compilado"
+    url: "https://planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105compilada.htm"
 rascunho: false
 ---
 
-No STF, o relator decide pedidos urgentes, libera o processo para a pauta e vota primeiro. Até a proclamação do resultado, o voto dele é uma proposta, e não a decisão do tribunal.
+Em regra, há sorteio. A distribuição anterior de um recurso pode tornar o relator responsável pelos recursos seguintes no mesmo processo ou em processo conexo (art. 930 do Código de Processo Civil). Nos casos previstos em lei, o relator também pode decidir sozinho.

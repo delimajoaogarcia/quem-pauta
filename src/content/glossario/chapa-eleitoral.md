@@ -15,3 +15,5 @@ fontes:
   - nome: "André Rehbein Sathler e outros, 170 termos para entender eleições (Edições Câmara, 2022)"
 rascunho: false
 ---
+
+Na eleição para o Senado, cada candidatura reúne o titular e dois suplentes. O eleitor escolhe o conjunto ao votar no candidato a senador (art. 46, § 3º, da Constituição).

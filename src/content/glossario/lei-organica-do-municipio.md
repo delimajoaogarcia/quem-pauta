@@ -10,3 +10,5 @@ fontes:
   - nome: "André Rehbein Sathler e outros, 200 termos para entender a Constituição (Edições Câmara, 2026)"
 rascunho: false
 ---
+
+A própria Câmara Municipal promulga a lei orgânica, sem sanção do prefeito. O texto deve respeitar a Constituição Federal e a do respectivo estado (art. 29).

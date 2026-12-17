@@ -12,7 +12,7 @@ fontes:
   - nome: "Constituição Federal de 1988"
     url: "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
   - nome: "Regimento Interno do Supremo Tribunal Federal"
-    url: "https://www.stf.jus.br/arquivo/cms/legislacaoregimentointerno/anexo/ristf.pdf"
+    url: "https://portal.stf.jus.br/arquivo/livraria/RegimentoInternoSTF.pdf"
 rascunho: false
 ---
 

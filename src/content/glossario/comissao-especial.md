@@ -1,14 +1,14 @@
 ---
 termo: "Comissão especial"
 area: "Legislativo"
-definicao: "Comissão temporária criada na Câmara para analisar uma proposta específica, como uma PEC ou um projeto que trataria de temas de mais de três comissões."
+definicao: "Comissão temporária criada na Câmara para examinar, por exemplo, uma PEC ou uma proposta que exigiria parecer de mais de quatro comissões de mérito."
 relacionados:
   - "Proposta de emenda à Constituição"
   - "Comissão permanente"
 fontes:
   - nome: "Regimento Interno da Câmara dos Deputados (Resolução 17/1989)"
-    url: "https://www2.camara.leg.br/atividade-legislativa/legislacao/regimento-interno-da-camara-dos-deputados"
+    url: "https://www2.camara.leg.br/legin/fed/rescad/1989/resolucaodacamaradosdeputados-17-21-setembro-1989-320110-normaatualizada-pl.html"
 rascunho: false
 ---
 
-Ela substitui as comissões permanentes no exame do mérito e deixa de existir quando conclui o trabalho (art. 34 do Regimento Interno da Câmara). Toda PEC aprovada na CCJ da Câmara passa por uma comissão especial antes do plenário.
+Se o projeto exige análise de mérito de cinco comissões permanentes, uma comissão especial concentra o exame. Já a comissão de uma PEC examina o mérito após a análise de admissibilidade (arts. 34, 139 e 202 do Regimento).

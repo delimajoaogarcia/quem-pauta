@@ -1,14 +1,19 @@
 ---
 termo: "Taxa Selic"
 area: "Executivo"
-definicao: "A taxa básica de juros da economia, definida pelo Copom. Serve de referência para os demais juros do país."
+definicao: "Taxa básica de juros da economia brasileira, usada como referência para o custo do crédito."
 relacionados:
   - "Copom"
-  - "Banco Central"
+  - "Banco Central do Brasil"
+  - "Taxa dos fed funds"
 fontes:
   - nome: "Lei Complementar 179/2021 (autonomia do Banco Central)"
     url: "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp179.htm"
+  - nome: "Banco Central, histórico das taxas de juros"
+    url: "https://www.bcb.gov.br/controleinflacao/historicotaxasjuros"
+  - nome: "Banco Central, taxa Selic"
+    url: "https://aprendervalor.bcb.gov.br/content/controleinflacao/taxa-selic-doc/plano-diretor-de-acompanhamento-da-taxa-selic-PDA-TS.pdf#page=6"
 rascunho: false
 ---
 
-Quando sobe, o crédito fica mais caro e a inflação tende a cair; quando desce, o efeito é o inverso. Também corrige parte da dívida pública e as dívidas tributárias com a União.
+O Copom fixa a meta. A Selic efetiva é calculada com base em operações de um dia garantidas por títulos públicos federais. O Banco Central atua no mercado para aproximar a taxa efetiva da meta.

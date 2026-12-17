@@ -14,3 +14,5 @@ fontes:
   - nome: "André Rehbein Sathler e outros, 170 termos para entender eleições (Edições Câmara, 2022)"
 rascunho: false
 ---
+
+A Constituição estabelece quem pode votar e concorrer. O Código Eleitoral disciplina a organização da Justiça Eleitoral e a Lei das Eleições trata, entre outros temas, de propaganda e prestação de contas.

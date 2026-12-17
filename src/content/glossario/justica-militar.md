@@ -8,3 +8,5 @@ fontes:
   - nome: "André Rehbein Sathler e outros, 200 termos para entender a Constituição (Edições Câmara, 2026)"
 rascunho: false
 ---
+
+Na esfera estadual, o art. 125, § 4º, prevê também o julgamento de ações contra atos disciplinares militares. A competência do júri fica ressalvada nos casos previstos pela Constituição.

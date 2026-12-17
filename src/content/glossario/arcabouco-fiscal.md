@@ -13,4 +13,4 @@ fontes:
 rascunho: false
 ---
 
-Substituiu o teto de gastos. A despesa pode crescer até 70% do crescimento da receita, num intervalo entre 0,6% e 2,5% acima da inflação, e há metas de resultado primário com margem de tolerância.
+Na regra geral, o limite de despesas cresce em termos reais entre 0,6% e 2,5% ao ano. O cálculo considera 70% do crescimento real da receita apurada na forma da lei, ou 50% se o resultado primário ficar abaixo do limite inferior da meta no exercício de referência.

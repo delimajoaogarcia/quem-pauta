@@ -6,3 +6,5 @@ fontes:
   - nome: "André Rehbein Sathler e Malena Rehbein Sathler, 150 termos para entender política (Edições Câmara, 2020)"
 rascunho: false
 ---
+
+A existência de eleições isoladamente diz pouco sobre a liberdade política. Importa verificar se a oposição pode organizar partidos, criticar o governo e disputar efetivamente o poder.

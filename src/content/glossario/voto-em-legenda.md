@@ -16,3 +16,5 @@ fontes:
   - nome: "André Rehbein Sathler e outros, 170 termos para entender eleições (Edições Câmara, 2022)"
 rascunho: false
 ---
+
+O voto na legenda ajuda a definir quantas cadeiras cabem ao partido ou à federação. Como não indica candidato, não entra na votação nominal individual.

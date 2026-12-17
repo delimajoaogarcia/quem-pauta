@@ -8,3 +8,5 @@ fontes:
   - nome: "André Rehbein Sathler e outros, 200 termos para entender a Constituição (Edições Câmara, 2026)"
 rascunho: false
 ---
+
+O art. 5º, XXXV, protege também quem busca impedir um dano antes que ele ocorra. A garantia de acesso à Justiça convive com requisitos processuais e prazos.

@@ -16,3 +16,5 @@ fontes:
   - nome: "André Rehbein Sathler e outros, 170 termos para entender eleições (Edições Câmara, 2022)"
 rascunho: false
 ---
+
+Nas eleições para o Executivo, o vice integra a chapa e também é eleito. Já um ministro de Estado chega ao cargo por nomeação.

@@ -14,3 +14,5 @@ fontes:
   - nome: "André Rehbein Sathler e outros, 170 termos para entender eleições (Edições Câmara, 2022)"
 rascunho: false
 ---
+
+Para concorrer, o candidato precisa ter domicílio eleitoral na circunscrição da disputa pelo menos seis meses antes da eleição (art. 9º da Lei das Eleições).

@@ -12,3 +12,5 @@ fontes:
   - nome: "André Rehbein Sathler e outros, 170 termos para entender eleições (Edições Câmara, 2022)"
 rascunho: false
 ---
+
+O art. 16-A da Lei das Eleições permite ao candidato com registro em discussão fazer campanha e ter o nome na urna. A validade dos votos depende do deferimento do registro.

@@ -10,3 +10,5 @@ fontes:
   - nome: "André Rehbein Sathler e Malena Rehbein Sathler, 150 termos para entender política (Edições Câmara, 2020)"
 rascunho: false
 ---
+
+O eleitor escolhe o deputado distrital pelo sistema proporcional. O mandato dura quatro anos e não há vereadores no Distrito Federal.

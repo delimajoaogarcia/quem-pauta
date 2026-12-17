@@ -4,6 +4,7 @@ area: "Legislativo"
 definicao: "Competência para decidir certos projetos diretamente nas comissões, dispensando votação em Plenário."
 relacionados:
   - "Plenário"
+  - "Apreciação conclusiva"
 fontes:
   - nome: "Constituição Federal de 1988"
     url: "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"

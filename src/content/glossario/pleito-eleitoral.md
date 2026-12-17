@@ -15,3 +15,5 @@ fontes:
   - nome: "André Rehbein Sathler e outros, 170 termos para entender eleições (Edições Câmara, 2022)"
 rascunho: false
 ---
+
+Um mesmo pleito pode reunir disputas diferentes. Nas eleições municipais, o eleitor escolhe prefeito e vice por uma regra majoritária e vereadores pelo sistema proporcional.

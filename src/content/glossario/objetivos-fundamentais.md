@@ -10,3 +10,5 @@ fontes:
   - nome: "André Rehbein Sathler e outros, 200 termos para entender a Constituição (Edições Câmara, 2026)"
 rascunho: false
 ---
+
+Reduzir desigualdades sociais e regionais é um desses objetivos. O art. 3º indica finalidades a perseguir, enquanto o art. 1º enumera fundamentos da República, como a cidadania.

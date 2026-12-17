@@ -4,6 +4,7 @@ area: "Eleições"
 definicao: "Voto que resulta da confirmação de um número sem correspondência válida para o cargo em disputa."
 relacionados:
   - "Eleição"
+  - "Voto anulado"
 fontes:
   - nome: "Constituição Federal de 1988"
     url: "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"

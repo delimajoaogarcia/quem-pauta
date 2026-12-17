@@ -8,3 +8,5 @@ fontes:
   - nome: "André Rehbein Sathler e outros, 200 termos para entender a Constituição (Edições Câmara, 2026)"
 rascunho: false
 ---
+
+O art. 5º, XXXIV, assegura a gratuidade para defender direitos ou esclarecer situações de interesse pessoal. Um exemplo é a certidão de tempo de serviço para instruir um pedido de aposentadoria.

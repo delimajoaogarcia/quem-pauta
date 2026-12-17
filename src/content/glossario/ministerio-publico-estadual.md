@@ -10,3 +10,5 @@ fontes:
   - nome: "André Rehbein Sathler e Malena Rehbein Sathler, 150 termos para entender política (Edições Câmara, 2020)"
 rascunho: false
 ---
+
+O procurador-geral de Justiça chefia a instituição. O governador o nomeia entre os integrantes de lista tríplice formada pelo Ministério Público, para mandato de dois anos (art. 128, § 3º).

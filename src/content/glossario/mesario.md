@@ -14,3 +14,5 @@ fontes:
   - nome: "André Rehbein Sathler e outros, 170 termos para entender eleições (Edições Câmara, 2022)"
 rascunho: false
 ---
+
+A convocação dá direito à dispensa do trabalho pelo dobro dos dias de serviço, mediante declaração da Justiça Eleitoral e sem perda de salário (art. 98 da Lei das Eleições).

@@ -12,3 +12,5 @@ fontes:
   - nome: "André Rehbein Sathler e outros, 170 termos para entender eleições (Edições Câmara, 2022)"
 rascunho: false
 ---
+
+Nas eleições municipais, cabe à junta expedir os diplomas dos eleitos. O Código Eleitoral trata da composição e das atribuições das juntas nos arts. 36 a 41.

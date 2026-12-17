@@ -11,3 +11,5 @@ fontes:
   - nome: "André Rehbein Sathler e outros, 200 termos para entender a Constituição (Edições Câmara, 2026)"
 rascunho: false
 ---
+
+O art. 1º, III, inclui a dignidade entre os fundamentos do Estado brasileiro. A proibição de tratamento desumano ou degradante é uma de suas aplicações.

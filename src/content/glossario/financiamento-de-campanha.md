@@ -12,3 +12,5 @@ fontes:
   - nome: "André Rehbein Sathler e outros, 170 termos para entender eleições (Edições Câmara, 2022)"
 rascunho: false
 ---
+
+Os recursos devem aparecer na prestação de contas. A Justiça Eleitoral verifica a origem do dinheiro e as despesas declaradas, inclusive quando há uso de recursos públicos.

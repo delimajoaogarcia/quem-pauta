@@ -8,13 +8,13 @@ relacionados:
   - "Resolução"
 fontes:
   - nome: "Regimento Interno da Câmara dos Deputados (Resolução 17/1989)"
-    url: "https://www2.camara.leg.br/atividade-legislativa/legislacao/regimento-interno-da-camara-dos-deputados"
+    url: "https://www2.camara.leg.br/legin/fed/rescad/1989/resolucaodacamaradosdeputados-17-21-setembro-1989-320110-normaatualizada-pl.html"
   - nome: "Regimento Interno do Senado Federal (Resolução 93/1970)"
-    url: "https://www.congressonacional.leg.br/legislacao-e-publicacoes/regimento-do-congresso-nacional"
+    url: "https://www25.senado.leg.br/web/atividade/regimento-interno"
   - nome: "Regimento Comum do Congresso Nacional (Resolução 1/1970-CN)"
     url: "https://www.congressonacional.leg.br/legislacao-e-publicacoes/regimento-do-congresso-nacional"
   - nome: "Regimento Interno do Supremo Tribunal Federal"
-    url: "https://www.stf.jus.br/arquivo/cms/legislacaoregimentointerno/anexo/ristf.pdf"
+    url: "https://portal.stf.jus.br/arquivo/livraria/RegimentoInternoSTF.pdf"
 rascunho: false
 ---
 

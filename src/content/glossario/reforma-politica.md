@@ -12,3 +12,5 @@ fontes:
   - nome: "André Rehbein Sathler e outros, 170 termos para entender eleições (Edições Câmara, 2022)"
 rascunho: false
 ---
+
+Mudar o sistema de votação e alterar o financiamento dos partidos exigem examinar normas diferentes. Se a mudança afetar o processo eleitoral, incide a regra de anterioridade do art. 16.

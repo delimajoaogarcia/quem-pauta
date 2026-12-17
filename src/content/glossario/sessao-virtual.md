@@ -1,15 +1,15 @@
 ---
 termo: "Sessão virtual"
 area: "Judiciário"
-definicao: "Sessão de julgamento em ambiente eletrônico, em que os ministros registram os votos num prazo, sem reunião presencial."
+definicao: "Período em que integrantes de um tribunal ou conselho registram seus votos em sistema eletrônico, sem reunião simultânea."
 relacionados:
   - "Plenário virtual"
   - "Pedido de vista"
   - "Destaque (STF)"
 fontes:
   - nome: "Regimento Interno do Supremo Tribunal Federal"
-    url: "https://www.stf.jus.br/arquivo/cms/legislacaoregimentointerno/anexo/ristf.pdf"
+    url: "https://portal.stf.jus.br/arquivo/livraria/RegimentoInternoSTF.pdf"
 rascunho: false
 ---
 
-É a forma de funcionamento do plenário virtual do STF e de órgãos de outros tribunais e conselhos. O resultado só existe depois de registrado no fim da sessão.
+O plenário virtual é o ambiente de votação. A sessão tem data de abertura e de encerramento. No STF, pedidos de vista ou de destaque podem impedir que um processo tenha o julgamento concluído naquela sessão.

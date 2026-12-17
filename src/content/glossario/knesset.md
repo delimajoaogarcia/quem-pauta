@@ -5,9 +5,12 @@ definicao: "O Parlamento de Israel, com uma só Casa e 120 cadeiras, eleito por 
 relacionados:
   - "Parlamentarismo"
   - "Moção de censura"
+  - "Primeiro-ministro"
 fontes:
   - nome: "Knesset (site oficial, em inglês)"
     url: "https://main.knesset.gov.il/en"
+  - nome: "Israel, Lei Básica do Knesset"
+    url: "https://m.knesset.gov.il/EN/activity/documents/BasicLawsPDF/BasicLawTheKnesset.pdf#page=1"
 rascunho: false
 ---
 

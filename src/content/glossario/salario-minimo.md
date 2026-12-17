@@ -8,3 +8,5 @@ fontes:
   - nome: "André Rehbein Sathler e outros, 200 termos para entender a Constituição (Edições Câmara, 2026)"
 rascunho: false
 ---
+
+A Constituição prevê reajustes periódicos para preservar o poder de compra (art. 7º, IV). Uma categoria profissional pode ter piso superior ao mínimo nacional.
