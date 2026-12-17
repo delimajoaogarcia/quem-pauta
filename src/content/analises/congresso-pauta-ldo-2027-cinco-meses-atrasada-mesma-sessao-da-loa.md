@@ -1,11 +1,10 @@
 ---
 titulo: Congresso pauta LDO de 2027, cinco meses atrasada, na mesma sessão da LOA
-destaque: Congresso pauta
+destaque: pauta LDO de 2027
 resumo: >-
-  O Congresso pautou para 17 de dezembro de 2026 a LDO de 2027 na mesma
-  sessão conjunta da LOA de 2027, cinco meses depois do marco de devolução
-  para sanção. A
-  lei que deveria orientar o Orçamento vai a voto com ele quase pronto, e o
+  O Congresso pautou para 17 de dezembro de 2026 a LDO de 2027 na mesma sessão
+  conjunta da LOA de 2027, cinco meses depois do marco de devolução para sanção.
+  A lei que deveria orientar o Orçamento vai a voto com ele quase pronto, e o
   relatório final do Orçamento ainda dependia da comissão na manhã da sessão.
 imagem: /imagens/textos/cmo-ldo-2027.jpg
 credito_imagem: "Foto: Ton Molina/Agência Senado"
@@ -14,7 +13,7 @@ descricao_imagem: >-
   em 9 de dezembro de 2026
 editoria: Análise
 poder: Legislativo
-data: 2026-12-17T08:30
+data: 2026-12-17T09:15
 atualizado: 2026-12-17
 fontes:
   - nome: Congresso Nacional, pauta da sessão conjunta de 17 de dezembro de 2026
@@ -25,19 +24,21 @@ fontes:
     url: https://www.congressonacional.leg.br/web/orcamento/acompanhe/orcamento-anual/-/loa/2027
   - nome: Congresso Nacional, Comissão Mista de Orçamento, agenda e comunicados
     url: https://www.congressonacional.leg.br/web/cmo
-  - nome: Planalto, Constituição Federal (arts. 57, 66, 165 e 166, e art. 35 do ADCT)
+  - nome: >-
+      Planalto, Constituição Federal (arts. 57, 66, 165 e 166, e art. 35 do
+      ADCT)
     url: https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm
   - nome: >-
       Agência Câmara, Congresso pode votar Orçamento de 2027 e vetos
       presidenciais nesta quinta-feira (16 de dezembro de 2026)
     url: https://www.camara.leg.br/noticias/1330191-congresso-pode-votar-orcamento-de-2027-e-vetos-presidenciais-nesta-quinta-feira
   - nome: >-
-      Agência Senado, CMO eleva em mais R$ 15,1 bilhões previsão de receita
-      para 2027 (14 de dezembro de 2026)
+      Agência Senado, CMO eleva em mais R$ 15,1 bilhões previsão de receita para
+      2027 (14 de dezembro de 2026)
     url: https://www12.senado.leg.br/noticias/materias/2026/12/14/cmo-eleva-em-mais-r-15-1-bilhoes-previsao-de-receita-para-2027
   - nome: >-
-      Rádio Senado, Congresso pode votar leis orçamentárias na quinta-feira
-      (14 de dezembro de 2026)
+      Rádio Senado, Congresso pode votar leis orçamentárias na quinta-feira (14
+      de dezembro de 2026)
     url: https://www12.senado.leg.br/noticias/audios/2026/12/congresso-pode-votar-leis-orcamentarias-na-quinta-feira
   - nome: >-
       Agência Senado, LDO de 2027 e vetos presidenciais estão na pauta do
@@ -49,7 +50,7 @@ fontes:
     url: https://www12.senado.leg.br/noticias/materias/2026/12/10/davi-cancela-sessao-do-congresso-prevista-para-quinta-feira
   - nome: Agência Senado (texto da Agência Câmara), CMO aprova a LDO de 2027
     url: https://www12.senado.leg.br/noticias/materias/2026/12/09/comissao-mista-de-orcamento-aprova-lei-de-diretrizes-orcamentarias
-rascunho: true
+rascunho: false
 ---
 O projeto da [Lei de Diretrizes Orçamentárias](https://quempauta.com.br/glossario/lei-de-diretrizes-orcamentarias/) (LDO) de 2027 deveria ter sido devolvido para sanção até o fim do primeiro período da sessão legislativa, em 17 de julho. Cinco meses depois, está na pauta da mesma [sessão conjunta](https://quempauta.com.br/glossario/sessao-conjunta/) do Congresso Nacional que o projeto da [Lei Orçamentária Anual](https://quempauta.com.br/glossario/lei-orcamentaria-anual/) (LOA), o Orçamento de 2027, que a LDO deveria orientar. A sessão está marcada para o meio-dia desta quinta-feira, 17 de dezembro de 2026. Até as 8h20, a [Comissão Mista de Orçamento](https://quempauta.com.br/glossario/comissao-mista-de-orcamento/) (CMO) não tinha votado o relatório final do Orçamento. A reunião estava marcada para as 10h, duas horas antes da sessão.
 
