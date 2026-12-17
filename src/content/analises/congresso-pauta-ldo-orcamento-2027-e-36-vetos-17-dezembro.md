@@ -1,11 +1,11 @@
 ---
-titulo: Congresso pauta LDO e LOA de 2027 e 36 vetos para 17 de dezembro
-destaque: LDO e LOA de 2027
+titulo: Congresso pauta LDO de 2027, cinco meses atrasada, na mesma sessão da LOA
+destaque: Congresso pauta
 resumo: >-
-  A agenda do Congresso registra sessão conjunta em 17 de dezembro de 2026 com a
-  LDO e o Orçamento de 2027 e 36 vetos. É a terceira data anunciada para a LDO
-  em uma semana, e o relatório final do Orçamento ainda não tinha sido votado na
-  comissão em 14 de dezembro.
+  O Congresso pautou para 17 de dezembro de 2026 a LDO de 2027, cinco meses
+  depois do prazo constitucional, na mesma sessão conjunta da LOA de 2027. A
+  lei que deveria orientar o Orçamento vai a voto com ele quase pronto, e o
+  relatório final do Orçamento ainda dependia da comissão na manhã da sessão.
 imagem: /imagens/textos/cmo-ldo-2027.jpg
 credito_imagem: "Foto: Ton Molina/Agência Senado"
 descricao_imagem: >-
@@ -13,18 +13,38 @@ descricao_imagem: >-
   em 9 de dezembro de 2026
 editoria: Análise
 poder: Legislativo
-data: 2026-12-14T10:00
-atualizado: 2026-12-14
+data: 2026-12-17T07:45
+atualizado: 2026-12-17
+nota: >-
+  Publicado em 14/12/2026 às 10h e atualizado em 17/12/2026 às 7h45, com novo
+  título, a pauta atual (48 itens, 38 vetos), a entrega do relatório final do
+  Orçamento e as reuniões da comissão marcadas para o dia da sessão.
 fontes:
   - nome: Congresso Nacional, pauta da sessão conjunta de 17 de dezembro de 2026
     url: https://www.congressonacional.leg.br/sessoes/agenda-do-congresso-nacional/-/pauta/609730
-  - nome: Congresso Nacional, agenda do Congresso Nacional
-    url: https://www.congressonacional.leg.br/sessoes/agenda-do-congresso-nacional
-  - nome: Congresso Nacional, Orçamento da União 2027 (PLN 24/2026)
+  - nome: Congresso Nacional, LDO de 2027 (PLN 2/2026), tramitação
+    url: https://www.congressonacional.leg.br/web/orcamento/acompanhe/diretrizes-orcamentarias/-/ldo/2027
+  - nome: Congresso Nacional, Orçamento da União 2027 (PLN 24/2026), tramitação
     url: https://www.congressonacional.leg.br/web/orcamento/acompanhe/orcamento-anual/-/loa/2027
+  - nome: Congresso Nacional, Comissão Mista de Orçamento, agenda e comunicados
+    url: https://www.congressonacional.leg.br/web/cmo
+  - nome: Planalto, Constituição Federal (arts. 57, 66, 165 e 166, e art. 35 do ADCT)
+    url: https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm
+  - nome: >-
+      Agência Câmara, Congresso pode votar Orçamento de 2027 e vetos
+      presidenciais nesta quinta-feira (16 de dezembro de 2026)
+    url: https://www.camara.leg.br/noticias/1330191-congresso-pode-votar-orcamento-de-2027-e-vetos-presidenciais-nesta-quinta-feira
+  - nome: >-
+      Agência Senado, CMO eleva em mais R$ 15,1 bilhões previsão de receita
+      para 2027 (14 de dezembro de 2026)
+    url: https://www12.senado.leg.br/noticias/materias/2026/12/14/cmo-eleva-em-mais-r-15-1-bilhoes-previsao-de-receita-para-2027
+  - nome: >-
+      Rádio Senado, Congresso pode votar leis orçamentárias na quinta-feira
+      (14 de dezembro de 2026)
+    url: https://www12.senado.leg.br/noticias/audios/2026/12/congresso-pode-votar-leis-orcamentarias-na-quinta-feira
   - nome: >-
       Agência Senado, LDO de 2027 e vetos presidenciais estão na pauta do
-      Congresso na terça (11 de dezembro de 2026)
+      Congresso na quinta (11 de dezembro de 2026, atualizada em 14 de dezembro)
     url: https://www12.senado.leg.br/noticias/materias/2026/12/11/ldo-de-2027-e-vetos-presidenciais-estao-na-pauta-do-congresso-na-terca
   - nome: >-
       Agência Senado, Davi cancela sessão do Congresso prevista para
@@ -32,47 +52,46 @@ fontes:
     url: https://www12.senado.leg.br/noticias/materias/2026/12/10/davi-cancela-sessao-do-congresso-prevista-para-quinta-feira
   - nome: Agência Senado (texto da Agência Câmara), CMO aprova a LDO de 2027
     url: https://www12.senado.leg.br/noticias/materias/2026/12/09/comissao-mista-de-orcamento-aprova-lei-de-diretrizes-orcamentarias
-  - nome: Planalto, Constituição Federal (arts. 57 e 66)
-    url: https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm
-rascunho: false
+rascunho: true
 ---
-A agenda oficial do Congresso Nacional registrava, em 14 de dezembro de 2026, uma [sessão conjunta](https://quempauta.com.br/glossario/sessao-conjunta/) de deputados e senadores convocada para 17 de dezembro, ao meio-dia, com 46 itens. Entre eles estão os dois projetos que organizam as contas federais do ano que vem: o da [Lei de Diretrizes Orçamentárias](https://quempauta.com.br/glossario/lei-de-diretrizes-orcamentarias/) (LDO) de 2027, que fixa a meta fiscal e as regras para montar o Orçamento, e o da [Lei Orçamentária Anual](https://quempauta.com.br/glossario/lei-orcamentaria-anual/) (LOA), o Orçamento em si. Antes deles, na ordem da pauta, vêm 36 vetos presidenciais. É a terceira data divulgada para votar a LDO em uma semana, e o recesso começa em 23 de dezembro.
+O projeto da [Lei de Diretrizes Orçamentárias](https://quempauta.com.br/glossario/lei-de-diretrizes-orcamentarias/) (LDO) de 2027 está na pauta da [sessão conjunta](https://quempauta.com.br/glossario/sessao-conjunta/) do Congresso Nacional desta quinta-feira, 17 de dezembro de 2026, ao meio-dia. O prazo da Constituição para aprová-lo terminou em 17 de julho, há cinco meses. Na mesma sessão está o projeto da [Lei Orçamentária Anual](https://quempauta.com.br/glossario/lei-orcamentaria-anual/) (LOA), o Orçamento de 2027, que a LDO deveria orientar. Até as 7h30 desta quinta-feira, a [Comissão Mista de Orçamento](https://quempauta.com.br/glossario/comissao-mista-de-orcamento/) (CMO) não tinha votado o relatório final do Orçamento. A reunião estava marcada para as 10h, duas horas antes da sessão.
 
 ## Quem pautou
 
-**Com poder formal.** As sessões conjuntas são dirigidas pela Mesa do Congresso, presidida pelo presidente do Senado, senador Davi Alcolumbre (União-AP). Foi ele quem cancelou a sessão de 10 de dezembro, que votaria a LDO e 28 vetos; a nota oficial não deu motivo. Em 11 de dezembro, a Agência Senado anunciou a sessão para terça-feira, 15 de dezembro, às 10h, já com 34 vetos. Em 14 de dezembro, a página dessa sessão respondia "sessão não encontrada", e a agenda trazia a de 17 de dezembro, semipresencial, no Plenário da Câmara. A página da pauta não informa quem convocou a sessão nem por que a data mudou.
+**Com poder formal.** As sessões conjuntas são dirigidas pela Mesa do Congresso, presidida pelo presidente do Senado, senador Davi Alcolumbre (União-AP). A tramitação da LDO registra que a Mesa incluiu o projeto, em 14 de dezembro, na pauta da sessão "reagendada para 17/12/2026 às 12h". É a terceira data em uma semana. Alcolumbre cancelou a sessão de 10 de dezembro e a de 15 de dezembro foi reagendada.
 
-**Autor dos projetos.** Os dois projetos orçamentários e os seis de crédito em pauta são da Presidência da República, assim como os 36 vetos.
+**Autor dos projetos.** Os dois projetos orçamentários e os 38 vetos da pauta são da Presidência da República.
 
-**Com parecer na comissão.** Os projetos passam pela [Comissão Mista de Orçamento](https://quempauta.com.br/glossario/comissao-mista-de-orcamento/) (CMO), presidida pelo deputado Domingos Neto (PSD-CE). O relator da LDO é o senador Eduardo Gomes (PL-TO); a comissão aprovou o texto dele em 9 de dezembro. O relator-geral do Orçamento é o senador Eduardo Braga (MDB-AM).
+**Com parecer na comissão.** A CMO é presidida pelo deputado Domingos Neto (PSD-CE). O relator da LDO é o senador Eduardo Gomes (PL-TO), e a comissão aprovou o texto dele em 9 de dezembro. O relator-geral do Orçamento é o senador Eduardo Braga (MDB-AM), e o relator da receita, o deputado Neto Carletto (Avante-BA).
 
-## O Orçamento entrou na pauta antes do relatório final
+## A lei que orienta o Orçamento chega depois dele
 
-A LOA de 2027 não estava nas pautas anteriores. Em 14 de dezembro, a página do projeto no Congresso mostrava a etapa "análise do relatório geral pela Comissão Mista de Orçamento" como não iniciada. Já tinham sido aprovados o relatório da receita, em 25 de novembro, o relatório preliminar, em 26 de novembro, e os relatórios setoriais, entre 2 e 3 de dezembro.
+A Constituição põe as duas leis em sequência. A LDO fixa a [meta fiscal](https://quempauta.com.br/glossario/meta-fiscal/) e orienta a elaboração da LOA. O projeto dela deve ser devolvido para sanção até o fim do primeiro período da [sessão legislativa](https://quempauta.com.br/glossario/sessao-legislativa/), o ano de trabalho do Congresso, em 17 de julho. O projeto do Orçamento chega depois: o governo tem até 31 de agosto para enviá-lo.
 
-O Plenário do Congresso vota o parecer da comissão. Para o Orçamento ser decidido em 17 de dezembro, a CMO precisa aprovar o relatório final antes. Até 14 de dezembro, este texto não encontrou em fonte oficial a data dessa reunião. A página de tramitação pode estar desatualizada.
+Em 2026, a ordem se inverteu. A CMO só aprovou a LDO em 9 de dezembro. Nessa data, o Orçamento de 2027 já tinha passado por três etapas na mesma comissão: o relatório da receita, em 25 de novembro, o relatório preliminar, em 26 de novembro, e os 16 relatórios setoriais, concluídos em 3 de dezembro. As diretrizes vão a voto no Plenário quando o Orçamento que deveriam orientar está na última etapa da comissão.
 
-A LDO chega com atraso: pela Constituição, deveria ter sido aprovada até 17 de julho. O texto da CMO fixa meta de superávit primário de R$ 73,22 bilhões, o equivalente a 0,5% do Produto Interno Bruto (PIB), com tolerância de R$ 36,61 bilhões para baixo. Superávit primário é o que sobra da receita depois das despesas, sem contar os juros da dívida. O limite para as despesas primárias é de R$ 2,56 trilhões.
+O texto da CMO fixa meta de superávit primário de R$ 73,22 bilhões, o equivalente a 0,5% do Produto Interno Bruto (PIB), com tolerância de R$ 36,61 bilhões para mais ou para menos. Superávit primário é o que sobra da receita depois das despesas, sem contar os juros da dívida.
 
-## Os vetos passaram de 28 para 36
+## O que falta para o Orçamento
 
-A lista de vetos cresceu a cada adiamento: 28 na sessão cancelada, 34 no anúncio de 11 de dezembro e 36 na pauta consultada em 14 de dezembro, dos quais 30 parciais e 6 totais. O mais antigo é de 2023, sobre a Lei Geral do Esporte. Os de número mais alto são os vetos 49 e 50 de 2026, sobre o Fundo de Crédito à Exportação e sobre o regime tributário de datacenters.
+O Plenário do Congresso vota o parecer da comissão. Sem a aprovação do relatório final na CMO, o Orçamento não pode ser decidido na sessão.
 
-Todos os 36 aparecem com a anotação de que estão sobrestando a pauta. Pela Constituição, o [veto](https://quempauta.com.br/glossario/veto/) não votado em 30 dias passa à frente das demais matérias da sessão conjunta até ser decidido. Para derrubá-lo é preciso a [maioria absoluta](https://quempauta.com.br/glossario/maioria-absoluta/) de cada Casa, 257 deputados e 41 senadores.
+Eduardo Braga entregou o relatório final, com um [substitutivo](https://quempauta.com.br/glossario/substitutivo/), uma nova versão do projeto, em 16 de dezembro. A comissão o publicou às 2h43. As três reuniões marcadas para aquele dia foram canceladas. Para 17 de dezembro, a agenda da CMO traz duas reuniões, às 10h e às 12h, a segunda no horário da sessão do Congresso.
 
-Os seis vetos totais, critério usado aqui para destacar alguns da lista, barraram por inteiro os projetos sobre:
+Em 14 de dezembro, a CMO aprovou uma atualização da receita. A previsão subiu R$ 15,1 bilhões e ficou R$ 52,2 bilhões acima da proposta original do governo.
 
-- uso do vale-cultura em eventos esportivos (veto 24/2024);
-- cordão de girassol, identificação de pessoas com deficiências ocultas (veto 44/2025);
-- símbolo de acessibilidade para visão monocular (veto 47/2025);
-- idades máximas para ingresso nas polícias militares e nos bombeiros (veto 1/2026);
-- destinação de 5% das multas de trânsito ao Fundo Nacional de Segurança Pública (veto 24/2026);
-- contrato de safra e renda familiar (veto 29/2026).
+Segundo o consultor legislativo Gilberto Guerzoni, ouvido pela Rádio Senado, a votação do Orçamento pode ficar para o próximo ano, mas a aprovação da LDO ainda em 2026 é imprescindível para o funcionamento do governo federal.
 
-Continuam na lista os vetos 45/2025 e 17/2026, que retiraram parcelas do reajuste de servidores do Judiciário e do Ministério Público da União, tratados em texto anterior do Quem pauta.
+## Antes das leis orçamentárias, 38 vetos
 
-## O que mais está na pauta e o que o calendário permite
+A pauta consultada em 17 de dezembro tem 48 itens: 38 vetos presidenciais, dos quais 32 parciais e 6 totais, oito projetos de lei do Congresso Nacional ([PLN](https://quempauta.com.br/glossario/pln/)), nome dado às propostas orçamentárias, entre eles seis créditos ao Orçamento de 2026 que somam R$ 27,9 milhões, e dois projetos de resolução. Em relação à lista de 14 de dezembro, que tinha 36 vetos, entraram os de números 51, 52 e 56 de 2026 e saiu o Veto 24/2026, sobre multas de trânsito.
 
-Depois dos vetos vêm oito projetos de lei do Congresso Nacional (PLN), nome dado às propostas orçamentárias. Além da LDO e da LOA, são seis créditos ao Orçamento de 2026, que somam R$ 27,9 milhões, o maior deles de R$ 15,3 milhões para três estatais. Fecham a pauta dois projetos de resolução sobre comissões mistas, um deles para criar uma comissão permanente de proteção de dados, inteligência artificial e segurança cibernética.
+Os vetos vêm antes dos projetos orçamentários na ordem da pauta. Pela Constituição, o [veto](https://quempauta.com.br/glossario/veto/) não votado em 30 dias passa à frente das demais matérias da sessão conjunta. Para derrubá-lo é preciso a [maioria absoluta](https://quempauta.com.br/glossario/maioria-absoluta/) de cada Casa, 257 deputados e 41 senadores.
 
-A Constituição diz que a [sessão legislativa](https://quempauta.com.br/glossario/sessao-legislativa/), o ano de trabalho do Congresso, não se interrompe sem a aprovação da LDO. O ano legislativo termina em 22 de dezembro. A partir de 1º de fevereiro de 2027, o Congresso terá outra composição, a dos eleitos em outubro. Se a sessão de 17 de dezembro for cancelada ou não chegar ao fim da pauta, restam três dias úteis antes do recesso.
+Dois vetos são tratados em textos próprios do Quem pauta: o Veto 30/2026, sobre o custeio de gratuidades no transporte coletivo, e o Veto 1/2026, sobre a idade máxima para ingresso nas polícias militares e nos corpos de bombeiros. O segundo é um dos seis vetos totais da pauta.
+
+## O que o calendário permite
+
+A Constituição diz que a sessão legislativa não se interrompe sem a aprovação da LDO. O ano legislativo termina em 22 de dezembro. Se a sessão não chegar ao fim da pauta, restam três dias úteis antes do recesso.
+
+*Atualizado em 17 de dezembro de 2026, às 7h45, antes da reunião da CMO e da sessão do Congresso. O texto será atualizado com o resultado.*
