@@ -1,13 +1,11 @@
 ---
-titulo: >-
-  Conselho de Segurança da ONU vota renovação da MONUSCO, missão de paz no
-  Congo
-destaque: Conselho de Segurança
+titulo: Conselho de Segurança da ONU vota renovação da MONUSCO, missão de paz no Congo
+destaque: Conselho de Segurança da ONU
 resumo: >-
   O Conselho de Segurança da ONU tem na pauta de 17 de dezembro de 2026 a
   renovação do mandato da MONUSCO, a missão de paz no Congo, que vence no dia
-  20. A França, que redige o texto, quer manter a proteção de civis como foco
-  e dar prioridade ao monitoramento do cessar-fogo, segundo a Security Council
+  20. A França, que redige o texto, quer manter a proteção de civis como foco e
+  dar prioridade ao monitoramento do cessar-fogo, segundo a Security Council
   Report.
 imagem: /imagens/textos/onu-conselho-de-seguranca-reuniao.jpg
 credito_imagem: "Foto: ONU News/Divulgação, via Agência Brasil"
@@ -26,8 +24,8 @@ fontes:
       dezembro de 2025)
     url: https://press.un.org/en/2025/sc16260.doc.htm
   - nome: >-
-      Nações Unidas, Conselho de Segurança, programa de trabalho de dezembro
-      de 2026 (calendário)
+      Nações Unidas, Conselho de Segurança, programa de trabalho de dezembro de
+      2026 (calendário)
     url: https://main.un.org/securitycouncil/en/content/programme-work
   - nome: >-
       Nações Unidas, Journal of the United Nations, reuniões oficiais do
@@ -45,7 +43,7 @@ fontes:
       Security Council Report, Democratic Republic of the Congo, December 2026
       Monthly Forecast
     url: https://www.securitycouncilreport.org/monthly-forecast/2026-12/democratic-republic-of-the-congo-36.php
-rascunho: true
+rascunho: false
 ---
 O Conselho de Segurança da Organização das Nações Unidas (ONU) tem na pauta da tarde de 17 de dezembro de 2026, em Nova York, a adoção de uma resolução sobre a MONUSCO, a Missão de Estabilização da Organização das Nações Unidas na República Democrática do Congo. O mandato atual da missão de paz vence em 20 de dezembro.
 
