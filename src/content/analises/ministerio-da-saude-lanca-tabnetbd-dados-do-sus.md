@@ -2,7 +2,7 @@
 titulo: >-
   Ministério da Saúde lança o TabNetBD: o que já dá para consultar nos dados do
   SUS
-destaque: Ministério da Saúde
+destaque: "Ministério da Saúde lança o TabNetBD:"
 resumo: >-
   O Ministério da Saúde lançou em 16 de dezembro o TabNetBD, nova plataforma de
   consulta aos dados do SUS, que substitui o TabNet aos poucos. Internações de
@@ -16,7 +16,9 @@ poder: Executivo
 data: 2026-12-17T09:20
 atualizado: 2026-12-17
 fontes:
-  - nome: Ministério da Saúde lança plataforma que agiliza o acesso e a análise de dados do SUS (16/12/2026)
+  - nome: >-
+      Ministério da Saúde lança plataforma que agiliza o acesso e a análise de
+      dados do SUS (16/12/2026)
     url: https://www.gov.br/saude/pt-br/assuntos/noticias/2026/dezembro/ministerio-da-saude-lanca-plataforma-que-agiliza-o-acesso-e-a-analise-de-dados-do-sus
   - nome: Ministério da Saúde, Portal TabnetBD (consulta em 17/12/2026)
     url: https://portal-tabnetbd.saude.gov.br/tabnet
@@ -28,7 +30,7 @@ fontes:
     url: https://portal-tabnetbd.saude.gov.br/acesso-a-informacao/producao-ambulatorial-sia-sus
   - nome: Ministério da Saúde, Tabuladores do SUS (DEMAS)
     url: https://www.gov.br/saude/pt-br/composicao/seidigi/demas/tabuladores
-rascunho: true
+rascunho: false
 ---
 O Ministério da Saúde lançou em 16 de dezembro de 2026 o **TabNetBD**, nova plataforma para consultar e cruzar os dados do [Sistema Único de Saúde](https://quempauta.com.br/glossario/sistema-unico-de-saude/) (SUS). Ela substitui aos poucos o TabNet, a ferramenta que gestores, pesquisadores e profissionais de saúde usam há décadas para montar tabelas com números de internações, vacinas, doenças e mortes. A troca não é de uma vez: parte das bases já está na versão nova, e o restante continua na antiga.
 
