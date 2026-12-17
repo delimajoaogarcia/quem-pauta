@@ -23,15 +23,43 @@ const padroes = (verbetes: Verbete[]): Padrao[] =>
     }))
     .sort((a, b) => b.tamanho - a.tamanho);
 
+// Para termos ambíguos, exigir indicação do sentido do verbete na própria frase.
+// Os links escolhidos pela redação entram separadamente, em ligacoes().
+type Contexto = { antes: RegExp; depois: RegExp };
+const contextos = new Map<string, Contexto>([
+  ['resolucao', {
+    antes: /(?:Congresso(?: Nacional)?|Senado(?: Federal)?|Câmara(?: dos Deputados)?)\s+(?:aprova|aprovou|edita|editou|promulga|promulgou)\s+(?:(?:uma|a|o)\s+)?(?:projeto de\s+)?$/iu,
+    depois: /^\s+(?:(?:n[º°.]?\s*)?\d+(?:\/\d+|,\s*de\s*\d+)?\s+)?(?:legislativa\b|d[ao]\s+(?:Congresso|Senado|Câmara dos Deputados)\b|\(?(?:PRC|PRS|PRN)\b)/iu,
+  }],
+  ['mandato', {
+    antes: /(?:eleit[oa]|reeleit[oa])\s+para\s+(?:(?:um|o|seu|novo|primeiro|segundo|terceiro)\s+)*$/iu,
+    depois: /^\s+(?:eletivo|eleitoral|parlamentar|presidencial|legislativo|(?:de|do|da)\s+(?:deputad[oa]|senadora?|vereadora?|prefeit[oa]|governadora?|presidente da República))\b/iu,
+  }],
+]);
+
+function contextoCompativel(id: string, texto: string, inicio: number, tamanho: number) {
+  const regra = contextos.get(id);
+  if (!regra) return true;
+  // Consultar o texto antes de ocultar os termos compostos, sem atravessar parágrafos.
+  const antes = texto.slice(Math.max(0, inicio - 90), inicio).split('\n').pop() ?? '';
+  const depois = texto.slice(inicio + tamanho, inicio + tamanho + 90).split('\n')[0];
+  return regra.antes.test(antes) || regra.depois.test(depois);
+}
+
 // Ids dos verbetes citados no texto, com o número de ocorrências, dos termos maiores para os menores
 function verbetesNoTexto(texto: string, lista: Padrao[]): Map<string, number> {
-  let resto = texto.replace(/\]\([^)]*\)/g, ']'); // ignora endereços de links do markdown
+  const original = texto.replace(/\]\([^)]*\)/g, ']'); // ignora endereços de links do markdown
+  const limpo = original.replace(/[*_\[\]`]/g, '');
+  let resto = limpo;
   const achados = new Map<string, number>();
   for (const p of lista) {
     let n = 0;
     for (const re of [p.termo, p.sigla]) {
       if (!re) continue;
-      resto = resto.replace(re, (m) => { n++; return ' '.repeat(m.length); });
+      resto = resto.replace(re, (m, inicio: number) => {
+        if (contextoCompativel(p.id, limpo, inicio, m.length)) n++;
+        return ' '.repeat(m.length);
+      });
     }
     if (n) achados.set(p.id, n);
   }
