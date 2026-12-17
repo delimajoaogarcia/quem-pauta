@@ -2,7 +2,7 @@
 titulo: >-
   Banco Central eleva projeção de inflação para 5,1% e reduz previsão de
   crescimento do PIB para 0,7% em 2027
-destaque: Banco Central
+destaque: "Banco Central eleva projeção "
 resumo: >-
   O Banco Central elevou de 3,9% para 5,1% a projeção de inflação de 2027 e
   cortou de 1,4% para 0,7% a do PIB no Relatório de Política Monetária de
@@ -16,17 +16,23 @@ poder: Executivo
 data: 2026-12-17T09:40
 atualizado: 2026-12-17
 fontes:
-  - nome: Banco Central, Relatório de Política Monetária de dezembro de 2026 (página e sumário visual)
+  - nome: >-
+      Banco Central, Relatório de Política Monetária de dezembro de 2026 (página
+      e sumário visual)
     url: https://www.bcb.gov.br/publicacoes/rpm
-  - nome: Banco Central, Relatório de Política Monetária de dezembro de 2026 (íntegra)
+  - nome: >-
+      Banco Central, Relatório de Política Monetária de dezembro de 2026
+      (íntegra)
     url: https://www.bcb.gov.br/content/ri/relatorioinflacao/202612/rpm202612p.pdf
-  - nome: Banco Central, Relatório de Política Monetária de setembro de 2026 (íntegra)
+  - nome: >-
+      Banco Central, Relatório de Política Monetária de setembro de 2026
+      (íntegra)
     url: https://www.bcb.gov.br/content/ri/relatorioinflacao/202609/rpm202609p.pdf
   - nome: Banco Central, Ata da 283ª reunião do Copom, de 8 e 9 de dezembro de 2026
     url: https://www.bcb.gov.br/content/copom/atascopom/Copom283-not20261209283.pdf
   - nome: Lei Complementar nº 179, de 2021
     url: https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp179.htm
-rascunho: true
+rascunho: false
 ---
 O [Banco Central](https://quempauta.com.br/glossario/banco-central/) publicou nesta quinta-feira, 17 de dezembro de 2026, o **Relatório de Política Monetária** do quarto trimestre. Em relação ao relatório de setembro, as duas projeções principais para 2027 pioraram: a inflação esperada subiu de 3,9% para 5,1%, e o crescimento previsto do Produto Interno Bruto (PIB) caiu de 1,4% para 0,7%. A meta de inflação é de 3%.
 
