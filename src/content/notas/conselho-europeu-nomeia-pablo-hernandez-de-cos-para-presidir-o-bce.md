@@ -2,12 +2,12 @@
 titulo: >-
   Conselho Europeu nomeia Pablo Hernández de Cos para presidir o Banco Central
   Europeu (BCE)
-destaque: Conselho Europeu
+destaque: Pablo Hernández de Cos
 resumo: >-
-  O Conselho Europeu nomeou em 16 de dezembro de 2026 o espanhol Pablo
-  Hernández de Cos presidente do Banco Central Europeu (BCE), no lugar de
-  Christine Lagarde. Ele assume em 8 de fevereiro de 2027, depois de consultas
-  ao Parlamento Europeu e ao próprio BCE.
+  O Conselho Europeu nomeou em 16 de dezembro de 2026 o espanhol Pablo Hernández
+  de Cos presidente do Banco Central Europeu (BCE), no lugar de Christine
+  Lagarde. Ele assume em 8 de fevereiro de 2027, depois de consultas ao
+  Parlamento Europeu e ao próprio BCE.
 imagem: /imagens/textos/bce-christine-lagarde-arquivo.jpg
 credito_imagem: "Foto: Marcello Casal Jr./Arquivo/Agência Brasil"
 descricao_imagem: >-
@@ -29,10 +29,10 @@ fontes:
       2026)
     url: https://www.europarl.europa.eu/news/en/press-room/20261210IPR49332/meps-endorse-pablo-hernandez-de-cos-for-european-central-bank-president
   - nome: >-
-      Euronews, EU leaders confirm Pablo Hernández de Cos as next ECB
-      president (17 de dezembro de 2026)
+      Euronews, EU leaders confirm Pablo Hernández de Cos as next ECB president
+      (17 de dezembro de 2026)
     url: https://www.euronews.com/2026/12/17/eu-leaders-confirm-pablo-hernandez-de-cos-as-next-ecb-president
-rascunho: true
+rascunho: false
 ---
 O Conselho Europeu nomeou em 16 de dezembro de 2026 o economista espanhol Pablo Hernández de Cos para a presidência do Banco Central Europeu (BCE), a autoridade monetária dos países que usam o euro. Ele sucede a francesa Christine Lagarde a partir de 8 de fevereiro de 2027, para um mandato de oito anos, sem recondução.
 
