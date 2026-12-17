@@ -33,6 +33,8 @@ fontes:
     url: https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-realiza-leilao-do-corredor-ferroviario-minas-rio-nesta-quinta-feira-17-na-b3
   - nome: ANTT aprova edital do Corredor Minas-Rio
     url: https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-aprova-edital-do-corredor-minas-rio-e-destrava-primeiro-leilao-ferroviario-federal-em-cinco-anos
+  - nome: Ministério dos Transportes, notícia de dezembro de 2026 que identifica o ministro George Santoro
+    url: https://www.gov.br/transportes/pt-br/assuntos/noticias/2026/12/na-bolivia-brasil-detalha-projetos-de-infraestrutura-que-vao-fortalecer-logistica-na-america-do-sul
   - nome: Planalto, Lei nº 14.273, de 23 de dezembro de 2021 (Lei das Ferrovias), arts. 19 e 26
     url: https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/L14273.htm
 rascunho: true
@@ -41,7 +43,7 @@ A Agência Nacional de Transportes Terrestres (ANTT) leiloa nesta quinta-feira, 
 
 ## Quem pautou
 
-**Com poder formal.** O edital diz que a oferta dessa malha foi determinada pelo Ministério dos Transportes, como política pública, em ofício da Secretaria Nacional de Transporte Ferroviário de 27 de fevereiro de 2026. A diretoria da ANTT, [agência reguladora](https://quempauta.com.br/glossario/agencia-reguladora/) do setor, aprovou a versão final do edital, com relatoria do diretor Marcelo Fonseca, e o publicou como Chamamento nº 1/2026. A Lei das Ferrovias, de 2021, permite ao Executivo abrir chamamento público para trechos ociosos de malhas concedidas ou em processo de devolução.
+**Com poder formal.** O edital diz que a oferta dessa malha foi determinada pelo Ministério dos Transportes, como política pública, em ofício da Secretaria Nacional de Transporte Ferroviário de 27 de fevereiro de 2026. O ministro hoje é George Santoro, no cargo desde abril. A diretoria da ANTT, [agência reguladora](https://quempauta.com.br/glossario/agencia-reguladora/) do setor, aprovou a versão final do edital, com relatoria do diretor Marcelo Fonseca, e o publicou como Chamamento nº 1/2026. A Lei das Ferrovias, de 2021, permite ao Executivo abrir chamamento público para trechos ociosos de malhas concedidas ou em processo de devolução.
 
 **Quem decide agora.** A Comissão de Outorga da ANTT, presidida por Fernando Barbelli Feitosa, conduz a sessão e julga a proposta. O resultado ainda passa por prazo de recursos e pela diretoria da agência, que homologa o leilão. O cronograma do edital prevê a homologação em 3 de fevereiro de 2027 e a assinatura do contrato até 3 de maio de 2027.
 
