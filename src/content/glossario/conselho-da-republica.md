@@ -11,3 +11,5 @@ fontes:
   - nome: "André Rehbein Sathler e outros, 200 termos para entender a Constituição (Edições Câmara, 2026)"
 rascunho: false
 ---
+
+A consulta ao Conselho não transfere a ele a decisão. Entre os integrantes estão os presidentes da Câmara e do Senado e seis cidadãos brasileiros natos (arts. 89 e 90).

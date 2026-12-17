@@ -11,7 +11,7 @@ fontes:
   - nome: "Lei 13.105/2015 (Código de Processo Civil)"
     url: "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm"
   - nome: "Regimento Interno do Supremo Tribunal Federal"
-    url: "https://www.stf.jus.br/arquivo/cms/legislacaoregimentointerno/anexo/ristf.pdf"
+    url: "https://portal.stf.jus.br/arquivo/livraria/RegimentoInternoSTF.pdf"
 rascunho: false
 ---
 

@@ -1,14 +1,17 @@
 ---
 termo: "Shutdown"
 area: "Internacional"
-definicao: "A paralisação parcial do governo federal dos Estados Unidos quando o Congresso não aprova a tempo a lei que libera os gastos."
+definicao: "Suspensão de atividades do governo federal dos Estados Unidos quando vence a autorização de gastos e outra ainda não entrou em vigor."
 relacionados:
   - "Congresso dos Estados Unidos"
   - "Lei Orçamentária Anual"
+  - "Resolução de continuidade"
 fontes:
   - nome: "Constituição dos Estados Unidos (Arquivos Nacionais)"
     url: "https://www.archives.gov/founding-docs/constitution-transcript"
+  - nome: "GAO, interrupção das dotações federais"
+    url: "https://www.gao.gov/legal/appropriations-law/lapses-in-appropriations"
 rascunho: false
 ---
 
-Sem autorização de despesa, os órgãos param serviços considerados não essenciais e parte dos servidores fica sem salário até o acordo. Acontece porque o orçamento estadunidense depende de leis anuais de dotação de recursos (appropriations) aprovadas pelas duas Casas e sancionadas pelo presidente.
+Pode atingir apenas alguns órgãos. Atividades com outras fontes de recursos ou abrangidas por exceções legais, como a proteção da vida humana, podem continuar. Uma resolução de continuidade pode evitar a paralisação.

@@ -16,3 +16,5 @@ fontes:
   - nome: "André Rehbein Sathler e outros, 170 termos para entender eleições (Edições Câmara, 2022)"
 rascunho: false
 ---
+
+No Brasil, o eleitor pode se filiar sem concorrer. Para se candidatar, além da filiação, precisa ser escolhido na convenção e obter o registro da candidatura.

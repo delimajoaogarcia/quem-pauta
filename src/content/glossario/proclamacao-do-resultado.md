@@ -7,7 +7,7 @@ relacionados:
   - "Plenário virtual"
 fontes:
   - nome: "Regimento Interno do Supremo Tribunal Federal"
-    url: "https://www.stf.jus.br/arquivo/cms/legislacaoregimentointerno/anexo/ristf.pdf"
+    url: "https://portal.stf.jus.br/arquivo/livraria/RegimentoInternoSTF.pdf"
 rascunho: false
 ---
 

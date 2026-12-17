@@ -1,7 +1,7 @@
 ---
 termo: "Maioria simples"
 area: "Legislativo"
-definicao: "Mais da metade dos votos dos parlamentares presentes, desde que haja quórum."
+definicao: "Maioria dos votos, desde que esteja presente o número mínimo de integrantes exigido para decidir."
 relacionados:
   - "Quórum"
   - "Maioria absoluta"
@@ -12,4 +12,4 @@ fontes:
 rascunho: false
 ---
 
-É a regra geral para aprovar leis ordinárias (art. 47 da Constituição). O número de votos necessário muda conforme quantos estão presentes.
+Pela regra geral do art. 47 da Constituição, exige-se a presença da maioria absoluta dos integrantes da Casa ou comissão. Numa votação entre sim e não, as abstenções contam para a presença, mas ficam fora da comparação entre os votos.

@@ -1,7 +1,7 @@
 ---
 termo: "Teto de gastos"
 area: "Orçamento"
-definicao: "A regra que congelava as despesas da União, corrigidas só pela inflação, criada pela Emenda Constitucional 95/2016."
+definicao: "Regra da Emenda Constitucional 95/2016 que limitava o crescimento de despesas primárias federais, com exceções previstas na Constituição."
 relacionados:
   - "Arcabouço fiscal"
 fontes:

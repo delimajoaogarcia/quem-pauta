@@ -10,7 +10,7 @@ fontes:
   - nome: "Constituição Federal de 1988"
     url: "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
   - nome: "Regimento Interno do Senado Federal (Resolução 93/1970)"
-    url: "https://www.congressonacional.leg.br/legislacao-e-publicacoes/regimento-do-congresso-nacional"
+    url: "https://www25.senado.leg.br/web/atividade/regimento-interno"
 rascunho: false
 ---
 

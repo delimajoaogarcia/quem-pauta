@@ -12,3 +12,5 @@ fontes:
   - nome: "André Rehbein Sathler e outros, 170 termos para entender eleições (Edições Câmara, 2022)"
 rascunho: false
 ---
+
+Na votação em papel, a Justiça Eleitoral fornece a cédula oficial. O eleitor registra a escolha em sigilo e deposita a cédula na urna para apuração posterior.

@@ -13,7 +13,9 @@ fontes:
     url: "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm"
   - nome: "Constituição Federal de 1988"
     url: "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+  - nome: "Lei Complementar 227/2026"
+    url: "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp227.htm"
 rascunho: false
 ---
 
-Foi aprovada pela Emenda Constitucional 132/2023 e regulamentada pela Lei Complementar 214/2025. A CBS, federal, substitui PIS e Cofins; o IBS, de estados e municípios, substitui ICMS e ISS; o Imposto Seletivo incide sobre produtos prejudiciais à saúde ou ao meio ambiente. A transição começa em 2026 e vai até 2033.
+A Emenda Constitucional 132/2023 prevê a substituição gradual de PIS e Cofins pela CBS federal e de ICMS e ISS pelo IBS de estados, Distrito Federal e municípios. A Lei Complementar 214/2025 instituiu os novos tributos. A Lei Complementar 227/2026 instituiu o Comitê Gestor do IBS. A transição dos tributos sobre o consumo vai de 2026 a 2033.

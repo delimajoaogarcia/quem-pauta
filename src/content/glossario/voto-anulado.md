@@ -4,6 +4,7 @@ area: "Eleições"
 definicao: "Voto cuja validade é afastada pela Justiça Eleitoral por irregularidade reconhecida no processo eleitoral."
 relacionados:
   - "Justiça Eleitoral"
+  - "Voto nulo"
 fontes:
   - nome: "Constituição Federal de 1988"
     url: "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"

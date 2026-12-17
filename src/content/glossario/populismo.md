@@ -6,3 +6,5 @@ fontes:
   - nome: "André Rehbein Sathler e Malena Rehbein Sathler, 150 termos para entender política (Edições Câmara, 2020)"
 rascunho: false
 ---
+
+O sentido varia conforme o autor. Ao ler o termo, convém observar se ele descreve um discurso contra elites, um estilo de liderança ou uma estratégia de mobilização.

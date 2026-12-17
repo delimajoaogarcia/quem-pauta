@@ -14,3 +14,5 @@ fontes:
   - nome: "André Rehbein Sathler e outros, 170 termos para entender eleições (Edições Câmara, 2022)"
 rascunho: false
 ---
+
+A Constituição atual garante igualdade de direitos entre homens e mulheres e voto de igual valor. O direito de votar é distinto das regras sobre a participação das mulheres nas candidaturas.

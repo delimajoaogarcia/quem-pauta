@@ -14,3 +14,5 @@ fontes:
   - nome: "André Rehbein Sathler e outros, 170 termos para entender eleições (Edições Câmara, 2022)"
 rascunho: false
 ---
+
+Entre as atribuições do juiz estão decidir pedidos de inscrição e organizar as seções de votação. O tribunal regional examina os recursos previstos em lei contra decisões do juízo.

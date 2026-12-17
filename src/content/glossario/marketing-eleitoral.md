@@ -12,3 +12,5 @@ fontes:
   - nome: "André Rehbein Sathler e outros, 170 termos para entender eleições (Edições Câmara, 2022)"
 rascunho: false
 ---
+
+Uma campanha pode testar mensagens em pesquisas e adaptar o material a públicos diferentes. Quando a mensagem é divulgada, continuam valendo as regras de propaganda e de financiamento.

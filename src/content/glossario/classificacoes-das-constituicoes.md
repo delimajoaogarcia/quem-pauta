@@ -8,3 +8,5 @@ fontes:
   - nome: "André Rehbein Sathler e outros, 200 termos para entender a Constituição (Edições Câmara, 2026)"
 rascunho: false
 ---
+
+Uma Constituição é rígida quando sua alteração exige um procedimento mais difícil que o de aprovação de uma lei comum. No Brasil, a regra de emenda está no art. 60.

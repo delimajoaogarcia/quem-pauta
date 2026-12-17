@@ -4,6 +4,7 @@ area: "Eleições"
 definicao: "Princípio que protege a convivência e a disputa entre diferentes ideias, interesses e projetos de sociedade."
 relacionados:
   - "República"
+  - "Pluralismo"
 fontes:
   - nome: "Constituição Federal de 1988"
     url: "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"

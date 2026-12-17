@@ -12,3 +12,5 @@ fontes:
   - nome: "André Rehbein Sathler e outros, 170 termos para entender eleições (Edições Câmara, 2022)"
 rascunho: false
 ---
+
+Se uma lista conquista três vagas, em regra elas cabem aos três primeiros nomes da ordem apresentada. No sistema brasileiro de lista aberta, os votos nominais influenciam a ordem dos eleitos.

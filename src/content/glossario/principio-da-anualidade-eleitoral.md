@@ -14,3 +14,5 @@ fontes:
   - nome: "André Rehbein Sathler e outros, 170 termos para entender eleições (Edições Câmara, 2022)"
 rascunho: false
 ---
+
+A lei pode entrar em vigor assim que publicada e ainda assim ficar fora da eleição que ocorrer até um ano depois. O art. 16 distingue a vigência da lei de sua aplicação ao pleito.

@@ -14,3 +14,5 @@ fontes:
   - nome: "André Rehbein Sathler e outros, 170 termos para entender eleições (Edições Câmara, 2022)"
 rascunho: false
 ---
+
+O art. 57-C da Lei das Eleições exige identificação clara da publicidade e restringe quem pode contratar o serviço. Um eleitor não pode pagar por conta própria para ampliar o alcance da propaganda de um candidato.

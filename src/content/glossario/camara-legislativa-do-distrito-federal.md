@@ -11,3 +11,5 @@ fontes:
   - nome: "André Rehbein Sathler e Malena Rehbein Sathler, 150 termos para entender política (Edições Câmara, 2020)"
 rascunho: false
 ---
+
+O Distrito Federal não se divide em municípios. A mesma Casa pode legislar sobre o transporte local e votar o orçamento de todo o Distrito Federal (art. 32 da Constituição).

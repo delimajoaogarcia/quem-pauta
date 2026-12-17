@@ -14,3 +14,5 @@ fontes:
   - nome: "André Rehbein Sathler e outros, 170 termos para entender eleições (Edições Câmara, 2022)"
 rascunho: false
 ---
+
+O art. 36-A da Lei das Eleições permite, sob condições, divulgar posições políticas e participar de entrevistas. O meio usado para a divulgação também importa para avaliar se a propaganda foi antecipada.

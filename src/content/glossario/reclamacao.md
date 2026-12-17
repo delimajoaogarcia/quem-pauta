@@ -4,6 +4,7 @@ area: "Judiciário"
 definicao: "Ação para garantir que uma decisão ou súmula vinculante do tribunal seja respeitada, ou para preservar a competência dele."
 relacionados:
   - "Súmula vinculante"
+  - "Reclamação constitucional"
 fontes:
   - nome: "Constituição Federal de 1988"
     url: "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
@@ -12,4 +13,4 @@ fontes:
 rascunho: false
 ---
 
-Prevista no art. 102, I, l, e no art. 103-A, § 3º, da Constituição, e no art. 988 do Código de Processo Civil.
+É a forma curta de reclamação constitucional. O art. 988 do Código de Processo Civil delimita as hipóteses de cabimento. A simples discordância com uma decisão não autoriza usar a reclamação como substituto de recurso.

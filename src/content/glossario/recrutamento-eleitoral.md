@@ -1,7 +1,7 @@
 ---
 termo: "Recrutamento eleitoral"
 area: "Eleições"
-definicao: "Aliciamento de eleitores para obter votos mediante vantagens. A oferta de benefício pessoal em troca do voto pode configurar corrupção eleitoral."
+definicao: "Mobilização de pessoas para atuar numa eleição. O sentido depende de quem é recrutado, para quê e por quais meios."
 relacionados:
   - "Corrupção"
 fontes:
@@ -14,3 +14,5 @@ fontes:
   - nome: "André Rehbein Sathler e outros, 170 termos para entender eleições (Edições Câmara, 2022)"
 rascunho: false
 ---
+
+Contratar pessoal para campanha está sujeito aos limites do art. 100-A da Lei das Eleições. Já oferecer vantagem pessoal em troca do voto pode configurar compra de votos. No dia da eleição, a arregimentação de eleitor é crime (art. 39, § 5º, II).

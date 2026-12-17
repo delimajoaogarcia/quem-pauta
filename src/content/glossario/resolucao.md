@@ -6,6 +6,9 @@ definicao: "Ato do Congresso ou de uma de suas Casas sobre assuntos internos ou 
 relacionados:
   - "Decreto legislativo"
   - "Regimento interno"
+  - "Resolução (agências e conselhos)"
+  - "Resolução da ONU"
+  - "Resolução de continuidade"
 fontes:
   - nome: "Constituição Federal de 1988"
     url: "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"

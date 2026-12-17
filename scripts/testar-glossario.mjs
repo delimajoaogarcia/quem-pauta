@@ -1,0 +1,120 @@
+// Na raiz do projeto, com Node 24 e Python 3 + PyYAML: node scripts/testar-glossario.mjs
+// O teste lê o conteúdo local, sem rede, e substitui apenas o acesso virtual do Astro.
+import assert from 'node:assert/strict';
+import { execFileSync } from 'node:child_process';
+import { readFileSync } from 'node:fs';
+import { stripTypeScriptTypes } from 'node:module';
+
+const arquivos = JSON.parse(execFileSync('python3', ['-c', `
+from pathlib import Path
+import json, yaml
+out = []
+for p in sorted(Path("src/content").glob("*/*.md")):
+    _, front, body = p.read_text(encoding="utf-8").split("---", 2)
+    d = yaml.safe_load(front)
+    if not d.get("rascunho"):
+        out.append(dict(sec=p.parent.name, id=p.stem, data=d, body=body))
+print(json.dumps(out, default=str, ensure_ascii=False))
+`], {encoding: 'utf8', maxBuffer: 32 * 1024 * 1024}));
+const colecao = (c, filtro) => arquivos.filter(v => v.sec === c && (!filtro || filtro(v)));
+const secoes = ['analises', 'notas', 'decisis', 'iura', 'obiter'];
+const verbetes = colecao('glossario');
+const termos = new Set(verbetes.map(v => v.data.termo.toLocaleLowerCase('pt-BR')));
+assert.equal(termos.size, verbetes.length);
+for (const v of verbetes) {
+  const d = v.data;
+  assert.ok(d.termo.trim() && d.definicao.trim() && d.area && d.fontes?.length && v.body.trim(), v.id);
+  const refs = d.relacionados ?? [];
+  assert.equal(new Set(refs).size, refs.length, v.id);
+  for (const ref of refs) {
+    assert.notEqual(ref, d.termo);
+    assert.ok(verbetes.some(u => u.data.termo === ref), v.id + ' → ' + ref);
+  }
+  for (const f of d.fontes) if (f.url) assert.ok(/^https?:$/.test(new URL(f.url).protocol), v.id);
+}
+for (const v of arquivos) if (v.data.data) v.data.data = new Date(v.data.data);
+const fonte = readFileSync('src/glossario.ts', 'utf8').replace(/^import .*$/gm, '').replace(/^export /gm, '');
+const {ligacoes, verbetesDoTexto, textosDoVerbete, padroes, verbetesNoTexto} =
+  new Function('getCollection', 'SECOES', stripTypeScriptTypes(fonte) +
+    '\nreturn {ligacoes, verbetesDoTexto, textosDoVerbete, padroes, verbetesNoTexto}')(colecao,
+      Object.fromEntries(secoes.map(c => [c, {caminho: c}])));
+const {textos} = await ligacoes();
+const lista = padroes(verbetes);
+const ids = new Set(verbetes.map(v => v.id));
+assert.equal(textos.length, arquivos.filter(v => secoes.includes(v.sec)).length);
+for (const t of textos) {
+  const todos = [...new Set([...t.links, ...t.verbetes])];
+  for (const i of todos) {
+    assert.ok(ids.has(i), t.id + ' → ' + i);
+    assert.ok((await textosDoVerbete(i, textos.length)).includes(t), t.id);
+  }
+  assert.deepEqual((await verbetesDoTexto(t.colecao, t.id)).map(v => v.id), todos.slice(0, 6));
+  if (process.argv.includes('--listar')) console.log(t.colecao, t.id, todos.join(' '));
+}
+const verificar = (rotulo, encontrados, sim, nao) => {
+  for (const i of sim.split(' ').filter(Boolean)) assert.ok(encontrados.includes(i), rotulo + ' sem ' + i);
+  for (const i of nao.split(' ').filter(Boolean)) assert.ok(!encontrados.includes(i), rotulo + ' com ' + i);
+};
+const casos = [
+  ['conselho-de-seguranca-da-onu-vota', 'monusco conselho-de-seguranca-da-onu mandato-de-missao-de-paz resolucao-onu cessar-fogo', 'resolucao mandato'],
+  ['conselho-europeu-nomeia', 'banco-central-europeu conselho-do-bce conselho-europeu conselho-da-uniao-europeia parlamento-europeu', 'banco-central conselho-da-europa governador mandato uniao'],
+  ['india-e-uniao-europeia', 'congresso-nacional-indiano comissao-europeia acordo-de-livre-comercio aplicacao-provisoria cbam uniao-europeia', 'congresso-nacional uniao'],
+  ['fed-de-warsh', 'banco-central federal-reserve fomc copom indice-pce', 'mandato banco-central-europeu'],
+  ['carney-descarta', 'grupo-dos-vinte conselho-de-estabilidade-financeira mercosul', 'banco-central'],
+  ['uniao-africana-lamenta', 'uniao-africana uniao-europeia sherpa grupo-dos-vinte', 'uniao'],
+  ['senado-de-thune', 'shutdown resolucao-de-continuidade', 'sancao resolucao senado-federal'],
+  ['china-convoca', 'congresso-dos-estados-unidos', 'congresso-nacional deputado senador'],
+  ['colombia-governo', 'concertacao-salarial-colombia', 'salario-minimo'],
+  ['coreia-do-sul', 'tribunal-constitucional-coreia-do-sul supremo-tribunal-federal', 'impeachment'],
+  ['david-lisnard', 'conselho-constitucional-franca', 'agenda'],
+  ['eisenkot-e-o-novo', 'knesset primeiro-ministro', 'congresso-nacional'],
+  ['fachin-pauta-adi-5911', 'destaque-stf acao-direta-de-inconstitucionalidade relator-tribunais', 'destaque relator plenario'],
+  ['fachin-remarca-adi-5911', 'destaque-stf acao-direta-de-inconstitucionalidade relator-tribunais', 'destaque relator plenario'],
+];
+for (const [prefixo, sim, nao] of casos) {
+  const t = textos.find(v => v.id.startsWith(prefixo));
+  assert.ok(t, prefixo);
+  verificar(prefixo, t.verbetes, sim, nao);
+  if (prefixo.includes('5911')) assert.ok(t.links.includes('destaque-stf'));
+}
+const frases = [
+  ['Um banco central define juros.', 'banco-central-instituicao', 'banco-central'],
+  ['Bacen e BCB', 'banco-central', 'banco-central-instituicao'],
+  ['Banco Central do Brasil', 'banco-central', 'banco-central-instituicao'],
+  ['Banco Central Europeu', 'banco-central-europeu', 'banco-central banco-central-instituicao'],
+  ['Banco central de Portugal', '', 'banco-central'],
+  ['Conselho da UE', 'conselho-da-uniao-europeia', 'conselho-europeu uniao uniao-europeia'],
+  ['Conselho da Europa', 'conselho-da-europa', 'conselho-europeu conselho-da-uniao-europeia'],
+  ['A União Europeia e a União Africana', 'uniao-europeia uniao-africana', 'uniao'],
+  ['A União e os estados', 'uniao', 'uniao-europeia'],
+  ['O Senado aprovou uma resolução.', 'resolucao', 'resolucao-onu'],
+  ['Resolução do CNJ', 'resolucao-agencias-e-conselhos', 'resolucao'],
+  ['Resolução do Conselho de Segurança da ONU', 'resolucao-onu', 'resolucao'],
+  ['Mandato eletivo', 'mandato-eletivo', 'mandato mandato-de-missao-de-paz'],
+  ['Mandato parlamentar', 'mandato', 'mandato-de-missao-de-paz'],
+  ['Mandato da MONUSCO', 'mandato-de-missao-de-paz monusco', 'mandato'],
+  ['Mandato duplo do Fed', 'federal-reserve', 'mandato'],
+  ["O Senado aprovou resolução de conflitos", "", "resolucao"],
+  ["O Banco Central do Brasil reuniu o Copom. O BCE divulgou os juros.", "banco-central banco-central-europeu copom", "banco-central-instituicao"],
+  ["O Banco Central da Argentina e o Banco Central Europeu", "banco-central-europeu", "banco-central"],
+  ["O BC divulgou a Selic.", "banco-central taxa-selic", "taxa"],
+  ["A União estável não é união aduaneira.", "", "uniao"],
+  ["O STF marcou o julgamento. O destaque do dia foi a sessão.", "", "destaque destaque-stf"],
+  ["O Conselho da União Europeia", "conselho-da-uniao-europeia", "uniao conselho-europeu"],
+  ["A taxa de mortalidade e a intervenção do Poder Judiciário", "", "taxa intervencao"],
+  ['O deputado pediu destaque para votar em separado.', 'destaque', 'destaque-stf'],
+  ['No STF o ministro pediu destaque.', 'destaque-stf', 'destaque'],
+  ['O destaque da sessão virtual do STF foi o voto.', '', 'destaque destaque-stf'],
+  ['O deputado pediu destaque. O ministro do STF pediu destaque.', 'destaque destaque-stf', ''],
+  ['PL 123 e MP 456', 'projeto-de-lei medida-provisoria', 'ministerio-publico'],
+  ['O MP ouviu o PL.', '', 'ministerio-publico medida-provisoria projeto-de-lei'],
+  ['<!-- STF e MONUSCO --> [leia](https://example.org/BCE) e bce', '', 'monusco banco-central-europeu supremo-tribunal-federal'],
+  ['A taxa de juros e o tema do encontro', '', 'taxa tema'],
+  ['A Comissão de Constituição e Justiça e de Cidadania', 'comissao-de-constituicao-e-justica', 'cidadania'],
+];
+for (const [s, sim, nao] of frases) verificar(s, [...verbetesNoTexto(s, lista, 'analises').keys()], sim, nao);
+for (const v of colecao('videos')) {
+  const encontrados = verbetesNoTexto([v.data.titulo, v.data.resumo, v.body].join('\n'), lista, 'analises');
+  if (v.id.includes('especies')) verificar(v.id, [...encontrados.keys()], 'lei-complementar medida-provisoria decreto-legislativo', 'resolucao-onu');
+}
+console.log({verbetes: verbetes.length, textos: textos.length, videos: colecao('videos').length, casos: casos.length, frases: frases.length});

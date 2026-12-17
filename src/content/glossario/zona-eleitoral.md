@@ -14,3 +14,5 @@ fontes:
   - nome: "André Rehbein Sathler e outros, 170 termos para entender eleições (Edições Câmara, 2022)"
 rascunho: false
 ---
+
+Uma zona pode reunir várias seções. A zona identifica o juízo responsável, enquanto a seção identifica o grupo de eleitores que vota perante a mesma mesa.

@@ -1,7 +1,7 @@
 ---
 termo: "Contingenciamento"
 area: "Orçamento"
-definicao: "Congelamento temporário de despesas do orçamento quando a arrecadação fica abaixo do previsto e a meta fiscal está em risco."
+definicao: "Limitação temporária de despesas diante do risco de que a receita não baste para cumprir as metas fiscais."
 relacionados:
   - "Meta fiscal"
   - "Arcabouço fiscal"
@@ -14,4 +14,4 @@ fontes:
 rascunho: false
 ---
 
-É previsto no art. 9º da Lei de Responsabilidade Fiscal, que manda limitar o empenho a cada dois meses se a receita não comportar a meta. Desde a Lei Complementar 200/2023, há também o bloqueio, que segura despesas para respeitar o limite de gastos, mesmo com receita suficiente.
+Ao fim de cada bimestre, avalia-se a projeção de receita. Se necessário, os Poderes e o Ministério Público têm 30 dias para limitar empenhos e movimentação financeira conforme a LDO (art. 9º da Lei de Responsabilidade Fiscal). Já o bloqueio pode decorrer do limite de despesas, mesmo com receita suficiente.

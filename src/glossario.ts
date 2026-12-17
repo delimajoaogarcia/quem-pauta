@@ -1,7 +1,4 @@
 // Ligações entre o glossário e os textos do site, calculadas no build.
-// Um verbete "aparece" num texto quando o termo (ou a sigla, com 3 letras ou mais, em maiúsculas) está escrito nele
-// como palavra inteira. Termos contidos num termo maior já encontrado não contam ("República" dentro de
-// "Presidente da República", "Emenda" dentro de "Emenda constitucional").
 import { getCollection, type CollectionEntry } from 'astro:content';
 import { SECOES, type Colecao } from './og/secoes';
 
@@ -12,17 +9,49 @@ const L = 'A-Za-zÀ-ÿ0-9';
 const esc = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 const palavra = (s: string, flags: string) => new RegExp(`(?<![${L}])${esc(s)}(?![${L}])`, flags);
 
-type Padrao = { id: string; area: string; termo: RegExp; sigla?: RegExp; tamanho: number };
-const padroes = (verbetes: Verbete[]): Padrao[] =>
-  verbetes
-    .map((v) => ({
-      id: v.id,
-      area: v.data.area,
-      termo: palavra(v.data.termo.trim(), 'gi'),
-      sigla: v.data.sigla && v.data.sigla.trim().length >= 3 ? palavra(v.data.sigla.trim(), 'g') : undefined,
-      tamanho: v.data.termo.length,
-    }))
-    .sort((a, b) => b.tamanho - a.tamanho);
+// A ordem de preferência é a extensão da ocorrência, não a do título da página.
+// Mesmo uma expressão descartada protege seus componentes de associações indevidas.
+const variantes: Record<string, string[]> = {
+  'comissao-de-constituicao-e-justica': ['Comissão de Constituição e Justiça e de Cidadania', 'CCJC'],
+  'resolucao': ['resoluções'],
+  'banco-central': ['Bacen', 'Banco Central brasileiro', 'BC'],
+  'banco-central-instituicao': ['bancos centrais'],
+  'federal-reserve': ['banco central dos Estados Unidos', 'banco central estadunidense', 'banco central dos EUA'],
+  'uniao-europeia': ['UE'],
+  'conselho-da-uniao-europeia': ['Conselho da UE'],
+  'conselho-do-bce': ['Conselho do Banco Central Europeu'],
+  'zona-do-euro': ['área do euro'],
+  'conselho-de-seguranca-da-onu': ['Conselho de Segurança das Nações Unidas', 'Conselho de Segurança da Organização das Nações Unidas'],
+  'operacao-de-paz': ['missão de paz', 'missões de paz', 'operações de paz', 'operação de manutenção da paz'],
+  'mandato-de-missao-de-paz': ['mandato da missão de paz'],
+  'resolucao-onu': ['resolução das Nações Unidas'],
+  'acordo-de-livre-comercio': ['acordo de livre-comércio'],
+  'sherpa': ['sherpas'],
+  'tarifa-de-importacao': ['tarifa', 'tarifas'],
+  'entrada-em-vigor': ['entrada em vigor'],
+  'conselho-constitucional-franca': ['Conselho Constitucional'],
+  'tribunal-constitucional-coreia-do-sul': ['Tribunal Constitucional'],
+  'concertacao-salarial-colombia': ['Comissão Permanente de Concertação de Políticas Salariais e Trabalhistas'],
+  'taxa-selic': ['Selic'],
+  'destaque-stf': ['destaque no STF'],
+  'relator': ['relatora'],
+  'emenda-constitucional': ['EC'],
+  'lei-complementar': ['LC'],
+  'projeto-de-lei': ['PL'],
+  'medida-provisoria': ['MP'],
+};
+
+type Padrao = { id: string; internacional: boolean; re: RegExp; tamanho: number };
+function padroes(verbetes: Verbete[]): Padrao[] {
+  return verbetes.flatMap(({ id, data }) => {
+    const termos = new Set([data.termo.trim(), ...(variantes[id] ?? [])]);
+    if (data.sigla && data.sigla.trim().length >= 3) termos.add(data.sigla.trim());
+    return [...termos].map(t => ({
+      id, internacional: data.area === 'Internacional', tamanho: t.length,
+      re: palavra(t, t === data.sigla || /^[A-Z0-9]+$/.test(t) ? 'g' : 'gi'),
+    }));
+  }).sort((a, b) => b.tamanho - a.tamanho);
+}
 
 // Para termos ambíguos, exigir indicação do sentido do verbete na própria frase.
 // Os links escolhidos pela redação entram separadamente, em ligacoes().
@@ -42,76 +71,175 @@ const contextos = new Map<string, Contexto>([
   }],
 ]);
 
-// Em notícias internacionais, só inferir instituições brasileiras com referência
-// local explícita. Nas demais seções também descartar usos estrangeiros ou genéricos.
-const instituicoes = new Map<string, { outroSentido: RegExp; brasileiro: RegExp }>([
-  ['congresso-nacional', {
-    outroSentido: /^\s+(?:indiano|africano|chinês|argentino|chileno|d[ao]\s+(?!Brasil\b))/iu,
-    brasileiro: /^\s+(?:brasileiro|do Brasil)\b/iu,
-  }],
-  ['banco-central', {
-    outroSentido: /^\s+(?:europeu|americano|chinês|japonês|inglês|argentino|d[ao]s?\s+(?!Brasil\b|governo\b)|de\s+(?:Portugal|Israel|Angola))\b/iu,
-    brasileiro: /^\s+(?:do Brasil|brasileiro|\(BCB\))/iu,
-  }],
-  ['uniao', {
-    outroSentido: /^\s+(?:europeia|africana|soviética|aduaneira|monetária|estável|sindical|entre|de partidos|brasil)\b/iu,
-    brasileiro: /^(?:,\s*(?:os )?estados|\s+(?:federal|e (?:os )?estados))\b/iu,
-  }],
-  ['governador', {
-    outroSentido: /^\s+(?:d[ao]\s+(?:banco|BCE|Fed|banca)|geral)\b/iu,
-    brasileiro: /^\s+(?:brasileiro|do Distrito Federal|d[eo]\s+(?:um )?estado brasileiro)\b/iu,
-  }],
-]);
+const tribunal = /\b(?:STF|STJ|TRF|TST|TSE|Supremo|tribunal|ministr[oa] do STF|ministr[oa] do STJ|desembargador|julgamento|acórdão|ADI|ADPF|recurso especial|repercussão geral)\b/iu;
+const legislativo = /\b(?:Câmara|Senado|deputad[oa]|senadora?|bancada|comissão de Constituição|PEC|PLP|Senado Federal|Congresso)\b/iu;
+// Expressões que podem ocorrer em comparações com o Brasil, se a frase o indicar.
+const brNotas = new Set(['lei-complementar', 'crime-de-responsabilidade']);
+const stf = /\bSTF\b|Supremo Tribunal Federal/u;
 
-function contextoCompativel(padrao: Padrao, texto: string, inicio: number, tamanho: number, colecao: Colecao) {
-  const { id, area } = padrao;
-  const instituicao = instituicoes.get(id);
-  if (instituicao) {
-    const complemento = texto.slice(inicio + tamanho, inicio + tamanho + 90).split('\n')[0];
-    if (instituicao.outroSentido.test(complemento)) return false;
-    return colecao !== 'notas' || instituicao.brasileiro.test(complemento);
-  }
+function sentido(id: string, termo: string, antes: string, depois: string, texto: string, secao: Colecao, internacional: boolean): string | undefined {
+  const frase = antes + termo + depois;
+  const notas = secao === 'notas';
+  const brasil = /\b(?:Brasil|brasileir[oa]s?|Copom|Selic|BCB|Bacen)\b/iu.test(frase);
+  const onu = /\b(?:ONU|MONUSCO|CSNU|Nações Unidas)\b/u.test(frase);
+  const judicial = tribunal.test(frase);
+  const parlamento = legislativo.test(frase);
   const regra = contextos.get(id);
-  if (!regra) {
-    // Nas Notas verbais, conceitos gerais e internacionais circulam entre países.
-    // Para os demais, procurar uma referência brasileira na mesma frase.
-    if (colecao !== 'notas' || area === 'Internacional' || area === 'Ciência política') return true;
-    const esquerda = texto.slice(Math.max(0, inicio - 100), inicio).split(/[.!?;\n]/).pop() ?? '';
-    const direita = texto.slice(inicio + tamanho, inicio + tamanho + 100).split(/[.!?;\n]/)[0];
-    return /\b(?:Brasil|brasileir[oa]s?|Brasília)\b/iu.test(esquerda + ' ' + direita);
+  if (/^(?:EC|LC|PL|MP)$/.test(termo) && (notas || !/^\s+(?:n[º°.]?\s*)?\d/u.test(depois))) return;
+  switch (id) {
+    case 'banco-central-instituicao':
+      if (/^bancos /iu.test(termo) || /\b(?:um|qualquer|cada)\s+$/iu.test(antes)) return id;
+      if (/^\s+(?:do|da|de|dos|das|europeu|americano|argentino|chinês|japonês|inglês|canadense)\b/iu.test(depois)) return;
+      if (termo === 'Banco Central' && !notas && /(?:supervisão no|sistema de crédito do) $/iu.test(antes) &&
+          /\b(?:STJ|Senado Federal|Senado|Câmara dos Deputados)\b/u.test(texto)) return 'banco-central';
+      if (termo === 'Banco Central' && !notas && /Copom|Selic|BCB|BACEN|Banco Central do Brasil|Banco Central é uma autarquia/u.test(texto) &&
+          !/Fed\b|BCE|banco central (?:d[aeo]|europeu)/iu.test(texto.replace(/Banco Central do Brasil/giu, ''))) return 'banco-central';
+      if (brasil && !/\b(?:Fed|BCE|Estados Unidos)\b/u.test(frase)) return 'banco-central';
+      return /^(?:B|b)anco central$/u.test(termo) && !notas ? id : undefined;
+    case 'cupula':
+      return /G20|chefes de (?:Estado|governo)|líderes de países/iu.test(frase) ? id : undefined;
+    case 'banco-central':
+      if (termo === 'BC' && !/Copom|Selic|Banco Central do Brasil|BCB|Bacen/u.test(frase)) return;
+      return id;
+    case 'conselho-monetario-nacional':
+    case 'copom':
+    case 'taxa-selic':
+    case 'supremo-tribunal-federal':
+      return id;
+    case 'uniao':
+      if (/União Europeia|União Africana/u.test(texto) && !/federal|estados|municípios|Distrito Federal|Brasil/iu.test(frase)) return;
+      if (termo !== 'União' || /^\s+(?:europeia|africana|soviética|aduaneira|monetária|estável|sindical|entre|de|dos|das|brasil|nacional|econômica|civil)\b/iu.test(depois)) return;
+      return !notas || /^\s*(?:,\s*(?:os )?estados|federal|e (?:os )?estados)\b/iu.test(depois) ? id : undefined;
+    case 'camara-dos-deputados':
+    case 'senado-federal':
+    case 'presidente-da-republica':
+      if (/^\s+(?:d[aeo]s? (?!Brasil\b|República Federativa do Brasil)|argentino|chileno|mexicano|francês|indiano)/iu.test(depois)) return;
+      return !notas || brasil ? id : undefined;
+    case 'governador':
+    case 'congresso-nacional':
+      if (id === 'congresso-nacional' && /^\s+d[ao]s? (?!Brasil\b)/iu.test(depois)) return;
+      if (/^[- ](?:geral|indiano|africano|chinês|argentino|chileno|d[ao]s? (?:banco|BCE|Fed|banca)|de (?:Portugal|Israel))\b/iu.test(depois)) return;
+      return !notas || /^\s+(?:brasileiro|do Brasil|do Distrito Federal|de um estado brasileiro)\b/iu.test(depois) ? id : undefined;
+    case 'projeto-de-resolucao':
+      if (/ONU|Conselho de Segurança|Assembleia Geral das Nações Unidas/u.test(frase)) return 'resolucao-onu';
+      if (notas && !brasil) return;
+      break;
+    case 'resolucao':
+      if (/^\s+de (?:conflitos|problemas|disputas)/iu.test(depois)) return;
+      if (/^\s+(?:normativas? )?d[ao] (?:Agência Nacional|Conselho Monetário Nacional|Conselho Nacional de Justiça)\b/iu.test(depois)) return 'resolucao-agencias-e-conselhos';
+      if (/^\s+(?:n[º°.]?\s*)?(?:\d+(?:\/\d+)?\s+)?(?:d[ao] )?(?:CNJ|CNMP|CMN|Anvisa|ANEEL|ANTT|Banco Central|Conselho Nacional de Justiça)\b/iu.test(depois) ||
+          /\b(?:CNJ|CNMP|CMN|Anvisa|ANEEL|ANTT)\b.{0,35}(?:aprovou|editou|publicou) (?:a |uma )?$/iu.test(antes)) return 'resolucao-agencias-e-conselhos';
+      if (/^\s+(?:do Conselho de Segurança (?:da ONU|das Nações Unidas)|da Assembleia Geral da ONU)\b/iu.test(depois) ||
+          (onu && /\b(?:MONUSCO|CSNU|Conselho de Segurança|Assembleia Geral da ONU)\b/u.test(frase) && !parlamento)) return 'resolucao-onu';
+      if (notas && /Conselho de Segurança da ONU/u.test(texto) && /MONUSCO|missão de paz/iu.test(texto) &&
+          /^\s+(?:\d+\b|em vigor\b)/iu.test(depois) && /missão|mandato|cessar-fogo/iu.test(frase) && !parlamento) return 'resolucao-onu';
+      if (notas && !brasil) return;
+      break;
+    case 'mandato':
+      if (/^\s+(?:atual )?d[ao] (?:MONUSCO|missão de paz|missão da ONU)\b/iu.test(depois)) return 'mandato-de-missao-de-paz';
+      if (notas && !brasil) return;
+      if (/^\s+(?:dos|das) (?:senador(?:es|as)|deputad[oa]s|vereadore?s)\b/iu.test(depois)) return id;
+      break;
+    case 'destaque':
+      if (!notas && /^\s+é o pedido para votar\b/iu.test(depois)) return id;
+      if (stf.test(texto) && /STF|Supremo|ministr[oa]|julgamento|plenário|sessão|\bADI\b|relator/iu.test(frase) && !parlamento && !/^\s+(?:para votar|de bancada|supressivo|de votação)/iu.test(depois) && !/\b(?:STJ|TSE|TST)\b/u.test(frase) &&
+          (/\b(?:pediu|solicitou|requereu|pedido de)\s+(?:o |um )?$/iu.test(antes) ||
+           /^(?:,\s+que)?\s+(?:interrompe|retira|leva|tirou|levou)\b/iu.test(depois) && /virtual|presencial/iu.test(frase))) return 'destaque-stf';
+      if (notas && !brasil) return;
+      break;
+    case 'relator':
+    case 'plenario':
+      if (notas || /^(?:TCU|CNJ|CNMP|Tribunal de Contas|Conselho Nacional)/u.test(texto)) return;
+      if (/^\s+d[oa] (?:STF|STJ|TSE|TST|Supremo)\b/iu.test(depois)) return id + '-tribunais';
+      if (/^\s+d[oa] (?:CNJ|CNMP|TCU)\b/iu.test(depois)) return;
+      if (judicial && !parlamento) return id + '-tribunais';
+      if (parlamento && !judicial) return id;
+      if (!parlamento && /\b(?:STF|STJ|ADI|ADPF)\b/u.test(texto.split('\n', 2).join(' ')) &&
+          /votou|voto|presencial|julgamento|ministr[oa]|relator[ae]?,/iu.test(frase)) return id + '-tribunais';
+      return;
+    case 'plenario-virtual':
+      return stf.test(texto) && !/CNMP|CNJ|TCU|STJ/u.test(frase) ? id : undefined;
+    case 'referendo':
+      if (stf.test(texto) && !/CNJ|CNMP|TCU|STJ/u.test(frase) && /liminar|cautelar|decisão|ministro|plenário/iu.test(frase) && !/popular|eleitor/iu.test(frase)) return 'referendo-stf';
+      return /popular|eleitor|urna|plebiscito|população/iu.test(frase) ? id : undefined;
+    case 'tema':
+      return !notas && /^\s+(?:n[º°.]?\s*)?\d/u.test(depois) ? id : undefined;
+    case 'taxa':
+      return !notas && /tribut|poder de polícia|serviço público|fiscalização/iu.test(frase) && !/^\s+de (?:juros|câmbio|inflação)/iu.test(depois) ? id : undefined;
+    case 'federacao':
+      if (!notas && /^\s+(?:PSOL-Rede|PSDB-Cidadania)\b/iu.test(depois)) return 'federacao-partidaria';
+      if (/^\s+(?:de|d[ao]s?|nacional|brasileira|internacional|partidária)\b/iu.test(depois)) return;
+      if (!/unidades? da |entes? da |estados? da /iu.test(antes)) return;
+      break;
+    case 'ministerio':
+      if (/^\s+Públic/iu.test(depois) || !/^\s+(?:d[ao]s?|de)\s+/iu.test(depois)) return;
+      break;
+    case 'intervencao':
+      return !notas && /^\s+(?:federal|estadual|da União|do estado)\b/iu.test(depois) ? id : undefined;
+    case 'inquerito':
+      if (/^\s+civil/iu.test(depois)) return;
+      break;
+    case 'denuncia':
+      if (!/criminal|penal|Ministério Público|PGR|procurador|promotor/iu.test(frase)) return;
+      break;
+    case 'redacao-final':
+      if (/^\s+da (?:tese|decisão)/iu.test(depois)) return;
+      break;
+    case 'cidadania':
+      if (/-$|Justiça e de |Ação e /iu.test(antes)) return;
+      break;
+    case 'urgencia':
+      if (!/requerimentos? de urgência|regime de urgência|urgência (?:regimental|constitucional)|(?:vot|aprov|pedi|rejeit).{0,25}urgência/iu.test(frase)) return;
+      break;
+    case 'agenda':
+      if (!/agenda (?:pública|política|legislativa|de governo|governamental)/iu.test(frase)) return;
+      break;
+    case 'republica':
+      if (/\b(?:da|à)\s+$/iu.test(antes)) return;
+      break;
+    case 'reclamacao':
+      if (!/\b(?:STF|STJ|Rcl|ajuizou|constitucional|Supremo)\b/iu.test(frase)) return;
+      break;
+    case 'sancao':
+      if (!/presiden|projeto|sancionar|veto|lei|enviad[oa]|segue para/iu.test(frase) || /multa|penalidade|administrativa/iu.test(frase)) return;
+      break;
+    case 'tarifa-de-importacao':
+      if (!/importa|exporta|aduaneir|comércio|comercia|fronteira|alfândega|carro europeu/iu.test(frase)) return;
+      break;
+    case 'entrada-em-vigor':
+    case 'aplicacao-provisoria':
+      if (!/tratado|acordo (?:comercial|de livre.comércio)|convenção internacional/iu.test(texto) || /\b(?:lei|decreto|portaria)\b/iu.test(frase)) return;
+      break;
+    case 'conselho-constitucional-franca':
+      if (!/França|franc[eê]s/iu.test(texto)) return;
+      break;
+    case 'tribunal-constitucional-coreia-do-sul':
+      if (!/Coreia do Sul|sul-corean/iu.test(texto)) return;
+      break;
+    case 'sherpa':
+      if (!/G20|cúpula/iu.test(texto)) return;
+      break;
   }
-  // Consultar o texto antes de ocultar os termos compostos, sem atravessar parágrafos.
-  const antes = texto.slice(Math.max(0, inicio - 90), inicio).split('\n').pop() ?? '';
-  const depois = texto.slice(inicio + tamanho, inicio + tamanho + 90).split('\n')[0];
-  return regra.antes.test(antes) || regra.depois.test(depois);
+  if (regra) return regra.antes.test(antes) || regra.depois.test(depois) ? id : undefined;
+  if (internacional) return id;
+  if (notas && !brNotas.has(id)) return;
+  return !notas || brasil ? id : undefined;
 }
 
-// Ids dos verbetes citados no texto, com o número de ocorrências, dos termos maiores para os menores
 function verbetesNoTexto(texto: string, lista: Padrao[], colecao: Colecao): Map<string, number> {
-  const original = texto.replace(/\]\([^)]*\)/g, ']'); // ignora endereços de links do markdown
-  const limpo = original.replace(/[*_\[\]`]/g, '');
-  let resto = limpo;
+  const limpo = texto.normalize('NFC').replace(/<!--[\s\S]*?-->/gu, '\n').replace(/!\[[^\]]*\]\([^)]*\)|\]\((?:[^()]|\([^)]*\))*\)|https?:\/\/[^\s)]+|<\/?[a-zA-Z][^>\n]*>|`[^`]*`/gu, ' ')
+    .replace(/[*_\[\]]/g, '');
+  const disponiveis = new Set(lista.map(p => p.id));
   const achados = new Map<string, number>();
-  for (const p of lista) {
-    let n = 0;
-    for (const re of [p.termo, p.sigla]) {
-      if (!re) continue;
-      resto = resto.replace(re, (m, inicio: number) => {
-        if (contextoCompativel(p, limpo, inicio, m.length, colecao)) n++;
-        return ' '.repeat(m.length);
-      });
-    }
-    if (n) achados.set(p.id, n);
-  }
-  // O título do verbete judicial contém "(STF)", em geral ausente no corpo.
-  if (lista.some(p => p.id === 'destaque-stf') && /\bSTF\b|Supremo Tribunal Federal/u.test(limpo)) {
-    for (const trecho of limpo.split(/[.!?;\n]/)) {
-      if (/\bdestaque\b/iu.test(trecho) &&
-          /(?:plenário|julgamento|sessão|ambiente)\s+(?:virtual|presencial)|(?:ministr[oa]|relator)\b.{0,50}\b(?:pediu|solicitou)\s+(?:o\s+)?destaque\b/iu.test(trecho)) {
-        achados.set('destaque-stf', 1);
-        break;
-      }
-    }
+  let resto = limpo;
+  for (const { id, re, internacional } of lista) {
+    resto = resto.replace(re, (m, inicio: number) => {
+      const antes = limpo.slice(Math.max(0, inicio - 150), inicio).split(/[.!?;\n]/).pop() ?? '';
+      const depois = limpo.slice(inicio + m.length, inicio + m.length + 150).split(/[!?;\n]|\.(?!\d)/)[0];
+      const destino = sentido(id, m, antes, depois, limpo, colecao, internacional);
+      if (destino && disponiveis.has(destino)) achados.set(destino, (achados.get(destino) ?? 0) + 1);
+      return ' '.repeat(m.length);
+    });
   }
   return achados;
 }
@@ -121,16 +249,28 @@ export function ligacoes() {
   cache ??= (async () => {
     const verbetes = await getCollection('glossario', (e) => !e.data.rascunho);
     const lista = padroes(verbetes);
+    const porId = new Map(verbetes.map(v => [v.id, v.data]));
     const textos: TextoComVerbetes[] = [];
     for (const c of Object.keys(SECOES) as Colecao[]) {
       for (const e of await getCollection(c)) {
         if (e.data.rascunho) continue;
-        const corpo = e.body ?? '';
+        const corpo = (e.body ?? '').replace(/<!--[\s\S]*?-->/gu, '\n');
         const links = Array.from(new Set(Array.from(corpo.matchAll(/\/glossario\/([a-z0-9-]+)(?=[/?#)"'\s]|$)/gi), (m) => m[1])));
         const achados = verbetesNoTexto(`${e.data.titulo}\n${(e.data as any).resumo ?? ''}\n${corpo}`, lista, c);
-        // Ordem: termos compostos e siglas primeiro (mais específicos), depois os mais citados
-        const composto = (id: string) => { const v = verbetes.find((x) => x.id === id)!; return /\s/.test(v.data.termo.trim()) || !!v.data.sigla; };
-        const ids = [...achados.keys()].sort((a, b) => Number(composto(b)) - Number(composto(a)) || achados.get(b)! - achados.get(a)!);
+        // As remissões da abertura só influem na ordem se o termo também
+        // tiver ocorrido no próprio texto. Nunca inserem um verbete por si sós.
+        const abertura = c === 'notas'
+          ? verbetesNoTexto(`${e.data.titulo}\n${e.data.resumo ?? ''}`, lista, c)
+          : new Map<string, number>();
+        const relacionados = new Set([...abertura.keys()].flatMap(id => porId.get(id)?.relacionados ?? []));
+        const prioridade = (id: string) => {
+          const v = porId.get(id)!;
+          if (abertura.has(id)) return 3;
+          if (relacionados.has(v.termo)) return 2;
+          return Number(/\s/.test(v.termo.trim()) || !!v.sigla);
+        };
+        const ids = [...achados.keys()].sort((a, b) =>
+          prioridade(b) - prioridade(a) || achados.get(b)! - achados.get(a)!);
         textos.push({ colecao: c, id: e.id, titulo: e.data.titulo, href: `/${SECOES[c].caminho}/${e.id}/`, data: e.data.data, verbetes: ids, links });
       }
     }

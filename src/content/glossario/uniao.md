@@ -1,10 +1,11 @@
 ---
 termo: "União"
 area: "Constituição"
-definicao: "O ente federativo que atua em nome do país como um todo, distinto dos estados e municípios."
+definicao: "Ente que exerce as competências federais no Brasil, ao lado dos estados, do Distrito Federal e dos municípios."
 relacionados:
   - "Federação"
   - "Competência legislativa"
+  - "União Europeia"
 fontes:
   - nome: "Constituição Federal de 1988"
     url: "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"

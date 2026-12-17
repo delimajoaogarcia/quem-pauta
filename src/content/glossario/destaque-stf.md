@@ -6,10 +6,13 @@ relacionados:
   - "Plenário virtual"
   - "Pauta"
   - "Destaque"
+  - "Pedido de vista"
 fontes:
   - nome: "Regimento Interno do Supremo Tribunal Federal"
-    url: "https://www.stf.jus.br/arquivo/cms/legislacaoregimentointerno/anexo/ristf.pdf"
+    url: "https://portal.stf.jus.br/arquivo/livraria/RegimentoInternoSTF.pdf"
+  - nome: "STF, perguntas frequentes sobre julgamentos virtuais"
+    url: "https://cms.stf.jus.br/post-transparencia/perguntas-frequentes/"
 rascunho: false
 ---
 
-Com o destaque, o julgamento é reiniciado na sessão presencial, conforme as regras do Regimento Interno. A data passa a depender de nova inclusão em pauta pelo presidente do tribunal.
+O julgamento recomeça em sessão presencial, após nova inclusão em pauta. O STF preserva os votos já apresentados por ministros que deixaram o cargo, inclusive por aposentadoria. O pedido de vista, por sua vez, dá tempo para examinar o processo.

@@ -10,3 +10,5 @@ fontes:
   - nome: "André Rehbein Sathler e outros, 200 termos para entender a Constituição (Edições Câmara, 2026)"
 rascunho: false
 ---
+
+Uma lei estadual que invade competência legislativa da União apresenta vício formal. Uma lei que autoriza pena de banimento contraria uma proibição de conteúdo da Constituição.

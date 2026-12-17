@@ -6,3 +6,5 @@ fontes:
   - nome: "André Rehbein Sathler e Malena Rehbein Sathler, 150 termos para entender política (Edições Câmara, 2020)"
 rascunho: false
 ---
+
+Uma associação que organiza atos e acompanha votações para mudar uma política pública pratica ativismo. Já a expressão ativismo judicial trata do alcance da atuação dos tribunais.
