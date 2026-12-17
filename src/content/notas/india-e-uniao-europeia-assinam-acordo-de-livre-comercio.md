@@ -10,12 +10,13 @@ resumo: >-
   Europeia, depende de os dois lados notificarem que concluíram seus
   procedimentos internos. A entrada em vigor plena depende do Parlamento
   Europeu.
-imagem: /imagens/textos/india-ue-modi-alvorada-20250708.jpg
-credito_imagem: "Foto: Marcelo Camargo/Agência Brasil"
+imagem: /imagens/textos/india-ue-assinatura-bruxelas-20261216.jpg
+credito_imagem: "Foto: Xavier Lejeune/Comissão Europeia. © União Europeia, 2026"
 descricao_imagem: >-
-  O primeiro-ministro da Índia, Narendra Modi, à esquerda, aperta as mãos do
-  presidente Luiz Inácio Lula da Silva em cerimônia no Palácio da Alvorada, em
-  Brasília, em 8 de julho de 2025. Foto de arquivo
+  O ministro do Comércio da Índia, Piyush Goyal, à esquerda, e o comissário
+  europeu de Comércio, Maroš Šefčovič, sentados lado a lado a uma mesa azul,
+  com canetas na mão e pastas de documentos abertas, na sede da Comissão
+  Europeia, em Bruxelas, em 16 de dezembro de 2026
 editoria: Análise
 regiao: Ásia e Oceania
 data: 2026-12-17T08:30
