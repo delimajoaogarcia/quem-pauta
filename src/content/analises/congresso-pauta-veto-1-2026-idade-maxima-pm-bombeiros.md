@@ -57,7 +57,7 @@ fontes:
       Agência Senado, Limite de idade unificado para ingresso na PM e Corpo de
       Bombeiros passa na CCJ (26 de novembro de 2025)
     url: https://www12.senado.leg.br/noticias/materias/2025/11/26/limite-de-idade-unificado-para-ingresso-na-pm-e-corpo-de-bombeiros-passa-na-ccj
-rascunho: true
+rascunho: false
 ---
 O Congresso Nacional pode decidir nesta quinta-feira, 17 de dezembro de 2026, se o país passa a ter uma idade máxima única para quem presta concurso das polícias militares e dos corpos de bombeiros militares. O PL 1.469/2020 fixa o limite em 35 anos e, para oficiais de algumas especialidades, em 40. O presidente Luiz Inácio Lula da Silva vetou o projeto inteiro em 6 de janeiro. O Veto 1/2026 é o item 23 da [sessão conjunta](https://quempauta.com.br/glossario/sessao-conjunta/) marcada para o meio-dia.
 
