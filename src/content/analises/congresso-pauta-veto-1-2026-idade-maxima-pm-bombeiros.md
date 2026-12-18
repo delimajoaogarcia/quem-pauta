@@ -15,7 +15,10 @@ descricao_imagem: >-
 editoria: Análise
 poder: Legislativo
 data: 2026-12-17T07:55
-atualizado: 2026-12-17
+atualizado: 2026-12-18
+nota: >-
+  Atualizado em 18/12/2026: incluído o resultado da sessão de 17/12, em que
+  o Congresso rejeitou o veto (437 a 29 na Câmara e 69 a 2 no Senado).
 fontes:
   - nome: Congresso Nacional, Veto 1/2026 (tramitação, requerimentos e ofícios)
     url: https://www.congressonacional.leg.br/materias/vetos/-/veto/detalhe/17929
@@ -57,6 +60,8 @@ fontes:
       Agência Senado, Limite de idade unificado para ingresso na PM e Corpo de
       Bombeiros passa na CCJ (26 de novembro de 2025)
     url: https://www12.senado.leg.br/noticias/materias/2025/11/26/limite-de-idade-unificado-para-ingresso-na-pm-e-corpo-de-bombeiros-passa-na-ccj
+  - nome: Congresso Nacional, resultado nominal da cédula do Veto 1/2026 (PDF)
+    url: https://legis.senado.leg.br/siscon/api/portalcn/pdfResultadoNominal/466/17929
 rascunho: false
 ---
 O Congresso Nacional pode decidir nesta quinta-feira, 17 de dezembro de 2026, se o país passa a ter uma idade máxima única para quem presta concurso das polícias militares e dos corpos de bombeiros militares. O PL 1.469/2020 fixa o limite em 35 anos e, para oficiais de algumas especialidades, em 40. O presidente Luiz Inácio Lula da Silva vetou o projeto inteiro em 6 de janeiro. O Veto 1/2026 é o item 23 da [sessão conjunta](https://quempauta.com.br/glossario/sessao-conjunta/) marcada para o meio-dia.
@@ -98,4 +103,8 @@ A mensagem de veto não cita artigos. A Constituição divide o assunto em dois 
 
 O veto é total e tem um só dispositivo: ou cai inteiro, ou fica inteiro. Para derrubá-lo é preciso a [maioria absoluta](https://quempauta.com.br/glossario/maioria-absoluta/) de cada Casa, 257 deputados e 41 senadores. Se cair, o projeto segue para [promulgação](https://quempauta.com.br/glossario/promulgacao/) e vira lei. O autógrafo prevê vigência na data da publicação. Se for mantido, os estados continuam a fixar o limite de idade nos próprios concursos.
 
-*Texto de véspera: será atualizado com o resultado da sessão.*
+## Atualização: o veto caiu
+
+O Congresso rejeitou o Veto 1/2026 na sessão de 17 de dezembro de 2026. Na Câmara, 437 deputados votaram pela derrubada e 29 pela manutenção. No Senado, foram 69 a 2. O projeto segue para promulgação.
+
+*Texto de véspera, publicado antes da sessão e atualizado em 18 de dezembro de 2026 com o resultado.*

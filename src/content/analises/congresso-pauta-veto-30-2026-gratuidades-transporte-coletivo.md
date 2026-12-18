@@ -16,7 +16,11 @@ descricao_imagem: >-
 editoria: Análise
 poder: Legislativo
 data: 2026-12-17T07:50
-atualizado: 2026-12-17
+atualizado: 2026-12-18
+nota: >-
+  Atualizado em 18/12/2026: incluído o resultado da sessão de 17/12. Dos
+  cinco dispositivos sobre gratuidades, só o art. 42 foi restabelecido; os
+  do art. 23 foram mantidos e os do art. 27 saíram da pauta.
 fontes:
   - nome: Congresso Nacional, Veto 30/2026 (dispositivos vetados e tramitação)
     url: https://www.congressonacional.leg.br/materias/vetos/-/veto/detalhe/18369
@@ -50,6 +54,8 @@ fontes:
       Agência Câmara, Congresso pode votar Orçamento de 2027 e vetos
       presidenciais nesta quinta-feira (16 de dezembro de 2026)
     url: https://www.camara.leg.br/noticias/1330191-congresso-pode-votar-orcamento-de-2027-e-vetos-presidenciais-nesta-quinta-feira
+  - nome: Congresso Nacional, resultado nominal da cédula do Veto 30/2026 (PDF)
+    url: https://legis.senado.leg.br/siscon/api/portalcn/pdfResultadoNominal/466/18369
 rascunho: false
 ---
 O Congresso Nacional pode decidir nesta quinta-feira, 17 de dezembro de 2026, se devolve ao marco legal do transporte público coletivo urbano (Lei 15.432/2026) as regras sobre quem paga as gratuidades e os descontos nas passagens. O presidente Luiz Inácio Lula da Silva sancionou a lei em junho e vetou 20 dispositivos, cinco deles sobre esse custeio. O Veto 30/2026 é o item 31 da [sessão conjunta](https://quempauta.com.br/glossario/sessao-conjunta/) marcada para o meio-dia.
@@ -94,4 +100,8 @@ Os outros 15 dispositivos vetados tratam, entre outros pontos, de isenção de p
 
 A página do veto lista os 20 dispositivos um a um. Para derrubar um deles é preciso a [maioria absoluta](https://quempauta.com.br/glossario/maioria-absoluta/) de cada Casa, 257 deputados e 41 senadores. O trecho restabelecido segue para [promulgação](https://quempauta.com.br/glossario/promulgacao/) e passa a integrar a lei.
 
-*Texto de véspera: será atualizado com o resultado da sessão.*
+## Atualização: as regras de custeio não voltaram
+
+Em 17 de dezembro de 2026, o Congresso rejeitou sete dos 20 dispositivos, manteve 11 e retirou dois da pauta. Dos cinco sobre gratuidades, só o prazo de cinco anos (art. 42) voltou, por 433 a 33 na Câmara e 68 a 1 no Senado. O Senado manteve o veto aos trechos do artigo 23. Os do artigo 27 saíram da pauta e continuam vetados.
+
+*Texto de véspera, atualizado em 18 de dezembro de 2026 com o resultado.*
