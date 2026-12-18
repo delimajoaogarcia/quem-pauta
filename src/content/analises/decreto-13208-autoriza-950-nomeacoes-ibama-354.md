@@ -1,21 +1,20 @@
 ---
-titulo: >-
-  PR em exercício autoriza 950 nomeações no Decreto 13.208; Ibama lidera com
-  354
-destaque: PR em exercício
+titulo: PR em exercício autoriza 950 nomeações no Decreto 13.208; Ibama lidera com 354
+destaque: PR em exercício autoriza
 resumo: >-
-  O vice-presidente Geraldo Alckmin, no exercício da Presidência, autorizou
-  pelo Decreto 13.208/2026 a nomeação de 950 aprovados em concursos, 354 deles
-  no Ibama. O decreto não nomeia ninguém: cada órgão precisa ter vaga aberta e
+  O vice-presidente Geraldo Alckmin, no exercício da Presidência, autorizou pelo
+  Decreto 13.208/2026 a nomeação de 950 aprovados em concursos, 354 deles no
+  Ibama. O decreto não nomeia ninguém: cada órgão precisa ter vaga aberta e
   atestar que a despesa cabe no Orçamento.
 imagem: /imagens/textos/ibama-fiscalizacao-madeira.jpg
 credito_imagem: "Foto: Vinícius Mendonça/Ibama (via Agência Brasil)"
 descricao_imagem: >-
-  Dois agentes do Ibama, de costas, caminham ao lado de um caminhão carregado
-  de toras de madeira numa estrada de terra
+  Dois agentes do Ibama, de costas, caminham ao lado de um caminhão carregado de
+  toras de madeira numa estrada de terra
 editoria: Análise
 poder: Executivo
 data: 2026-12-18T11:50
+atualizado: 2026-12-18
 fontes:
   - nome: >-
       Planalto, Decreto nº 13.208, de 15 de dezembro de 2026 (950 nomeações em
@@ -43,7 +42,7 @@ fontes:
     url: https://www.planalto.gov.br/ccivil_03/leis/2002/l10410.htm
   - nome: Planalto, Constituição Federal, art. 84, VI, "a"
     url: https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm
-rascunho: true
+rascunho: false
 ---
 O Decreto 13.208, assinado em 15 de dezembro de 2026 pelo vice-presidente Geraldo Alckmin, no exercício da Presidência, autoriza dez órgãos e entidades federais a nomear **950 aprovados em concursos** que ficaram fora do número de vagas dos editais. A maior fatia é do Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis (Ibama): 354. O [decreto](https://quempauta.com.br/glossario/decreto/), publicado no [Diário Oficial da União](https://quempauta.com.br/glossario/diario-oficial-da-uniao/) de 16 de dezembro, não nomeia ninguém. Ele abre a possibilidade, e cada órgão precisa cumprir duas condições antes de chamar os candidatos.
 
