@@ -1,11 +1,14 @@
 ---
-titulo: >-
-  Banco do Japão eleva juros para 1,5% e sinaliza novas altas
+titulo: Banco do Japão eleva juros para 1,5% e sinaliza novas altas
 destaque: Banco do Japão
 resumo: >-
-  Por 7 votos a 2, o Banco do Japão decidiu elevar a taxa de cerca de 1,25% para 1,5% ao ano. A mudança vale a partir de 21 de dezembro. O ritmo de novas altas dependerá da evolução da economia, dos preços e das condições financeiras.
-imagem: "/imagens/textos/banco-do-japao-toquio-2011.webp"
-credito_imagem: "Foto: yt_siden/Wikimedia Commons (CC BY-SA 2.0). Arquivo de 29 de agosto de 2011."
+  Por 7 votos a 2, o Banco do Japão decidiu elevar a taxa de cerca de 1,25% para
+  1,5% ao ano. A mudança vale a partir de 21 de dezembro. O ritmo de novas altas
+  dependerá da evolução da economia, dos preços e das condições financeiras.
+imagem: /imagens/textos/banco-do-japao-toquio-2011.webp
+credito_imagem: >-
+  Foto: yt_siden/Wikimedia Commons (CC BY-SA 2.0). Arquivo de 29 de agosto de
+  2011.
 descricao_imagem: Sede do Banco do Japão, em Tóquio, vista de uma via expressa da cidade
 editoria: Análise
 regiao: Ásia e Oceania
@@ -16,14 +19,11 @@ fontes:
       Banco do Japão, Change in the Guideline for Money Market Operations
       (comunicado da decisão de 18 de dezembro de 2026, em PDF)
     url: https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf
-  - nome: >-
-      Banco do Japão, quadro-resumo da decisão de dezembro de 2026 (em PDF)
+  - nome: Banco do Japão, quadro-resumo da decisão de dezembro de 2026 (em PDF)
     url: https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218b.pdf
-  - nome: >-
-      Banco do Japão, comunicado da decisão de 18 de setembro de 2026 (em PDF)
+  - nome: Banco do Japão, comunicado da decisão de 18 de setembro de 2026 (em PDF)
     url: https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k260918a.pdf
-  - nome: >-
-      Banco do Japão, comunicado da decisão de 16 de junho de 2026 (em PDF)
+  - nome: Banco do Japão, comunicado da decisão de 16 de junho de 2026 (em PDF)
     url: https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k260616a.pdf
   - nome: Banco do Japão, lista das decisões de política monetária de 2026
     url: https://www.boj.or.jp/en/mopo/mpmdeci/state_2026/index.htm
@@ -49,7 +49,7 @@ fontes:
       Agência Brasil, Dólar sobe a R$ 5,06, e bolsa cai com tensão global e
       ruído político (15 de maio de 2026)
     url: https://agenciabrasil.ebc.com.br/economia/noticia/2026-05/dolar-sobe-r-506-e-bolsa-cai-com-tensao-global-e-ruido-politico
-rascunho: true
+rascunho: false
 ---
 O Banco do Japão (Bank of Japan, BoJ), o [banco central](https://quempauta.com.br/glossario/banco-central-instituicao/) do país, elevou em 18 de dezembro de 2026 a taxa básica de juros de cerca de 1,25% para cerca de 1,5% ao ano. A decisão saiu por 7 votos a 2 e vale a partir de 21 de dezembro. É a terceira alta de 2026, depois das de junho e de setembro. O banco sinalizou novas altas, condicionadas à evolução da economia, dos preços e das condições financeiras.
 
