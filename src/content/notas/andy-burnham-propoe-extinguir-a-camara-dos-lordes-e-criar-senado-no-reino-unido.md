@@ -4,7 +4,7 @@ titulo: >-
 destaque: extinguir a Câmara dos Lordes
 resumo: >-
   O primeiro-ministro britânico anunciou em 17 de dezembro que pretende substituir a Câmara dos Lordes por um Senado das Nações e Regiões. A composição da nova casa partiria dos votos da próxima eleição geral. O governo ainda não apresentou o projeto ao Parlamento.
-imagem: "https://upload.wikimedia.org/wikipedia/commons/1/18/House_of_Lords_2011.jpg"
+imagem: "/imagens/textos/camara-dos-lordes-2011.webp"
 credito_imagem: "Foto: Governo do Reino Unido, via Wikimedia Commons (Open Government Licence v3.0). Arquivo de 9 de setembro de 2011."
 descricao_imagem: Plenário da Câmara dos Lordes, no Palácio de Westminster, em Londres
 editoria: Análise

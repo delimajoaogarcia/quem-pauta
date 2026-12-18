@@ -4,7 +4,7 @@ titulo: >-
 destaque: Banco do Japão
 resumo: >-
   Por 7 votos a 2, o Banco do Japão decidiu elevar a taxa de cerca de 1,25% para 1,5% ao ano. A mudança vale a partir de 21 de dezembro. O ritmo de novas altas dependerá da evolução da economia, dos preços e das condições financeiras.
-imagem: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Bank_of_Japan_Head_Office%2C_Tokyo_-_Aug_29%2C_2011.jpg/1920px-Bank_of_Japan_Head_Office%2C_Tokyo_-_Aug_29%2C_2011.jpg"
+imagem: "/imagens/textos/banco-do-japao-toquio-2011.webp"
 credito_imagem: "Foto: yt_siden/Wikimedia Commons (CC BY-SA 2.0). Arquivo de 29 de agosto de 2011."
 descricao_imagem: Sede do Banco do Japão, em Tóquio, vista de uma via expressa da cidade
 editoria: Análise
