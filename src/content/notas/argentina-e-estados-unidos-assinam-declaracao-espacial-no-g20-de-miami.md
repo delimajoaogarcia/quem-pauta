@@ -1,15 +1,19 @@
 ---
-titulo: >-
-  Argentina e EUA assinam declaração para proteger infraestrutura espacial
+titulo: Argentina e EUA assinam declaração para proteger infraestrutura espacial
 destaque: Argentina e EUA
 resumo: >-
-  Os dois governos assinaram a declaração em 15 de dezembro, durante a cúpula do G20 em Miami. A Argentina destaca a proteção de instalações críticas. Os EUA mencionam também o objetivo de limitar a influência de países de fora do hemisfério.
+  Os dois governos assinaram a declaração em 15 de dezembro, durante a cúpula do
+  G20 em Miami. A Argentina destaca a proteção de instalações críticas. Os EUA
+  mencionam também o objetivo de limitar a influência de países de fora do
+  hemisfério.
 imagem: /imagens/textos/conae-saocom-1b-falcon-9.jpg
-credito_imagem: "Foto: Conae, via Wikimedia Commons (CC BY 4.0). Arquivo de 29 de julho de 2020."
+credito_imagem: >-
+  Foto: Conae, via Wikimedia Commons (CC BY 4.0). Arquivo de 29 de julho de
+  2020.
 descricao_imagem: >-
   Equipe da campanha de lançamento do satélite argentino Saocom 1B posa com a
-  bandeira da Argentina diante da coifa do foguete Falcon 9, nos Estados
-  Unidos, em julho de 2020.
+  bandeira da Argentina diante da coifa do foguete Falcon 9, nos Estados Unidos,
+  em julho de 2020.
 editoria: Análise
 regiao: América do Sul
 data: 2026-12-18T11:50
@@ -27,13 +31,14 @@ fontes:
     url: https://www.whitehouse.gov/releases/2026/12/memorandum-of-understanding-between-the-government-of-the-united-states-of-america-and-the-government-of-the-argentine-republic-regarding-the-technology-prosperity-deal/
   - nome: >-
       Casa Branca, President Trump's Strong Leadership Delivers Billions in
-      Deals for Americans at G20 Miami (ficha informativa, 16 de dezembro de 2026)
+      Deals for Americans at G20 Miami (ficha informativa, 16 de dezembro de
+      2026)
     url: https://www.whitehouse.gov/fact-sheets/2026/12/president-trumps-strong-leadership-delivers-billions-in-deals-for-americans-at-g20-miami/
   - nome: >-
       EFE, reproduzida pelo Infobae, Argentina y EE.UU. firman una declaración
       conjunta para ampliar la cooperación espacial (15 de dezembro de 2026)
     url: https://www.infobae.com/america/agencias/2026/12/15/argentina-y-eeuu-firman-una-declaracion-conjunta-para-ampliar-la-cooperacion-espacial/
-rascunho: true
+rascunho: false
 ---
 Argentina e Estados Unidos assinaram em 15 de dezembro de 2026 uma declaração conjunta sobre cooperação espacial, durante a cúpula de líderes do G20, o grupo das maiores economias do mundo, na região de Miami. Assinaram o ministro das Relações Exteriores argentino, Pablo Quirno, e o secretário de Estado estadunidense, Marco Rubio, na presença do presidente Javier Milei, informou a agência EFE.
 
