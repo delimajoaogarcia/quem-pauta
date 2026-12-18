@@ -7,12 +7,9 @@ resumo: >-
   20. A França, que redige o texto, quer manter a proteção de civis como foco e
   dar prioridade ao monitoramento do cessar-fogo, segundo a Security Council
   Report.
-imagem: /imagens/textos/onu-conselho-de-seguranca-reuniao.jpg
-credito_imagem: "Foto: ONU News/Divulgação, via Agência Brasil"
-descricao_imagem: >-
-  Sala do Conselho de Segurança da ONU, em Nova York, durante uma reunião:
-  delegados sentados em torno da mesa em forma de ferradura, com o mural ao
-  fundo. Foto de arquivo
+imagem: "/imagens/textos/qp-acervo-65-conselho-de-seguranca-da-onu-vot.jpg"
+credito_imagem: "Ilustração: Quem Pauta, com auxílio de IA (ChatGPT)"
+descricao_imagem: "Gravura: Capacete e ramo de oliveira."
 editoria: Análise
 regiao: África
 data: 2026-12-17T08:30

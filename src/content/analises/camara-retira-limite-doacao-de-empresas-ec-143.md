@@ -8,12 +8,9 @@ resumo: >-
   campanhas, e a regra entrou na Constituição pela EC 143, do ajuste fiscal. A
   volta desse financiamento, vetado pelo STF em 2015, ainda depende de uma lei
   que defina as condições.
-imagem: /imagens/textos/camara-silvio-costa-filho-ec-143.jpg
-credito_imagem: "Foto: Bruno Spada/Câmara dos Deputados"
-descricao_imagem: >-
-  O deputado Silvio Costa Filho (Republicanos-PE), líder da Maioria, discursa no
-  Plenário da Câmara durante a votação da PEC do ajuste fiscal, em 11 de
-  dezembro de 2026
+imagem: "/imagens/textos/qp-acervo-08-camara-retira-limite-doacao-de-e.jpg"
+credito_imagem: "Ilustração: Quem Pauta, com auxílio de IA (ChatGPT)"
+descricao_imagem: "Gravura: Urna eleitoral ao lado de moedas."
 editoria: Análise
 poder: Legislativo
 data: 2026-12-14T09:50

@@ -8,9 +8,9 @@ resumo: >-
   vetos a Lei 15.588/2026, que cria a Cide-Digital e eleva a CSLL dos bancos. As
   duas cobranças começam em 1º de abril de 2027, e o Executivo já pode reduzir a
   alíquota de 5% da Cide-Digital por ato próprio.
-imagem: /imagens/textos/receita-federal.jpg
-credito_imagem: "Foto: Marcelo Camargo/Agência Brasil"
-descricao_imagem: Placa na fachada de superintendência da Receita Federal
+imagem: "/imagens/textos/qp-acervo-03-alckmin-sanciona-sem-vetos-lei-1.jpg"
+credito_imagem: "Ilustração: Quem Pauta, com auxílio de IA (ChatGPT)"
+descricao_imagem: "Gravura: Celular e pilhas de moedas."
 editoria: Análise
 poder: Executivo
 data: 2026-12-16T11:50

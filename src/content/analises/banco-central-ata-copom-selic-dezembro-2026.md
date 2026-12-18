@@ -5,12 +5,9 @@ resumo: >-
   Petróleo, El Niño, fim da escala 6x1 e alta do dólar podem elevar custos.
   Na ata de dezembro, o comitê explica como a perda de ritmo da economia
   pode limitar o repasse ao consumidor.
-imagem: /imagens/textos/senado-galipolo-cae-20250422.jpg
-credito_imagem: "Foto: Saulo Cruz/Agência Senado"
-descricao_imagem: >-
-  Gabriel Galípolo, presidente do Banco Central, fala ao lado do senador Renan
-  Calheiros em audiência da Comissão de Assuntos Econômicos em 22 de abril de
-  2025.
+imagem: "/imagens/textos/qp-acervo-05-banco-central-ata-copom-selic-de.jpg"
+credito_imagem: "Ilustração: Quem Pauta, com auxílio de IA (ChatGPT)"
+descricao_imagem: "Gravura: Moeda com símbolo de porcentagem diante de um banco."
 editoria: Explica
 poder: Executivo
 data: 2026-12-15T20:00

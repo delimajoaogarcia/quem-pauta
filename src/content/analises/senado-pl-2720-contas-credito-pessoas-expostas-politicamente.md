@@ -7,9 +7,9 @@ resumo: >-
   O Senado pautou para 15 de dezembro o PL 2.720/2023, que proíbe negar conta ou
   crédito a alguém só pelo cargo que ocupa. O relator propõe retirar a pena de
   prisão e dar ao cliente o direito de recorrer no próprio banco.
-imagem: /imagens/textos/banco-central-logo.jpg
-credito_imagem: "Foto: Marcello Casal Jr./Agência Brasil"
-descricao_imagem: Símbolo do Banco Central na fachada da sede em Brasília
+imagem: "/imagens/textos/qp-acervo-42-senado-pl-2720-contas-credito-pe.jpg"
+credito_imagem: "Ilustração: Quem Pauta, com auxílio de IA (ChatGPT)"
+descricao_imagem: "Gravura: Caderneta bancária aberta e chave."
 editoria: Análise
 poder: Legislativo
 data: 2026-12-15T07:05

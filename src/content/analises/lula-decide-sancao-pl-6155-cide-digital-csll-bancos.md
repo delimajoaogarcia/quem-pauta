@@ -8,11 +8,9 @@ resumo: >-
   PL 6.155, que cria a Cide-Digital de 5% sobre big techs e eleva a CSLL dos
   bancos a 25%. O projeto é do líder do governo na Câmara, Paulo Pimenta, e foi
   aprovado nas duas Casas em quatro dias.
-imagem: /imagens/textos/senado-pl-6155-renan-filho.jpg
-credito_imagem: "Foto: Ton Molina/Agência Senado"
-descricao_imagem: >-
-  O senador Renan Filho (MDB-AL), relator do PL 6.155, discursa na tribuna do
-  Senado; no telão, o projeto em discussão em 10 de dezembro de 2026
+imagem: "/imagens/textos/qp-acervo-29-lula-decide-sancao-pl-6155-cide.jpg"
+credito_imagem: "Ilustração: Quem Pauta, com auxílio de IA (ChatGPT)"
+descricao_imagem: "Gravura: Banco e computador portátil."
 editoria: Análise
 poder: Executivo
 data: 2026-12-14T10:10

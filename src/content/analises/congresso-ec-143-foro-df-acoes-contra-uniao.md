@@ -5,11 +5,9 @@ resumo: >-
   O Congresso retirou, com a EC 143, a opção de processar a União no Distrito
   Federal sem vínculo com a causa. A mudança já constava da PEC do ajuste
   fiscal. O Código de Processo Civil ainda prevê a escolha do DF.
-imagem: /imagens/textos/promulgacao-ec-ajuste-fiscal.jpg
-credito_imagem: "Foto: Waldemir Barreto/Agência Senado"
-descricao_imagem: >-
-  Parlamentares exibem o texto de uma emenda constitucional na Mesa do Congresso
-  Nacional
+imagem: "/imagens/textos/qp-acervo-10-congresso-ec-143-foro-df-acoes-c.jpg"
+credito_imagem: "Ilustração: Quem Pauta, com auxílio de IA (ChatGPT)"
+descricao_imagem: "Gravura: Documento diante de uma fachada com colunas."
 editoria: Análise
 poder: Legislativo
 data: 2026-12-15T07:10

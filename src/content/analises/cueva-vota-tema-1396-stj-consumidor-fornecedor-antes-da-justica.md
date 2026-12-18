@@ -8,11 +8,9 @@ resumo: >-
   solução com o fornecedor nas ações de consumo de natureza prestacional.
   Humberto Martins acompanhou o voto de Cueva e Nancy Andrighi pediu vista. A
   Corte Especial do STJ ainda não fixou tese.
-imagem: /imagens/textos/procon-sp-posto-metro.jpg
-credito_imagem: "Foto: Paulo Pinto/Agência Brasil"
-descricao_imagem: >-
-  Posto de atendimento do Procon-SP montado na Estação Tamanduateí, em São
-  Paulo, em março de 2025
+imagem: "/imagens/textos/qp-acervo-16-cueva-vota-tema-1396-stj-consumi.jpg"
+credito_imagem: "Ilustração: Quem Pauta, com auxílio de IA (ChatGPT)"
+descricao_imagem: "Gravura: Fone com microfone sobre uma encomenda."
 editoria: Análise
 poder: Judiciário
 data: 2026-12-17T09:00

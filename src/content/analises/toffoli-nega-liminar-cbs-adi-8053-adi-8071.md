@@ -8,11 +8,9 @@ resumo: >-
   ADIs 8053 e 8071, que pediam o adiamento da cobrança da CBS. A cobrança segue
   prevista para 1º de janeiro de 2027, e a decisão ainda será submetida ao
   Plenário.
-imagem: /imagens/textos/toffoli-sessao-plenaria-stf.jpg
-credito_imagem: "Foto: Rosinei Coutinho/STF"
-descricao_imagem: >-
-  Ministro Dias Toffoli, de toga, fala ao microfone durante sessão plenária do
-  Supremo Tribunal Federal
+imagem: "/imagens/textos/qp-acervo-46-toffoli-nega-liminar-cbs-adi-805.jpg"
+credito_imagem: "Ilustração: Quem Pauta, com auxílio de IA (ChatGPT)"
+descricao_imagem: "Gravura: Recibo de compras e moeda com sinal de porcentagem."
 editoria: Análise
 poder: Judiciário
 data: 2026-12-16T12:10

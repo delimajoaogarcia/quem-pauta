@@ -8,11 +8,9 @@ resumo: >-
   desconto terá de indicar a fonte do dinheiro e pôr a despesa no orçamento, sem
   repassar o custo aos demais passageiros; o Executivo vetou por entender que a
   regra cria despesa sem fonte e pode inviabilizar gratuidades em vigor.
-imagem: /imagens/textos/onibus-tarifa-sao-paulo-20260106.jpg
-credito_imagem: "Foto: Paulo Pinto/Agência Brasil"
-descricao_imagem: >-
-  Porta de um ônibus em São Paulo com adesivo que informa a tarifa de R$ 5,30,
-  em 6 de janeiro de 2026.
+imagem: "/imagens/textos/qp-acervo-15-congresso-pauta-veto-30-2026-gra.jpg"
+credito_imagem: "Ilustração: Quem Pauta, com auxílio de IA (ChatGPT)"
+descricao_imagem: "Gravura: Ônibus urbano e cartão de transporte."
 editoria: Análise
 poder: Legislativo
 data: 2026-12-17T07:50

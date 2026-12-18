@@ -9,13 +9,9 @@ resumo: >-
   A aplicação provisória, já autorizada pelo Conselho da União Europeia, depende
   de os dois lados notificarem que concluíram seus procedimentos internos. A
   entrada em vigor plena depende do Parlamento Europeu.
-imagem: /imagens/textos/india-ue-assinatura-bruxelas-20261216.jpg
-credito_imagem: "Foto: Xavier Lejeune/Comissão Europeia. © União Europeia, 2026"
-descricao_imagem: >-
-  O ministro do Comércio da Índia, Piyush Goyal, à esquerda, e o comissário
-  europeu de Comércio, Maroš Šefčovič, sentados lado a lado a uma mesa azul, com
-  canetas na mão e pastas de documentos abertas, na sede da Comissão Europeia,
-  em Bruxelas, em 16 de dezembro de 2026
+imagem: "/imagens/textos/qp-acervo-71-india-e-uniao-europeia-assinam-a.jpg"
+credito_imagem: "Ilustração: Quem Pauta, com auxílio de IA (ChatGPT)"
+descricao_imagem: "Gravura: Navio porta-contêineres e guindaste."
 editoria: Análise
 regiao: Multilateral
 data: 2026-12-17T08:30

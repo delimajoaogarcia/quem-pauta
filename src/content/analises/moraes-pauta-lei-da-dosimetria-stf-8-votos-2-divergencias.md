@@ -8,11 +8,9 @@ resumo: >-
   pautado pelo relator, Alexandre de Moraes, com oito votos pela validade da
   lei. Fachin e Fux divergiram, e o resultado ainda não tinha sido proclamado no
   andamento do processo na manhã de 16 de dezembro.
-imagem: /imagens/textos/atos-8-de-janeiro-congresso.jpg
-credito_imagem: "Foto: Marcelo Camargo/Agência Brasil"
-descricao_imagem: >-
-  Manifestantes diante do Congresso Nacional, em Brasília, durante a invasão das
-  sedes dos três Poderes, em 8 de janeiro de 2023
+imagem: "/imagens/textos/qp-acervo-38-moraes-pauta-lei-da-dosimetria-s.jpg"
+credito_imagem: "Ilustração: Quem Pauta, com auxílio de IA (ChatGPT)"
+descricao_imagem: "Gravura: Balança e ampulheta."
 editoria: Análise
 poder: Judiciário
 data: 2026-12-16T12:00

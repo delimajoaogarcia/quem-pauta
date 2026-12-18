@@ -5,9 +5,9 @@ resumo: >-
   O presidente do STF, Edson Fachin, remarcou de 16 para 17 de dezembro de 2026
   o julgamento da ADI 5911, sobre as condições para laqueadura e vasectomia. O
   pedido de destaque de Flávio Dino levou o caso ao plenário presencial.
-imagem: /imagens/textos/sus-unidade-saude.jpg
-credito_imagem: "Foto: Marcello Casal Jr./Agência Brasil"
-descricao_imagem: Placa do Sistema Único de Saúde (SUS) em unidade de atendimento
+imagem: "/imagens/textos/qp-acervo-22-fachin-remarca-adi-5911-laqueadu.jpg"
+credito_imagem: "Ilustração: Quem Pauta, com auxílio de IA (ChatGPT)"
+descricao_imagem: "Gravura: Formulários médicos, caneta e estetoscópio."
 editoria: Análise
 poder: Judiciário
 data: 2026-12-17T09:05

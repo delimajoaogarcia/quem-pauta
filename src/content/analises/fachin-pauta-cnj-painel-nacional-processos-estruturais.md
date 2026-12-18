@@ -5,9 +5,9 @@ resumo: >-
   O CNJ tem na pauta de 15 de dezembro uma proposta para acompanhar processos
   que exigem mudanças em políticas públicas e serviços. O relator é o
   conselheiro Ilan Presser. A sessão começa às 10h.
-imagem: /imagens/textos/cnj-fachada.jpg
-credito_imagem: "Foto: Rafa Neddermeyer/Agência Brasil"
-descricao_imagem: Prédio do Conselho Nacional de Justiça, em Brasília
+imagem: "/imagens/textos/qp-acervo-21-fachin-pauta-cnj-painel-nacional.jpg"
+credito_imagem: "Ilustração: Quem Pauta, com auxílio de IA (ChatGPT)"
+descricao_imagem: "Gravura: Monitor com fluxograma."
 editoria: Análise
 poder: Judiciário
 data: 2026-12-15T09:30

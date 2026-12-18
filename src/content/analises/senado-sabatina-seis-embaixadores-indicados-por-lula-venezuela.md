@@ -8,11 +8,9 @@ resumo: >-
   seis embaixadores indicados por Lula, entre eles o da Venezuela. O indicado
   para Caracas, Guilherme Patriota, teve outra indicação rejeitada pelo Plenário
   do Senado em 2015.
-imagem: /imagens/textos/cre-nelsinho-trad.jpg
-credito_imagem: "Foto: Edilson Rodrigues/Agência Senado"
-descricao_imagem: >-
-  O senador Nelsinho Trad (PSD-MS), presidente da Comissão de Relações
-  Exteriores, conduz reunião da comissão
+imagem: "/imagens/textos/qp-acervo-43-senado-sabatina-seis-embaixadore.jpg"
+credito_imagem: "Ilustração: Quem Pauta, com auxílio de IA (ChatGPT)"
+descricao_imagem: "Gravura: Microfones diante de um globo terrestre."
 editoria: Análise
 poder: Legislativo
 data: 2026-12-14T09:40

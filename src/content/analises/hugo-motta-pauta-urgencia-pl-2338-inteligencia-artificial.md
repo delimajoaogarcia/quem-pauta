@@ -9,11 +9,9 @@ resumo: >-
   pedido de urgência foi apresentado na véspera por Rodrigo Gambale, e a
   comissão especial criada em 2025 para analisar o projeto ainda não votou
   parecer.
-imagem: /imagens/textos/camara-comissao-ia-luisa-canziani-20250520.jpg
-credito_imagem: "Foto: Vinicius Loures/Câmara dos Deputados"
-descricao_imagem: >-
-  A deputada Luisa Canziani fala ao microfone na instalação da Comissão Especial
-  sobre Inteligência Artificial da Câmara, em 20 de maio de 2025.
+imagem: "/imagens/textos/qp-acervo-27-hugo-motta-pauta-urgencia-pl-233.jpg"
+credito_imagem: "Ilustração: Quem Pauta, com auxílio de IA (ChatGPT)"
+descricao_imagem: "Gravura: Processador e circuitos eletrônicos."
 editoria: Análise
 poder: Legislativo
 data: 2026-12-16T09:10

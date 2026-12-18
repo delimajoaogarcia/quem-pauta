@@ -7,11 +7,9 @@ resumo: >-
   manhã do dia 16, a página da proposta ainda a registrava à espera de inclusão
   na Ordem do Dia; o texto aprovado na comissão fixa mandatos de cinco anos e
   unifica as eleições a partir de 2034, segundo a Agência Senado.
-imagem: /imagens/textos/senado-davi-alcolumbre-plenario-20261215.jpg
-credito_imagem: "Foto: Carlos Moura/Agência Senado"
-descricao_imagem: >-
-  Davi Alcolumbre, presidente do Senado, aponta para o Plenário, sentado à Mesa,
-  durante a sessão deliberativa de 15 de dezembro de 2026.
+imagem: "/imagens/textos/qp-acervo-17-davi-alcolumbre-pec-12-2022-fim.jpg"
+credito_imagem: "Ilustração: Quem Pauta, com auxílio de IA (ChatGPT)"
+descricao_imagem: "Gravura: Cédula de votação na abertura de uma urna."
 editoria: Análise
 poder: Legislativo
 data: 2026-12-16T12:00

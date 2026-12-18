@@ -8,11 +8,9 @@ resumo: >-
   Minas–Rio, marcado para 17 de dezembro na B3. A oferta cobre o lote de 625,9
   km. O vencedor poderá assumir também os 107 km até Angra dos Reis, trecho que
   ficou sem proposta.
-imagem: /imagens/textos/ferrovia-trilhos-minfra.jpg
-credito_imagem: "Foto: Ricardo Botelho/MInfra (via Agência Câmara)"
-descricao_imagem: >-
-  Trilhos de ferrovia vistos de perto, com vagões de carga parados na linha ao
-  lado
+imagem: "/imagens/textos/qp-acervo-04-antt-leiloa-corredor-ferroviario.jpg"
+credito_imagem: "Ilustração: Quem Pauta, com auxílio de IA (ChatGPT)"
+descricao_imagem: "Gravura: Trem de carga em uma curva da ferrovia."
 editoria: Análise
 poder: Executivo
 data: 2026-12-17T09:00

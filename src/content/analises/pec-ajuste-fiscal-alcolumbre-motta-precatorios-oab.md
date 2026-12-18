@@ -58,9 +58,9 @@ fontes:
       proposta será promulgada hoje", 11 de dezembro de 2026
     url: https://www.camara.leg.br/noticias/1328732-camara-aprova-pec-do-ajuste-fiscal-em-segundo-turno-proposta-sera-promulgada-hoje
 rascunho: false
-imagem: /imagens/textos/promulgacao-ec-ajuste-fiscal.jpg
-credito_imagem: 'Foto: Waldemir Barreto/Agência Senado'
-descricao_imagem: 'Parlamentares exibem a emenda constitucional do ajuste fiscal na sessão de promulgação no Congresso'
+imagem: "/imagens/textos/qp-acervo-40-pec-ajuste-fiscal-alcolumbre-mot.jpg"
+credito_imagem: "Ilustração: Quem Pauta, com auxílio de IA (ChatGPT)"
+descricao_imagem: "Gravura: Maços de cédulas e pilhas de moedas."
 ---
 A proposta de emenda à Constituição (PEC) 26/2026, a "PEC do ajuste fiscal", foi apresentada no Senado em 8 de dezembro de 2026 e aprovada pela Câmara em 11 de dezembro. Ela muda o pagamento de **precatórios**, as dívidas do poder público reconhecidas em decisão judicial definitiva. O Conselho Federal da Ordem dos Advogados do Brasil (OAB) contestou essa parte.
 

@@ -6,11 +6,9 @@ resumo: >-
   conjunta da LOA de 2027, cinco meses depois do marco de devolução para sanção.
   A lei que deveria orientar o Orçamento vai a voto com ele quase pronto, e o
   relatório final do Orçamento ainda dependia da comissão na manhã da sessão.
-imagem: /imagens/textos/cmo-ldo-2027.jpg
-credito_imagem: "Foto: Ton Molina/Agência Senado"
-descricao_imagem: >-
-  Reunião da Comissão Mista de Orçamento que aprovou o relatório da LDO de 2027,
-  em 9 de dezembro de 2026
+imagem: "/imagens/textos/qp-acervo-11-congresso-pauta-ldo-2027-cinco-m.jpg"
+credito_imagem: "Ilustração: Quem Pauta, com auxílio de IA (ChatGPT)"
+descricao_imagem: "Gravura: Pasta de documentos e relógio."
 editoria: Análise
 poder: Legislativo
 data: 2026-12-17T09:15
