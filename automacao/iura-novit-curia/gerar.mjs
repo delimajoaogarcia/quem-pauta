@@ -321,7 +321,8 @@ async function ilustrar(arquivo) {
     const autor = (textoPlanoHtml(m.Artist?.value) || textoPlanoHtml(m.Credit?.value) || 'autor não identificado').replace(/\s+from\s+.*$/i, '');
     const credito = `Foto: ${autor} (${m.LicenseShortName.value}), via Wikimedia Commons`;
     const campos = [`imagem: ${JSON.stringify(`/imagens/iura/${nome}`)}`, `descricao_imagem: ${JSON.stringify(escolha.descricao.trim())}`, `credito_imagem: ${JSON.stringify(credito)}`];
-    const novo = md.replace(/^(resumo: .*)$/m, (l) => [l, ...campos].join('\n'));
+    // depois do resumo inteiro, inclusive quando ele vem em bloco dobrado (resumo: >- e linhas recuadas)
+    const novo = md.replace(/^(resumo:.*(?:\n[ \t]+.*)*)$/m, (l) => [l, ...campos].join('\n'));
     const aviso = `IMAGEM (para o revisor): ${foto.descriptionurl}. Conferir se a foto combina com o texto.\n\n`;
     await fs.writeFile(arquivo, novo.replace(/<!--\n/, `<!--\n${aviso}`));
     console.log(`   gravada public/imagens/iura/${nome}`);
