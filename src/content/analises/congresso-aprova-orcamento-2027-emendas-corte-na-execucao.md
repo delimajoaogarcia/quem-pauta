@@ -1,9 +1,11 @@
 ---
-titulo: >-
-  Congresso aprova Orçamento de 2027 com R$ 57,4 bilhões em emendas
+titulo: Congresso aprova Orçamento de 2027 com R$ 57,4 bilhões em emendas
 destaque: Orçamento de 2027
 resumo: >-
-  O projeto aprovado em 17 de dezembro prevê R$ 7,5 trilhões em despesas. O Congresso preservou o valor das emendas. A EC 143 permite que a redução de despesas ocorra por bloqueio de dotações durante a execução de 2027. O texto segue para sanção.
+  O projeto aprovado em 17 de dezembro prevê R$ 7,5 trilhões em despesas. O
+  Congresso preservou o valor das emendas. A EC 143 permite que a redução de
+  despesas ocorra por bloqueio de dotações durante a execução de 2027. O texto
+  segue para sanção.
 imagem: /imagens/textos/sessao-congresso-orcamento-2027.jpg
 credito_imagem: "Foto: Ton Molina/Agência Senado"
 descricao_imagem: >-
@@ -38,7 +40,7 @@ fontes:
       Agência Câmara, Congresso aprova os projetos da LDO e do Orçamento de 2027
       (17 de dezembro de 2026)
     url: https://www.camara.leg.br/noticias/1331308-congresso-aprova-os-projetos-da-ldo-e-do-orcamento-de-2027
-rascunho: true
+rascunho: false
 ---
 O Congresso Nacional aprovou na noite de 17 de dezembro de 2026 o projeto da [Lei Orçamentária Anual](https://quempauta.com.br/glossario/lei-orcamentaria-anual/) (LOA) de 2027, o Orçamento da União, com R$ 7,5 trilhões em despesas. O texto destina R$ 57,4 bilhões às [emendas](https://quempauta.com.br/glossario/emenda-parlamentar/) de deputados, senadores, bancadas e comissões. O relatório preservou o valor integral das emendas. A [Emenda Constitucional](https://quempauta.com.br/glossario/emenda-constitucional/) 143 permite que a redução de despesas ocorra durante a execução do Orçamento de 2027. O projeto vai à [sanção](https://quempauta.com.br/glossario/sancao/).
 
