@@ -42,7 +42,7 @@
 .qp-gaveta .qp-menu a{padding:2px 0}
 .qp-marca .qp-chapeu{margin:10px 0 0}
 /* etiqueta do Poder e filtro */
-.qp-etiqueta .qp-poder{color:var(--accent);text-decoration:none}
+.qp-etiqueta .qp-poder{color:var(--accent-texto);text-decoration:none}
 .qp-etiqueta a.qp-poder:hover{text-decoration:underline}
 .qp-filtro{display:flex;flex-wrap:wrap;gap:8px;margin-top:var(--s5)}
 .qp-filtro a{font:700 12px/1 var(--f-mono);text-transform:uppercase;letter-spacing:.02em;text-decoration:none;padding:9px 12px;border:1.5px solid var(--ink);border-radius:var(--raio)}
@@ -144,7 +144,7 @@ body{overflow-x:clip}
 .qp-card-foto img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
 /* Refinamentos de usabilidade (dez/2026) */
 /* petróleo um pouco mais escuro só para texto pequeno: 5,1:1 sobre o papel (AA); a linha de pauta mantém o tom original */
-:root{--accent-texto:light-dark(#0b7079,var(--qp-petroleo-claro))}
+/* --accent-texto agora vem do kit (quem-pauta.css) */
 .qp-chapeu,.qp-etiqueta .qp-poder{color:var(--accent-texto)}
 .qp-epigrafe .qp-chapeu{color:var(--qp-petroleo-claro)}
 /* área de toque do menu */

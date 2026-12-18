@@ -10,7 +10,7 @@ const FONTES = [
   { name: 'Fraunces', data: fonte('Fraunces-Black.ttf'), weight: 900 as const, style: 'normal' as const },
   { name: 'Mono', data: fonte('JetBrainsMono-Medium.ttf'), weight: 500 as const, style: 'normal' as const },
 ];
-const PAPEL = '#f3efe4', TINTA = '#111111', PETROLEO = '#0e7c86';
+const PAPEL = '#f3efe4', TINTA = '#111111', PETROLEO = '#0e7c86', PETROLEO_TEXTO = '#0b7079';
 
 const el = (type: string, style: Record<string, any>, children?: any) => ({ type, props: { style, children } });
 
@@ -28,7 +28,7 @@ export async function imagemPNG({ chapeu, titulo, destaque }: { chapeu: string; 
   const tamanho = n <= 50 ? 76 : n <= 80 ? 64 : n <= 110 ? 54 : 46;
   const svg = await satori(
     el('div', { width: 1200, height: 630, display: 'flex', flexDirection: 'column', justifyContent: 'space-between', background: PAPEL, padding: '64px 72px', boxSizing: 'border-box' }, [
-      el('div', { display: 'flex', fontFamily: 'Mono', fontSize: 24, letterSpacing: 1, color: PETROLEO, textTransform: 'uppercase' }, chapeu),
+      el('div', { display: 'flex', fontFamily: 'Mono', fontSize: 24, letterSpacing: 1, color: PETROLEO_TEXTO, textTransform: 'uppercase' }, chapeu),
       el('div', { display: 'flex', flexWrap: 'wrap', width: 1056, fontFamily: 'Newsreader', fontSize: tamanho, lineHeight: 1.12, color: TINTA, letterSpacing: -1 },
         palavras(titulo, destaque).map(({ p, d }, i, todas) => {
           const espaco = tamanho * 0.24;
