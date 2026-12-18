@@ -1,13 +1,14 @@
 ---
-titulo: Congresso derruba vetos a reajustes do Judiciário e do MPU; no Senado e no TCU, só parte
+titulo: >-
+  Congresso derruba vetos a reajustes do Judiciário e do MPU; no Senado e no
+  TCU, só parte
 destaque: Congresso derruba vetos
 resumo: >-
-  O Congresso derrubou em 17 de dezembro de 2026 vetos a reajustes de
-  servidores do Judiciário, do MPU, do Senado e do TCU. No Judiciário e no
-  Ministério Público da União, voltam as parcelas de 8% em julho de 2027 e
-  julho de 2028; no Senado e no Tribunal de Contas da União, voltam as tabelas
-  de 2027 em diante, e continua vetado o pagamento com efeito desde o início de
-  2026.
+  O Congresso derrubou em 17 de dezembro de 2026 vetos a reajustes de servidores
+  do Judiciário, do MPU, do Senado e do TCU. No Judiciário e no Ministério
+  Público da União, voltam as parcelas de 8% em julho de 2027 e julho de 2028;
+  no Senado e no Tribunal de Contas da União, voltam as tabelas de 2027 em
+  diante, e continua vetado o pagamento com efeito desde o início de 2026.
 imagem: /imagens/textos/sessao-congresso-vetos-reajustes-servidores.jpg
 credito_imagem: "Foto: Ton Molina/Agência Senado"
 descricao_imagem: >-
@@ -54,7 +55,9 @@ fontes:
     url: https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/L15350.htm
   - nome: Planalto, Lei nº 15.351, de 17 de fevereiro de 2026 (TCU)
     url: https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/L15351.htm
-  - nome: Planalto, Lei Complementar nº 101, de 2000 (Lei de Responsabilidade Fiscal)
+  - nome: >-
+      Planalto, Lei Complementar nº 101, de 2000 (Lei de Responsabilidade
+      Fiscal)
     url: https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp101.htm
   - nome: >-
       Planalto, Lei nº 15.321, de 31 de dezembro de 2025 (Lei de Diretrizes
@@ -66,7 +69,7 @@ fontes:
       Agência Senado, Congresso derruba vetos a reajustes de servidores da
       Justiça, MPU, Senado e TCU (17 de dezembro de 2026)
     url: https://www12.senado.leg.br/noticias/materias/2026/12/17/congresso-derruba-vetos-a-reajustes-de-servidores-da-justica-mpu-senado-e-tcu
-rascunho: true
+rascunho: false
 ---
 O Congresso Nacional rejeitou, na [sessão conjunta](https://quempauta.com.br/glossario/sessao-conjunta/) de 17 de dezembro de 2026, [vetos](https://quempauta.com.br/glossario/veto/) presidenciais a reajustes de servidores de quatro órgãos. Nos vetos do Judiciário e do Ministério Público da União (MPU), caiu tudo o que estava vetado. Nos do Senado e do Tribunal de Contas da União (TCU), o Congresso derrubou a parte que vale de 2027 em diante e manteve o veto ao pagamento com efeito desde o início de 2026.
 
