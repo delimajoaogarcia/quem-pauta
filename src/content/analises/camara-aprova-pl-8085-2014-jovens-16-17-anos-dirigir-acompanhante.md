@@ -1,13 +1,14 @@
 ---
 titulo: >-
-  Câmara aprova projeto que permite a jovens de 16 e 17 anos dirigir com acompanhante
+  Câmara aprova projeto que permite a jovens de 16 e 17 anos dirigir com
+  acompanhante
 destaque: Câmara aprova
 resumo: >-
   A Câmara aprovou em 16 de dezembro de 2026 o PL 8085/2014, que muda o Código
-  de Trânsito e permite a jovens de 16 e 17 anos dirigir carro com
-  acompanhante. A permissão vale só em área urbana, das 5h às 23h59, ao lado
-  de um adulto habilitado há dois anos; nada muda até o Senado votar as
-  alterações e o texto ser sancionado.
+  de Trânsito e permite a jovens de 16 e 17 anos dirigir carro com acompanhante.
+  A permissão vale só em área urbana, das 5h às 23h59, ao lado de um adulto
+  habilitado há dois anos; nada muda até o Senado votar as alterações e o texto
+  ser sancionado.
 imagem: /imagens/textos/plenario-camara-hugo-motta-20261216.jpg
 credito_imagem: "Foto: Kayo Magalhães/Câmara dos Deputados"
 descricao_imagem: >-
@@ -49,9 +50,11 @@ fontes:
       Ministério dos Transportes, Por unanimidade, Contran aprova resolução que
       democratiza acesso à CNH (1º de dezembro de 2025)
     url: https://www.gov.br/transportes/pt-br/assuntos/noticias/2025/12/por-unanimidade-contran-aprova-resolucao-que-democratiza-acesso-a-cnh-entenda-o-que-muda
-  - nome: Ministério dos Transportes, Resolução Contran nº 1.020, de 1º de dezembro de 2025 (PDF)
+  - nome: >-
+      Ministério dos Transportes, Resolução Contran nº 1.020, de 1º de dezembro
+      de 2025 (PDF)
     url: https://www.gov.br/transportes/pt-br/assuntos/transito/conteudo-contran/resolucoes/Resolucao10202025.pdf/@@display-file/file
-rascunho: true
+rascunho: false
 ---
 O Plenário da Câmara dos Deputados aprovou em 16 de dezembro de 2026 um [substitutivo](https://quempauta.com.br/glossario/substitutivo/) ao Projeto de Lei 8.085/2014, que reformula o Código de Trânsito Brasileiro. O ponto mais disputado baixa de 18 para 16 anos a idade mínima para dirigir automóvel, com restrições de lugar, de horário e de companhia. Nada muda por enquanto: o projeto veio do Senado, foi alterado e volta para lá.
 
