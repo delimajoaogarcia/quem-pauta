@@ -6,9 +6,9 @@ resumo: >-
   Congresso preservou o valor das emendas. A EC 143 permite que a redução de
   despesas ocorra por bloqueio de dotações durante a execução de 2027. O texto
   segue para sanção.
-imagem: "/imagens/textos/qp-1812-orcamento.jpg"
+imagem: "/imagens/textos/qp-1812-congresso-orcamento.jpg"
 credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
-descricao_imagem: "Gravura: Livro de contas aberto ao lado de uma calculadora."
+descricao_imagem: "Gravura: Livro de contas aberto diante do Congresso Nacional, em Brasília."
 editoria: Análise
 poder: Legislativo
 data: 2026-12-18T11:40
