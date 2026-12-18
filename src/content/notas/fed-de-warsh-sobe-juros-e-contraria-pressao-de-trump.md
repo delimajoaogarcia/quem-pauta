@@ -51,9 +51,9 @@ fontes:
       persistent inflation (10 de dezembro de 2026)
     url: https://www.globaltimes.cn/page/202612/1375967.shtml
 rascunho: false
-imagem: /imagens/textos/federal-reserve-eccles.jpg
-credito_imagem: 'Foto: Federal Reserve (domínio público)'
-descricao_imagem: 'Edifício Marriner S. Eccles, sede do Federal Reserve, em Washington'
+imagem: "/imagens/textos/qp-acervo-70-fed-de-warsh-sobe-juros-e-contra.jpg"
+credito_imagem: "Ilustração: Quem Pauta, com auxílio de IA (ChatGPT)"
+descricao_imagem: "Gravura: Moedas ao lado de um gráfico de colunas crescentes."
 ---
 ## Quem pautou
 

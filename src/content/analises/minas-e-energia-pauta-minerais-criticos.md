@@ -4,12 +4,9 @@ destaque: Minas e Energia
 resumo: >-
   A pasta vai coordenar o comitê que escolhe os projetos prioritários. A Casa
   Civil segue à frente do colegiado que define os critérios para essa escolha.
-imagem: /imagens/textos/senado-minerais-criticos-ci-20260527.jpg
-credito_imagem: "Foto: Carlos Moura/Agência Senado"
-descricao_imagem: >-
-  Ana Paula Lima Vieira Bittencourt, do Ministério de Minas e Energia, à
-  esquerda, em audiência sobre minerais críticos na Comissão de Infraestrutura
-  do Senado em 27 de maio de 2026.
+imagem: "/imagens/textos/qp-acervo-34-minas-e-energia-pauta-minerais-c.jpg"
+credito_imagem: "Ilustração: Quem Pauta, com auxílio de IA (ChatGPT)"
+descricao_imagem: "Gravura: Cristais e martelo de geólogo."
 editoria: Análise
 poder: Executivo
 data: 2026-12-15T10:20

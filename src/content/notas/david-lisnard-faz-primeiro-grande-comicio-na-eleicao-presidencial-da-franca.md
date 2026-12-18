@@ -9,9 +9,9 @@ resumo: >-
   público em quase 15 mil pessoas, segundo a AFP, e a média de pesquisas da
   franceinfo o põe em terceiro lugar, atrás de Marine Le Pen e de Jean-Luc
   Mélenchon.
-imagem: /imagens/textos/eliseu-bandeiras.jpg
-credito_imagem: "Foto: Giorgi Abdaladze/Wikimedia Commons (CC BY-SA 4.0)"
-descricao_imagem: Bandeiras da França e da União Europeia na fachada do Palácio do Eliseu, sede da Presidência francesa, em Paris
+imagem: "/imagens/textos/qp-acervo-68-david-lisnard-faz-primeiro-grand.jpg"
+credito_imagem: "Ilustração: Quem Pauta, com auxílio de IA (ChatGPT)"
+descricao_imagem: "Gravura: Púlpito com microfones e Torre Eiffel ao fundo."
 editoria: Análise
 regiao: Europa
 data: 2026-12-13T11:00

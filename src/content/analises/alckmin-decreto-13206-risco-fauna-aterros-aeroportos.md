@@ -8,11 +8,9 @@ resumo: >-
   proíbe novos aterros a até 5 ou 10 km de aeroportos, conforme o porte. O
   decreto regulamenta uma lei de 2012 sobre o risco de colisão entre aviões e
   animais e depende de prefeituras e órgãos ambientais para ser aplicado.
-imagem: /imagens/textos/aeroporto-santos-dumont-embarque.jpg
-credito_imagem: "Foto: Fernando Frazão/Agência Brasil"
-descricao_imagem: >-
-  Passageiros com malas na calçada do terminal de embarque do Aeroporto Santos
-  Dumont, no Rio de Janeiro
+imagem: "/imagens/textos/qp-acervo-01-alckmin-decreto-13206-risco-faun.jpg"
+credito_imagem: "Ilustração: Quem Pauta, com auxílio de IA (ChatGPT)"
+descricao_imagem: "Gravura: Avião em voo sobre duas aves."
 editoria: Análise
 poder: Executivo
 data: 2026-12-16T10:45

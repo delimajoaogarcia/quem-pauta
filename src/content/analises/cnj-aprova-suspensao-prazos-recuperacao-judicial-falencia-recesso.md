@@ -9,9 +9,9 @@ resumo: >-
   prazos processuais de recuperações judiciais e falências. Os prazos materiais
   seguem correndo. A publicação do novo texto ainda aguardava confirmação na
   manhã de 17 de dezembro.
-imagem: /imagens/textos/cnj-fachada.jpg
-credito_imagem: "Foto: Rafa Neddermeyer/Agência Brasil"
-descricao_imagem: Prédio do Conselho Nacional de Justiça, em Brasília
+imagem: "/imagens/textos/qp-acervo-09-cnj-aprova-suspensao-prazos-recu.jpg"
+credito_imagem: "Ilustração: Quem Pauta, com auxílio de IA (ChatGPT)"
+descricao_imagem: "Gravura: Calendário de mesa e ampulheta."
 editoria: Análise
 poder: Judiciário
 data: 2026-12-17T09:10

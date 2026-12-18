@@ -6,11 +6,9 @@ resumo: >-
   negociação com os Estados Unidos. Para enfrentar os riscos da inteligência
   artificial, quer reunir os governos em um conselho inspirado no que presidiu
   após a crise financeira de 2008.
-imagem: /imagens/carney-trump-salao-oval-2025.jpg
-credito_imagem: Daniel Torok/Casa Branca, via Wikimedia Commons. Arquivo de 6 de maio de 2025.
-descricao_imagem: >-
-  Mark Carney, à esquerda, e Donald Trump, à direita, sorriem sentados diante da
-  lareira do Salão Oval da Casa Branca, em Washington, em 6 de maio de 2025.
+imagem: "/imagens/textos/qp-acervo-62-carney-descarta-acordo-ruim-com.jpg"
+credito_imagem: "Ilustração: Quem Pauta, com auxílio de IA (ChatGPT)"
+descricao_imagem: "Gravura: Folha de bordo e navio cargueiro."
 editoria: Análise
 regiao: América do Norte e Central
 data: 2026-12-15T19:30

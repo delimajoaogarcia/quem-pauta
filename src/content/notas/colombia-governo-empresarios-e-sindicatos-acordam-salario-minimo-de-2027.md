@@ -8,11 +8,9 @@ resumo: >-
   15 de dezembro de 2026 um aumento de 10,10% no salário mínimo de 2027. É o
   primeiro acordo desde dezembro de 2022, segundo o jornal La República, e a
   CUT, uma das centrais sindicais, ficou de fora.
-imagem: /imagens/textos/bogota-casa-de-narino.jpg
-credito_imagem: "Foto: Miguel Olaya/Wikimedia Commons (CC BY-SA 2.0)"
-descricao_imagem: >-
-  Casa de Nariño, sede da Presidência da Colômbia, em Bogotá, vista do alto, com
-  a bandeira colombiana hasteada à frente
+imagem: "/imagens/textos/qp-acervo-64-colombia-governo-empresarios-e-s.jpg"
+credito_imagem: "Ilustração: Quem Pauta, com auxílio de IA (ChatGPT)"
+descricao_imagem: "Gravura: Envelope de pagamento e moedas."
 editoria: Análise
 regiao: América do Sul
 data: 2026-12-16T11:50

@@ -6,11 +6,9 @@ resumo: >-
   LDO e o Orçamento de 2027 e 36 vetos. É a terceira data anunciada para a LDO
   em uma semana, e o relatório final do Orçamento ainda não tinha sido votado na
   comissão em 14 de dezembro.
-imagem: /imagens/textos/cmo-ldo-2027.jpg
-credito_imagem: "Foto: Ton Molina/Agência Senado"
-descricao_imagem: >-
-  Reunião da Comissão Mista de Orçamento que aprovou o relatório da LDO de 2027,
-  em 9 de dezembro de 2026
+imagem: "/imagens/textos/qp-acervo-13-congresso-pauta-ldo-orcamento-20.jpg"
+credito_imagem: "Ilustração: Quem Pauta, com auxílio de IA (ChatGPT)"
+descricao_imagem: "Gravura: Dois volumes encadernados e campainha de mesa."
 editoria: Análise
 poder: Legislativo
 data: 2026-12-14T10:00

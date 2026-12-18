@@ -8,9 +8,9 @@ resumo: >-
   reduz de 43,79% para 41,68% a fatia das loterias destinada a prêmios. A
   diferença vai para entidades esportivas e para a Embratur; a medida já vale e
   depende do Congresso para virar lei.
-imagem: /imagens/textos/loterias-mega-sena.jpg
-credito_imagem: "Foto: Rafa Neddermeyer/Agência Brasil"
-descricao_imagem: Volantes da Mega-Sena preenchidos para apostas em casa lotérica
+imagem: "/imagens/textos/qp-acervo-32-lula-edita-mp-1407-loterias-espo.jpg"
+credito_imagem: "Ilustração: Quem Pauta, com auxílio de IA (ChatGPT)"
+descricao_imagem: "Gravura: Bolas de sorteio ao lado de uma bola de futebol."
 editoria: Análise
 poder: Executivo
 data: 2026-12-14T10:30

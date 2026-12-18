@@ -8,9 +8,9 @@ resumo: >-
   consulta aos dados do SUS, que substitui o TabNet aos poucos. Internações de
   2008 em diante já estão na versão nova; produção ambulatorial, nascimentos e
   mortalidade ainda apareciam sem o selo de migração em 17 de dezembro.
-imagem: "https://upload.wikimedia.org/wikipedia/commons/f/f4/Esplanada_dos_Minist%C3%A9rios_-_50494031418.jpg"
-credito_imagem: "Foto: Roque de Sá/Agência Senado, via Wikimedia Commons (CC BY 2.0 — https://creativecommons.org/licenses/by/2.0/)"
-descricao_imagem: Fachada do Ministério da Saúde no bloco G da Esplanada dos Ministérios, em Brasília
+imagem: "/imagens/textos/qp-acervo-35-ministerio-da-saude-lanca-tabnet.jpg"
+credito_imagem: "Ilustração: Quem Pauta, com auxílio de IA (ChatGPT)"
+descricao_imagem: "Gravura: Tela com cruz médica e gráfico."
 editoria: Explica
 poder: Executivo
 data: 2026-12-17T09:20

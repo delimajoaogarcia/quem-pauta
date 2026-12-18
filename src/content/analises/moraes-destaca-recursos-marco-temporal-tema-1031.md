@@ -8,11 +8,9 @@ resumo: >-
   15 recursos do marco temporal (Tema 1.031) que o STF julgava em sessão
   virtual. Com isso o caso sai do sistema eletrônico e passa a depender de uma
   data no plenário presencial, ainda não marcada.
-imagem: /imagens/textos/indigenas-stf-marco-temporal.jpg
-credito_imagem: "Foto: Rafa Neddermeyer/Agência Brasil"
-descricao_imagem: >-
-  Indígena em ato contra a Lei do Marco Temporal em frente ao Supremo Tribunal
-  Federal, em Brasília, em 20 de março de 2024
+imagem: "/imagens/textos/qp-acervo-36-moraes-destaca-recursos-marco-te.jpg"
+credito_imagem: "Ilustração: Quem Pauta, com auxílio de IA (ChatGPT)"
+descricao_imagem: "Gravura: Rio sinuoso em meio à floresta."
 editoria: Análise
 poder: Judiciário
 data: 2026-12-14T11:30

@@ -7,11 +7,9 @@ resumo: >-
   projeto fixa 35 anos para oficiais e praças e 40 para oficiais médicos, de
   saúde ou de outras especializações; o governo vetou por entender que o teto
   único fere a autonomia dos estados, que hoje definem o limite.
-imagem: /imagens/textos/policia-militar-df-20150527.jpg
-credito_imagem: "Foto: Marcos Oliveira/Agência Senado"
-descricao_imagem: >-
-  Policiais militares do Distrito Federal em fila, de capacete branco e com
-  escudos transparentes, em Brasília, em maio de 2015.
+imagem: "/imagens/textos/qp-acervo-14-congresso-pauta-veto-1-2026-idad.jpg"
+credito_imagem: "Ilustração: Quem Pauta, com auxílio de IA (ChatGPT)"
+descricao_imagem: "Gravura: Capacete de bombeiro diante de um quartel."
 editoria: Análise
 poder: Legislativo
 data: 2026-12-17T07:55

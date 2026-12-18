@@ -8,9 +8,9 @@ resumo: >-
   de Cos presidente do Banco Central Europeu (BCE), no lugar de Christine
   Lagarde. Ele assume em 8 de fevereiro de 2027, depois de consultas ao
   Parlamento Europeu e ao próprio BCE.
-imagem: "https://upload.wikimedia.org/wikipedia/commons/e/e5/Pablo_Hernandez_de_Cos_-_official_portrait_2025.jpg"
-credito_imagem: "Foto: Chospo/Wikimedia Commons (CC0 1.0)"
-descricao_imagem: Retrato de Pablo Hernández de Cos em 2025
+imagem: "/imagens/textos/qp-acervo-66-conselho-europeu-nomeia-pablo-he.jpg"
+credito_imagem: "Ilustração: Quem Pauta, com auxílio de IA (ChatGPT)"
+descricao_imagem: "Gravura: Moeda de euro diante de um banco."
 editoria: Explica
 regiao: Europa
 data: 2026-12-17T08:30

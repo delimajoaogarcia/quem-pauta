@@ -6,9 +6,9 @@ resumo: >-
   julgamento presencial da ADI 5911, sobre as condições para laqueadura e
   vasectomia. Cinco ministros já votaram para que baste ter 18 anos e capacidade
   civil plena, e três para manter os critérios de idade ou número de filhos.
-imagem: /imagens/textos/sus-unidade-saude.jpg
-credito_imagem: "Foto: Marcello Casal Jr./Agência Brasil"
-descricao_imagem: Placa do Sistema Único de Saúde (SUS) em unidade de atendimento
+imagem: "/imagens/textos/qp-acervo-20-fachin-pauta-adi-5911-laqueadura.jpg"
+credito_imagem: "Ilustração: Quem Pauta, com auxílio de IA (ChatGPT)"
+descricao_imagem: "Gravura: Estetoscópio e calendário de mesa."
 editoria: Análise
 poder: Judiciário
 data: 2026-12-14T11:10

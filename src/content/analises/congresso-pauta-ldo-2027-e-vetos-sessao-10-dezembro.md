@@ -47,9 +47,9 @@ fontes:
   - nome: Agência Senado, sancionado reajuste para o Ministério Público da União
     url: https://www12.senado.leg.br/noticias/materias/2026/04/06/sancionado-reajuste-para-o-ministerio-publico-da-uniao
 rascunho: false
-imagem: /imagens/textos/plenario-camara-sessao.jpg
-credito_imagem: 'Foto: Lula Marques/Agência Brasil'
-descricao_imagem: 'Plenário da Câmara dos Deputados, onde também se reúnem as sessões do Congresso Nacional, em 3 de dezembro de 2026'
+imagem: "/imagens/textos/qp-acervo-12-congresso-pauta-ldo-2027-e-vetos.jpg"
+credito_imagem: "Ilustração: Quem Pauta, com auxílio de IA (ChatGPT)"
+descricao_imagem: "Gravura: Caneta sobre a pauta de uma sessão legislativa."
 ---
 ## Quem pautou
 

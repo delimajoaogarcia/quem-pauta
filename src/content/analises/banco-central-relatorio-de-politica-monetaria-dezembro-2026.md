@@ -8,9 +8,9 @@ resumo: >-
   cortou de 1,4% para 0,7% a do PIB no Relatório de Política Monetária de
   dezembro. Em três meses, o banco passou a prever preços mais altos e
   crescimento menor, com a Selic parada em 13,75% ao ano.
-imagem: /imagens/textos/banco-central-logo.jpg
-credito_imagem: "Foto: Marcello Casal Jr./Agência Brasil"
-descricao_imagem: Símbolo do Banco Central na fachada da sede em Brasília
+imagem: "/imagens/textos/qp-acervo-06-banco-central-relatorio-de-polit.jpg"
+credito_imagem: "Ilustração: Quem Pauta, com auxílio de IA (ChatGPT)"
+descricao_imagem: "Gravura: Cesta de alimentos com etiqueta de preço."
 editoria: Explica
 poder: Executivo
 data: 2026-12-17T09:40

@@ -10,11 +10,9 @@ resumo: >-
   municípios sem fundo de cultura continuam a receber em 2027 a parcela apurada
   até 2026; a exigência do fundo passa a valer para o que for apurado de 2027 em
   diante.
-imagem: /imagens/textos/margareth-menezes-bom-dia-ministra.jpg
-credito_imagem: "Foto: Rafa Neddermeyer/Agência Brasil"
-descricao_imagem: >-
-  A ministra da Cultura, Margareth Menezes, durante entrevista ao programa Bom
-  Dia, Ministra, nos estúdios da EBC, em abril de 2024
+imagem: "/imagens/textos/qp-acervo-02-alckmin-decreto-13207-aldir-blan.jpg"
+credito_imagem: "Ilustração: Quem Pauta, com auxílio de IA (ChatGPT)"
+descricao_imagem: "Gravura: Máscaras de teatro e pincel."
 editoria: Análise
 poder: Executivo
 data: 2026-12-16T10:50

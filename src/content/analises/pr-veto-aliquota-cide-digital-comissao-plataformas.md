@@ -5,11 +5,9 @@ resumo: >-
   O presidente da República tem até 4 de janeiro para decidir sobre o projeto. O
   texto permite ao Executivo reduzir a alíquota depois da sanção. Quanto
   incidiria sobre uma venda de R$ 100?
-imagem: /imagens/textos/senado-pl-6155-renan-filho.jpg
-credito_imagem: "Foto: Ton Molina/Agência Senado"
-descricao_imagem: >-
-  O senador Renan Filho, relator do PL 6.155, na tribuna do Senado em 10 de
-  dezembro de 2026, com o projeto no painel.
+imagem: "/imagens/textos/qp-acervo-41-pr-veto-aliquota-cide-digital-co.jpg"
+credito_imagem: "Ilustração: Quem Pauta, com auxílio de IA (ChatGPT)"
+descricao_imagem: "Gravura: Celular com carrinho de compras na tela."
 editoria: Explica
 poder: Executivo
 data: 2026-12-15T10:30

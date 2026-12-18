@@ -10,11 +10,9 @@ resumo: >-
   Coutinho, líder do Republicanos, o fundo hoje disputa com a Justiça Eleitoral
   o mesmo limite de gastos; o pedido de urgência já esteve na pauta de nove
   sessões sem ser votado.
-imagem: /imagens/textos/camara-plenario-sessao-20261215.jpg
-credito_imagem: "Foto: Thiago Cristino/Câmara dos Deputados"
-descricao_imagem: >-
-  Vista do alto do Plenário da Câmara dos Deputados, com deputados em pé entre
-  as bancadas e a Mesa ao fundo, na sessão de 15 de dezembro de 2026.
+imagem: "/imagens/textos/qp-acervo-28-hugo-motta-pauta-urgencia-pl-606.jpg"
+credito_imagem: "Ilustração: Quem Pauta, com auxílio de IA (ChatGPT)"
+descricao_imagem: "Gravura: Urna e livro de contas."
 editoria: Análise
 poder: Legislativo
 data: 2026-12-16T09:20

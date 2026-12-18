@@ -6,11 +6,9 @@ resumo: >-
   contra regras que permitem restringir mulheres na Aeronáutica. A sessão vai de
   11 a 18 de dezembro de 2026; o caso tinha sido retirado de pauta duas vezes no
   ano, e os votos ainda não são públicos.
-imagem: /imagens/militares-mulheres-aeronautica.jpg
-credito_imagem: "Foto: FAB/Divulgação"
-descricao_imagem: >-
-  Mulheres militares da Aeronáutica, de uniforme branco, perfiladas com espadas
-  em cerimônia
+imagem: "/imagens/textos/qp-acervo-39-nunes-marques-pauta-adi-7500-mul.jpg"
+credito_imagem: "Ilustração: Quem Pauta, com auxílio de IA (ChatGPT)"
+descricao_imagem: "Gravura: Capacete com óculos de aviador e avião."
 editoria: Análise
 poder: Judiciário
 data: 2026-12-14T11:20

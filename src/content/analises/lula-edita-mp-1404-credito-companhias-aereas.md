@@ -6,9 +6,9 @@ resumo: >-
   autoriza até R$ 3 bilhões em empréstimos a companhias aéreas em 2027, com
   risco da União. A medida também adia tarifas de navegação aérea e mantém em 3%
   o imposto sobre o aluguel de aviões; o Congresso recebeu 27 emendas.
-imagem: /imagens/textos/aeroporto-brasilia-avioes.jpg
-credito_imagem: "Foto: Rafa Neddermeyer/Agência Brasil"
-descricao_imagem: Aviões no pátio do Aeroporto Internacional de Brasília
+imagem: "/imagens/textos/qp-acervo-30-lula-edita-mp-1404-credito-compa.jpg"
+credito_imagem: "Ilustração: Quem Pauta, com auxílio de IA (ChatGPT)"
+descricao_imagem: "Gravura: Avião ao lado de caminhão de abastecimento."
 editoria: Análise
 poder: Executivo
 data: 2026-12-14T10:20

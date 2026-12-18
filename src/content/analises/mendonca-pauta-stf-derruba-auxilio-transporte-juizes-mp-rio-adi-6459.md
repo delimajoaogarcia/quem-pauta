@@ -8,11 +8,9 @@ resumo: >-
   auxílio-transporte mensal a juízes e membros do MP do Rio, nas ADIs 6459 e
   6480. A decisão foi unânime. Quem recebeu de boa-fé não devolve, e os
   pagamentos cessam no marco fixado pelo tribunal no Tema 966.
-imagem: /imagens/textos/tjrj-forum-central.jpg
-credito_imagem: "Foto: Diego Carvalho/TJ-RJ"
-descricao_imagem: >-
-  Fachada do Fórum Central do Tribunal de Justiça do Rio de Janeiro, com o
-  letreiro "Tribunal de Justiça"
+imagem: "/imagens/textos/qp-acervo-33-mendonca-pauta-stf-derruba-auxil.jpg"
+credito_imagem: "Ilustração: Quem Pauta, com auxílio de IA (ChatGPT)"
+descricao_imagem: "Gravura: Bilhete de ônibus, martelo e livro."
 editoria: Análise
 poder: Judiciário
 data: 2026-12-16T09:20

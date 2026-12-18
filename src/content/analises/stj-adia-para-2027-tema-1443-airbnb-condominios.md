@@ -7,9 +7,9 @@ resumo: >-
   A Segunda Seção adiou o julgamento do Tema 1.443, previsto para 9 de dezembro.
   Os ministros vão decidir se a destinação residencial do prédio basta para
   impedir estadias curtas ou se a convenção precisa proibi-las expressamente.
-imagem: /imagens/textos/stj-predio-aereo.jpg
-credito_imagem: "Foto: Rafa Neddermeyer/Agência Brasil"
-descricao_imagem: Vista aérea do prédio do Superior Tribunal de Justiça, em Brasília
+imagem: "/imagens/textos/qp-acervo-45-stj-adia-para-2027-tema-1443-air.jpg"
+credito_imagem: "Ilustração: Quem Pauta, com auxílio de IA (ChatGPT)"
+descricao_imagem: "Gravura: Prédio residencial e chave."
 editoria: Análise
 poder: Judiciário
 data: 2026-12-15T09:10

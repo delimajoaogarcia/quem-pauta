@@ -34,9 +34,9 @@ fontes:
   - nome: Agência Senado, promulgação da Emenda 142
     url: https://www12.senado.leg.br/noticias/materias/2026/12/03/promulgada-emenda-da-seguranca-publica-lula-cria-ministerio-para-a-area
 rascunho: false
-imagem: /imagens/textos/mp-1405-ministerio-seguranca.jpg
-credito_imagem: 'Foto: Lula Marques/Agência Brasil'
-descricao_imagem: 'O presidente Lula e parlamentares na sessão do Congresso que promulgou a emenda constitucional da segurança pública, em 3 de dezembro de 2026'
+imagem: "/imagens/textos/qp-acervo-18-executivo-cria-ministerio-segura.jpg"
+credito_imagem: "Ilustração: Quem Pauta, com auxílio de IA (ChatGPT)"
+descricao_imagem: "Gravura: Escudo diante de um edifício público."
 ---
 ## Quem pautou
 

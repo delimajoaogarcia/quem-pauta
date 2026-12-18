@@ -5,12 +5,9 @@ resumo: >-
   A África do Sul presidiu o G20 em 2025 e ficou fora da cúpula de 2026 por
   decisão dos Estados Unidos. A União Africana, que tem assento próprio desde
   2023, levou a questão ao plenário.
-imagem: /imagens/130410.webp
-credito_imagem: Ricardo Stuckert/PR, via Agência Brasil.
-descricao_imagem: >-
-  Líderes do G20 posam em fileiras sobre uma escadaria com tapete vermelho,
-  durante a fotografia oficial da cúpula de Miami, nos Estados Unidos, em 14 de
-  dezembro de 2026.
+imagem: "/imagens/textos/qp-acervo-73-uniao-africana-lamenta-ausencia.jpg"
+credito_imagem: "Ilustração: Quem Pauta, com auxílio de IA (ChatGPT)"
+descricao_imagem: "Gravura: Cadeira vazia junto a uma mesa de reunião e globo terrestre com a África em destaque."
 editoria: Análise
 regiao: Multilateral
 data: 2026-12-15T12:00

@@ -8,9 +8,9 @@ resumo: >-
   1.382. Em abril, o Plenário decidiu que, ao perder uma ação, o Ministério
   Público não pode ser condenado a pagar as despesas do processo e os honorários
   do advogado da parte vencedora.
-imagem: /imagens/textos/stf-fachada-3.jpg
-credito_imagem: "Foto: Fabio Rodrigues-Pozzebom/Agência Brasil"
-descricao_imagem: Fachada do Supremo Tribunal Federal, em Brasília
+imagem: "/imagens/textos/qp-acervo-37-moraes-pauta-embargos-tema-1382.jpg"
+credito_imagem: "Ilustração: Quem Pauta, com auxílio de IA (ChatGPT)"
+descricao_imagem: "Gravura: Documento dobrado com selo e caneta."
 editoria: Análise
 poder: Judiciário
 data: 2026-12-15T09:20
