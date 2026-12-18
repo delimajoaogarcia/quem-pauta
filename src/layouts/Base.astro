@@ -68,6 +68,19 @@ const ld = artigo ? {
 <html lang="pt-BR">
 <head>
   <meta charset="utf-8" />
+  <script is:inline>
+    if (location.hostname === 'quempauta.com.br') {
+      window.dataLayer = window.dataLayer || [];
+      window.gtag = function () { window.dataLayer.push(arguments); };
+      window.gtag('js', new Date());
+      window.gtag('config', 'G-GMYJD3LPKQ');
+
+      const tag = document.createElement('script');
+      tag.async = true;
+      tag.src = 'https://www.googletagmanager.com/gtag/js?id=G-GMYJD3LPKQ';
+      document.head.appendChild(tag);
+    }
+  </script>
   <meta name="viewport" content="width=device-width,initial-scale=1" />
   <title>{tituloPagina}</title>
   <meta name="description" content={descricao} />
