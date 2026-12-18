@@ -1,11 +1,17 @@
 ---
 titulo: >-
-  Burnham propõe extinguir a Câmara dos Lordes e criar Senado eleito no Reino Unido
+  Burnham propõe extinguir a Câmara dos Lordes e criar Senado eleito no Reino
+  Unido
 destaque: extinguir a Câmara dos Lordes
 resumo: >-
-  O primeiro-ministro britânico anunciou em 17 de dezembro que pretende substituir a Câmara dos Lordes por um Senado das Nações e Regiões. A composição da nova casa partiria dos votos da próxima eleição geral. O governo ainda não apresentou o projeto ao Parlamento.
-imagem: "/imagens/textos/camara-dos-lordes-2011.webp"
-credito_imagem: "Foto: Governo do Reino Unido, via Wikimedia Commons (Open Government Licence v3.0). Arquivo de 9 de setembro de 2011."
+  O primeiro-ministro britânico anunciou em 17 de dezembro que pretende
+  substituir a Câmara dos Lordes por um Senado das Nações e Regiões. A
+  composição da nova casa partiria dos votos da próxima eleição geral. O governo
+  ainda não apresentou o projeto ao Parlamento.
+imagem: /imagens/textos/camara-dos-lordes-2011.webp
+credito_imagem: >-
+  Foto: Governo do Reino Unido, via Wikimedia Commons (Open Government Licence
+  v3.0). Arquivo de 9 de setembro de 2011.
 descricao_imagem: Plenário da Câmara dos Lordes, no Palácio de Westminster, em Londres
 editoria: Análise
 regiao: Europa
@@ -53,7 +59,7 @@ fontes:
       Al Jazeera, UK plans to abolish 700-year-old House of Lords: What happens
       next? (18 de dezembro de 2026)
     url: https://www.aljazeera.com/news/2026/12/18/uk-plans-to-abolish-700-year-old-house-of-lords-what-happens-next
-rascunho: true
+rascunho: false
 ---
 O primeiro-ministro do Reino Unido, Andy Burnham, anunciou em 17 de dezembro de 2026 que o governo pretende apresentar um projeto de lei para substituir a Câmara dos Lordes (House of Lords), a câmara alta e não eleita do Parlamento britânico, por um Senado das Nações e Regiões. A proposta está no plano de dez anos "Hope for Britain".
 
