@@ -214,3 +214,6 @@ body{overflow-x:clip}
 .qp-no-glossario dl{margin:var(--s2) 0 0;display:grid;gap:var(--s3)}
 .qp-no-glossario dt{font-weight:700}
 .qp-no-glossario dd{margin:2px 0 0;font-size:15px;line-height:1.45}
+/* Explicação em português claro das seções de nome latino ou jargão (identidade, 17/12/2026) */
+.qp-secao-expl{margin:6px 0 0;font:400 16px/1.45 var(--f-texto);color:var(--ink);max-width:62ch}
+.qp-obiter .qp-secao-expl{margin:-4px 0 var(--s3)}
