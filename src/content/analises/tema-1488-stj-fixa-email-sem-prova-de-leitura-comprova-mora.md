@@ -62,7 +62,7 @@ A comprovação da mora é a condição para o credor pedir à Justiça a busca 
 
 ## A quem interessa
 
-- **Aymoré Crédito, Financiamento e Investimento S.A.** É a financeira que recorreu. O Tribunal de Justiça de Alagoas tinha rejeitado de início a ação de busca e apreensão porque o e-mail não dava garantia de recebimento e de leitura. A empresa sustentou que a lei admite forma aberta de comprovação da mora. Do outro lado, o Ministério Público Federal opinou contra o recurso: para o órgão, o e-mail não comprova a mora "ante a ausência de garantia de recebimento e de leitura pelo destinatário". O relator respondeu que o parecer se apoia em orientação anterior a 2025. O devedor não tinha advogado no processo, segundo o acórdão.
+- **Aymoré Crédito, Financiamento e Investimento S.A.** É a financeira que recorreu. O Tribunal de Justiça de Alagoas tinha rejeitado de início a ação de busca e apreensão porque o e-mail não dava garantia de recebimento e de leitura. A empresa sustentou que a lei admite forma aberta de comprovação da mora. Do outro lado, o Ministério Público Federal opinou contra o recurso: para o órgão, o e-mail não comprova a mora "ante a ausência de garantia de recebimento e de leitura pelo destinatário". O relator respondeu que o parecer se apoia em orientação anterior a 2025. O devedor não tinha advogado no processo.
 
 ## O que o STJ fixou
 
