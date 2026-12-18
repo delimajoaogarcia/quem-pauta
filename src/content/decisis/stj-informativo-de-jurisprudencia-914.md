@@ -8,9 +8,9 @@ resumo: >-
   militares, revisão de benefício previdenciário e tributação de empresas pelo
   IRPJ e pela CSLL. Traz também uma decisão sobre qual ramo da Justiça julga a
   recomposição da direção de sindicato de servidores.
-imagem: /imagens/textos/stj-predio-aereo.jpg
-credito_imagem: "Foto: Rafa Neddermeyer/Agência Brasil"
-descricao_imagem: Vista aérea do prédio do Superior Tribunal de Justiça, em Brasília
+imagem: "/imagens/textos/qp-stj-914.jpg"
+credito_imagem: "Ilustração: Quem Pauta, com auxílio de IA (ChatGPT)"
+descricao_imagem: "Gravura: Calendário de mesa, relógio de bolso e caderneta."
 tribunal: STJ
 publicacao: Informativo de Jurisprudência
 edicao: "914"

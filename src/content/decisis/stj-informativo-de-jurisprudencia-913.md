@@ -18,9 +18,9 @@ fontes:
   - nome: Documento da edição (PDF)
     url: https://scon.stj.jus.br/SCON/GetPDFINFJ?edicao=0913
 rascunho: false
-imagem: /imagens/textos/ministerio-fazenda.jpg
-credito_imagem: 'Foto: Marcelo Camargo/Agência Brasil'
-descricao_imagem: 'Fachada do Ministério da Fazenda, em Brasília'
+imagem: "/imagens/textos/qp-stj-913.jpg"
+credito_imagem: "Ilustração: Quem Pauta, com auxílio de IA (ChatGPT)"
+descricao_imagem: "Gravura: Balança com moedas nos dois pratos ao lado de um livro."
 ---
 <!-- LACUNAS para o revisor (não aparece no site):
 O informativo traz apenas a data de publicação (9 de dezembro de 2026), sem período coberto; o campo período ficou vazio. O julgado AgRg no AREsp 3.293.625-DF vem classificado pelo informativo só como 'Direito Ambiental', mas trata de crime ambiental (Lei 9.605/1998, arts. 48 e 64), e por isso foi excluído como matéria penal; o revisor pode querer confirmar essa escolha. O Tema 1243 reúne três recursos e foi contado como um único julgado, para um total de 10. As manchetes do portal oficial estavam indisponíveis, então nenhuma notícia foi citada. Os julgados de turma não têm tese formal, e a linha de tese foi omitida neles.
