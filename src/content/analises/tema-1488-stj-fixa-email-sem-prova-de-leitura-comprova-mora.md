@@ -1,8 +1,7 @@
 ---
 titulo: >-
-  Tema 1.488: STJ fixa que e-mail sem prova de leitura comprova atraso do
-  devedor
-destaque: STJ fixa
+  STJ admite e-mail sem confirmação de leitura para comprovar mora em financiamento
+destaque: STJ admite
 resumo: >-
   No Tema 1.488, a Segunda Seção do STJ fixou que a notificação por e-mail
   comprova o atraso do devedor em contrato de alienação fiduciária, sem prova de
@@ -50,7 +49,7 @@ rascunho: true
 ---
 A Segunda Seção do Superior Tribunal de Justiça (STJ) fixou, por unanimidade, que a notificação enviada por e-mail serve para comprovar a mora, isto é, o atraso no pagamento, de quem tem um bem financiado com **alienação fiduciária**. Nesse tipo de garantia, comum no financiamento de veículos, o bem fica em nome do credor até a quitação da dívida. O credor não precisa provar que o devedor leu a mensagem. O tribunal divulgou as teses do **Tema 1.488** em 17 de dezembro de 2026.
 
-A comprovação da mora é a condição para o credor pedir à Justiça a busca e apreensão do bem, concedida por [liminar](https://quempauta.com.br/glossario/liminar/), uma decisão provisória e urgente.
+A comprovação da mora é uma das condições para o credor pedir à Justiça a busca e apreensão do bem, que pode ser concedida por [liminar](https://quempauta.com.br/glossario/liminar/), uma decisão provisória e urgente.
 
 ## Quem pautou
 
@@ -62,7 +61,7 @@ A comprovação da mora é a condição para o credor pedir à Justiça a busca 
 
 ## A quem interessa
 
-- **Aymoré Crédito, Financiamento e Investimento S.A.** É a financeira que recorreu. O Tribunal de Justiça de Alagoas tinha rejeitado de início a ação de busca e apreensão porque o e-mail não dava garantia de recebimento e de leitura. A empresa sustentou que a lei admite forma aberta de comprovação da mora. Do outro lado, o Ministério Público Federal opinou contra o recurso: para o órgão, o e-mail não comprova a mora "ante a ausência de garantia de recebimento e de leitura pelo destinatário". O relator respondeu que o parecer se apoia em orientação anterior a 2025. O devedor não tinha advogado no processo.
+- **Aymoré Crédito, Financiamento e Investimento S.A.** É a financeira que recorreu. O Tribunal de Justiça de Alagoas tinha rejeitado de início a ação de busca e apreensão porque o e-mail não dava garantia de recebimento e de leitura. A empresa sustentou que a lei admite forma aberta de comprovação da mora. O Ministério Público Federal opinou contra o recurso: para o órgão, o e-mail não comprova a mora "ante a ausência de garantia de recebimento e de leitura pelo destinatário". O relator respondeu que o parecer se apoia em orientação anterior a 2025. O devedor não tinha advogado no processo.
 
 ## O que o STJ fixou
 

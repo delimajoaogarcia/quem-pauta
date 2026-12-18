@@ -1,13 +1,9 @@
 ---
 titulo: >-
-  Moraes recalcula 37 penas pela Lei da Dosimetria; decisões lidas usam redução
-  mínima
+  Moraes recalcula penas de 37 condenados pela Lei da Dosimetria
 destaque: Moraes recalcula
 resumo: >-
-  O ministro Alexandre de Moraes, do STF, recalculou em 17 de dezembro de 2026
-  as penas de 37 condenados com base na Lei da Dosimetria. Nas três decisões
-  lidas, ele aplicou a menor redução de pena prevista na lei, de um terço, e o
-  maior aumento pela regra que substitui a soma das penas, de metade.
+  Nas três decisões examinadas pelo Quem Pauta, o ministro do STF aplicou a redução mínima de um terço pelo contexto de multidão e o aumento máximo de metade pela regra do concurso formal.
 imagem: /imagens/textos/moraes-primeira-turma-20260224.jpg
 credito_imagem: "Foto: Valter Campanato/Agência Brasil"
 descricao_imagem: >-
@@ -57,7 +53,7 @@ fontes:
     url: https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-inicia-revisao-de-penas-de-condenados-pelo-8-de-janeiro
 rascunho: true
 ---
-O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), recalculou em 17 de dezembro de 2026 as penas de 37 condenados por crimes contra o Estado Democrático de Direito. São as primeiras decisões que aplicam a **Lei da Dosimetria** (Lei 15.402, de 2026) depois que o [Plenário](https://quempauta.com.br/glossario/plenario-tribunais/) a considerou constitucional, no [julgamento encerrado em 15 de dezembro, que o Quem Pauta acompanhou](https://quempauta.com.br/avulsos/moraes-pauta-lei-da-dosimetria-stf-8-votos-2-divergencias/). Nas três decisões lidas para este texto, o ministro usou a menor redução e o maior aumento que a lei permite.
+O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), recalculou em 17 de dezembro de 2026 as penas de 37 condenados por crimes contra o Estado Democrático de Direito. São as primeiras decisões que aplicam a **Lei da Dosimetria** (Lei 15.402, de 2026) depois que o [Plenário](https://quempauta.com.br/glossario/plenario-tribunais/) a considerou constitucional, no [julgamento encerrado em 15 de dezembro, que o Quem Pauta acompanhou](https://quempauta.com.br/avulsos/moraes-pauta-lei-da-dosimetria-stf-8-votos-2-divergencias/). Nas três decisões examinadas pelo Quem Pauta, o ministro usou a menor redução e o maior aumento que a lei permite.
 
 ## Quem pautou
 
@@ -71,7 +67,7 @@ O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), recalculou em
 
 ## A quem interessa
 
-- **Condenados e suas defesas.** Segundo a Agência Brasil, 454 condenados à prisão pelos atos de 8 de janeiro podem ser alcançados pela lei, além de 28 condenados pela tentativa de golpe de Estado. A agência informa ainda que a defesa do ex-presidente Jair Bolsonaro pediu a Moraes, em 17 de dezembro, a redução da pena de 27 anos e 3 meses para 22 anos, 1 mês e 10 dias; o pedido não foi confirmado em fonte oficial, e os andamentos das 37 execuções listadas pelo STF não trazem o nome dele. Do outro lado, a Associação Brasileira de Imprensa (ABI), a Federação PSOL-Rede, o PDT e a Federação PT, PCdoB e PV pediram ao STF que derrubasse a lei, por entenderem que ela funciona como [anistia](https://quempauta.com.br/glossario/anistia/) indireta, e ficaram vencidos.
+- **Condenados e suas defesas.** Segundo a Agência Brasil, 454 condenados à prisão pelos atos de 8 de janeiro podem ser alcançados pela lei, além de 28 condenados pela tentativa de golpe de Estado. A agência informa ainda que a defesa do ex-presidente Jair Bolsonaro pediu a Moraes, em 17 de dezembro, a redução da pena de 27 anos e 3 meses para 22 anos, 1 mês e 10 dias; o pedido não foi confirmado em fonte oficial, e os andamentos das 37 execuções listadas pelo STF não trazem o nome dele. A Associação Brasileira de Imprensa (ABI), a Federação PSOL-Rede, o PDT e a Federação PT, PCdoB e PV pediram ao STF que derrubasse a lei, por entenderem que ela funciona como [anistia](https://quempauta.com.br/glossario/anistia/) indireta, e ficaram vencidos.
 
 ## Como a conta foi feita
 
@@ -80,11 +76,11 @@ Antes, o STF somava as penas dos crimes de abolição violenta do Estado Democr�
 - **Fim da soma.** Quando os dois crimes estão no mesmo contexto, vale a pena do mais grave, aumentada de um sexto até a metade. É a regra do concurso formal, do artigo 70 do Código Penal.
 - **Contexto de multidão.** A pena é reduzida de um terço a dois terços para quem não financiou os atos nem exerceu liderança.
 
-Nas três decisões lidas, Moraes fixou o aumento no máximo (metade) e a redução no mínimo (um terço). A justificativa é a gravidade dos crimes e a necessidade de "evitar que um excessivo abrandamento esvazie" a finalidade preventiva da pena, expressão que ele atribui ao voto de Flávio Dino.
+Nas execuções penais 45, 125 e 177, Moraes fixou o aumento no máximo (metade) e a redução no mínimo (um terço). A justificativa é a gravidade dos crimes e a necessidade de "evitar que um excessivo abrandamento esvazie" a finalidade preventiva da pena, expressão que ele atribui ao voto de Flávio Dino.
 
 A Execução Penal 45 mostra a conta. O condenado tinha 11 anos e 6 meses: 4 anos por abolição violenta, 5 anos e 6 meses por golpe de Estado e 2 anos por associação criminosa armada. Pela regra nova, a pena mais grave dos dois primeiros crimes (5 anos e 6 meses) sobe metade, para 8 anos e 3 meses, e depois cai um terço, para 5 anos e 6 meses. O resultado é igual à pena do crime mais grave, sem acréscimo. Os 2 anos da associação criminosa continuam somados. A pena final ficou em 7 anos e 6 meses, e o regime inicial passou de fechado para semiaberto.
 
-Nas outras duas decisões lidas, uma pena de 14 anos caiu para 9 anos e 6 meses, e uma de 17 anos, para 12 anos e 6 meses. O regime inicial fechado foi mantido nas duas.
+Nos outros dois casos, uma pena de 14 anos caiu para 9 anos e 6 meses, e uma de 17 anos, para 12 anos e 6 meses. O regime inicial fechado foi mantido nas duas.
 
 ## O resultado nas 37 execuções
 
@@ -94,9 +90,9 @@ Os andamentos trazem a pena final e o regime inicial fixados em cada processo:
 - **Regime semiaberto:** 4 com 7 anos e 11 meses, 4 com 7 anos e 6 meses e 1 com 6 anos e 3 meses.
 - **Regime aberto:** 3 com 3 anos e 8 meses.
 
-A pena anterior de cada um só foi conferida nas três decisões lidas na íntegra.
+A comparação entre a pena original e a revista abrange apenas as execuções 45, 125 e 177.
 
-As decisões também mandam aplicar as novas regras de execução. A progressão para um regime mais brando passa a exigir um sexto da pena cumprida no regime anterior. A fração de 25%, prevista para condenados primários por crimes com violência ou grave ameaça, deixou de valer para os crimes contra o Estado Democrático de Direito.
+As decisões também mandam aplicar as novas regras de execução. Para os crimes contra o Estado Democrático de Direito, a lei afasta a exigência de 25% prevista para réus primários condenados por crime com violência ou grave ameaça. Pela regra geral do art. 112 da Lei de Execução Penal, o preso deve cumprir ao menos um sexto da pena no regime anterior. A progressão depende também da avaliação do mérito do preso e de decisão judicial, observadas as exceções legais.
 
 ## O que falta
 

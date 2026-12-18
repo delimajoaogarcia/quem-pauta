@@ -80,7 +80,7 @@ O Congresso Nacional rejeitou, na [sessão conjunta](https://quempauta.com.br/gl
 
 ## A quem interessa
 
-- **Entidades de servidores do Judiciário e do MPU.** O registro dos vetos traz dois ofícios: um de junho de 2026, de uma entidade identificada como Anastic, que pede a inclusão em pauta e a rejeição dos dois vetos, e outro de novembro, da Associação Nacional dos Agentes de Polícia do Poder Judiciário (Agepoljus), pela derrubada do veto do Judiciário. Do outro lado, as mensagens de veto: ouvidos os ministérios da Fazenda e do Planejamento e Orçamento, no caso do Judiciário, e os da Gestão, da Justiça e do Planejamento, no do MPU, a Presidência afirmou que os projetos criavam aumento de despesa com pessoal com parcelas pagas depois do fim do mandato presidencial, o que a [Lei de Responsabilidade Fiscal](https://quempauta.com.br/glossario/lei-de-responsabilidade-fiscal/) proíbe (art. 21, IV, "b").
+- **Entidades de servidores do Judiciário e do MPU.** O registro dos vetos traz dois ofícios: um de junho de 2026, de uma entidade identificada como Anastic, que pede a inclusão em pauta e a rejeição dos dois vetos, e outro de novembro, da Associação Nacional dos Agentes de Polícia do Poder Judiciário (Agepoljus), pela derrubada do veto do Judiciário. Nas mensagens de veto, após ouvir os ministérios da Fazenda e do Planejamento e Orçamento, no caso do Judiciário, e os da Gestão, da Justiça e do Planejamento, no do MPU, a Presidência afirmou que os projetos criavam aumento de despesa com pessoal com parcelas pagas depois do fim do mandato presidencial, o que a [Lei de Responsabilidade Fiscal](https://quempauta.com.br/glossario/lei-de-responsabilidade-fiscal/) proíbe (art. 21, IV, "b").
 - **Senado e TCU**, cujos planos de carreira foram vetados em parte. Nesses casos, as mensagens repetem o argumento do fim do mandato e acrescentam outro: os textos previam pagamento com efeitos financeiros anteriores à entrada em vigor da lei, o que a Lei de Diretrizes Orçamentárias de 2026 veda (art. 18, XV). As mensagens citam também o artigo 169 da Constituição.
 
 ## O que caiu inteiro
@@ -101,11 +101,11 @@ Para derrubar um veto é preciso a [maioria absoluta](https://quempauta.com.br/g
 
 ## Os efeitos financeiros
 
-Os trechos rejeitados vão à [promulgação](https://quempauta.com.br/glossario/promulgacao/). Pela Constituição, o presidente da República tem 48 horas para promulgá-los; se não o fizer, a tarefa passa ao presidente do Senado.
+Os trechos rejeitados vão à [promulgação](https://quempauta.com.br/glossario/promulgacao/). Pela Constituição, o presidente da República tem 48 horas para promulgá-los. Se ele não o fizer, o presidente do Senado terá o mesmo prazo. Se também não agir, caberá ao vice-presidente do Senado a promulgação (art. 66, § 7º).
 
 Nenhum pagamento retroage a 2026. As parcelas restabelecidas começam em 1º de janeiro de 2027 no TCU e em 1º de julho de 2027 no Judiciário e no MPU. No Senado, um dos trechos fixa 1º de julho de 2027, e os demais remetem às datas das tabelas.
 
-As fontes lidas não trazem o custo de cada reajuste. O [Orçamento de 2027](https://quempauta.com.br/avulsos/congresso-aprova-orcamento-2027-emendas-corte-na-execucao/), aprovado na mesma sessão, reserva R$ 12,8 bilhões para reajustes de pessoal em geral.
+O [Orçamento de 2027](https://quempauta.com.br/avulsos/congresso-aprova-orcamento-2027-emendas-corte-na-execucao/), aprovado na mesma sessão, reserva R$ 12,8 bilhões para reajustes de pessoal em geral. Essa cifra não corresponde ao custo específico dos quatro reajustes.
 
 ## Os outros vetos da sessão
 

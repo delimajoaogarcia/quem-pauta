@@ -1,13 +1,9 @@
 ---
 titulo: >-
-  Fachin pauta e STF chega a 5 a 4 na ADI 5911, da laqueadura; falta Cármen
-  Lúcia
-destaque: Fachin pauta
+  STF suspende julgamento sobre esterilização voluntária com placar de 5 a 4
+destaque: esterilização voluntária
 resumo: >-
-  Pautada pelo presidente do STF, Edson Fachin, a ADI 5911 parou em 5 a 4
-  contra as exigências de idade e de filhos para laqueadura e vasectomia. O
-  julgamento foi suspenso em 17 de dezembro de 2026, à espera do voto da
-  ministra Cármen Lúcia.
+  Cinco ministros votaram para afastar os critérios de idade e número de filhos para laqueadura e vasectomia, e quatro votaram por mantê-los. O STF aguarda o voto de Cármen Lúcia na ADI 5911.
 imagem: /imagens/textos/stf-fachada-2.jpg
 credito_imagem: "Foto: Fabio Rodrigues-Pozzebom/Agência Brasil"
 descricao_imagem: Fachada do Supremo Tribunal Federal, em Brasília
@@ -58,7 +54,7 @@ O Supremo Tribunal Federal (STF) suspendeu em 17 de dezembro de 2026 o julgament
 
 ## A quem interessa
 
-- **PSB.** Sustenta, segundo o STF, que as exigências violam a dignidade da pessoa humana, a autonomia individual e a liberdade de planejamento familiar. Do outro lado, o processo tem como partes o presidente da República e o Congresso Nacional, responsáveis pela lei; as manifestações deles não foram lidas para este texto. No tribunal, quatro ministros votaram por manter os critérios.
+- **PSB.** Sustenta, segundo o STF, que as exigências violam a dignidade da pessoa humana, a autonomia individual e a liberdade de planejamento familiar. No tribunal, quatro ministros votaram por manter os critérios.
 
 ## O que diz a lei
 
@@ -68,9 +64,9 @@ Quando a ação foi proposta, a idade mínima era de 25 anos e a lei exigia o co
 
 ## Como ficou o placar
 
-Voto não é resultado: até a [proclamação do resultado](https://quempauta.com.br/glossario/proclamacao-do-resultado/), vale a posição de cada ministro. A decisão de julgamento registra que os ministros que já tinham votado ratificaram seus votos na sessão presencial.
+O placar é parcial. Ainda falta a [proclamação do resultado](https://quempauta.com.br/glossario/proclamacao-do-resultado/). A decisão de julgamento registra que os ministros que já tinham votado ratificaram seus votos na sessão presencial.
 
-- **Basta a capacidade civil plena (5 votos).** O relator, Nunes Marques, reafirmou o voto: ser maior de 18 anos e capaz deve ser suficiente, qualquer que seja a idade ou o número de filhos. O entendimento acolhe a proposta apresentada por Cristiano Zanin em março de 2025. Zanin lembrou que a lei adota a capacidade civil como critério em outros procedimentos irreversíveis, como a doação de órgãos em vida. Flávio Dino, Edson Fachin e Dias Toffoli votaram no mesmo sentido.
+- **Pelo afastamento dos dois critérios (5 votos).** O relator, Nunes Marques, reafirmou o voto favorável a permitir a esterilização de adultos com capacidade civil plena, sem exigir idade superior a 21 anos ou número mínimo de filhos. O entendimento acolhe a proposta apresentada por Cristiano Zanin em março de 2025. Zanin lembrou que a lei adota a capacidade civil como critério em outros procedimentos irreversíveis, como a doação de órgãos em vida. Flávio Dino, Edson Fachin e Dias Toffoli votaram no mesmo sentido.
 - **Manutenção dos critérios (4 votos).** Gilmar Mendes, que ainda não tinha votado, defendeu a lei: para ele, fixar idade acima da maioridade está dentro da margem de decisão do legislador e é razoável diante do caráter irreversível da cirurgia e da possibilidade de arrependimento. Alexandre de Moraes, Luiz Fux e André Mendonça também votaram pela manutenção. Mendonça destacou a proteção das mulheres em situação de vulnerabilidade socioeconômica.
 
 Sobre o aconselhamento, todos os nove votos consideram inconstitucional a expressão "com vistas a desencorajar a esterilização precoce". Mendonça, que antes votava pela manutenção integral do dispositivo, reajustou o voto nesse ponto. O entendimento, segundo o STF, é que o aconselhamento deve ajudar a pessoa a tomar uma decisão informada, sem interferir na vontade dela.
@@ -81,4 +77,4 @@ A Lei 9.868, de 1999, exige pelo menos seis votos no mesmo sentido para que o ST
 
 Os cinco votos contra os critérios de idade e de filhos não bastam. Se Cármen Lúcia acompanhar o relator, forma-se a maioria de seis. Se acompanhar a divergência, o placar fica em cinco a cinco, sem os seis votos exigidos para derrubar os critérios. Sobre a expressão do aconselhamento, os nove votos já superam esse número.
 
-Até a proclamação do resultado, a lei segue em vigor como está: a esterilização voluntária continua condicionada à idade superior a 21 anos ou a dois filhos vivos, com o prazo de 60 dias.
+A suspensão do julgamento não altera as regras em vigor. Na hipótese discutida na ação, continuam valendo os critérios alternativos de idade ou número de filhos e o prazo mínimo de 60 dias. O art. 10, II, da Lei 9.263 prevê ainda uma hipótese distinta, quando há risco à vida ou à saúde da mulher ou do futuro concepto, documentado em relatório escrito e assinado por dois médicos.

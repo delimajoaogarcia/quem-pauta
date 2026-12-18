@@ -1,5 +1,6 @@
 ---
-titulo: Câmara aprova PL 8085/2014, que permite dirigir aos 16 e 17 anos com acompanhante
+titulo: >-
+  Câmara aprova projeto que permite a jovens de 16 e 17 anos dirigir com acompanhante
 destaque: Câmara aprova
 resumo: >-
   A Câmara aprovou em 16 de dezembro de 2026 o PL 8085/2014, que muda o Código
@@ -62,20 +63,20 @@ O Plenário da Câmara dos Deputados aprovou em 16 de dezembro de 2026 um [subst
 
 **Com parecer na comissão.** Uma [comissão especial](https://quempauta.com.br/glossario/comissao-especial/), presidida pelo deputado Coronel Meira (PL-PE), aprovou em 9 de dezembro o parecer do relator, deputado Aureo Ribeiro (Solidariedade-RJ). A idade mínima foi votada em separado e mantida por 11 votos a 5.
 
-**No Plenário.** A Federação PT-PCdoB-PV pediu [votação em separado](https://quempauta.com.br/glossario/destaque/) do trecho da idade mínima. O texto foi mantido por 221 votos a 129, com 3 abstenções. O PL retirou um pedido de preferência para votar outro projeto, o PL 2.927/2023, no lugar do texto do relator. Dois requerimentos para adiar a votação foram rejeitados.
+**No Plenário.** A Federação PT-PCdoB-PV pediu [votação em separado](https://quempauta.com.br/glossario/destaque/) do trecho da idade mínima. O texto foi mantido por 221 votos a 129, com 3 abstenções. O Partido Liberal (PL) retirou um pedido de preferência para votar outro projeto, o PL 2.927/2023, no lugar do texto do relator. Dois requerimentos para adiar a votação foram rejeitados.
 
 **Quem decide agora.** O Senado, presidido pelo senador Davi Alcolumbre (União-AP). Em 18 de dezembro, a ficha da Câmara registrava o projeto como "aguardando envio ao Senado Federal".
 
 ## A quem interessa
 
-- **O relator, Aureo Ribeiro**, apresentou o texto como defesa das escolas de trânsito e dos instrutores, segundo a Agência Câmara. O substitutivo fixa em lei o mínimo de aulas práticas e cria um auxílio de R$ 1 mil por instrutor, por seis meses, para as escolas. Do outro lado está o Ministério dos Transportes: em dezembro de 2025, antes do substitutivo, o Conselho Nacional de Trânsito (Contran) acabou com a obrigação de aulas em autoescola para tirar a habilitação. Na ocasião, o então ministro Renan Filho disse que baratear e desburocratizar a carteira "é uma política pública de inclusão produtiva". Para diversos deputados, o projeto é uma resposta a essa resolução, ainda segundo a Agência Câmara.
-- **A Federação PT-PCdoB-PV** tentou tirar do texto a redução da idade. O líder, deputado Pedro Uczai (PT-SC), chamou a medida de "irresponsabilidade". Do outro lado, Coronel Meira disse que a carteira "é o primeiro passaporte de emprego para o jovem brasileiro".
+- **O relator, Aureo Ribeiro**, apresentou o texto como defesa das escolas de trânsito e dos instrutores, segundo a Agência Câmara. O substitutivo fixa em lei o mínimo de aulas práticas e cria um auxílio de R$ 1 mil por instrutor, por seis meses, para as escolas. Em dezembro de 2025, antes do substitutivo, o Conselho Nacional de Trânsito (Contran) acabou com a obrigação de aulas em autoescola para tirar a habilitação. Na ocasião, o então ministro Renan Filho disse que baratear e desburocratizar a carteira "é uma política pública de inclusão produtiva". Para diversos deputados, o projeto é uma resposta a essa resolução, ainda segundo a Agência Câmara.
+- **A Federação PT-PCdoB-PV** tentou tirar do texto a redução da idade. O líder, deputado Pedro Uczai (PT-SC), chamou a medida de "irresponsabilidade". Coronel Meira, por sua vez, disse que a carteira "é o primeiro passaporte de emprego para o jovem brasileiro".
 
 ## O que o texto permite e o que restringe
 
-A descrição abaixo é a da subemenda substitutiva do relator, aprovada pelo Plenário. A redação final assinada não foi lida.
+A descrição abaixo é a da subemenda substitutiva do relator, aprovada pelo Plenário.
 
-Hoje, o Código de Trânsito exige que o candidato à habilitação seja "penalmente imputável", o que, pela Constituição, significa ter 18 anos. O texto aprovado troca a exigência por "ser maior de dezesseis anos" e cria um regime próprio para quem tem 16 ou 17:
+Hoje, o Código de Trânsito exige que o candidato à habilitação seja "penalmente imputável", o que, pela Constituição, significa ter 18 anos. A proposta não altera a maioridade penal, fixada no art. 228 da Constituição. O texto aprovado troca a exigência por "ser maior de dezesseis anos" e cria um regime próprio para quem tem 16 ou 17:
 
 - **Só carro.** O jovem recebe uma Permissão para Dirigir na categoria B, válida até os 18 anos. Para motos e ciclomotores, a idade mínima continua sendo 18.
 - **Só na cidade e fora da madrugada.** A permissão vale em vias dentro do perímetro urbano, das 5h às 23h59.

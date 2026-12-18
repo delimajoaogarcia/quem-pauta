@@ -1,13 +1,9 @@
 ---
 titulo: >-
-  PR sanciona a Lei 15.589 e a Força Nacional do SUS deixa de depender de
-  decreto
+  PR sanciona lei que transforma a Força Nacional do SUS em política de Estado
 destaque: PR sanciona
 resumo: >-
-  O presidente Lula sancionou sem vetos a Lei 15.589/2026, que institui em lei
-  a Força Nacional do SUS, criada por decreto em 2011. Mudar ou extinguir o
-  programa passa a depender do Congresso, e a lei manda reservar recursos no
-  Orçamento, sem fixar valor.
+  A Lei 15.589/2026 dá base legal à Força Nacional do SUS, criada por decreto em 2011. O texto exige recursos orçamentários específicos para manter e mobilizar as equipes, sem fixar valor.
 imagem: /imagens/textos/forca-nacional-sus-cerimonia-20261217.jpg
 credito_imagem: "Foto: Fabio Rodrigues-Pozzebom/Agência Brasil"
 descricao_imagem: >-
@@ -56,7 +52,7 @@ fontes:
     url: https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/11/waldez-goes-detalha-acoes-do-governo-federal-para-enfrentamento-aos-efeitos-climaticos-extremos-nos-estados-nesta-quarta-feira-25
 rascunho: true
 ---
-O presidente Luiz Inácio Lula da Silva sancionou em 17 de dezembro de 2026, sem vetos, a Lei 15.589, que institui a **Força Nacional do Sistema Único de Saúde (FN-SUS)**. A força já existe: foi criada em 2011 por [decreto](https://quempauta.com.br/glossario/decreto/) e atua desde então em epidemias, desastres e situações de falta de atendimento. A lei foi publicada no Diário Oficial da União de 18 de dezembro e vale desde essa data. O que muda é a base: um decreto pode ser alterado ou revogado por ato do presidente; uma lei só muda com outra lei, votada pelo Congresso.
+O presidente Luiz Inácio Lula da Silva sancionou em 17 de dezembro de 2026, sem vetos, a Lei 15.589, que institui a **Força Nacional do Sistema Único de Saúde (FN-SUS)**. A força já existe: foi criada em 2011 por [decreto](https://quempauta.com.br/glossario/decreto/) e atua desde então em epidemias, desastres e situações de falta de atendimento. A lei foi publicada no Diário Oficial da União de 18 de dezembro e vale desde essa data. Com a mudança, um decreto presidencial já não basta para extinguir a força ou alterar as regras estabelecidas em lei. Para isso, é necessário um ato com força de lei.
 
 ## Quem pautou
 
@@ -72,7 +68,7 @@ O Plenário da Câmara, presidida por Hugo Motta (Republicanos-PB), aprovou o pr
 
 ## A quem interessa
 
-- **Ministério da Saúde.** Padilha é autor do projeto e chefia a pasta que gere a força. Segundo o ministério, a lei dá "respaldo legal permanente" ao programa, prevê recursos e traz mais segurança jurídica para mobilizar servidores, contratados e voluntários. Do outro lado, a tramitação na Câmara registra um requerimento de retirada de pauta, rejeitado no dia da votação; as razões do pedido não foram lidas para este texto.
+- **Ministério da Saúde.** Padilha é autor do projeto e chefia a pasta que gere a força. Segundo o ministério, a lei dá "respaldo legal permanente" ao programa, prevê recursos e traz mais segurança jurídica para mobilizar servidores, contratados e voluntários. No dia da votação, a Câmara rejeitou um pedido de retirada de pauta.
 - **Zenaide Maia (PSD-RN), senadora.** Na votação no Senado, apoiou o projeto e cobrou dinheiro: "vamos colocar o SUS, a saúde pública de verdade, no orçamento desse país". A notícia da Agência Senado sobre a sessão não registra fala contrária.
 
 ## O que muda em relação ao decreto

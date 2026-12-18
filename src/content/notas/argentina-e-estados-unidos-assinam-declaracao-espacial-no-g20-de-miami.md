@@ -1,12 +1,9 @@
 ---
-titulo: Argentina e Estados Unidos assinam declaração espacial no G20 de Miami. O que ela prevê?
-destaque: Argentina e Estados Unidos
+titulo: >-
+  Argentina e EUA assinam declaração para proteger infraestrutura espacial
+destaque: Argentina e EUA
 resumo: >-
-  Argentina e Estados Unidos assinaram em 15 de dezembro de 2026, no G20 de
-  Miami, uma declaração conjunta sobre cooperação e infraestrutura espacial. O
-  texto integral não foi localizado: a Chancelaria argentina fala em proteger
-  infraestruturas críticas e a Casa Branca, em limitar a influência de fora do
-  hemisfério.
+  Os dois governos assinaram a declaração em 15 de dezembro, durante a cúpula do G20 em Miami. A Argentina destaca a proteção de instalações críticas. Os EUA mencionam também o objetivo de limitar a influência de países de fora do hemisfério.
 imagem: /imagens/textos/conae-saocom-1b-falcon-9.jpg
 credito_imagem: "Foto: Conae, via Wikimedia Commons (CC BY 4.0). Arquivo de 29 de julho de 2020."
 descricao_imagem: >-
@@ -58,7 +55,7 @@ Um dia antes, os dois governos tinham assinado um memorando mais amplo sobre tec
 
 ## O que as fontes dizem da declaração
 
-O texto integral da declaração não foi localizado nas páginas oficiais dos dois governos. O que se sabe vem de três descrições, que não coincidem em tudo.
+O documento integral não estava disponível nas fontes oficiais consultadas. O que se sabe vem de três descrições, que não coincidem em tudo.
 
 - **Chancelaria argentina.** A declaração aprofunda a cooperação para proteger infraestruturas espaciais críticas, reforçar sua resiliência e os mecanismos de supervisão nacional, e promover parcerias comerciais e tecnológicas confiáveis.
 - **Casa Branca.** A ficha informativa sobre o G20 diz que a declaração serve para "limit extra-hemispheric influence in the space domain" (limitar a influência de fora do hemisfério no domínio espacial), proteger infraestruturas críticas e ampliar a cooperação técnica e operacional. A ficha, de 16 de dezembro, fala em um acordo para assinar a declaração, sem registrar a assinatura.
@@ -68,7 +65,7 @@ Nenhuma das três fontes nomeia o país ou a empresa que os dois governos consid
 
 ## O que o memorando prevê para o espaço
 
-O memorando de 14 de dezembro foi lido na íntegra. Ele cobre espaço, energia nuclear, petróleo e gás, minerais críticos, telecomunicações, segurança em pesquisa e o que o texto chama de superinteligência. No capítulo espacial, os dois países reafirmam o compromisso com os Acordos Artemis, o conjunto de princípios proposto pelos Estados Unidos para a exploração da Lua e do espaço, e o respeito à soberania de cada um sobre a infraestrutura espacial em seu território. As áreas de cooperação listadas são:
+O memorando de 14 de dezembro, publicado pela Casa Branca, cobre espaço, energia nuclear, petróleo e gás, minerais críticos, telecomunicações, segurança em pesquisa e o que o texto chama de superinteligência. No capítulo espacial, os dois países reafirmam o compromisso com os Acordos Artemis, o conjunto de princípios proposto pelos Estados Unidos para a exploração da Lua e do espaço, e o respeito à soberania de cada um sobre a infraestrutura espacial em seu território. As áreas de cooperação listadas são:
 
 - infraestrutura em solo e sistemas de satélites nos dois países;
 - observação da Terra e uso de dados de satélite em pesquisa e gestão de desastres;
@@ -83,8 +80,8 @@ O texto se apoia em acordos anteriores entre os dois países: o de cooperação 
 
 ## A quem interessa
 
-- **O governo argentino.** A Chancelaria afirma que a agenda fechada em Miami combina recursos e capacidade produtiva da Argentina com capital, tecnologia e financiamento estadunidenses. Quirno chamou a declaração de "hito histórico" (marco histórico), segundo a EFE. Nas fontes lidas, não há posição documentada contra.
-- **O governo estadunidense.** A Casa Branca diz que o acordo tecnológico fortalece a liderança dos Estados Unidos em tecnologia e sua base industrial. Na mesma ficha, a compra de caças F-16 pela Argentina, de US$ 540 milhões, é apresentada como forma de dissuadir "untrusted extra-hemispheric actors" (atores de fora do hemisfério que não merecem confiança). Nas fontes lidas, não há resposta de governos de fora do hemisfério.
+- **O governo argentino.** A Chancelaria afirma que a agenda fechada em Miami combina recursos e capacidade produtiva da Argentina com capital, tecnologia e financiamento estadunidenses. Quirno chamou a declaração de "hito histórico" (marco histórico), segundo a EFE.
+- **O governo estadunidense.** A Casa Branca diz que o acordo tecnológico fortalece a liderança dos Estados Unidos em tecnologia e sua base industrial. Na mesma ficha, a compra de caças F-16 pela Argentina, de US$ 540 milhões, é apresentada como forma de dissuadir "untrusted extra-hemispheric actors" (atores de fora do hemisfério que não merecem confiança).
 
 ## O que falta saber
 

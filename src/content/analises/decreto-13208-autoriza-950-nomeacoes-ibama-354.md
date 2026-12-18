@@ -83,7 +83,7 @@ Somadas, as duas chegam a 504 excedentes, número maior que o das 460 vagas do e
 
 A diferença está no cargo administrativo. O decreto de novembro não trazia nenhum analista administrativo; o de dezembro traz 180, mais que as 130 vagas oferecidas no edital. Pela lei da carreira, de 2002, o analista administrativo exerce as atividades administrativas e logísticas do Ibama. Ao analista ambiental cabem atividades como regulação, fiscalização, licenciamento e monitoramento ambiental.
 
-No analista ambiental, os 324 excedentes autorizados nos dois decretos ficam pouco abaixo das 330 vagas originais.
+No cargo de analista ambiental, os 324 excedentes autorizados nos dois decretos ficam pouco abaixo das 330 vagas originais.
 
 ## As duas condições
 
@@ -92,7 +92,7 @@ O decreto não marca data. A nomeação depende de:
 - **existir vaga** no cargo na data da nomeação;
 - **declaração do ordenador de despesas** de que o gasto novo cabe na [Lei Orçamentária Anual](https://quempauta.com.br/glossario/lei-orcamentaria-anual/), é compatível com a [Lei de Diretrizes Orçamentárias](https://quempauta.com.br/glossario/lei-de-diretrizes-orcamentarias/) e tem a origem dos recursos demonstrada.
 
-A autorização, portanto, não garante a posse. Quantos dos 354 serão chamados, e quando, depende das vagas abertas no quadro do Ibama e do dinheiro reservado no Orçamento. Nem o decreto nem a nota do ministério informam quantos cargos vagos o instituto tem hoje.
+A autorização, portanto, não garante a posse. As vagas abertas no quadro do Ibama e os recursos disponíveis no Orçamento determinarão quantos dos 354 aprovados serão chamados e quando. Nem o decreto nem a nota do ministério informam quantos cargos vagos o instituto tem hoje.
 
 ## Os dois decretos somados
 

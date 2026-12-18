@@ -1,10 +1,9 @@
 ---
-titulo: Banco do Japão sobe juros para 1,5% por 7 votos a 2 e diz que vai continuar subindo
+titulo: >-
+  Banco do Japão eleva juros para 1,5% e sinaliza novas altas
 destaque: Banco do Japão
 resumo: >-
-  O Banco do Japão elevou a taxa básica de juros de 1,25% para 1,5% em 18 de
-  dezembro de 2026, por 7 votos a 2, na terceira alta do ano. O comunicado diz
-  que o banco vai continuar subindo a taxa, sem fixar data nem ritmo.
+  Por 7 votos a 2, o Banco do Japão decidiu elevar a taxa de cerca de 1,25% para 1,5% ao ano. A mudança vale a partir de 21 de dezembro. O ritmo de novas altas dependerá da evolução da economia, dos preços e das condições financeiras.
 imagem: "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Bank_of_Japan_Head_Office%2C_Tokyo_-_Aug_29%2C_2011.jpg/1920px-Bank_of_Japan_Head_Office%2C_Tokyo_-_Aug_29%2C_2011.jpg"
 credito_imagem: "Foto: yt_siden/Wikimedia Commons (CC BY-SA 2.0). Arquivo de 29 de agosto de 2011."
 descricao_imagem: Sede do Banco do Japão, em Tóquio, vista de uma via expressa da cidade
@@ -52,7 +51,7 @@ fontes:
     url: https://agenciabrasil.ebc.com.br/economia/noticia/2026-05/dolar-sobe-r-506-e-bolsa-cai-com-tensao-global-e-ruido-politico
 rascunho: true
 ---
-O Banco do Japão (Bank of Japan, BoJ), o [banco central](https://quempauta.com.br/glossario/banco-central-instituicao/) do país, elevou em 18 de dezembro de 2026 a taxa básica de juros de cerca de 1,25% para cerca de 1,5% ao ano. A decisão saiu por 7 votos a 2 e vale a partir de 21 de dezembro. É a terceira alta de 2026, depois das de junho e de setembro, e o comunicado avisa que o banco vai continuar subindo a taxa.
+O Banco do Japão (Bank of Japan, BoJ), o [banco central](https://quempauta.com.br/glossario/banco-central-instituicao/) do país, elevou em 18 de dezembro de 2026 a taxa básica de juros de cerca de 1,25% para cerca de 1,5% ao ano. A decisão saiu por 7 votos a 2 e vale a partir de 21 de dezembro. É a terceira alta de 2026, depois das de junho e de setembro. O banco sinalizou novas altas, condicionadas à evolução da economia, dos preços e das condições financeiras.
 
 O Japão passou décadas com juros perto de zero, depois do estouro de uma bolha de ativos e de uma crise bancária e imobiliária nos anos 1990. Em 2024, o banco abandonou a taxa negativa de 0,1% e começou a subir os juros. Desde então foram sete altas, segundo a BBC. A taxa é a mais alta desde 1995, de acordo com a Al Jazeera.
 
@@ -72,7 +71,7 @@ O Japão passou décadas com juros perto de zero, depois do estouro de uma bolha
 
 O comunicado afirma que a economia se recupera de forma moderada, apesar do efeito da situação no Oriente Médio, e que a demanda global ligada à inteligência artificial sustenta as exportações. A inflação ao consumidor, sem alimentos frescos, está em cerca de 2,5% em 12 meses e deve acelerar para um nível claramente acima de 2%, a meta do banco, por causa do petróleo, do repasse de salários aos preços e da desvalorização do iene.
 
-O banco vê o risco de a inflação subjacente, que desconta fatores passageiros, se firmar acima da meta. Mesmo com a alta, os juros descontada a inflação seguem baixos, e as condições financeiras continuam favoráveis ao crédito, na avaliação do colegiado.
+O banco vê o risco de a inflação subjacente, que desconta fatores passageiros, se firmar acima da meta. Mesmo com a alta, os juros reais seguem baixos, e as condições financeiras continuam favoráveis ao crédito, na avaliação do colegiado.
 
 Sobre o futuro, o texto diz que o banco "will continue to raise the policy interest rate" (vai continuar a elevar a taxa de juros), conforme a economia, os preços e as condições financeiras, e que vai avaliar o momento e o ritmo dos ajustes. Na entrevista coletiva, Ueda disse que momento e ritmo não estão definidos, segundo a BBC. O resumo das opiniões dos conselheiros sai em 28 de dezembro, e a ata, em 27 de janeiro de 2027.
 

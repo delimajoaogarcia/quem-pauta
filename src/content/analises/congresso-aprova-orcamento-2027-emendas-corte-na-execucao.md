@@ -1,12 +1,9 @@
 ---
-titulo: Congresso aprova Orçamento de 2027 com R$ 57,4 bilhões em emendas e corte adiado
+titulo: >-
+  Congresso aprova Orçamento de 2027 com R$ 57,4 bilhões em emendas
 destaque: Orçamento de 2027
 resumo: >-
-  O Congresso aprovou em 17 de dezembro de 2026 o Orçamento de 2027 (PLN
-  24/2026), com R$ 7,5 trilhões em despesas e R$ 57,4 bilhões em emendas
-  parlamentares. O relator manteve o valor cheio das emendas, e a redução de
-  10% prevista na Emenda Constitucional 143 fica para a execução, se for
-  necessária; o texto vai à sanção.
+  O projeto aprovado em 17 de dezembro prevê R$ 7,5 trilhões em despesas. O Congresso preservou o valor das emendas. A EC 143 permite que a redução de despesas ocorra por bloqueio de dotações durante a execução de 2027. O texto segue para sanção.
 imagem: /imagens/textos/sessao-congresso-orcamento-2027.jpg
 credito_imagem: "Foto: Ton Molina/Agência Senado"
 descricao_imagem: >-
@@ -43,7 +40,7 @@ fontes:
     url: https://www.camara.leg.br/noticias/1331308-congresso-aprova-os-projetos-da-ldo-e-do-orcamento-de-2027
 rascunho: true
 ---
-O Congresso Nacional aprovou na noite de 17 de dezembro de 2026 o projeto da [Lei Orçamentária Anual](https://quempauta.com.br/glossario/lei-orcamentaria-anual/) (LOA) de 2027, o Orçamento da União, com R$ 7,5 trilhões em despesas. O texto destina R$ 57,4 bilhões às [emendas](https://quempauta.com.br/glossario/emenda-parlamentar/) de deputados, senadores, bancadas e comissões. A redução de 10% nas emendas, prevista na [Emenda Constitucional](https://quempauta.com.br/glossario/emenda-constitucional/) 143, promulgada seis dias antes, não entrou nos valores: fica para a execução, se for necessária. O projeto vai à [sanção](https://quempauta.com.br/glossario/sancao/).
+O Congresso Nacional aprovou na noite de 17 de dezembro de 2026 o projeto da [Lei Orçamentária Anual](https://quempauta.com.br/glossario/lei-orcamentaria-anual/) (LOA) de 2027, o Orçamento da União, com R$ 7,5 trilhões em despesas. O texto destina R$ 57,4 bilhões às [emendas](https://quempauta.com.br/glossario/emenda-parlamentar/) de deputados, senadores, bancadas e comissões. O relatório preservou o valor integral das emendas. A [Emenda Constitucional](https://quempauta.com.br/glossario/emenda-constitucional/) 143 permite que a redução de despesas ocorra durante a execução do Orçamento de 2027. O projeto vai à [sanção](https://quempauta.com.br/glossario/sancao/).
 
 A sessão também aprovou a [Lei de Diretrizes Orçamentárias](https://quempauta.com.br/glossario/lei-de-diretrizes-orcamentarias/) (LDO) de 2027, que estava cinco meses atrasada, como mostrou o [avulso de 17 de dezembro](https://quempauta.com.br/avulsos/congresso-pauta-ldo-2027-cinco-meses-atrasada-mesma-sessao-da-loa/).
 
@@ -84,11 +81,13 @@ Há R$ 14,6 bilhões do Bolsa Família condicionados a um [crédito adicional](h
 
 Pela LDO aprovada, [contingenciamentos](https://quempauta.com.br/glossario/contingenciamento/) adicionais para alcançar o centro da meta recaem só sobre as despesas do Poder Executivo.
 
-## Emendas: valor cheio na lei, redução na execução
+## Como o bloqueio pode afetar as emendas
 
 Foram apresentadas 7.976 emendas à despesa: 6.297 de deputados, 1.387 de senadores, 247 de bancadas estaduais e 45 de comissões permanentes. O relatório destinou R$ 57,4 bilhões a elas. Outros R$ 11,3 bilhões em emendas estão em ações controladas pelo Executivo, o que leva o total a R$ 68,7 bilhões.
 
-O mecanismo da Emenda Constitucional 143 limita as emendas a 90% do valor global quando acionado. Braga aplicou toda a correção permitida em relação a 2026 e, segundo a Agência Senado, lembrou que a emenda constitucional prevê o corte de 10%, se necessário, para cumprir o limite de 1,8%. A emenda constitucional também diz que a redução não conta no cálculo do valor das emendas dos anos seguintes.
+Quando o mecanismo é acionado, o art. 166, § 21, II, da Constituição limita a 90% o valor global das emendas abrangidas pela regra. Há exceções entre as emendas não impositivas. A redução não afeta a base de cálculo das emendas dos anos seguintes.
+
+Para 2027, o art. 2º, § 5º, da EC 143 permite cumprir a redução por meio do bloqueio de dotações durante a execução do Orçamento. Segundo a Agência Senado, Eduardo Braga manteve a correção integral dos valores e apontou a possibilidade de aplicar o corte de 10% nessa etapa para cumprir o limite de crescimento real da despesa.
 
 A LDO traz três regras para a execução:
 
