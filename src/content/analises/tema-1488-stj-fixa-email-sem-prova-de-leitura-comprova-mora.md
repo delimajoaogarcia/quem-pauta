@@ -1,12 +1,13 @@
 ---
 titulo: >-
-  STJ admite e-mail sem confirmação de leitura para comprovar mora em financiamento
+  STJ admite e-mail sem confirmação de leitura para comprovar mora em
+  financiamento
 destaque: STJ admite
 resumo: >-
   No Tema 1.488, a Segunda Seção do STJ fixou que a notificação por e-mail
   comprova o atraso do devedor em contrato de alienação fiduciária, sem prova de
-  leitura. O credor precisa demonstrar, com registro técnico, que a mensagem
-  foi aceita pelo sistema do endereço eletrônico indicado pelo próprio devedor.
+  leitura. O credor precisa demonstrar, com registro técnico, que a mensagem foi
+  aceita pelo sistema do endereço eletrônico indicado pelo próprio devedor.
 imagem: /imagens/textos/stj-predio-aereo.jpg
 credito_imagem: "Foto: Rafa Neddermeyer/Agência Brasil"
 descricao_imagem: Vista aérea do prédio do Superior Tribunal de Justiça, em Brasília
@@ -28,8 +29,8 @@ fontes:
   - nome: STJ, Tema Repetitivo 1.132, página do tema
     url: https://processo.stj.jus.br/repetitivos/temas_repetitivos/pesquisa.jsp?novaConsulta=true&tipo_pesquisa=T&cod_tema_inicial=1132&cod_tema_final=1132
   - nome: >-
-      STJ, Notificação extrajudicial por email é válida para comprovar atraso
-      do devedor fiduciante, decide Segunda Seção (25 de junho de 2025)
+      STJ, Notificação extrajudicial por email é válida para comprovar atraso do
+      devedor fiduciante, decide Segunda Seção (25 de junho de 2025)
     url: https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2025/25062025-Notificacao-extrajudicial-por-email-e-valida-para-comprovar-atraso-do-devedor-fiduciante--decide-Segunda-Secao.aspx
   - nome: >-
       Planalto, Decreto-Lei nº 911, de 1º de outubro de 1969 (alienação
@@ -45,7 +46,7 @@ fontes:
     url: https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/L15484.htm
   - nome: Planalto, Emenda Constitucional nº 125, de 14 de julho de 2022
     url: https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc125.htm
-rascunho: true
+rascunho: false
 ---
 A Segunda Seção do Superior Tribunal de Justiça (STJ) fixou, por unanimidade, que a notificação enviada por e-mail serve para comprovar a mora, isto é, o atraso no pagamento, de quem tem um bem financiado com **alienação fiduciária**. Nesse tipo de garantia, comum no financiamento de veículos, o bem fica em nome do credor até a quitação da dívida. O credor não precisa provar que o devedor leu a mensagem. O tribunal divulgou as teses do **Tema 1.488** em 17 de dezembro de 2026.
 
