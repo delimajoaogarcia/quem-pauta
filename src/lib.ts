@@ -123,5 +123,5 @@ export const EXPLICACOES: Record<string, string> = {
   '/avulsos': 'Avulso é a cópia de uma proposta que o Congresso distribui a quem vai votar. Aqui, são os nossos textos sobre o que entrou na pauta e quem a colocou.',
   '/stare-decisis': 'Em latim, “manter o que foi decidido”. Aqui, o que os tribunais e conselhos decidiram, em linguagem objetiva.',
   '/iura-novit-curia': 'Em latim, “o tribunal conhece o direito”. Aqui, as leis, decretos e demais atos novos do Diário Oficial da União.',
-  '/obiter-dictum': 'Em latim, “dito de passagem”: a reflexão que não decide o caso. Aqui, a coluna autoral de João Pedro, de tom reflexivo.',
+  '/obiter-dictum': 'Em latim, “dito de passagem”: a reflexão que não decide o caso. Aqui, a coluna autoral de João Garcia de Lima, de tom reflexivo.',
 };

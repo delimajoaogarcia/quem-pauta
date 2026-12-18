@@ -4,12 +4,12 @@ import { getCollection } from 'astro:content';
 import { SITE, dataBR } from '../../../lib';
 const colunas = (await getCollection('obiter', e => !e.data.rascunho)).sort((a,b) => b.data.data.valueOf() - a.data.data.valueOf());
 ---
-<Base titulo="João Pedro Carvalho Garcia de Lima" descricao="Advogado, consultor técnico-legislativo e fundador do Quem Pauta. Leia suas colunas sobre política, direito e instituições." imagem="/imagens/sobre/joao-garcia-de-lima.webp">
+<Base titulo="João Garcia de Lima" descricao="Advogado, consultor técnico-legislativo e fundador do Quem Pauta. Leia suas colunas sobre política, direito e instituições." imagem="/imagens/sobre/joao-garcia-de-lima.webp">
   <article class="qp-artigo">
     <div class="qp-chapeu">Autor</div>
-    <h1>João Pedro Carvalho Garcia de Lima</h1>
+    <h1>João Garcia de Lima</h1>
     <div class="qp-autor">
-      <img src="/imagens/sobre/joao-garcia-de-lima.webp" alt="João Pedro Carvalho Garcia de Lima" width="720" height="900" />
+      <img src="/imagens/sobre/joao-garcia-de-lima.webp" alt="João Garcia de Lima" width="720" height="900" />
       <div>
         <p class="qp-texto">Advogado e consultor técnico-legislativo. Fundou o Quem Pauta e escreve a coluna <a href="/obiter-dictum/">Obiter Dictum</a>, em que discute política, direito e o funcionamento das instituições.</p>
         <p><a href="https://www.linkedin.com/in/garciadelima">LinkedIn</a> · <a href={`mailto:${SITE.email}`}>Contato editorial</a></p>

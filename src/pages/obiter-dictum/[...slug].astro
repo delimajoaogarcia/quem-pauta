@@ -21,7 +21,7 @@ const { Content } = await render(item);
     <div class="qp-chapeu"><a href="/obiter-dictum/"><em>Obiter dictum</em></a></div>
     <Titulo texto={a.titulo} destaque={a.destaque} />
     <p class="qp-texto" style="font-size:19px">{a.resumo}</p>
-    <div class="qp-meta">Por <a href="/autor/joao-pedro-carvalho-garcia-de-lima/">João Pedro Carvalho Garcia de Lima</a> · {dataBR(a.data)}{a.atualizado && ` · atualizado em ${dataBR(a.atualizado)}`}</div>
+    <div class="qp-meta">Por <a href="/autor/joao-pedro-carvalho-garcia-de-lima/">João Garcia de Lima</a> · {dataBR(a.data)}{a.atualizado && ` · atualizado em ${dataBR(a.atualizado)}`}</div>
     {a.imagem && <img class="qp-obiter-imagem" src={a.imagem} alt={a.descricao_imagem ?? ''} width="1600" height="900" />}
     <Content />
     <NoGlossario colecao="obiter" id={item.id} />
