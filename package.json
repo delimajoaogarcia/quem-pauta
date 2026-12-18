@@ -3,8 +3,8 @@
   "version": "1.0.0",
   "description": "",
   "scripts": {
-    "dev": "astro dev",
-    "build": "astro build && node scripts/seo.mjs && pagefind --site dist",
+    "dev": "node scripts/gravuras.mjs && astro dev",
+    "build": "node scripts/gravuras.mjs && astro build && node scripts/seo.mjs && pagefind --site dist",
     "preview": "astro preview"
   },
   "dependencies": {
