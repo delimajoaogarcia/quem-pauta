@@ -1,9 +1,10 @@
 ---
-titulo: >-
-  STF suspende julgamento sobre esterilização voluntária com placar de 5 a 4
+titulo: STF suspende julgamento sobre esterilização voluntária com placar de 5 a 4
 destaque: esterilização voluntária
 resumo: >-
-  Cinco ministros votaram para afastar os critérios de idade e número de filhos para laqueadura e vasectomia, e quatro votaram por mantê-los. O STF aguarda o voto de Cármen Lúcia na ADI 5911.
+  Cinco ministros votaram para afastar os critérios de idade e número de filhos
+  para laqueadura e vasectomia, e quatro votaram por mantê-los. O STF aguarda o
+  voto de Cármen Lúcia na ADI 5911.
 imagem: /imagens/textos/stf-fachada-2.jpg
 credito_imagem: "Foto: Fabio Rodrigues-Pozzebom/Agência Brasil"
 descricao_imagem: Fachada do Supremo Tribunal Federal, em Brasília
@@ -20,7 +21,9 @@ fontes:
       STF, STF avança em julgamento sobre critérios para esterilização
       voluntária (17 de dezembro de 2026)
     url: https://noticias.stf.jus.br/postsnoticias/stf-avanca-em-julgamento-sobre-criterios-para-esterilizacao-voluntaria/
-  - nome: STF, Confira a pauta do STF desta quinta-feira (17) (17 de dezembro de 2026)
+  - nome: >-
+      STF, Confira a pauta do STF desta quinta-feira (17) (17 de dezembro de
+      2026)
     url: https://noticias.stf.jus.br/postsnoticias/confira-a-pauta-do-stf-desta-quinta-feira-17/
   - nome: >-
       STF, Pedido de vista suspende julgamento sobre requisitos para
@@ -36,7 +39,7 @@ fontes:
       Planalto, Lei nº 9.868, de 10 de novembro de 1999 (Lei das ADIs, arts. 22
       e 23)
     url: https://www.planalto.gov.br/ccivil_03/leis/l9868.htm
-rascunho: true
+rascunho: false
 ---
 O Supremo Tribunal Federal (STF) suspendeu em 17 de dezembro de 2026 o julgamento da **ADI 5911**, sobre as exigências legais para laqueadura e vasectomia, com cinco votos para afastar os critérios de idade e de número de filhos e quatro para mantê-los. Falta o voto da ministra Cármen Lúcia. O caso tinha sido [remarcado de 16 para 17 de dezembro, como mostrou o Quem Pauta](https://quempauta.com.br/avulsos/fachin-remarca-adi-5911-laqueadura-vasectomia-17-dezembro/).
 
