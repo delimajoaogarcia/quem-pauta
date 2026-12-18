@@ -8,14 +8,8 @@ import { SITE } from '../lib';
     <h1><span class="qp-pauta">Quem</span> pauta o país?</h1>
 
     <div class="qp-autor">
-      <img src="/imagens/sobre/joao-garcia-de-lima.webp" width="720" height="900" alt="João Garcia de Lima, de camisa branca, com os braços cruzados sobre uma mesa de madeira." />
-      <div>
-        <p class="qp-autor-nome"><a href="/autor/joao-pedro-carvalho-garcia-de-lima/">João Garcia de Lima</a></p>
-        <p class="qp-autor-cargo">Advogado e consultor técnico-legislativo</p>
-        <p class="qp-autor-mote">Jabuti não sobe em árvore...</p>
-        <p class="qp-texto">Aqui se vê o que acontece antes, durante e depois do voto. Pautar é fazer um tema andar, mas também é fazê-lo parar: quem controla o calendário decide o que entra, e quem tem poder de veto decide o que não sai do lugar. O presidente edita medida provisória e veta projeto; o Congresso escolhe o que votar e pode derrubar o veto; no Supremo, um ministro pede vista, concede liminar, e o plenário pode declarar uma lei inconstitucional. Cada Poder tem seus fluxos, seus ritos e seus crivos, e é no encontro entre eles que a agenda do país se define. O Quem Pauta existe para explicar essa dinâmica a quem não vive dentro dela.</p>
-        <p class="qp-texto qp-autor-nota"><a href="https://www.linkedin.com/in/garciadelima">LinkedIn</a></p>
-      </div>
+      <p class="qp-autor-mote">Jabuti não sobe em árvore...</p>
+      <p class="qp-texto">Aqui se vê o que acontece antes, durante e depois do voto. Pautar é fazer um tema andar, mas também é fazê-lo parar: quem controla o calendário decide o que entra, e quem tem poder de veto decide o que não sai do lugar. O presidente edita medida provisória e veta projeto; o Congresso escolhe o que votar e pode derrubar o veto; no Supremo, um ministro pede vista, concede liminar, e o plenário pode declarar uma lei inconstitucional. Cada Poder tem seus fluxos, seus ritos e seus crivos, e é no encontro entre eles que a agenda do país se define. O Quem Pauta existe para explicar essa dinâmica a quem não vive dentro dela.</p>
     </div>
 
     <p class="qp-texto" style="font-size:19px">O Quem pauta explica como um tema entra na agenda, quem decide o que é votado e quem tem a última palavra. Sem torcida: o foco é o caminho, não o lado.</p>
@@ -46,16 +40,20 @@ import { SITE } from '../lib';
     <h2 id="correcoes">Fontes e correções</h2>
     <p>Todo número vem com a fonte. Quando um erro é encontrado, o texto é corrigido, a data da atualização é marcada e a nota diz o que mudou.</p>
     <p>Para apontar um erro, sugerir um tema ou falar com o canal, escreva para <a href={`mailto:${SITE.email}`}>{SITE.email}</a>.</p>
+    <h2 id="responsavel">Responsável</h2>
+    <p class="qp-responsavel-nome">João Garcia de Lima</p>
+    <p class="qp-responsavel-links">
+      <a class="qp-btn qp-btn--linha" href="https://www.linkedin.com/in/garciadelima" rel="me noopener">LinkedIn</a>
+      <a class="qp-btn qp-btn--linha" href="https://www.instagram.com/joao.garciadelima/" rel="me noopener">Instagram @joao.garciadelima</a>
+    </p>
   </article>
 </Base>
 
 <style>
-  .qp-autor{display:grid;grid-template-columns:minmax(140px,220px) 1fr;gap:var(--s5);align-items:start;margin:var(--s5) 0 var(--s6)}
-  .qp-autor img{width:100%;height:auto;display:block;border-radius:var(--raio);border-bottom:6px solid var(--accent)}
-  .qp-autor-nome{font:700 24px/1.1 var(--f-titulo);margin:0 0 var(--s2)}
+  .qp-autor{margin:var(--s5) 0 var(--s6)}
   .qp-autor .qp-texto{margin:0 0 var(--s3)}
-  .qp-autor-cargo{font:500 13px var(--f-mono);color:var(--mute);text-transform:uppercase;letter-spacing:.02em;margin:0 0 var(--s3)}
   .qp-autor-mote{font:italic 600 22px/1.25 var(--f-titulo);margin:0 0 var(--s3)}
-  .qp-autor-nota{color:var(--mute);font-size:var(--t-peq)}
-  @media (max-width:560px){.qp-autor{grid-template-columns:1fr}.qp-autor img{max-width:260px}}
+  .qp-responsavel-nome{font:700 22px/1.2 var(--f-titulo);margin:0 0 var(--s3)}
+  .qp-responsavel-links{display:flex;flex-wrap:wrap;gap:var(--s3)}
+  .qp-responsavel-links .qp-btn{text-decoration:none}
 </style>
