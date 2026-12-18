@@ -11,7 +11,11 @@ descricao_imagem: "Gravura: Rodovia de pista dupla entre colinas."
 editoria: Análise
 poder: Executivo
 data: 2026-12-18T11:40
-atualizado: 2026-12-18
+atualizado: 2026-12-18T18:30
+nota: >-
+  Atualizado em 18 de dezembro de 2026, às 18h30, com a nota oficial da ANTT
+  sobre o resultado: o vencedor, o desconto e os lances passaram a ser
+  creditados à agência, e entrou o lance final do consórcio concorrente.
 fontes:
   - nome: >-
       ANTT, Edital de Concessão nº 3/2026 após esclarecimentos, itens 1.3, 9 e
@@ -38,9 +42,13 @@ fontes:
       (1º/9/2026)
     url: https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-avanca-na-nova-concessao-da-br-116-324-na-bahia-com-aval-do-tcu-e-leilao-previsto-para-dezembro
   - nome: >-
-      Folha de S.Paulo, Fundo do BTG arremata 650 km de estradas na Bahia
-      (18/12/2026)
-    url: https://c-level.folha.uol.com.br/infraestrutura/2026/12/fundo-do-btg-arremata-650-km-de-estradas-na-bahia.shtml
+      ANTT, Warehouse Infra Rodovias vence último leilão rodoviário de 2026 da
+      ANTT com deságio de 19,45% (18/12/2026)
+    url: https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/warehouse-infra-rodovias-vence-ultimo-leilao-rodoviario-de-2026-da-antt-com-desagio-de-19-45
+  - nome: >-
+      Ministério dos Transportes, Sob nova gestão, Rota 2 de Julho terá R$ 23,4
+      bilhões em investimentos na Bahia (18/12/2026)
+    url: https://www.gov.br/transportes/pt-br/assuntos/noticias/2026/12/sob-nova-gestao-rota-2-de-julho-tera-r-23-4-bilhoes-em-investimentos-na-bahia
   - nome: >-
       Ministério dos Transportes, notícia de dezembro de 2026 que identifica o
       ministro George Santoro
@@ -49,7 +57,7 @@ rascunho: false
 ---
 A Agência Nacional de Transportes Terrestres (ANTT) leiloou nesta sexta-feira, 18 de dezembro de 2026, na B3, em São Paulo, a concessão da **Rota 2 de Julho**: 653,3 quilômetros da BR-324 e da BR-116 na Bahia, de Salvador a Feira de Santana e de lá, por Vitória da Conquista, até a divisa com Minas Gerais. O trecho está sem concessionária e sem pedágio desde maio de 2025, quando terminou o contrato da ViaBahia. O prazo previsto para a concessão é de 30 anos.
 
-Segundo a Folha de S.Paulo, a Warehouse Infra Rodovias, ligada ao BTG Pactual, venceu a disputa com desconto de 19,45% sobre a tarifa básica de pedágio.
+A Warehouse Infra Rodovias S.A. venceu a disputa com desconto de 19,45% sobre a tarifa básica de pedágio, informou a ANTT. Segundo o Ministério dos Transportes, a empresa é uma sociedade de participação e investimento administrada pelo BTG Pactual.
 
 ## Quem pautou
 
@@ -61,7 +69,7 @@ Segundo a Folha de S.Paulo, a Warehouse Infra Rodovias, ligada ao BTG Pactual, v
 
 ## Quem disputou
 
-A ANTT definiu como critério de julgamento o maior desconto sobre a tarifa básica de pedágio, observadas as regras de aporte de recursos do edital. Segundo a Folha, a proposta inicial da Warehouse foi de 16,25%, e a do Consórcio Independência 116 & 324, de 12,17%. A disputa prosseguiu com lances a viva voz.
+A ANTT definiu como critério de julgamento o maior desconto sobre a tarifa básica de pedágio, observadas as regras de aporte de recursos do edital. Na abertura das propostas, a Warehouse ofereceu 16,25%, e o Consórcio Independência 116 & 324, 12,17%. Como a diferença era inferior a cinco pontos percentuais, a disputa foi para lances a viva voz. O consórcio chegou a 19,15%, e a Warehouse fechou em 19,45%. O Ministério dos Transportes contou 18 lances.
 
 O edital dispensa o aporte adicional para descontos de até 18%. Na faixa seguinte, até 23%, o edital exige cerca de R$ 143 milhões por ponto percentual que exceda 18%. Com o desconto de 19,45%, a parcela acima do limite é de 1,45 ponto percentual. O aporte adicional estimado corresponde a **R$ 207,35 milhões** pelos valores da tabela do edital. O depósito é condição para a assinatura do contrato e integra a reserva de contingência da concessão.
 
@@ -80,11 +88,9 @@ Não haverá praças de pedágio. A cobrança será toda pelo sistema *free flow
 
 O edital adota como referência máxima R$ 0,08396 por quilômetro, a preços de janeiro de 2026, para veículos da categoria 1 em pista simples com pagamento automático. Aplicado o desconto de 19,45%, o valor de referência fica em cerca de R$ 0,0676 por quilômetro, ou R$ 6,76 por 100 quilômetros. A simulação não inclui reajustes.
 
-Se o desconto de 19,45% noticiado se confirmar, a tarifa do primeiro ano cai para cerca de R$ 0,0676 por quilômetro, ou R$ 6,76 a cada 100 quilômetros, contra R$ 8,40 sem desconto. É uma conta simples, que não considera reajustes nem a diferença entre pista simples e pista dupla prevista no projeto.
-
 ## Investimentos e custos operacionais
 
-A ANTT fala em R$ 14,33 bilhões de investimentos. O Ministério dos Transportes, no aviso de pauta, fala em "investimentos de R$ 23,3 bilhões". A página do projeto na ANTT traz R$ 14,3 bilhões de investimento e R$ 9,0 bilhões de custos operacionais; a soma dos dois é igual ao número do ministério. Já a nota da agência sobre o edital, de setembro, estimava os custos operacionais em R$ 6,70 bilhões.
+A ANTT fala em R$ 14,33 bilhões de investimentos. O Ministério dos Transportes falou em "investimentos de R$ 23,3 bilhões" no aviso de pauta e em R$ 23,4 bilhões na nota sobre o resultado. A página do projeto na ANTT traz R$ 14,3 bilhões de investimento e R$ 9,0 bilhões de custos operacionais; a soma dos dois é igual ao número do aviso de pauta. Já a nota da agência sobre o edital, de setembro, estimava os custos operacionais em R$ 6,70 bilhões.
 
 ## Como o trecho chegou ao leilão
 
@@ -93,3 +99,5 @@ O contrato anterior, de 2009, entregou à ViaBahia 681 quilômetros das BRs 116 
 A nova concessão passou por audiência pública em 2025, com sessões em Salvador, Feira de Santana, Vitória da Conquista e Brasília e 69 contribuições analisadas.
 
 Na véspera, a ANTT fez na mesma B3 [o leilão do Corredor Ferroviário Minas–Rio](https://quempauta.com.br/avulsos/antt-leiloa-corredor-ferroviario-minas-rio-chamamento-1-2026/).
+
+*Atualização de 18 de dezembro de 2026, às 18h30: o resultado do leilão, antes creditado à imprensa, foi conferido na nota oficial da ANTT, publicada depois da primeira versão deste texto. Entraram o lance final do consórcio concorrente, de 19,15%, e o número de lances.*
