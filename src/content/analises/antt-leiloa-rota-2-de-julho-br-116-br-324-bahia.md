@@ -1,19 +1,23 @@
 ---
-titulo: >-
-  Fundo do BTG vence leilão da Rota 2 de Julho com desconto de 19,45% no pedágio
+titulo: Fundo do BTG vence leilão da Rota 2 de Julho com desconto de 19,45% no pedágio
 destaque: Rota 2 de Julho
 resumo: >-
-  A Warehouse Infra Rodovias ofereceu o maior desconto na disputa pelos 653,3 quilômetros das BRs 116 e 324 na Bahia. A concessão prevê R$ 14,33 bilhões em investimentos ao longo de 30 anos.
+  A Warehouse Infra Rodovias ofereceu o maior desconto na disputa pelos 653,3
+  quilômetros das BRs 116 e 324 na Bahia. A concessão prevê R$ 14,33 bilhões em
+  investimentos ao longo de 30 anos.
 imagem: /imagens/textos/rota-2-de-julho-trevo-antt.jpg
 credito_imagem: "Foto: Divulgação/Comunicação ANTT"
 descricao_imagem: >-
-  Vista aérea de um trevo rodoviário com alças em forma de laço, por onde
-  passam caminhões, ônibus e carros, cercado de vegetação rasteira
+  Vista aérea de um trevo rodoviário com alças em forma de laço, por onde passam
+  caminhões, ônibus e carros, cercado de vegetação rasteira
 editoria: Análise
 poder: Executivo
 data: 2026-12-18T11:40
+atualizado: 2026-12-18
 fontes:
-  - nome: ANTT, Edital de Concessão nº 3/2026 após esclarecimentos, itens 1.3, 9 e 17
+  - nome: >-
+      ANTT, Edital de Concessão nº 3/2026 após esclarecimentos, itens 1.3, 9 e
+      17
     url: https://www.gov.br/antt/pt-br/assuntos/rodovias/novos-projetos-em-rodovias/BR-116-324-BA/copy_of_arquivos-para-download/edital-e-anexos/edital-de-concessao-no-3-2026-pos-esclarecimentos
   - nome: >-
       ANTT realiza leilão Rota 2 de Julho nesta sexta-feira (18), com R$ 14,3
@@ -35,13 +39,15 @@ fontes:
       ANTT avança na nova concessão da BR-116/324, na Bahia, com aval do TCU
       (1º/9/2026)
     url: https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-avanca-na-nova-concessao-da-br-116-324-na-bahia-com-aval-do-tcu-e-leilao-previsto-para-dezembro
-  - nome: Folha de S.Paulo, Fundo do BTG arremata 650 km de estradas na Bahia (18/12/2026)
+  - nome: >-
+      Folha de S.Paulo, Fundo do BTG arremata 650 km de estradas na Bahia
+      (18/12/2026)
     url: https://c-level.folha.uol.com.br/infraestrutura/2026/12/fundo-do-btg-arremata-650-km-de-estradas-na-bahia.shtml
   - nome: >-
       Ministério dos Transportes, notícia de dezembro de 2026 que identifica o
       ministro George Santoro
     url: https://www.gov.br/transportes/pt-br/assuntos/noticias/2026/12/na-bolivia-brasil-detalha-projetos-de-infraestrutura-que-vao-fortalecer-logistica-na-america-do-sul
-rascunho: true
+rascunho: false
 ---
 A Agência Nacional de Transportes Terrestres (ANTT) leiloou nesta sexta-feira, 18 de dezembro de 2026, na B3, em São Paulo, a concessão da **Rota 2 de Julho**: 653,3 quilômetros da BR-324 e da BR-116 na Bahia, de Salvador a Feira de Santana e de lá, por Vitória da Conquista, até a divisa com Minas Gerais. O trecho está sem concessionária e sem pedágio desde maio de 2025, quando terminou o contrato da ViaBahia. O prazo previsto para a concessão é de 30 anos.
 
