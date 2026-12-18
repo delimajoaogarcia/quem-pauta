@@ -79,7 +79,12 @@ async function entrarNoInlabs() {
   });
   const cookies = r.headers.getSetCookie?.() ?? [r.headers.get('set-cookie') ?? ''];
   const sessao = cookies.map((c) => /inlabs_session_cookie=([^;]+)/.exec(c)?.[1]).find(Boolean);
-  if (!sessao) throw new Error(`login no INLABS falhou (status ${r.status}); confira e-mail e senha nos segredos`);
+  if (!sessao) {
+    const destino = r.headers.get('location') || '(sem location)';
+    const nomes = cookies.map((c) => c.split('=')[0]).join(', ') || '(nenhum)';
+    const corpo = (await r.text()).replace(/\s+/g, ' ').slice(0, 300);
+    throw new Error(`login no INLABS falhou (status ${r.status}, redireciona para ${destino}, cookies: ${nomes}, corpo: ${corpo}); confira e-mail e senha nos segredos`);
+  }
   return sessao;
 }
 
