@@ -8,7 +8,7 @@ resumo: >-
   Os ministros vão decidir se a destinação residencial do prédio basta para
   impedir estadias curtas ou se a convenção precisa proibi-las expressamente.
 imagem: "/imagens/textos/qp-acervo-45-stj-adia-para-2027-tema-1443-air.jpg"
-credito_imagem: "Ilustração: Quem Pauta, com auxílio de IA (ChatGPT)"
+credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
 descricao_imagem: "Gravura: Prédio residencial e chave."
 editoria: Análise
 poder: Judiciário

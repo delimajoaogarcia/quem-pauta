@@ -9,7 +9,7 @@ resumo: >-
   diferença vai para entidades esportivas e para a Embratur; a medida já vale e
   depende do Congresso para virar lei.
 imagem: "/imagens/textos/qp-acervo-32-lula-edita-mp-1407-loterias-espo.jpg"
-credito_imagem: "Ilustração: Quem Pauta, com auxílio de IA (ChatGPT)"
+credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
 descricao_imagem: "Gravura: Bolas de sorteio ao lado de uma bola de futebol."
 editoria: Análise
 poder: Executivo

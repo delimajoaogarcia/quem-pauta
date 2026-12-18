@@ -11,7 +11,7 @@ resumo: >-
   até 2026; a exigência do fundo passa a valer para o que for apurado de 2027 em
   diante.
 imagem: "/imagens/textos/qp-acervo-02-alckmin-decreto-13207-aldir-blan.jpg"
-credito_imagem: "Ilustração: Quem Pauta, com auxílio de IA (ChatGPT)"
+credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
 descricao_imagem: "Gravura: Máscaras de teatro e pincel."
 editoria: Análise
 poder: Executivo

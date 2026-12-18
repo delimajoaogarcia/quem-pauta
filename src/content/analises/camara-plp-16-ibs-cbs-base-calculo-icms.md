@@ -6,7 +6,7 @@ resumo: >-
   sobre o consumo fora do cálculo do ICMS. A proposta também alcança o imposto
   municipal sobre serviços e o federal sobre produtos industrializados.
 imagem: "/imagens/textos/qp-acervo-07-camara-plp-16-ibs-cbs-base-calcu.jpg"
-credito_imagem: "Ilustração: Quem Pauta, com auxílio de IA (ChatGPT)"
+credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
 descricao_imagem: "Gravura: Bobina de recibos e calculadora."
 editoria: Análise
 poder: Legislativo

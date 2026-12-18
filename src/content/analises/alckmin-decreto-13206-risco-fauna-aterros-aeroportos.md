@@ -9,7 +9,7 @@ resumo: >-
   decreto regulamenta uma lei de 2012 sobre o risco de colisão entre aviões e
   animais e depende de prefeituras e órgãos ambientais para ser aplicado.
 imagem: "/imagens/textos/qp-acervo-01-alckmin-decreto-13206-risco-faun.jpg"
-credito_imagem: "Ilustração: Quem Pauta, com auxílio de IA (ChatGPT)"
+credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
 descricao_imagem: "Gravura: Avião em voo sobre duas aves."
 editoria: Análise
 poder: Executivo

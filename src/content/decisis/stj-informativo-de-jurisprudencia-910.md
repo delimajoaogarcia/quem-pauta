@@ -19,7 +19,7 @@ fontes:
     url: https://scon.stj.jus.br/SCON/GetPDFINFJ?edicao=0910
 rascunho: false
 imagem: "/imagens/textos/qp-acervo-49-stj-informativo-de-jurisprudenci.jpg"
-credito_imagem: "Ilustração: Quem Pauta, com auxílio de IA (ChatGPT)"
+credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
 descricao_imagem: "Gravura: Etiqueta de preço em mercadoria."
 ---
 <!-- LACUNAS para o revisor (não aparece no site):

@@ -9,7 +9,7 @@ resumo: >-
   Lagarde. Ele assume em 8 de fevereiro de 2027, depois de consultas ao
   Parlamento Europeu e ao próprio BCE.
 imagem: "/imagens/textos/qp-acervo-66-conselho-europeu-nomeia-pablo-he.jpg"
-credito_imagem: "Ilustração: Quem Pauta, com auxílio de IA (ChatGPT)"
+credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
 descricao_imagem: "Gravura: Moeda de euro diante de um banco."
 editoria: Explica
 regiao: Europa

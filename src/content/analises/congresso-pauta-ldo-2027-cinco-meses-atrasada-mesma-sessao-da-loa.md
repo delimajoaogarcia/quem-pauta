@@ -7,7 +7,7 @@ resumo: >-
   A lei que deveria orientar o Orçamento vai a voto com ele quase pronto, e o
   relatório final do Orçamento ainda dependia da comissão na manhã da sessão.
 imagem: "/imagens/textos/qp-acervo-11-congresso-pauta-ldo-2027-cinco-m.jpg"
-credito_imagem: "Ilustração: Quem Pauta, com auxílio de IA (ChatGPT)"
+credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
 descricao_imagem: "Gravura: Pasta de documentos e relógio."
 editoria: Análise
 poder: Legislativo

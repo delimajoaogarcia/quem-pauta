@@ -16,7 +16,7 @@ fontes:
     url: https://contas.tcu.gov.br/egestao/ObterDocumentoSisdoc?codArqCatalogado=34163777
 rascunho: false
 imagem: "/imagens/textos/qp-acervo-52-tcu-boletim-de-jurisprudencia-61.jpg"
-credito_imagem: "Ilustração: Quem Pauta, com auxílio de IA (ChatGPT)"
+credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
 descricao_imagem: "Gravura: Púlpito e convite."
 ---
 <!-- LACUNAS para o revisor (não aparece no site):

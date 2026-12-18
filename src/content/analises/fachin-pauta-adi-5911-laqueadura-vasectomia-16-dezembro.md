@@ -7,7 +7,7 @@ resumo: >-
   vasectomia. Cinco ministros já votaram para que baste ter 18 anos e capacidade
   civil plena, e três para manter os critérios de idade ou número de filhos.
 imagem: "/imagens/textos/qp-acervo-20-fachin-pauta-adi-5911-laqueadura.jpg"
-credito_imagem: "Ilustração: Quem Pauta, com auxílio de IA (ChatGPT)"
+credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
 descricao_imagem: "Gravura: Estetoscópio e calendário de mesa."
 editoria: Análise
 poder: Judiciário

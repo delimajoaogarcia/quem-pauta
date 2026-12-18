@@ -7,7 +7,7 @@ resumo: >-
   mencionam também o objetivo de limitar a influência de países de fora do
   hemisfério.
 imagem: "/imagens/textos/qp-1812-satelite.jpg"
-credito_imagem: "Ilustração: Quem Pauta, com auxílio de IA (ChatGPT)"
+credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
 descricao_imagem: "Gravura: Satélite com painéis solares em órbita da Terra."
 editoria: Análise
 regiao: América do Sul

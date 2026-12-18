@@ -7,7 +7,7 @@ resumo: >-
   risco da União. A medida também adia tarifas de navegação aérea e mantém em 3%
   o imposto sobre o aluguel de aviões; o Congresso recebeu 27 emendas.
 imagem: "/imagens/textos/qp-acervo-30-lula-edita-mp-1404-credito-compa.jpg"
-credito_imagem: "Ilustração: Quem Pauta, com auxílio de IA (ChatGPT)"
+credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
 descricao_imagem: "Gravura: Avião ao lado de caminhão de abastecimento."
 editoria: Análise
 poder: Executivo

@@ -6,7 +6,7 @@ resumo: >-
   Na ata de dezembro, o comitê explica como a perda de ritmo da economia
   pode limitar o repasse ao consumidor.
 imagem: "/imagens/textos/qp-acervo-05-banco-central-ata-copom-selic-de.jpg"
-credito_imagem: "Ilustração: Quem Pauta, com auxílio de IA (ChatGPT)"
+credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
 descricao_imagem: "Gravura: Moeda com símbolo de porcentagem diante de um banco."
 editoria: Explica
 poder: Executivo

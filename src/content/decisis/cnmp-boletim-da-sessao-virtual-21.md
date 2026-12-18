@@ -16,7 +16,7 @@ fontes:
     url: https://cnmp.mp.br/portal/images/CALJ/Boletim_de_Sessao/Edio-n-21.-Ano-2026.-Virtual.pdf
 rascunho: false
 imagem: "/imagens/textos/qp-acervo-47-cnmp-boletim-da-sessao-virtual-2.jpg"
-credito_imagem: "Ilustração: Quem Pauta, com auxílio de IA (ChatGPT)"
+credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
 descricao_imagem: "Gravura: Livro de contas e tinteiro."
 ---
 <!-- LACUNAS para o revisor (não aparece no site):

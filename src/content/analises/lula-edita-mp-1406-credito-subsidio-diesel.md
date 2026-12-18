@@ -40,7 +40,7 @@ fontes:
     url: https://www.gov.br/fazenda/pt-br/composicao/ministro
 rascunho: false
 imagem: "/imagens/textos/qp-acervo-31-lula-edita-mp-1406-credito-subsi.jpg"
-credito_imagem: "Ilustração: Quem Pauta, com auxílio de IA (ChatGPT)"
+credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
 descricao_imagem: "Gravura: Bico de abastecimento e moedas."
 ---
 O presidente Luiz Inácio Lula da Silva editou em 9 de dezembro de 2026 a **Medida Provisória (MP) 1.406**, que abre um crédito extraordinário de R$ 15,4 bilhões para o Ministério de Minas e Energia. Crédito extraordinário é uma autorização de gasto fora do Orçamento aprovado, que a Constituição só admite para despesas imprevisíveis e urgentes. O dinheiro vai para a Agência Nacional do Petróleo, Gás Natural e Biocombustíveis (ANP) pagar a **subvenção econômica** do diesel: um valor por litro que o governo repassa a produtores e importadores e que eles têm de descontar do preço de venda. A MP saiu em edição extra do Diário Oficial da União, tem força de lei e vale desde a publicação. O governo pode, portanto, gastar o dinheiro antes de o Congresso votar.

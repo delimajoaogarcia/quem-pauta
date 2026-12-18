@@ -7,7 +7,7 @@ resumo: >-
   artificial, quer reunir os governos em um conselho inspirado no que presidiu
   após a crise financeira de 2008.
 imagem: "/imagens/textos/qp-acervo-62-carney-descarta-acordo-ruim-com.jpg"
-credito_imagem: "Ilustração: Quem Pauta, com auxílio de IA (ChatGPT)"
+credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
 descricao_imagem: "Gravura: Folha de bordo e navio cargueiro."
 editoria: Análise
 regiao: América do Norte e Central

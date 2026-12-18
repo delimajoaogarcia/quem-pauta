@@ -67,7 +67,7 @@ fontes:
     url: https://www.aljazeera.com/news/2026/11/22/us-congress-helped-end-the-vietnam-war-can-it-stop-the-iran
 rascunho: false
 imagem: "/imagens/textos/qp-acervo-72-senado-de-thune-vota-extensao-da.jpg"
-credito_imagem: "Ilustração: Quem Pauta, com auxílio de IA (ChatGPT)"
+credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
 descricao_imagem: "Gravura: Cúpula do Capitólio dos Estados Unidos e cadeado."
 ---
 Os republicanos estão nas últimas semanas no controle do Congresso estadunidense: depois da vitória democrata nas eleições de meio de mandato de novembro, a nova legislatura assume em 3 de janeiro com maioria democrata nas duas Casas. Nessa transição venceu, à meia-noite de sexta-feira, 11 de dezembro de 2026 (2h de sábado em Brasília), o prazo fixado pelo próprio Congresso em setembro para garantir dinheiro ao governo federal.

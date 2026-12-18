@@ -19,7 +19,7 @@ fontes:
     url: https://scon.stj.jus.br/SCON/GetPDFINFJ?edicao=0913
 rascunho: false
 imagem: "/imagens/textos/qp-stj-913.jpg"
-credito_imagem: "Ilustração: Quem Pauta, com auxílio de IA (ChatGPT)"
+credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
 descricao_imagem: "Gravura: Balança com moedas nos dois pratos ao lado de um livro."
 ---
 <!-- LACUNAS para o revisor (não aparece no site):

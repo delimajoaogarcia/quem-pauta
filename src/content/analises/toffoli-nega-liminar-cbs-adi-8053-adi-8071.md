@@ -9,7 +9,7 @@ resumo: >-
   prevista para 1º de janeiro de 2027, e a decisão ainda será submetida ao
   Plenário.
 imagem: "/imagens/textos/qp-acervo-46-toffoli-nega-liminar-cbs-adi-805.jpg"
-credito_imagem: "Ilustração: Quem Pauta, com auxílio de IA (ChatGPT)"
+credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
 descricao_imagem: "Gravura: Recibo de compras e moeda com sinal de porcentagem."
 editoria: Análise
 poder: Judiciário

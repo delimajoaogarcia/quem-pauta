@@ -7,7 +7,7 @@ resumo: >-
   Ibama. O decreto não nomeia ninguém: cada órgão precisa ter vaga aberta e
   atestar que a despesa cabe no Orçamento.
 imagem: "/imagens/textos/qp-1812-nomeacoes.jpg"
-credito_imagem: "Ilustração: Quem Pauta, com auxílio de IA (ChatGPT)"
+credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
 descricao_imagem: "Gravura: Prancheta com uma lista e uma caneta."
 editoria: Análise
 poder: Executivo

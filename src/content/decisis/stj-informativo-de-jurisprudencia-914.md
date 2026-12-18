@@ -9,7 +9,7 @@ resumo: >-
   IRPJ e pela CSLL. Traz também uma decisão sobre qual ramo da Justiça julga a
   recomposição da direção de sindicato de servidores.
 imagem: "/imagens/textos/qp-stj-914.jpg"
-credito_imagem: "Ilustração: Quem Pauta, com auxílio de IA (ChatGPT)"
+credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
 descricao_imagem: "Gravura: Calendário de mesa, relógio de bolso e caderneta."
 tribunal: STJ
 publicacao: Informativo de Jurisprudência

@@ -11,7 +11,7 @@ resumo: >-
   o mesmo limite de gastos; o pedido de urgência já esteve na pauta de nove
   sessões sem ser votado.
 imagem: "/imagens/textos/qp-acervo-28-hugo-motta-pauta-urgencia-pl-606.jpg"
-credito_imagem: "Ilustração: Quem Pauta, com auxílio de IA (ChatGPT)"
+credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
 descricao_imagem: "Gravura: Urna e livro de contas."
 editoria: Análise
 poder: Legislativo

@@ -9,7 +9,7 @@ resumo: >-
   lei. Fachin e Fux divergiram, e o resultado ainda não tinha sido proclamado no
   andamento do processo na manhã de 16 de dezembro.
 imagem: "/imagens/textos/qp-acervo-38-moraes-pauta-lei-da-dosimetria-s.jpg"
-credito_imagem: "Ilustração: Quem Pauta, com auxílio de IA (ChatGPT)"
+credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
 descricao_imagem: "Gravura: Balança e ampulheta."
 editoria: Análise
 poder: Judiciário

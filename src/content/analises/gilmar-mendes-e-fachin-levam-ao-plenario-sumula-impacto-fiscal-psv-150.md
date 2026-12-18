@@ -40,7 +40,7 @@ fontes:
     url: https://saofranciscodomaranhao.ma.gov.br/noticias/noticias/exibe/0045968-no-stf-cnm-debate-proposta-de-sumula-vinculante-que-trata-de-impacto-orcamentario-de-novas-despesas
 rascunho: false
 imagem: "/imagens/textos/qp-acervo-23-gilmar-mendes-e-fachin-levam-ao.jpg"
-credito_imagem: "Ilustração: Quem Pauta, com auxílio de IA (ChatGPT)"
+credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
 descricao_imagem: "Gravura: Balança com um livro e moedas."
 ---
 O Plenário do Supremo Tribunal Federal (STF) julga, em sessão virtual que começou às 11h desta sexta-feira (11) e termina às 23h59 de 18 de dezembro de 2026, a **Proposta de Súmula Vinculante (PSV) 150**. O texto transforma em súmula o entendimento do STF de que vale para União, estados, Distrito Federal e municípios a regra pela qual a proposta de lei que crie despesa obrigatória ou renúncia de receita precisa vir acompanhada da estimativa do impacto no orçamento.

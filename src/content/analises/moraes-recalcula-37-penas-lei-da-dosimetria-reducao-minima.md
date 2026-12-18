@@ -6,7 +6,7 @@ resumo: >-
   redução mínima de um terço pelo contexto de multidão e o aumento máximo de
   metade pela regra do concurso formal.
 imagem: "/imagens/textos/qp-1812-dosimetria.jpg"
-credito_imagem: "Ilustração: Quem Pauta, com auxílio de IA (ChatGPT)"
+credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
 descricao_imagem: "Gravura: Balança da Justiça ao lado de uma calculadora."
 editoria: Análise
 poder: Judiciário

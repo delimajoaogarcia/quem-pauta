@@ -9,7 +9,7 @@ resumo: >-
   km. O vencedor poderá assumir também os 107 km até Angra dos Reis, trecho que
   ficou sem proposta.
 imagem: "/imagens/textos/qp-acervo-04-antt-leiloa-corredor-ferroviario.jpg"
-credito_imagem: "Ilustração: Quem Pauta, com auxílio de IA (ChatGPT)"
+credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
 descricao_imagem: "Gravura: Trem de carga em uma curva da ferrovia."
 editoria: Análise
 poder: Executivo

@@ -9,7 +9,7 @@ resumo: >-
   aliados. Jo está suspenso, e o Tribunal Constitucional tem até 8 de junho de
   2027 para decidir se ele perde o cargo, segundo o JoongAng.
 imagem: "/imagens/textos/qp-acervo-67-coreia-do-sul-partidos-de-lee-ap.jpg"
-credito_imagem: "Ilustração: Quem Pauta, com auxílio de IA (ChatGPT)"
+credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
 descricao_imagem: "Gravura: Telhado tradicional coreano e livro jurídico."
 editoria: Análise
 regiao: Ásia e Oceania

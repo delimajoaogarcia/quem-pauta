@@ -54,7 +54,7 @@ fontes:
     url: https://www.pbs.org/newshour/politics/watch-live-data-center-bill-falls-short-as-senate-holds-final-votes-before-the-midterms
 rascunho: false
 imagem: "/imagens/textos/qp-acervo-63-china-convoca-gm-e-montadoras-es.jpg"
-credito_imagem: "Ilustração: Quem Pauta, com auxílio de IA (ChatGPT)"
+credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
 descricao_imagem: "Gravura: Automóvel em porto de embarque."
 ---
 O Ministério do Comércio da China informou em 12 de dezembro de 2026 que convocou a General Motors (GM) e outras montadoras estadunidenses para uma conversa. O motivo é um projeto de lei em votação no Congresso dos Estados Unidos, a Lei de Segurança de Veículos Conectados de 2026 (Connected Vehicle Security Act of 2026), que fecha o mercado do país aos carros chineses e a programas e equipamentos chineses de conexão dos veículos à internet.

@@ -6,7 +6,7 @@ resumo: >-
   quilômetros das BRs 116 e 324 na Bahia. A concessão prevê R$ 14,33 bilhões em
   investimentos ao longo de 30 anos.
 imagem: "/imagens/textos/qp-1812-rodovia.jpg"
-credito_imagem: "Ilustração: Quem Pauta, com auxílio de IA (ChatGPT)"
+credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
 descricao_imagem: "Gravura: Rodovia de pista dupla entre colinas."
 editoria: Análise
 poder: Executivo

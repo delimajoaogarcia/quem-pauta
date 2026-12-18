@@ -6,7 +6,7 @@ resumo: >-
   para laqueadura e vasectomia, e quatro votaram por mantê-los. O STF aguarda o
   voto de Cármen Lúcia na ADI 5911.
 imagem: "/imagens/textos/qp-1812-esterilizacao.jpg"
-credito_imagem: "Ilustração: Quem Pauta, com auxílio de IA (ChatGPT)"
+credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
 descricao_imagem: "Gravura: Estetoscópio e caneta sobre um formulário médico."
 editoria: Análise
 poder: Judiciário

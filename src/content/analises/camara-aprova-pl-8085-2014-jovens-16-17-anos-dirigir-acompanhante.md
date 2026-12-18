@@ -10,7 +10,7 @@ resumo: >-
   habilitado há dois anos; nada muda até o Senado votar as alterações e o texto
   ser sancionado.
 imagem: "/imagens/textos/qp-1812-habilitacao.jpg"
-credito_imagem: "Ilustração: Quem Pauta, com auxílio de IA (ChatGPT)"
+credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
 descricao_imagem: "Gravura: Automóvel compacto visto de frente e de lado."
 editoria: Análise
 poder: Legislativo

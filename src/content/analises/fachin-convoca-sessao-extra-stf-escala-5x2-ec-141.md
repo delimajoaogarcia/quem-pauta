@@ -65,7 +65,7 @@ fontes:
     url: https://www.mpf.mp.br/o-mpf/unidades/procuradoria-geral-da-republica-pgr/noticias/para-mpf-escala-de-trabalho-5x2-representa-avanco-nos-direitos-sociais
 rascunho: false
 imagem: "/imagens/textos/qp-acervo-19-fachin-convoca-sessao-extra-stf.jpg"
-credito_imagem: "Ilustração: Quem Pauta, com auxílio de IA (ChatGPT)"
+credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
 descricao_imagem: "Gravura: Agenda semanal e capacete de trabalho."
 ---
 O Plenário do Supremo Tribunal Federal (STF) julga, das 9h de segunda-feira, 14 de dezembro de 2026, às 23h59 de terça-feira (15), quatro ações diretas de inconstitucionalidade (ADIs) sobre a **Emenda Constitucional 141/2026**. A emenda reduz a jornada máxima de 44 para 40 horas semanais e garante dois dias de repouso remunerado por semana, sem redução de salário. Segundo o STF, o texto extingue a escala de seis dias de trabalho por um de descanso (6x1). O julgamento é do mérito (a decisão definitiva), em sessão virtual extraordinária.

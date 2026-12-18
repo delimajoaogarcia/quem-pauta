@@ -18,7 +18,7 @@ fontes:
     url: https://scon.stj.jus.br/SCON/GetPDFINFJ?edicao=0912
 rascunho: false
 imagem: "/imagens/textos/qp-acervo-51-stj-informativo-de-jurisprudenci.jpg"
-credito_imagem: "Ilustração: Quem Pauta, com auxílio de IA (ChatGPT)"
+credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
 descricao_imagem: "Gravura: Árvore genealógica em um pergaminho."
 ---
 <!-- LACUNAS para o revisor (não aparece no site):

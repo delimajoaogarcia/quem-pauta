@@ -18,7 +18,7 @@ fontes:
     url: https://atos.cnj.jus.br/files/original203927202610196ad67fffb0e52.pdf
 rascunho: false
 imagem: "/imagens/textos/qp-acervo-48-informativo-de-jurisprudencia-do.jpg"
-credito_imagem: "Ilustração: Quem Pauta, com auxílio de IA (ChatGPT)"
+credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
 descricao_imagem: "Gravura: Relógio de bolso diante de um tribunal."
 ---
 <!-- LACUNAS para o revisor (não aparece no site):

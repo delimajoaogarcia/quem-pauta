@@ -6,7 +6,7 @@ resumo: >-
   decisão dos Estados Unidos. A União Africana, que tem assento próprio desde
   2023, levou a questão ao plenário.
 imagem: "/imagens/textos/qp-acervo-73-uniao-africana-lamenta-ausencia.jpg"
-credito_imagem: "Ilustração: Quem Pauta, com auxílio de IA (ChatGPT)"
+credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
 descricao_imagem: "Gravura: Cadeira vazia junto a uma mesa de reunião e globo terrestre com a África em destaque."
 editoria: Análise
 regiao: Multilateral

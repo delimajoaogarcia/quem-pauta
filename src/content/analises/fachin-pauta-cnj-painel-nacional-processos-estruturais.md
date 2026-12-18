@@ -6,7 +6,7 @@ resumo: >-
   que exigem mudanças em políticas públicas e serviços. O relator é o
   conselheiro Ilan Presser. A sessão começa às 10h.
 imagem: "/imagens/textos/qp-acervo-21-fachin-pauta-cnj-painel-nacional.jpg"
-credito_imagem: "Ilustração: Quem Pauta, com auxílio de IA (ChatGPT)"
+credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
 descricao_imagem: "Gravura: Monitor com fluxograma."
 editoria: Análise
 poder: Judiciário

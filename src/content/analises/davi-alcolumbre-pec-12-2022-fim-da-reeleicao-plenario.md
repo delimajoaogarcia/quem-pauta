@@ -8,7 +8,7 @@ resumo: >-
   na Ordem do Dia; o texto aprovado na comissão fixa mandatos de cinco anos e
   unifica as eleições a partir de 2034, segundo a Agência Senado.
 imagem: "/imagens/textos/qp-acervo-17-davi-alcolumbre-pec-12-2022-fim.jpg"
-credito_imagem: "Ilustração: Quem Pauta, com auxílio de IA (ChatGPT)"
+credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
 descricao_imagem: "Gravura: Cédula de votação na abertura de uma urna."
 editoria: Análise
 poder: Legislativo

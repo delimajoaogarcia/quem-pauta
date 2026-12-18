@@ -6,7 +6,7 @@ resumo: >-
   o julgamento da ADI 5911, sobre as condições para laqueadura e vasectomia. O
   pedido de destaque de Flávio Dino levou o caso ao plenário presencial.
 imagem: "/imagens/textos/qp-acervo-22-fachin-remarca-adi-5911-laqueadu.jpg"
-credito_imagem: "Ilustração: Quem Pauta, com auxílio de IA (ChatGPT)"
+credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
 descricao_imagem: "Gravura: Formulários médicos, caneta e estetoscópio."
 editoria: Análise
 poder: Judiciário
