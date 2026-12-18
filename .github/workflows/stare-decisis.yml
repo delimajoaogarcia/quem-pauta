@@ -15,7 +15,7 @@ on:
   workflow_dispatch:
     inputs:
       modo:
-        description: 'gerar (chama a API e grava rascunhos), verificar (só lista o que encontraria) ou imagem (só põe foto nos rascunhos sem foto)'
+        description: 'gerar (chama a API e grava rascunhos), verificar (só lista o que encontraria) ou imagem (só põe foto nos rascunhos sem foto; uso manual, para foto documental)'
         default: gerar
         type: choice
         options: [gerar, verificar, imagem]

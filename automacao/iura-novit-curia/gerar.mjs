@@ -4,6 +4,8 @@
 //                                           já existe, só a edição extra
 //       DATA=2026-12-10 node gerar.mjs      DOU de um dia específico (o INLABS guarda uns 4 meses)
 //       MODO=imagem DATA=... node gerar.mjs  só acrescenta a foto aos rascunhos já gravados do dia
+//                                           (uso manual, para foto documental pedida por João)
+//       FOTO=1 node gerar.mjs               volta a buscar foto no fim da rodada (desligado por padrão)
 //       MODO=verificar node gerar.mjs       só baixa, filtra e lista; não chama a API nem grava nada
 //
 // Precisa de INLABS_EMAIL e INLABS_SENHA (cadastro gratuito em inlabs.in.gov.br) e, no modo gerar,
@@ -234,8 +236,9 @@ const ESQUEMA_TEXTO = {
 };
 
 // ---------- imagem de acervo público ----------
-// Todo rascunho sai com uma foto de licença aberta do Wikimedia Commons, de preferência de acervo
-// público (Agência Brasil, Agência Senado, Câmara, Planalto, ministérios), com crédito e descrição.
+// Desde 18/12/2026 os rascunhos saem sem imagem: a gravura entra depois, na revisão. Esta busca de
+// foto de licença aberta no Wikimedia Commons (de preferência Agência Brasil, Agência Senado, Câmara,
+// Planalto, ministérios), com crédito e descrição, só roda com MODO=imagem ou FOTO=1.
 const PASTA_IMAGENS = path.join(RAIZ, 'public/imagens/iura');
 const LICENCA_ABERTA = /^(CC BY(-SA)? [\d.]+( br)?|CC0|Public domain|PD\b|Domínio público)/i;
 // Preferência de João: Agência Brasil, Agência Senado e Agência Câmara; depois, outros acervos públicos
@@ -446,4 +449,4 @@ const md = [
 await fs.mkdir(PASTA_TEXTOS, { recursive: true });
 await fs.writeFile(arquivoFinal, md);
 console.log(`Gravado src/content/iura/${path.basename(arquivoFinal)}`);
-await ilustrar(arquivoFinal);
+if (process.env.FOTO === '1') await ilustrar(arquivoFinal); // rascunho sem imagem: a gravura entra na revisão
