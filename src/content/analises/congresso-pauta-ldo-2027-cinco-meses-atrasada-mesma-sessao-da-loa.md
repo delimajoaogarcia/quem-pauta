@@ -14,7 +14,10 @@ descricao_imagem: >-
 editoria: Análise
 poder: Legislativo
 data: 2026-12-17T09:15
-atualizado: 2026-12-17
+atualizado: 2026-12-18
+nota: >-
+  Atualizado em 18/12/2026: incluído o resultado da sessão de 17/12, em que
+  o Congresso aprovou a LDO e a LOA de 2027.
 fontes:
   - nome: Congresso Nacional, pauta da sessão conjunta de 17 de dezembro de 2026
     url: https://www.congressonacional.leg.br/sessoes/agenda-do-congresso-nacional/-/pauta/609730
@@ -50,6 +53,8 @@ fontes:
     url: https://www12.senado.leg.br/noticias/materias/2026/12/10/davi-cancela-sessao-do-congresso-prevista-para-quinta-feira
   - nome: Agência Senado (texto da Agência Câmara), CMO aprova a LDO de 2027
     url: https://www12.senado.leg.br/noticias/materias/2026/12/09/comissao-mista-de-orcamento-aprova-lei-de-diretrizes-orcamentarias
+  - nome: Agência Senado, LDO é aprovada com meta de superávit de R$ 73,2 bilhões (17 de dezembro de 2026)
+    url: https://www12.senado.leg.br/noticias/materias/2026/12/17/ldo-e-aprovada-com-meta-de-superavit-de-r-73-2-bilhoes
 rascunho: false
 ---
 O projeto da [Lei de Diretrizes Orçamentárias](https://quempauta.com.br/glossario/lei-de-diretrizes-orcamentarias/) (LDO) de 2027 deveria ter sido devolvido para sanção até o fim do primeiro período da sessão legislativa, em 17 de julho. Cinco meses depois, está na pauta da mesma [sessão conjunta](https://quempauta.com.br/glossario/sessao-conjunta/) do Congresso Nacional que o projeto da [Lei Orçamentária Anual](https://quempauta.com.br/glossario/lei-orcamentaria-anual/) (LOA), o Orçamento de 2027, que a LDO deveria orientar. A sessão está marcada para o meio-dia desta quinta-feira, 17 de dezembro de 2026. Até as 8h20, a [Comissão Mista de Orçamento](https://quempauta.com.br/glossario/comissao-mista-de-orcamento/) (CMO) não tinha votado o relatório final do Orçamento. A reunião estava marcada para as 10h, duas horas antes da sessão.
@@ -92,4 +97,8 @@ Dois vetos são tratados em textos próprios do Quem pauta: o Veto 30/2026, sobr
 
 A Constituição diz que a sessão legislativa não se interrompe sem a aprovação da LDO. O ano legislativo termina em 22 de dezembro. Se a pauta não for vencida, restam três dias úteis antes do recesso.
 
-*Texto fechado às 8h30 de 17 de dezembro de 2026, antes da reunião da CMO e da sessão do Congresso. Será atualizado com o resultado.*
+## Atualização: as duas leis foram aprovadas
+
+A CMO aprovou o relatório final do Orçamento em 17 de dezembro de 2026. A sessão do Congresso, marcada para as 12h, começou às 16h42. A LDO e a LOA de 2027 foram aprovadas em votação conjunta com seis projetos de crédito, com voto contrário do partido Novo e do senador Eduardo Girão (Novo-CE), e vão à sanção.
+
+*Texto fechado às 8h30 de 17 de dezembro de 2026, antes da reunião da CMO e da sessão, e atualizado em 18 de dezembro com o resultado.*
