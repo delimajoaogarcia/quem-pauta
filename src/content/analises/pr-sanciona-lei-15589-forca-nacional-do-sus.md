@@ -5,12 +5,9 @@ resumo: >-
   A Lei 15.589/2026 dá base legal à Força Nacional do SUS, criada por decreto em
   2011. O texto exige recursos orçamentários específicos para manter e mobilizar
   as equipes, sem fixar valor.
-imagem: /imagens/textos/forca-nacional-sus-cerimonia-20261217.jpg
-credito_imagem: "Foto: Fabio Rodrigues-Pozzebom/Agência Brasil"
-descricao_imagem: >-
-  O presidente Lula, de terno, posa no centro de um grupo de dezenas de
-  integrantes da Força Nacional do SUS, que vestem jaquetas azuis com faixas
-  refletivas
+imagem: "/imagens/textos/qp-1812-sus.jpg"
+credito_imagem: "Ilustração: Quem Pauta, com auxílio de IA (ChatGPT)"
+descricao_imagem: "Gravura: Ambulância com uma cruz na lateral."
 editoria: Análise
 poder: Executivo
 data: 2026-12-18T11:30

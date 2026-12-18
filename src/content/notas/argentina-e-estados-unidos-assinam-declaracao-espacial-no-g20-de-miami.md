@@ -6,14 +6,9 @@ resumo: >-
   G20 em Miami. A Argentina destaca a proteção de instalações críticas. Os EUA
   mencionam também o objetivo de limitar a influência de países de fora do
   hemisfério.
-imagem: /imagens/textos/conae-saocom-1b-falcon-9.jpg
-credito_imagem: >-
-  Foto: Conae, via Wikimedia Commons (CC BY 4.0). Arquivo de 29 de julho de
-  2020.
-descricao_imagem: >-
-  Equipe da campanha de lançamento do satélite argentino Saocom 1B posa com a
-  bandeira da Argentina diante da coifa do foguete Falcon 9, nos Estados Unidos,
-  em julho de 2020.
+imagem: "/imagens/textos/qp-1812-satelite.jpg"
+credito_imagem: "Ilustração: Quem Pauta, com auxílio de IA (ChatGPT)"
+descricao_imagem: "Gravura: Satélite com painéis solares em órbita da Terra."
 editoria: Análise
 regiao: América do Sul
 data: 2026-12-18T11:50
