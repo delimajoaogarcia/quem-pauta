@@ -26,13 +26,13 @@ const { Content } = await render(item);
       </figure>
     )}
     <Content />
-    <NoGlossario colecao="iura" id={item.id} />
     {a.nota && (
       <aside class="qp-nota-atualizacao">
         <div class="qp-chapeu">Nota de atualização</div>
         <p class="qp-texto">{a.nota}</p>
       </aside>
     )}
+    <NoGlossario colecao="iura" id={item.id} />
     {a.fontes.length > 0 && (
       <section class="qp-fontes">
         <div class="qp-chapeu">Fontes</div>
