@@ -1,9 +1,10 @@
 ---
-titulo: >-
-  Moraes recalcula penas de 37 condenados pela Lei da Dosimetria
-destaque: Moraes recalcula
+titulo: Moraes recalcula penas de 37 condenados pela Lei da Dosimetria
+destaque: Moraes recalcula penas
 resumo: >-
-  Nas três decisões examinadas pelo Quem Pauta, o ministro do STF aplicou a redução mínima de um terço pelo contexto de multidão e o aumento máximo de metade pela regra do concurso formal.
+  Nas três decisões examinadas pelo Quem Pauta, o ministro do STF aplicou a
+  redução mínima de um terço pelo contexto de multidão e o aumento máximo de
+  metade pela regra do concurso formal.
 imagem: /imagens/textos/moraes-primeira-turma-20260224.jpg
 credito_imagem: "Foto: Valter Campanato/Agência Brasil"
 descricao_imagem: >-
@@ -30,8 +31,8 @@ fontes:
   - nome: STF, Execução Penal 177, decisão de 17 de dezembro de 2026 (PDF)
     url: https://portal.stf.jus.br/processos/downloadPeca.asp?id=15393207761&ext=.pdf
   - nome: >-
-      STF, ADI 7966, andamentos e decisão de julgamento da sessão virtual de 4
-      a 15 de dezembro de 2026
+      STF, ADI 7966, andamentos e decisão de julgamento da sessão virtual de 4 a
+      15 de dezembro de 2026
     url: https://portal.stf.jus.br/processos/detalhe.asp?incidente=7587580
   - nome: >-
       STF, STF conclui julgamento sobre validade da Lei da Dosimetria (16 de
@@ -51,7 +52,7 @@ fontes:
       Agência Brasil, Moraes inicia revisão de penas de condenados pelo 8 de
       janeiro (17 de dezembro de 2026)
     url: https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/moraes-inicia-revisao-de-penas-de-condenados-pelo-8-de-janeiro
-rascunho: true
+rascunho: false
 ---
 O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), recalculou em 17 de dezembro de 2026 as penas de 37 condenados por crimes contra o Estado Democrático de Direito. São as primeiras decisões que aplicam a **Lei da Dosimetria** (Lei 15.402, de 2026) depois que o [Plenário](https://quempauta.com.br/glossario/plenario-tribunais/) a considerou constitucional, no [julgamento encerrado em 15 de dezembro, que o Quem Pauta acompanhou](https://quempauta.com.br/avulsos/moraes-pauta-lei-da-dosimetria-stf-8-votos-2-divergencias/). Nas três decisões examinadas pelo Quem Pauta, o ministro usou a menor redução e o maior aumento que a lei permite.
 
