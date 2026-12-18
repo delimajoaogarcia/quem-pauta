@@ -3,6 +3,8 @@
 // Uso:  node gerar.mjs            verifica e gera (precisa de ANTHROPIC_API_KEY)
 //       MODO=verificar node gerar.mjs   só lista o que encontraria, sem chamar a API nem gravar nada
 //       MODO=imagem node gerar.mjs      só acrescenta foto aos rascunhos (rascunho: true) que ainda não têm
+//                                       (uso manual, para foto documental pedida por João)
+//       FOTO=1 node gerar.mjs           volta a pôr foto em cada rascunho novo (desligado por padrão)
 //
 // Na primeira vez (estado vazio), pega só a edição mais recente de cada fonte.
 // Depois, só gera edições mais novas que a última já vista ou já publicada (no máximo 3 por fonte por rodada).
@@ -389,7 +391,7 @@ async function gravarResultado(ed, r, links) {
   if (/SEM JULGADOS DE DIREITO P[ÚU]BLICO/i.test(r.texto)) console.log(`   ${ed.edicao || ed.id}: sem julgados de direito público; nenhum rascunho gravado`);
   else {
     const arquivo = await gravarRascunho(ed, r, { links });
-    if (arquivo) await ilustrar(arquivo, chamarJson, RAIZ); // todo rascunho sai com foto de acervo público
+    if (arquivo && process.env.FOTO === '1') await ilustrar(arquivo, chamarJson, RAIZ); // rascunho sem imagem: a gravura entra na revisão
   }
 }
 
