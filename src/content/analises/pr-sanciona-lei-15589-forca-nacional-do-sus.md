@@ -1,9 +1,10 @@
 ---
-titulo: >-
-  PR sanciona lei que transforma a Força Nacional do SUS em política de Estado
+titulo: PR sanciona lei que transforma a Força Nacional do SUS em política de Estado
 destaque: PR sanciona
 resumo: >-
-  A Lei 15.589/2026 dá base legal à Força Nacional do SUS, criada por decreto em 2011. O texto exige recursos orçamentários específicos para manter e mobilizar as equipes, sem fixar valor.
+  A Lei 15.589/2026 dá base legal à Força Nacional do SUS, criada por decreto em
+  2011. O texto exige recursos orçamentários específicos para manter e mobilizar
+  as equipes, sem fixar valor.
 imagem: /imagens/textos/forca-nacional-sus-cerimonia-20261217.jpg
 credito_imagem: "Foto: Fabio Rodrigues-Pozzebom/Agência Brasil"
 descricao_imagem: >-
@@ -13,6 +14,7 @@ descricao_imagem: >-
 editoria: Análise
 poder: Executivo
 data: 2026-12-18T11:30
+atualizado: 2026-12-18
 fontes:
   - nome: >-
       Planalto, Lei nº 15.589, de 17 de dezembro de 2026 (institui a Força
@@ -24,7 +26,9 @@ fontes:
     url: https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/decreto/d7616.htm
   - nome: Câmara dos Deputados, PL 351/2019 (ficha de tramitação)
     url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2190908
-  - nome: Senado Federal, PL 351/2019 (tramitação, requerimentos de urgência e parecer)
+  - nome: >-
+      Senado Federal, PL 351/2019 (tramitação, requerimentos de urgência e
+      parecer)
     url: https://www25.senado.leg.br/web/atividade/materias/-/materia/169659
   - nome: >-
       Agência Senado, Força Nacional do SUS ganha respaldo em lei e texto vai à
@@ -50,7 +54,7 @@ fontes:
       Secom, notícia de 25/11/2026 que identifica Waldez Góes como ministro da
       Integração e do Desenvolvimento Regional
     url: https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/11/waldez-goes-detalha-acoes-do-governo-federal-para-enfrentamento-aos-efeitos-climaticos-extremos-nos-estados-nesta-quarta-feira-25
-rascunho: true
+rascunho: false
 ---
 O presidente Luiz Inácio Lula da Silva sancionou em 17 de dezembro de 2026, sem vetos, a Lei 15.589, que institui a **Força Nacional do Sistema Único de Saúde (FN-SUS)**. A força já existe: foi criada em 2011 por [decreto](https://quempauta.com.br/glossario/decreto/) e atua desde então em epidemias, desastres e situações de falta de atendimento. A lei foi publicada no Diário Oficial da União de 18 de dezembro e vale desde essa data. Com a mudança, um decreto presidencial já não basta para extinguir a força ou alterar as regras estabelecidas em lei. Para isso, é necessário um ato com força de lei.
 
