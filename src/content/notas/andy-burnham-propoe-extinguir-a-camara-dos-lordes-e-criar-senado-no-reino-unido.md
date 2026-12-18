@@ -8,11 +8,9 @@ resumo: >-
   substituir a Câmara dos Lordes por um Senado das Nações e Regiões. A
   composição da nova casa partiria dos votos da próxima eleição geral. O governo
   ainda não apresentou o projeto ao Parlamento.
-imagem: /imagens/textos/camara-dos-lordes-2011.webp
-credito_imagem: >-
-  Foto: Governo do Reino Unido, via Wikimedia Commons (Open Government Licence
-  v3.0). Arquivo de 9 de setembro de 2011.
-descricao_imagem: Plenário da Câmara dos Lordes, no Palácio de Westminster, em Londres
+imagem: "/imagens/textos/qp-1812-westminster.jpg"
+credito_imagem: "Ilustração: Quem Pauta, com auxílio de IA (ChatGPT)"
+descricao_imagem: "Gravura: Palácio de Westminster e torre do relógio às margens do Tâmisa."
 editoria: Análise
 regiao: Europa
 data: 2026-12-18T12:30

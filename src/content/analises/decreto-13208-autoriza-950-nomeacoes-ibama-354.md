@@ -6,11 +6,9 @@ resumo: >-
   Decreto 13.208/2026 a nomeação de 950 aprovados em concursos, 354 deles no
   Ibama. O decreto não nomeia ninguém: cada órgão precisa ter vaga aberta e
   atestar que a despesa cabe no Orçamento.
-imagem: /imagens/textos/ibama-fiscalizacao-madeira.jpg
-credito_imagem: "Foto: Vinícius Mendonça/Ibama (via Agência Brasil)"
-descricao_imagem: >-
-  Dois agentes do Ibama, de costas, caminham ao lado de um caminhão carregado de
-  toras de madeira numa estrada de terra
+imagem: "/imagens/textos/qp-1812-nomeacoes.jpg"
+credito_imagem: "Ilustração: Quem Pauta, com auxílio de IA (ChatGPT)"
+descricao_imagem: "Gravura: Prancheta com uma lista e uma caneta."
 editoria: Análise
 poder: Executivo
 data: 2026-12-18T11:50

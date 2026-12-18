@@ -8,9 +8,9 @@ resumo: >-
   comprova o atraso do devedor em contrato de alienação fiduciária, sem prova de
   leitura. O credor precisa demonstrar, com registro técnico, que a mensagem foi
   aceita pelo sistema do endereço eletrônico indicado pelo próprio devedor.
-imagem: /imagens/textos/stj-predio-aereo.jpg
-credito_imagem: "Foto: Rafa Neddermeyer/Agência Brasil"
-descricao_imagem: Vista aérea do prédio do Superior Tribunal de Justiça, em Brasília
+imagem: "/imagens/textos/qp-1812-email.jpg"
+credito_imagem: "Ilustração: Quem Pauta, com auxílio de IA (ChatGPT)"
+descricao_imagem: "Gravura: Envelope aberto atrás de um teclado."
 editoria: Análise
 poder: Judiciário
 data: 2026-12-18T12:00

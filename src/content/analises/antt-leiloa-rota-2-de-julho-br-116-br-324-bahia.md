@@ -5,11 +5,9 @@ resumo: >-
   A Warehouse Infra Rodovias ofereceu o maior desconto na disputa pelos 653,3
   quilômetros das BRs 116 e 324 na Bahia. A concessão prevê R$ 14,33 bilhões em
   investimentos ao longo de 30 anos.
-imagem: /imagens/textos/rota-2-de-julho-trevo-antt.jpg
-credito_imagem: "Foto: Divulgação/Comunicação ANTT"
-descricao_imagem: >-
-  Vista aérea de um trevo rodoviário com alças em forma de laço, por onde passam
-  caminhões, ônibus e carros, cercado de vegetação rasteira
+imagem: "/imagens/textos/qp-1812-rodovia.jpg"
+credito_imagem: "Ilustração: Quem Pauta, com auxílio de IA (ChatGPT)"
+descricao_imagem: "Gravura: Rodovia de pista dupla entre colinas."
 editoria: Análise
 poder: Executivo
 data: 2026-12-18T11:40

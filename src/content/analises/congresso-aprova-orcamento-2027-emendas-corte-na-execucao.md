@@ -6,11 +6,9 @@ resumo: >-
   Congresso preservou o valor das emendas. A EC 143 permite que a redução de
   despesas ocorra por bloqueio de dotações durante a execução de 2027. O texto
   segue para sanção.
-imagem: /imagens/textos/sessao-congresso-orcamento-2027.jpg
-credito_imagem: "Foto: Ton Molina/Agência Senado"
-descricao_imagem: >-
-  Plenário da Câmara dos Deputados durante a sessão conjunta do Congresso
-  Nacional que aprovou o Orçamento de 2027, em 17 de dezembro de 2026
+imagem: "/imagens/textos/qp-1812-orcamento.jpg"
+credito_imagem: "Ilustração: Quem Pauta, com auxílio de IA (ChatGPT)"
+descricao_imagem: "Gravura: Livro de contas aberto ao lado de uma calculadora."
 editoria: Análise
 poder: Legislativo
 data: 2026-12-18T11:40

@@ -9,11 +9,9 @@ resumo: >-
   A permissão vale só em área urbana, das 5h às 23h59, ao lado de um adulto
   habilitado há dois anos; nada muda até o Senado votar as alterações e o texto
   ser sancionado.
-imagem: /imagens/textos/plenario-camara-hugo-motta-20261216.jpg
-credito_imagem: "Foto: Kayo Magalhães/Câmara dos Deputados"
-descricao_imagem: >-
-  Deputados reunidos diante da Mesa do Plenário da Câmara, presidida por Hugo
-  Motta, na sessão de 16 de dezembro de 2026
+imagem: "/imagens/textos/qp-1812-habilitacao.jpg"
+credito_imagem: "Ilustração: Quem Pauta, com auxílio de IA (ChatGPT)"
+descricao_imagem: "Gravura: Automóvel compacto visto de frente e de lado."
 editoria: Análise
 poder: Legislativo
 data: 2026-12-18T11:25

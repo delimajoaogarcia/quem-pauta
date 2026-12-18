@@ -9,11 +9,9 @@ resumo: >-
   Público da União, voltam as parcelas de 8% em julho de 2027 e julho de 2028;
   no Senado e no Tribunal de Contas da União, voltam as tabelas de 2027 em
   diante, e continua vetado o pagamento com efeito desde o início de 2026.
-imagem: /imagens/textos/sessao-congresso-vetos-reajustes-servidores.jpg
-credito_imagem: "Foto: Ton Molina/Agência Senado"
-descricao_imagem: >-
-  Mesa da sessão conjunta do Congresso Nacional de 17 de dezembro de 2026, no
-  Plenário da Câmara dos Deputados, com parlamentares em pé diante dela
+imagem: "/imagens/textos/qp-1812-reajustes.jpg"
+credito_imagem: "Ilustração: Quem Pauta, com auxílio de IA (ChatGPT)"
+descricao_imagem: "Gravura: Contracheques e pilhas de moedas."
 editoria: Análise
 poder: Legislativo
 data: 2026-12-18T11:20

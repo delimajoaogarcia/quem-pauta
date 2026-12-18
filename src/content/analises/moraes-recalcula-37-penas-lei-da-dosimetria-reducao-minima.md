@@ -5,11 +5,9 @@ resumo: >-
   Nas três decisões examinadas pelo Quem Pauta, o ministro do STF aplicou a
   redução mínima de um terço pelo contexto de multidão e o aumento máximo de
   metade pela regra do concurso formal.
-imagem: /imagens/textos/moraes-primeira-turma-20260224.jpg
-credito_imagem: "Foto: Valter Campanato/Agência Brasil"
-descricao_imagem: >-
-  Ministro Alexandre de Moraes, de toga, lê um documento durante sessão da
-  Primeira Turma do Supremo Tribunal Federal, em fevereiro de 2026
+imagem: "/imagens/textos/qp-1812-dosimetria.jpg"
+credito_imagem: "Ilustração: Quem Pauta, com auxílio de IA (ChatGPT)"
+descricao_imagem: "Gravura: Balança da Justiça ao lado de uma calculadora."
 editoria: Análise
 poder: Judiciário
 data: 2026-12-18T12:10

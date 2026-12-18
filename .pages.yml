@@ -50,18 +50,18 @@ content:
         type: text
         required: true
       - name: imagem
-        label: Foto
-        description: Aparece no topo do texto e, reduzida, nos cartões da página inicial e da seção. Só foto com licença aberta (Câmara, Senado, Agência Brasil ou foto oficial em domínio público), com o crédito abaixo.
+        label: Imagem
+        description: Usar gravura temática com hachuras, círculo amarelo e detalhes em azul-petróleo sobre papel claro. Conferir o recorte na capa e na matéria. Para foto documental, verificar licença aberta ou domínio público e autoria.
         type: image
         options:
           media: imagens
       - name: credito_imagem
-        label: Crédito da foto
-        description: 'Ex.: Foto: Marcelo Camargo/Agência Brasil.'
+        label: Crédito da imagem
+        description: 'Ex.: Ilustração: Quem Pauta, com auxílio de IA (ChatGPT). Para fotos, indicar autor e agência.'
         type: string
       - name: descricao_imagem
-        label: Descrição da foto
-        description: O que a foto mostra, para leitores de tela.
+        label: Descrição da imagem
+        description: O que a imagem mostra, para leitores de tela.
         type: text
       - name: editoria
         label: Editoria
@@ -148,18 +148,18 @@ content:
         type: text
         required: true
       - name: imagem
-        label: Foto
-        description: Aparece no topo do texto e, reduzida, nos cartões da página inicial e da seção. Só foto com licença aberta (Câmara, Senado, Agência Brasil ou foto oficial em domínio público), com o crédito abaixo.
+        label: Imagem
+        description: Usar gravura temática com hachuras, círculo amarelo e detalhes em azul-petróleo sobre papel claro. Conferir o recorte na capa e na matéria. Para foto documental, verificar licença aberta ou domínio público e autoria.
         type: image
         options:
           media: imagens
       - name: credito_imagem
-        label: Crédito da foto
-        description: 'Ex.: Foto: Marcelo Camargo/Agência Brasil.'
+        label: Crédito da imagem
+        description: 'Ex.: Ilustração: Quem Pauta, com auxílio de IA (ChatGPT). Para fotos, indicar autor e agência.'
         type: string
       - name: descricao_imagem
-        label: Descrição da foto
-        description: O que a foto mostra, para leitores de tela.
+        label: Descrição da imagem
+        description: O que a imagem mostra, para leitores de tela.
         type: text
       - name: editoria
         label: Editoria
@@ -238,18 +238,18 @@ content:
         type: text
         required: true
       - name: imagem
-        label: Foto
-        description: Aparece no topo do texto e, reduzida, nos cartões da página inicial e da seção. Só foto com licença aberta (Câmara, Senado, Agência Brasil ou foto oficial em domínio público), com o crédito abaixo.
+        label: Imagem
+        description: Usar gravura temática com hachuras, círculo amarelo e detalhes em azul-petróleo sobre papel claro. Conferir o recorte na capa e na matéria. Para foto documental, verificar licença aberta ou domínio público e autoria.
         type: image
         options:
           media: imagens
       - name: credito_imagem
-        label: Crédito da foto
-        description: 'Ex.: Foto: Marcelo Camargo/Agência Brasil.'
+        label: Crédito da imagem
+        description: 'Ex.: Ilustração: Quem Pauta, com auxílio de IA (ChatGPT). Para fotos, indicar autor e agência.'
         type: string
       - name: descricao_imagem
-        label: Descrição da foto
-        description: O que a foto mostra, para leitores de tela.
+        label: Descrição da imagem
+        description: O que a imagem mostra, para leitores de tela.
         type: text
       - name: tribunal
         label: Tribunal ou conselho
@@ -332,18 +332,18 @@ content:
         type: text
         required: true
       - name: imagem
-        label: Foto
-        description: Aparece no topo do texto e, reduzida, nos cartões da página inicial e da seção. Só foto com licença aberta (Câmara, Senado, Agência Brasil ou foto oficial em domínio público), com o crédito abaixo.
+        label: Imagem
+        description: Usar gravura temática com hachuras, círculo amarelo e detalhes em azul-petróleo sobre papel claro. Conferir o recorte na capa e na matéria. Para foto documental, verificar licença aberta ou domínio público e autoria.
         type: image
         options:
           media: imagens
       - name: credito_imagem
-        label: Crédito da foto
-        description: 'Ex.: Foto: Marcelo Camargo/Agência Brasil.'
+        label: Crédito da imagem
+        description: 'Ex.: Ilustração: Quem Pauta, com auxílio de IA (ChatGPT). Para fotos, indicar autor e agência.'
         type: string
       - name: descricao_imagem
-        label: Descrição da foto
-        description: O que a foto mostra, para leitores de tela.
+        label: Descrição da imagem
+        description: O que a imagem mostra, para leitores de tela.
         type: text
       - name: edicao
         label: Edição do DOU

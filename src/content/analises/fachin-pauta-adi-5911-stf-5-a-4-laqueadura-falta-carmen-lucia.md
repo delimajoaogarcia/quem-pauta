@@ -5,9 +5,9 @@ resumo: >-
   Cinco ministros votaram para afastar os critérios de idade e número de filhos
   para laqueadura e vasectomia, e quatro votaram por mantê-los. O STF aguarda o
   voto de Cármen Lúcia na ADI 5911.
-imagem: /imagens/textos/stf-fachada-2.jpg
-credito_imagem: "Foto: Fabio Rodrigues-Pozzebom/Agência Brasil"
-descricao_imagem: Fachada do Supremo Tribunal Federal, em Brasília
+imagem: "/imagens/textos/qp-1812-esterilizacao.jpg"
+credito_imagem: "Ilustração: Quem Pauta, com auxílio de IA (ChatGPT)"
+descricao_imagem: "Gravura: Estetoscópio e caneta sobre um formulário médico."
 editoria: Análise
 poder: Judiciário
 data: 2026-12-18T12:05
