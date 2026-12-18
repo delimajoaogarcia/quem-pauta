@@ -1,6 +1,26 @@
 import sharp from 'sharp';
-import { mkdir, readdir } from 'node:fs/promises';
+import { mkdir, readdir, writeFile } from 'node:fs/promises';
 
+const rules = [];
+const clamp = v => Math.min(1, Math.max(0, v));
+function tinta(data, mode, width, cx, cy, radius) {
+  const rgba = new Uint8ClampedArray(data.length / 3 * 4);
+  for (let i=0, j=0; i<data.length; i+=3, j+=4) {
+    const r=data[i], g=data[i+1], b=data[i+2];
+    const ink=clamp((223-(0.3*r+0.6*g+0.1*b))/202);
+    const teal=clamp((Math.min(g,b)-r-7)/52);
+    const alpha=Math.max(ink,teal*0.89);
+    const disk=mode==='destaque' && r>=g && g-b>8
+      ? 0.48*clamp((g-b-8)/127)*clamp(0.70*radius+0.5-Math.hypot(i/3%width-cx,Math.floor(i/3/width)-cy)) : 0;
+    const back=disk*(1-alpha), total=alpha+back;
+    if (!total) continue;
+    rgba[j]=((236-167*teal)*alpha+255*back)/total;
+    rgba[j+1]=((231-28*teal)*alpha+216*back)/total;
+    rgba[j+2]=((214-20*teal)*alpha+74*back)/total;
+    rgba[j+3]=255*total;
+  }
+  return Buffer.from(rgba.buffer);
+}
 const dir = 'public/imagens/textos/';
 await mkdir('public/gravuras', {recursive:true});
 // Centros e raios medidos na edição de referência, em pixels.
@@ -29,6 +49,10 @@ for (const name of await readdir(dir)) {
   if (right<=left) continue;
   const [cx,cy,radius]=circulos[name] ?? [(left+right)/2,(top+bottom)/2,Math.max(right-left,bottom-top)/2];
   for (const mode of ['lista','destaque']) {
+    const file=mode+'-'+name+'.webp';
+    await sharp(tinta(data,mode,width,cx,cy,radius),{raw:{width,height,channels:4}})
+      .resize({width:960,withoutEnlargement:true}).webp({quality:91}).toFile('public/gravuras/noite-'+file);
+    rules.push('img[src="/gravuras/'+file+'"]{--qp-noite:url("/gravuras/noite-'+file+'")}');
     const out=new Uint8ClampedArray(data);
     for (const p of mask) {
       const x=(p/3)%width, y=Math.floor(p/3/width);
@@ -39,3 +63,13 @@ for (const name of await readdir(dir)) {
     await sharp(Buffer.from(out.buffer),{raw:{width,height,channels:3}}).resize({width:960,withoutEnlargement:true}).webp({quality:91}).toFile('public/gravuras/'+mode+'-'+name+'.webp');
   }
 }
+
+const img='img[src^="/gravuras/"]:is([src*="/lista-"],[src*="/destaque-"])';
+const style='{content:var(--qp-noite,normal);object-fit:contain}';
+const mobile='{width:88%;margin-inline:auto;aspect-ratio:2/1}';
+function theme(root) {
+  return root+' '+img+style+'\n@media(max-width:600px){'+root+' .qp-card-foto '+img+mobile+
+    root+' .qp-grade-home .qp-card:not(:first-child) .qp-card-foto '+img+'{width:100%;aspect-ratio:1}}';
+}
+await writeFile('public/gravuras/tinta.css',rules.join('\n')+'\n'+theme(':root[data-theme=dark]')+
+  '@media(prefers-color-scheme:dark){'+theme(':root:not([data-theme=light])')+'}');
