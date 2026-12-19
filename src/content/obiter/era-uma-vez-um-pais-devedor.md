@@ -45,7 +45,7 @@ Nenhum dos três europeus precisou instituir um regime constitucional de precat�
 
 No nosso país, porém, ainda havia espaço para inovar: moratória de dez anos; depois de quinze anos; inadimplência; calote; e fica tudo por isso mesmo. Há sempre um novo ajuste fiscal a sair da cartola.
 
-E o credor? Assiste a tudo isso bestializado, quando ainda não é chamado de estelionatário por ministros da suprema corte desse país.
+E o credor? Assiste a tudo isso bestializado, quando ainda não é chamado de estelionatário por algum ministro da suprema corte do nosso país.
 
 "Desce do espaço imenso, ó águia do oceano!
 
