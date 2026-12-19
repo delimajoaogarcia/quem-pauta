@@ -13,7 +13,7 @@ export type Colecao = keyof typeof SECOES;
 
 export type Texto = {
   colecao: Colecao; id: string; titulo: string; destaque?: string; resumo: string;
-  data: Date; atualizado?: Date; chapeu: string; link: string;
+  data: Date; atualizado?: Date; chapeu: string; link: string; imagem?: string;
 };
 
 // Chapéu da imagem: a seção e, quando houver, o Poder, a região ou o tribunal
@@ -27,10 +27,11 @@ export async function textosPublicados(so?: Colecao): Promise<Texto[]> {
     (await getCollection(c, (e: any) => !e.data.rascunho)).map((e: any): Texto => ({
       colecao: c, id: e.id, titulo: e.data.titulo, destaque: e.data.destaque, resumo: e.data.resumo,
       data: e.data.data, atualizado: e.data.atualizado, chapeu: chapeuDe(c, e.data),
-      link: `/${SECOES[c].caminho}/${e.id}/`,
+      link: `/${SECOES[c].caminho}/${e.id}/`, imagem: e.data.imagem,
     }))));
   return listas.flat().sort((a, b) => b.data.valueOf() - a.data.valueOf());
 }
 
 // Endereço da imagem de compartilhamento de um texto
-export const imagemDe = (c: Colecao, id: string) => `/og/${SECOES[c].caminho}/${id}.png`;
+// ?v=2: força WhatsApp e redes a buscarem de novo a prévia (agora com a gravura)
+export const imagemDe = (c: Colecao, id: string) => `/og/${SECOES[c].caminho}/${id}.png?v=2`;

@@ -2,7 +2,8 @@
 // Gerada no build com satori (layout em SVG) e resvg (SVG para PNG).
 import satori from 'satori';
 import { Resvg } from '@resvg/resvg-js';
-import { readFileSync } from 'node:fs';
+import { readFileSync, existsSync } from 'node:fs';
+import sharp from 'sharp';
 
 const fonte = (arquivo: string) => readFileSync(new URL(`./fontes/${arquivo}`, `file://${process.cwd()}/src/og/`));
 const FONTES = [
@@ -50,4 +51,19 @@ export async function imagemPNG({ chapeu, titulo, destaque }: { chapeu: string; 
     { width: 1200, height: 630, fonts: FONTES },
   );
   return new Resvg(svg, { fitTo: { mode: 'width', value: 1200 } }).render().asPng();
+}
+
+// Prévia com a gravura do texto: a imagem inteira, centralizada e com margem num quadro 1200x630 de papel.
+// Devolve null se a imagem não estiver no site (endereço externo ou arquivo ausente).
+export async function gravuraPNG(imagem: string) {
+  if (!imagem.startsWith('/')) return null;
+  const arquivo = `${process.cwd()}/public${imagem}`;
+  if (!existsSync(arquivo)) return null;
+  // margem de 30 px em volta, para a composição aparecer inteira (docs/gravuras.md)
+  return sharp(arquivo)
+    .flatten({ background: PAPEL })
+    .resize(1140, 570, { fit: 'contain', background: PAPEL, kernel: 'lanczos3' })
+    .extend({ top: 30, bottom: 30, left: 30, right: 30, background: PAPEL })
+    .png({ palette: true, quality: 90, effort: 7 })
+    .toBuffer();
 }
