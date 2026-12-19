@@ -1,7 +1,7 @@
 ---
 termo: "Conscrito"
 area: "Eleições"
-definicao: "Pessoa incorporada para prestar serviço militar obrigatório. Durante esse período, a Constituição impede seu alistamento eleitoral."
+definicao: "Para fins eleitorais, é a pessoa incorporada às Forças Armadas para prestar serviço militar obrigatório. Enquanto durar a conscrição, ela fica impedida de se alistar como eleitora e de votar."
 relacionados:
   - "Alistamento eleitoral"
   - "Forças Armadas"
@@ -14,9 +14,15 @@ fontes:
     url: "https://www.tse.jus.br/legislacao/codigo-eleitoral/lei-das-eleicoes/lei-das-eleicoes-lei-nb0-9.504-de-30-de-setembro-de-1997"
   - nome: "André Rehbein Sathler e outros, 170 termos para entender eleições (Edições Câmara, 2022)"
   - nome: "André Rehbein Sathler e outros, 200 termos para entender a Constituição (Edições Câmara, 2026)"
+  - nome: "TSE, jurisprudência sobre alistamento e voto de militares"
+    url: "https://temasselecionados.tse.jus.br/temas-selecionados/eleitor-do-alistamento-ao-voto/alistamento-eleitoral/militares"
+  - nome: "TSE, Resolução 23.659/2021, cadastro eleitoral"
+    url: "https://www.tse.jus.br/legislacao/codigo-eleitoral/normas-editadas-pelo-tse/resolucao-no-23-659-de-26-de-outubro-de-2021"
 rascunho: false
 ---
 
-A restrição tem duração e destinatários específicos.
+**O alistamento militar já impede o voto?** O jovem que apenas se apresentou para a seleção militar e ainda não foi incorporado pode se alistar na Justiça Eleitoral, desde que cumpra os demais requisitos. Se for dispensado da incorporação, a restrição não chega a incidir.
 
-**Na Constituição.** Pessoa incorporada às Forças Armadas para prestar o serviço militar obrigatório. O art. 14, § 2º, impede seu alistamento eleitoral enquanto durar essa situação.
+**E quem já tem título?** O art. 14, § 2º, da Constituição trata do alistamento eleitoral. O Tribunal Superior Eleitoral entende que o impedimento alcança também o exercício do voto por quem já tinha título quando foi incorporado.
+
+A restrição termina com o fim do serviço obrigatório. Quem já tinha título pode consultar a situação da inscrição na Justiça Eleitoral. Se o impedimento ainda constar do cadastro, o interessado pode procurar o cartório eleitoral para regularizar a inscrição.
