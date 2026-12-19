@@ -16,7 +16,7 @@ const { item } = Astro.props;
 const a = item.data;
 const { Content } = await render(item);
 ---
-<Base titulo={a.titulo} descricao={a.resumo} imagem={imagemDe('notas', item.id)} artigo={{ secao: 'Notas verbais', publicado: a.data, atualizado: a.atualizado }}>
+<Base titulo={a.titulo} descricao={a.resumo} imagem={imagemDe('notas', item.id)} artigo={{ secao: 'Notas verbais', publicado: a.publicadoEm, atualizado: a.atualizado }}>
   <div class="qp-com-coluna">
   <article class="qp-artigo">
     <div class="qp-chapeu"><Etiqueta regiao={a.regiao} editoria={a.editoria} /></div>
