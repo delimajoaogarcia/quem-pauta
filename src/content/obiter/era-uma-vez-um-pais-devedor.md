@@ -47,15 +47,15 @@ No nosso país, porém, ainda havia espaço para inovar: moratória de dez anos;
 
 E o credor? Assiste a tudo isso bestializado, quando ainda não é chamado de estelionatário por algum ministro da suprema corte do nosso país.
 
-"Desce do espaço imenso, ó águia do oceano!
+*"Desce do espaço imenso, ó águia do oceano!*
 
-Quem são estes desgraçados 
+*Quem são estes desgraçados* 
 
-Que não encontram em vós 
+*Que não encontram em vós* 
 
-Mais que o rir calmo da turba 
+*Mais que o rir calmo da turba* 
 
-Que excita a fúria do algoz?"
+*Que excita a fúria do algoz?"*
 
 Certo dia, o devedor teve uma ideia.
 
