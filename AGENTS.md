@@ -7,3 +7,4 @@
 - Mostrar a composição inteira, centralizada, sem deformação e com margem. Objetos autônomos, inclusive secundários, devem caber por inteiro. Permitir recortes intencionais de cenas contínuas, como a ponte e o rio em Westminster e o horizonte da Terra sob o satélite. O site deve preservar o enquadramento criado pelo ilustrador.
 - Adotar a gravura do Parlamento britânico como principal referência de qualidade. Observar a profundidade arquitetônica, a precisão das hachuras, os reflexos em petróleo e o equilíbrio entre desenho e círculo amarelo.
 - Conferir os dois temas no celular e no computador, inclusive miniaturas quadradas. Preservar a escolha manual e exclusiva de João no Obiter Dictum.
+- Para gravuras arquitetônicas, pesquisar fotos reais de vários ângulos, priorizar acervos oficiais e registros arquitetônicos, escolher uma foto por perspectiva e comparar a arte com ela antes da aprovação. Seguir o procedimento em [docs/gravuras.md](docs/gravuras.md).
