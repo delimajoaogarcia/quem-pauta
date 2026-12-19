@@ -9,7 +9,7 @@ resumo: |-
   Getúlio! abra a porta dos teus cofres!
 imagem: /imagens/e1cb9f16-254f-4c7b-937f-628f9a04e523.webp
 data: 2026-12-19
-rascunho: true
+rascunho: false
 ---
 Era uma vez um país que tinha o péssimo hábito de dever dinheiro aos seus cidadãos.
 
