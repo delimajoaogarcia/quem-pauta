@@ -28,6 +28,7 @@ const dir = 'public/imagens/textos/';
 await mkdir('public/gravuras', {recursive:true});
 // Centros e raios medidos na edição de referência, em pixels.
 const circulos = {
+  'qp-praca-stf-justica.png':[830,264,238],
   'qp-1812-dosimetria.jpg':[357,163,139],
   'qp-1812-nomeacoes.jpg':[374,155,125],
   'qp-1812-orcamento.jpg':[345,161,123],
