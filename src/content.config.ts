@@ -71,7 +71,7 @@ const decisis = defineCollection({
     if (a.rascunho || a.imagem?.startsWith('/imagens/textos/qp-sede-' + orgao + '-'))
       return { ...a, atualizado };
     if (!['stj','stf','cnj','cnmp','tcu'].includes(orgao)) return { ...a, atualizado };
-    const vista = orgao === 'stj' && Number(a.edicao) % 2 === 1 ? '02' : '01';
+    const vista = orgao === 'stf' ? 'justica' : orgao === 'stj' && Number(a.edicao) % 2 === 1 ? '02' : '01';
     return { ...a, atualizado, imagem: '/imagens/textos/qp-sede-' + orgao + '-' + vista + '.png',
       descricao_imagem: 'Gravura da sede do ' + a.tribunal + ' em Brasília.',
       credito_imagem: 'Ilustração: Quem Pauta, com auxílio de IA' };
