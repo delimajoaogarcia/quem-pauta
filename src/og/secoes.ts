@@ -26,7 +26,7 @@ export async function textosPublicados(so?: Colecao): Promise<Texto[]> {
   const listas = await Promise.all(colecoes.map(async (c) =>
     (await getCollection(c, (e: any) => !e.data.rascunho)).map((e: any): Texto => ({
       colecao: c, id: e.id, titulo: e.data.titulo, destaque: e.data.destaque, resumo: e.data.resumo,
-      data: e.data.data, atualizado: e.data.atualizado, chapeu: chapeuDe(c, e.data),
+      data: e.data.publicadoEm ?? e.data.data, atualizado: e.data.atualizado, chapeu: chapeuDe(c, e.data),
       link: `/${SECOES[c].caminho}/${e.id}/`, imagem: e.data.imagem,
     }))));
   return listas.flat().sort((a, b) => b.data.valueOf() - a.data.valueOf());
