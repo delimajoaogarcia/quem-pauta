@@ -101,9 +101,9 @@ A segunda pode andar mais depressa.
 
 E não se pense que semelhante expediente estivesse reservado aos particulares.
 
-Recentemente, nesse país, sete de seus estados o haviam procurado para propor que lhes antecipasse, mediante desconto, o pagamento de precatórios destinados à educação.
+Recentemente, no nosso país, sete de seus estados o haviam procurado para propor que lhes antecipasse, mediante desconto, o pagamento de precatórios destinados à educação.
 
-Naquele país, até um ente estatal, quando vestia a roupa de credor, estava disposto a receber menos para receber antes.
+Até um ente estatal, quando vestia a roupa de credor, estava disposto a receber menos para receber antes.
 
 É curioso o destino das instituições.
 
