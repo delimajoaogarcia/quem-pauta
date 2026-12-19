@@ -1,3 +1,4 @@
+import './fachadas-stf.mjs';
 import sharp from 'sharp';
 import { mkdir, readdir, writeFile } from 'node:fs/promises';
 
