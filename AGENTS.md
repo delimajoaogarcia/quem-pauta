@@ -18,3 +18,5 @@
 ## Stare decisis · 18/12/2026
 
 Em cada informativo e boletim, usar a gravura arquitetônica da sede do órgão emissor, seja qual for o assunto ou a instituição citada no julgado. Conferir a sigla e a sede antes da publicação. A regra vale na home, no arquivo e na matéria. Variar perspectivas quando o órgão se repetir, inclusive entre o STF dos Avulsos e o do Stare decisis. Cadastrar a vista em /imagens/textos/qp-sede-<sigla minúscula>-<número>.png com descrição e crédito. Providenciar referência e gravura para novos órgãos antes da primeira publicação.
+
+- 18/12/2026 — A fidelidade fotográfica se aplica à arquitetura. Reflexos e espelhamento ilustrativo, luz, sombras, hachuras e paisagismo admitem liberdade artística. Preservar a leitura estrutural dos acessos e volumes. Para o Congresso, preferir a composição espelhada.

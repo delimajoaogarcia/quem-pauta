@@ -15,9 +15,9 @@ fontes:
   - nome: STF, Informativo STF nº 1239
     url: https://www.stf.jus.br/arquivo/informativo/documento/informativo1239.htm
 rascunho: false
-imagem: "/imagens/textos/qp-stf-1239.jpg"
+imagem: "/imagens/textos/qp-sede-stf-01.png"
 credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
-descricao_imagem: "Gravura: Lupa sobre um diagrama de conexões diante de pastas de investigação."
+descricao_imagem: "Gravura: Vista em perspectiva da sede do Supremo Tribunal Federal."
 ---
 O Informativo STF nº 1239, divulgado pelo Supremo Tribunal Federal (STF) em 1º de dezembro de 2026, traz cinco temas julgados pelo Plenário entre 13 e 23 de novembro. Este texto trata dos quatro de direito público (constitucional, administrativo e financeiro). Ficou de fora o julgamento de direito penal sobre a isenção de pena em crimes patrimoniais entre familiares (ADPF 1.185 e 1.241).
 

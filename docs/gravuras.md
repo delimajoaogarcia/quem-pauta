@@ -53,3 +53,5 @@ Em cada informativo e boletim, usar a gravura arquitetônica da sede do órgão 
 - CNJ · [Referência 1](https://s2-valor.glbimg.com/F5N4g0Q1YA2ApX6fNzCvcZbYRI8%3D/1200x/smart/filters%3Acover%28%29%3Astrip_icc%28%29/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2025/W/Y/lA3O98RGyPXvgwdAOohw/cnj-sede.jpg)
 - CNMP · [Referência 1](https://www.cnmp.mp.br/portal/images/videos/sede_cnmp.jpg)
 - TCU · [Referência 1](https://static.congressoemfoco.com.br/2022/01/tcu.jpg)
+
+- 18/12/2026 — A fidelidade fotográfica se aplica à arquitetura. Reflexos e espelhamento ilustrativo, luz, sombras, hachuras e paisagismo admitem liberdade artística. Preservar a leitura estrutural dos acessos e volumes. Para o Congresso, preferir a composição espelhada.
