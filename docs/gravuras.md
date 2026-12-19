@@ -21,3 +21,11 @@
 - 18/12/2026 — A tinta clara passou a valer nas miniaturas e nas aberturas para evitar retângulos luminosos no tema escuro. Implementação nos PRs 123 e 124.
 - 18/12/2026 — A balança e a prancheta motivaram a proteção contra cortes automáticos no PR 125. Westminster e a Terra exemplificam enquadramentos intencionais aprovados. A proteção vale para a composição completa.
 - 18/12/2026 — Registrar decisões aprovadas nas instruções e nos documentos correspondentes. Ao rever uma regra, identificar qual orientação anterior foi substituída.
+- 18/12/2026 — João aprovou a pesquisa fotográfica prévia e a conferência de fidelidade das gravuras arquitetônicas.
+
+## Gravuras arquitetônicas
+
+1. Pesquisar fotografias reais do edifício sob diferentes ângulos, priorizando acervos oficiais e registros arquitetônicos.
+2. Escolher e registrar uma fotografia de referência para cada perspectiva. Conferir a orientação da fachada e a posição do observador.
+3. Criar a gravura na identidade do Quem Pauta, com Westminster como referência estética. Preservar proporções, vãos, rampas, volumes e relações espaciais da fotografia. Evitar completar detalhes invisíveis por suposição.
+4. Comparar a gravura com a foto escolhida antes da aprovação. Conferir em especial a quantidade, posição e destino das rampas, as cúpulas e os reflexos. Corrigir divergências e indicar o que não pôde ser verificado. A aprovação editorial final cabe a João.
