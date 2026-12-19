@@ -41,7 +41,7 @@ Dois meses.
 
 Convém escrever por extenso, para que o leitor do nosso país não suponha tratar-se de erro de digitação.
 
-Nenhum dos três europeus precisou instituir um regime constitucional de precatórios semelhante ao da nossa pequena fábula. Todos encontraram maneiras de conciliar a proteção do patrimônio público, a organização orçamentária e o cumprimento das decisões judiciais.
+Nenhum dos três europeus precisou instituir um regime constitucional de precatórios semelhante ao da nossa pequena fábula.
 
 No nosso país, porém, ainda havia espaço para inovar: moratória de dez anos; depois de quinze anos; inadimplência; calote; e fica tudo por isso mesmo. Há sempre um novo ajuste fiscal a sair da cartola.
 
@@ -97,17 +97,9 @@ Uma para quem pretende receber tudo o que lhe é devido. Outra para quem está d
 
 A segunda pode andar mais depressa.
 
-E não se pense que semelhante expediente estivesse reservado aos particulares.
-
 Recentemente, no nosso país, sete de seus estados o haviam procurado para propor que lhes antecipasse, mediante desconto, o pagamento de precatórios destinados à educação.
 
-Até um ente estatal, quando vestia a roupa de credor, estava disposto a receber menos para receber antes.
-
-É curioso o destino das instituições.
-
 Nosso país constitucionalizou a ordem de pagamento dos precatórios para impedir que certos credores passassem à frente dos demais por conveniência de quem pagava.
-
-Quase um século depois, a conveniência de quem paga voltou a ser um excelente motivo para que certos credores recebam antes dos demais.
 
 Antigamente, era preciso ter um amigo no governo.
 
@@ -117,17 +109,9 @@ E quem há de censurar o credor?
 
 Pode ser que tenha a extravagante pretensão de receber em vida.
 
-A questão é outra.
-
-Quanto maior a demora do devedor, maior será a disposição do credor para aceitar um desconto. Quanto maior o desconto, maior será a economia proporcionada ao devedor pela própria demora.
-
 A inadimplência adquiriu, assim, uma inesperada virtude fiscal.
 
 Nos contos de fadas, costuma haver uma moral ao final da história. Nesta, há apenas uma sentença transitada em julgado aguardando o seu devido pagamento.
-
-O cidadão, ou a sociedade civil organizada, ganhou a ação, percorreu as instâncias judiciais, demonstrou a existência do direito, apurou o valor da obrigação e obteve uma ordem de pagamento.
-
-Ao devedor coube estabelecer o quanto destinaria ao cumprimento daquela ordem, em que condições o faria e qual desconto estaria disposto a aceitar para cumpri-la mais cedo.
 
 E viveu feliz para sempre: o devedor.
 
