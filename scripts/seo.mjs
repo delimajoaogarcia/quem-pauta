@@ -8,7 +8,8 @@ const paginas = readdirSync(raiz, {recursive:true,encoding:'utf8'})
   .map(p => '/' + p.slice(0,-10));
 const rotas = new Set(paginas);
 const publicas = paginas.filter(p => !/^\/(?:videos|analises|vista|admin|pagefind)(?:\/|$)/.test(p));
-const mapa = readdirSync(raiz).filter(p => /^sitemap-\d+\.xml$/.test(p))
+const arquivos = readdirSync(raiz).filter(p => /^sitemap-\d+\.xml$/.test(p));
+const mapa = arquivos
   .map(p => readFileSync(join(raiz,p),'utf8')).join('\n');
 if (!mapa || !rotas.has('/')) throw Error('Sitemap ou página inicial ausente');
 function destino(href) {
@@ -23,6 +24,7 @@ for (const url of Array.from(mapa.matchAll(/<loc>([^<]+)<\/loc>/g), m => m[1])) 
   if (!url.startsWith(site+'/') || !rotas.has(url.slice(site.length)) || /^\/(busca|vista|videos|analises)\//.test(url.slice(site.length)))
     throw Error('Verifique a URL no sitemap: '+url);
 }
+const artigos = new Map();
 for (const rota of publicas) {
   const path = join(raiz,rota.slice(1),'index.html');
   const html = readFileSync(path,'utf8');
@@ -30,7 +32,68 @@ for (const rota of publicas) {
     (_,prefixo,q,href) => prefixo+q+destino(href)+q);
   if (saida !== html) writeFileSync(path,saida);
   if (html.includes('application/ld+json')) {
-    for (const [,json] of html.matchAll(/<script[^>]*type="application\/ld\+json"[^>]*>(.*?)<\/script>/gs)) JSON.parse(json);
+    for (const [,json] of html.matchAll(/<script[^>]*type="application\/ld\+json"[^>]*>(.*?)<\/script>/gs)) {
+      const dados = JSON.parse(json);
+      if (dados['@type'] === 'NewsArticle' && dados.url === site + rota) {
+        artigos.set(dados.url, dados);
+      }
+    }
   }
 }
 console.log('SEO:',publicas.length,'páginas normalizadas');
+
+
+// Só usamos datas editoriais, nunca a hora da compilação como lastmod.
+const agora = Date.now();
+const noticias = new Map();
+const secoes = /^\/(avulsos|notas-verbais|iura-novit-curia|stare-decisis)\//;
+for (const arquivo of arquivos) {
+  const caminho = join(raiz, arquivo);
+  const xml = readFileSync(caminho, 'utf8');
+  const atualizado = xml.replace(/<url>[\s\S]*?<\/url>/g, bloco => {
+    const url = bloco.match(/<loc>([^<]+)<\/loc>/)?.[1];
+    const artigo = artigos.get(url);
+    if (!artigo) return bloco;
+
+    const publicada = Date.parse(artigo.datePublished);
+    const modificada = Date.parse(artigo.dateModified);
+    if (!Number.isFinite(publicada) || publicada > agora) return bloco;
+    if (agora - publicada < 48 * 60 * 60 * 1000 && secoes.test(new URL(url).pathname)) {
+      noticias.set(url, artigo);
+    }
+    if (modificada < publicada || modificada > agora || !Number.isFinite(modificada)) return bloco;
+    const data = '<lastmod>' + artigo.dateModified + '</lastmod>';
+    return bloco.replace(/<lastmod>[^<]*<\/lastmod>/g, '').replace('</loc>', '</loc>' + data);
+  });
+  writeFileSync(caminho, atualizado);
+}
+
+function escapar(texto) {
+  return texto.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;');
+}
+
+const recentes = Array.from(noticias.values())
+  .sort((a, b) => Date.parse(b.datePublished) - Date.parse(a.datePublished))
+  .slice(0, 1000);
+const entradas = recentes.map(artigo => `  <url>
+    <loc>${escapar(artigo.url)}</loc>
+    <news:news>
+      <news:publication>
+        <news:name>${escapar(artigo.publisher.name)}</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>${artigo.datePublished}</news:publication_date>
+      <news:title>${escapar(artigo.headline)}</news:title>
+    </news:news>
+  </url>`).join('\n');
+writeFileSync(join(raiz, 'sitemap-news.xml'), `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
+${entradas}
+</urlset>
+`);
+
+const robots = join(raiz, 'robots.txt');
+const regras = readFileSync(robots, 'utf8').trimEnd();
+const anuncio = 'Sitemap: ' + site + '/sitemap-news.xml';
+if (!regras.includes(anuncio)) writeFileSync(robots, regras + '\n' + anuncio + '\n');
+console.log('Notícias no sitemap:', recentes.length);
