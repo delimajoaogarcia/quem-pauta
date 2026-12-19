@@ -1,7 +1,13 @@
 ---
 titulo: Era uma vez um país devedor
 destaque: país devedor
-resumo: A inadimplência adquiriu, assim, uma inesperada virtude fiscal.
+resumo: |-
+  "Levantai-vos, heróis do Novo Mundo!"
+
+  Prudente! libera este penhor nos autos! 
+
+  Getúlio! abra a porta dos teus cofres!
+imagem: /imagens/e1cb9f16-254f-4c7b-937f-628f9a04e523.webp
 data: 2026-12-19
 rascunho: true
 ---
@@ -11,9 +17,21 @@ Até aí, nada de extraordinário. Outros países também deviam. O que tornava 
 
 Quando um cidadão devia a outro, havia juízes, oficiais de justiça, penhoras e leilões. Quando o país devia a um cidadão, havia um problema. Não parecia razoável que, para satisfazer o crédito de um particular, se levasse a leilão uma escola, um hospital ou a mobília de um ministério.
 
+*"Que importa do nauta o berço,* 
+
+*Donde é filho, qual seu lar?"*
+
 Reza a lenda que nosso país criou os precatórios para tratar a todos com igualdade e evitar o pagamento antecipado a uma categoria de cidadãos. Bem pensado: para evitar o privilégio de receber antes, decidiu-se que ninguém receberia nunca.
 
 A ponderação até seria sensata, se nosso país não tivesse em seu patrimônio milhares de imóveis desafetados.
+
+*"Do Espanhol as cantilenas* 
+
+*Requebradas de langor,*
+
+*Lembram as moças morenas,* 
+
+*As andaluzas em flor!"*
 
 Os portugueses já haviam percebido que era possível distinguir uma escola de um terreno baldio. Os espanhóis foram além e entenderam que proteger indiscriminadamente da penhora os bens patrimoniais dos governos locais, mesmo aqueles sem destinação pública, violava o direito fundamental dos cidadãos.
 
@@ -28,6 +46,18 @@ Nenhum dos dois precisou instituir um regime constitucional de precatórios seme
 Naquele país, porém, ainda havia espaço para inovar: moratória de dez anos; depois de quinze anos; inadimplência; calote; e fica tudo por isso mesmo.
 
 E o credor? Assiste a tudo isso bestializado, quando ainda não é chamado de estelionatário por ministros da suprema corte desse país.
+
+"Desce do espaço imenso, ó águia do oceano!
+
+\[...\]
+
+Quem são estes desgraçados 
+
+Que não encontram em vós 
+
+Mais que o rir calmo da turba 
+
+Que excita a fúria do algoz?"
 
 Certo dia, o devedor teve uma ideia.
 
@@ -104,3 +134,9 @@ Ao devedor coube estabelecer o quanto destinaria ao cumprimento daquela ordem, e
 E viveu feliz para sempre: o devedor.
 
 Porque, naquele país do era uma vez, é o devedor quem manda. Quem ousa cobrar, o credor, parece até correr o risco de responder por estelionato.
+
+***"Levantai-vos, heróis do Novo Mundo!"***
+
+**Prudente! libera este penhor nos autos!** 
+
+**Getúlio! abra a porta dos teus cofres!**
