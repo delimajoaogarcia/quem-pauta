@@ -123,10 +123,12 @@ const ld = artigo ? {
     <header class="qp-topo">
       <div class="qp-marca">
         <div class="qp-marca-linha">
-          <a class="qp-logo" href="/"><u>Quem</u> pauta</a>
+          <div class="qp-marca-nome">
+            <a class="qp-logo" href="/"><u>Quem</u> pauta</a>
+            <p class="qp-chapeu">{SITE.assinatura}</p>
+          </div>
           {SITE.instagram && <a class="qp-insta" href={`${SITE.instagram}?utm_source=quempauta.com.br&utm_medium=cabecalho`} rel="noopener" aria-label="Instagram do Quem pauta, @quempauta"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.3" cy="6.7" r="1.3" fill="currentColor"/></svg><span>@quempauta</span></a>}
         </div>
-        <p class="qp-chapeu">{SITE.assinatura}</p>
         <p class="qp-proposta">{SITE.proposta}</p>
       </div>
       <div class="qp-topo-acoes">
