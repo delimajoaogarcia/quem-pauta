@@ -5,7 +5,6 @@ resumo: A inadimplência adquiriu, assim, uma inesperada virtude fiscal.
 data: 2026-12-19
 rascunho: true
 ---
-
 Era uma vez um país que tinha o péssimo hábito de dever dinheiro aos seus cidadãos.
 
 Até aí, nada de extraordinário. Outros países também deviam. O que tornava nosso país particularmente interessante era a criatividade com que administrava a circunstância de ser devedor.
@@ -69,6 +68,12 @@ Criou-se outra fila.
 Uma para quem pretende receber tudo o que lhe é devido. Outra para quem está disposto a receber menos.
 
 A segunda pode andar mais depressa.
+
+E não se pense que semelhante expediente estivesse reservado aos particulares.
+
+Recentemente, nesse país, sete de seus estados o haviam procurado para propor que lhes antecipasse, mediante desconto, o pagamento de precatórios destinados à educação.
+
+Naquele país, até um ente estatal, quando vestia a roupa de credor, estava disposto a receber menos para receber antes.
 
 É curioso o destino das instituições.
 
