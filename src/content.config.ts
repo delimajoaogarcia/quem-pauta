@@ -65,7 +65,17 @@ const decisis = defineCollection({
     nota: vazio(z.string().optional()),
     fontes: vazio(z.array(z.object({ nome: z.string(), url: vazio(z.string().url().optional()) })).default([])),
     rascunho: z.boolean().default(false),
-  }).transform((a) => ({ ...a, atualizado: a.atualizado && a.atualizado > a.data ? a.atualizado : undefined })),
+  }).transform((a) => {
+    const atualizado = a.atualizado && a.atualizado > a.data ? a.atualizado : undefined;
+    const orgao = a.tribunal.toLowerCase();
+    if (a.rascunho || a.imagem?.startsWith('/imagens/textos/qp-sede-' + orgao + '-'))
+      return { ...a, atualizado };
+    if (!['stj','stf','cnj','cnmp','tcu'].includes(orgao)) return { ...a, atualizado };
+    const vista = orgao === 'stj' && Number(a.edicao) % 2 === 1 ? '02' : '01';
+    return { ...a, atualizado, imagem: '/imagens/textos/qp-sede-' + orgao + '-' + vista + '.png',
+      descricao_imagem: 'Gravura da sede do ' + a.tribunal + ' em Brasília.',
+      credito_imagem: 'Ilustração: Quem Pauta, com auxílio de IA' };
+  }),
 });
 
 // Iura Novit Curia: atualização normativa do DOU, Seção 1 (leis, decretos, MPs, atos de agências).
