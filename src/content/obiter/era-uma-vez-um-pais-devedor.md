@@ -113,9 +113,9 @@ Antigamente, era preciso ter um amigo no governo.
 
 Hoje, basta conceder-lhe um desconto.
 
-Há, naturalmente, uma diferença moral entre as duas situações. O cidadão que aceita abrir mão de parte do próprio crédito, depois de anos de espera, dificilmente merece a censura que se dirigia aos antigos beneficiários do compadrio.
+E quem há de censurar o credor?
 
-Talvez precise comprar medicamentos. Talvez queira quitar uma dívida. Talvez tenha apenas a extravagante pretensão de usufruir, ainda em vida, do patrimônio que a Justiça reconheceu ser seu.
+Pode ser que tenha a extravagante pretensão de receber em vida.
 
 A questão é outra.
 
