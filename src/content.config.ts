@@ -3,8 +3,19 @@ import { glob } from 'astro/loaders';
 import { AREAS_GLOSSARIO } from './lib';
 
 // O painel (Pages CMS) pode gravar campos opcionais vazios como "" ou null: tratamos como ausentes
-// Data com horário sem fuso ("2026-12-11T14:30", como o painel grava): lida como está, sem conversão
-const dataHora = z.preprocess((v) => (typeof v === 'string' && /T\d{2}:\d{2}(:\d{2})?$/.test(v) ? v + 'Z' : v), z.coerce.date());
+// O CMS grava a hora de Brasília sem fuso. A data editorial continua sendo
+// usada nas listas e em dataBR. Só o instante de publicação vai para JSON-LD e RSS.
+const dataHora = z.preprocess((v) => {
+  if (typeof v === 'string' && /T\d{2}:\d{2}(:\d{2}(\.\d+)?)?$/.test(v)) {
+    return { editorial: v + 'Z', instante: v + '-03:00' };
+  }
+  // Datas sem hora e instantes com fuso explícito conservam o valor original.
+  return { editorial: v, instante: v };
+}, z.object({ editorial: z.coerce.date(), instante: z.coerce.date() }));
+
+// O campo de atualização dessas duas seções contém apenas o dia civil.
+const inicioDoDiaBR = (d: Date) => new Date(d.toISOString().slice(0, 10) + 'T00:00:00-03:00');
+
 const vazio = <T extends z.ZodTypeAny>(t: T) => z.preprocess((v) => (v === '' || v === null ? undefined : v), t);
 
 const analises = defineCollection({
@@ -24,7 +35,12 @@ const analises = defineCollection({
     fontes: vazio(z.array(z.object({ nome: z.string(), url: vazio(z.string().url().optional()) })).default([])),
     rascunho: z.boolean().default(false),
   // O painel preenche "Atualizado em" com a data do dia: só vale se for depois da publicação
-  }).transform((a) => ({ ...a, atualizado: a.atualizado && a.atualizado > a.data ? a.atualizado : undefined })),
+  }).transform((a) => ({
+    ...a,
+    data: a.data.editorial,
+    publicadoEm: a.data.instante,
+    atualizado: a.atualizado && a.atualizado > a.data.editorial ? inicioDoDiaBR(a.atualizado) : undefined,
+  })),
 });
 
 // Notas verbais: textos sobre o que acontece fora do Brasil e chega até ele
@@ -43,7 +59,12 @@ const notas = defineCollection({
     atualizado: vazio(z.coerce.date().optional()),
     fontes: vazio(z.array(z.object({ nome: z.string(), url: vazio(z.string().url().optional()) })).default([])),
     rascunho: z.boolean().default(false),
-  }).transform((a) => ({ ...a, atualizado: a.atualizado && a.atualizado > a.data ? a.atualizado : undefined })),
+  }).transform((a) => ({
+    ...a,
+    data: a.data.editorial,
+    publicadoEm: a.data.instante,
+    atualizado: a.atualizado && a.atualizado > a.data.editorial ? inicioDoDiaBR(a.atualizado) : undefined,
+  })),
 });
 
 // Stare decisis: informativos de jurisprudência do STF, STJ, TSE, TCU e dos conselhos (CJF, CNJ, CNMP).
