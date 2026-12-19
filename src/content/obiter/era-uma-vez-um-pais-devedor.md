@@ -49,8 +49,6 @@ E o credor? Assiste a tudo isso bestializado, quando ainda não é chamado de es
 
 "Desce do espaço imenso, ó águia do oceano!
 
-\[...\]
-
 Quem são estes desgraçados 
 
 Que não encontram em vós 
