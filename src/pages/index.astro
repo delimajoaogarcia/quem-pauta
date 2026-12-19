@@ -14,7 +14,7 @@ const analises = (await getCollection('analises', (e) => !e.data.rascunho)).sort
 const fachadas: Record<string, string[]> = {
   Executivo: ['planalto-01'],
   Legislativo: ['congresso-01'],
-  Judiciário: ['stf-01'],
+  Judiciário: ['stf-justica'],
 };
 const destaques = PODERES.flatMap(({ nome }) => {
   const textos = analises.filter(a => a.data.poder === nome);
