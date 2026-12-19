@@ -4,9 +4,9 @@ destaque: país devedor
 resumo: |-
   "Levantai-vos, heróis do Novo Mundo!"
 
-  Prudente! libera este penhor nos autos! 
+  Prudente! Libera este penhor nos autos! 
 
-  Getúlio! abra a porta dos teus cofres!
+  Getúlio! Abra a porta dos teus cofres!
 imagem: /imagens/e1cb9f16-254f-4c7b-937f-628f9a04e523.webp
 data: 2026-12-19
 rascunho: false
@@ -137,6 +137,6 @@ Porque, no nosso país do era uma vez, é o devedor quem manda. Quem ousa cobrar
 
 ***"Levantai-vos, heróis do Novo Mundo!"***
 
-**Prudente! libera este penhor nos autos!** 
+**Prudente! Libera este penhor nos autos!** 
 
-**Getúlio! abra a porta dos teus cofres!**
+**Getúlio! Abra a porta dos teus cofres!**
