@@ -17,20 +17,16 @@ Até aí, nada de extraordinário. Outros países também deviam. O que tornava 
 
 Quando um cidadão devia a outro, havia juízes, oficiais de justiça, penhoras e leilões. Quando o país devia a um cidadão, havia um problema. Não parecia razoável que, para satisfazer o crédito de um particular, se levasse a leilão uma escola, um hospital ou a mobília de um ministério.
 
-*"Que importa do nauta o berço,* 
-
+*"Que importa do nauta o berço,*  
 *Donde é filho, qual seu lar?"*
 
 Reza a lenda que nosso país criou os precatórios para tratar a todos com igualdade e evitar o pagamento antecipado a uma categoria de cidadãos. Bem pensado: para evitar o privilégio de receber antes, decidiu-se que ninguém receberia nunca.
 
 A ponderação até seria sensata, se nosso país não tivesse em seu patrimônio milhares de imóveis desafetados.
 
-*"Do Espanhol as cantilenas* 
-
-*Requebradas de langor,*
-
-*Lembram as moças morenas,* 
-
+*"Do Espanhol as cantilenas*  
+*Requebradas de langor,*  
+*Lembram as moças morenas,*  
 *As andaluzas em flor!"*
 
 Os portugueses já haviam percebido que era possível distinguir uma escola de um terreno baldio. Os espanhóis foram além e entenderam que proteger indiscriminadamente da penhora os bens patrimoniais dos governos locais, mesmo aqueles sem destinação pública, violava o direito fundamental dos cidadãos.
@@ -41,7 +37,7 @@ Dois meses.
 
 Convém escrever por extenso, para que o leitor do nosso país não suponha tratar-se de erro de digitação.
 
-Nenhum dos três europeus precisou instituir um regime constitucional de precatórios semelhante ao da nossa pequena fábula. Todos encontraram maneiras de conciliar a proteção do patrimônio público, a organização orçamentária e o cumprimento das decisões judiciais.
+Nenhum dos três europeus precisou instituir um regime constitucional de precatórios semelhante ao da nossa pequena fábula.
 
 No nosso país, porém, ainda havia espaço para inovar: moratória de dez anos; depois de quinze anos; inadimplência; calote; e fica tudo por isso mesmo. Há sempre um novo ajuste fiscal a sair da cartola.
 
@@ -49,12 +45,9 @@ E o credor? Assiste a tudo isso bestializado, quando ainda não é chamado de es
 
 *"Desce do espaço imenso, ó águia do oceano!*
 
-*Quem são estes desgraçados* 
-
-*Que não encontram em vós* 
-
-*Mais que o rir calmo da turba* 
-
+*Quem são estes desgraçados*  
+*Que não encontram em vós*  
+*Mais que o rir calmo da turba*  
 *Que excita a fúria do algoz?"*
 
 Certo dia, o devedor teve uma ideia.
@@ -97,37 +90,21 @@ Uma para quem pretende receber tudo o que lhe é devido. Outra para quem está d
 
 A segunda pode andar mais depressa.
 
-E não se pense que semelhante expediente estivesse reservado aos particulares.
-
 Recentemente, no nosso país, sete de seus estados o haviam procurado para propor que lhes antecipasse, mediante desconto, o pagamento de precatórios destinados à educação.
 
-Até um ente estatal, quando vestia a roupa de credor, estava disposto a receber menos para receber antes.
-
-É curioso o destino das instituições.
-
 Nosso país constitucionalizou a ordem de pagamento dos precatórios para impedir que certos credores passassem à frente dos demais por conveniência de quem pagava.
-
-Quase um século depois, a conveniência de quem paga voltou a ser um excelente motivo para que certos credores recebam antes dos demais.
 
 Antigamente, era preciso ter um amigo no governo.
 
 Hoje, basta conceder-lhe um desconto.
 
-Há, naturalmente, uma diferença moral entre as duas situações. O cidadão que aceita abrir mão de parte do próprio crédito, depois de anos de espera, dificilmente merece a censura que se dirigia aos antigos beneficiários do compadrio.
+E quem há de censurar o credor?
 
-Talvez precise comprar medicamentos. Talvez queira quitar uma dívida. Talvez tenha apenas a extravagante pretensão de usufruir, ainda em vida, do patrimônio que a Justiça reconheceu ser seu.
-
-A questão é outra.
-
-Quanto maior a demora do devedor, maior será a disposição do credor para aceitar um desconto. Quanto maior o desconto, maior será a economia proporcionada ao devedor pela própria demora.
+Pode ser que tenha a extravagante pretensão de receber em vida.
 
 A inadimplência adquiriu, assim, uma inesperada virtude fiscal.
 
 Nos contos de fadas, costuma haver uma moral ao final da história. Nesta, há apenas uma sentença transitada em julgado aguardando o seu devido pagamento.
-
-O cidadão, ou a sociedade civil organizada, ganhou a ação, percorreu as instâncias judiciais, demonstrou a existência do direito, apurou o valor da obrigação e obteve uma ordem de pagamento.
-
-Ao devedor coube estabelecer o quanto destinaria ao cumprimento daquela ordem, em que condições o faria e qual desconto estaria disposto a aceitar para cumpri-la mais cedo.
 
 E viveu feliz para sempre: o devedor.
 
@@ -135,6 +112,6 @@ Porque, no nosso país do era uma vez, é o devedor quem manda. Quem ousa cobrar
 
 ***"Levantai-vos, heróis do Novo Mundo!"***
 
-**Prudente! Libera este penhor nos autos!** 
+**Prudente! Libera este penhor nos autos!**
 
 **Getúlio! Abra a porta dos teus cofres!**
