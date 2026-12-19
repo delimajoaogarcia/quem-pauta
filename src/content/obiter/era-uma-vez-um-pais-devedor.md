@@ -125,7 +125,7 @@ Quanto maior a demora do devedor, maior será a disposição do credor para acei
 
 A inadimplência adquiriu, assim, uma inesperada virtude fiscal.
 
-Nos contos de fadas, costuma haver uma moral ao final da história. Nesta, há uma sentença transitada em julgado.
+Nos contos de fadas, costuma haver uma moral ao final da história. Nesta, há apenas uma sentença transitada em julgado aguardando o seu devido pagamento.
 
 O cidadão, ou a sociedade civil organizada, ganhou a ação, percorreu as instâncias judiciais, demonstrou a existência do direito, apurou o valor da obrigação e obteve uma ordem de pagamento.
 
@@ -133,7 +133,7 @@ Ao devedor coube estabelecer o quanto destinaria ao cumprimento daquela ordem, e
 
 E viveu feliz para sempre: o devedor.
 
-Porque, naquele país do era uma vez, é o devedor quem manda. Quem ousa cobrar, o credor, parece até correr o risco de responder por estelionato.
+Porque, no nosso país do era uma vez, é o devedor quem manda. Quem ousa cobrar, o credor, parece até correr o risco de responder por estelionato.
 
 ***"Levantai-vos, heróis do Novo Mundo!"***
 
