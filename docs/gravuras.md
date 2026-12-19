@@ -34,7 +34,7 @@
 
 - Manter sempre a ordem Executivo (Palácio do Planalto, esquerda), Legislativo (Congresso Nacional, centro) e Judiciário (STF, direita). No celular, seguir a mesma sequência de cima para baixo. As chamadas acompanham a coluna do respectivo Poder.
 - A fachada identifica o Poder, independentemente do tema, tribunal, órgão ou personagem da notícia. Usar gravura arquitetônica também quando a matéria não tiver imagem. A regra é exclusiva dos três destaques da home. Preservar a imagem temática no arquivo e dentro da matéria.
-- A cada edição, produzir ou escolher outra perspectiva de cada sede. Registrar data, ângulo e foto de referência. Alternar enquadramentos e espaçar reutilizações, esgotando as vistas disponíveis antes de repetir. Não confundir a recorrência obrigatória das sedes com a repetição de objetos entre matérias.
+- Decisão de João de 18/12/2026, em substituição ao rodízio dos Avulsos. Manter diariamente as mesmas três gravuras aprovadas, sem variar o ângulo ou o enquadramento. À esquerda, Planalto com rampa (qp-praca-planalto-01.png). Ao centro, Congresso espelhado (qp-praca-congresso-01.png). À direita, STF com A Justiça à direita (qp-praca-stf-justica.png). Só trocar por indicação expressa de João. A regra de variação do Stare decisis permanece.
 
 ### Acervo inicial de referências de 18/12/2026
 
@@ -42,7 +42,7 @@
 - Legislativo · [Congresso, vista do conjunto com espelho de água](https://www12.senado.leg.br/noticias/materias/2022/07/20/congresso-tem-ate-7-de-agosto-para-aprovar-tres-medidas-provisorias/20210202_00025s.jpg/mural/imagem_materia)
 - Judiciário · [STF, fachada da sede](https://otempo.scene7.com/is/image/sempreeditora/pol%C3%ADtica-impeachment-stf-ministro-1773752882?dpr=off&qlt=90&ts=1773752974224)
 
-Antes de fechar a edição, conferir a última vista exibida, adicionar as novas artes ao acervo de fachadas em `src/pages/index.astro` e validar o resultado nos dois temas. O rodízio só varia quando há mais de uma vista cadastrada por sede. Ilustrações do Quem Pauta geradas com IA.
+Conferir as três imagens fixas nos dois temas. Ilustrações do Quem Pauta geradas com IA.
 
 ## Stare decisis · 18/12/2026
 
