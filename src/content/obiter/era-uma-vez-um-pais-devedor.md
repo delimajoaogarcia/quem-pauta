@@ -63,7 +63,7 @@ O leitor mais atento objetará que, juridicamente, ninguém está furando a fila
 
 Tem razão.
 
-Criou-se outra fila.
+Criou-se, assim, outra fila.
 
 Uma para quem pretende receber tudo o que lhe é devido. Outra para quem está disposto a receber menos.
 
