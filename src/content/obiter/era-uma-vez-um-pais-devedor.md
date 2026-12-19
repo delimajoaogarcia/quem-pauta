@@ -39,11 +39,11 @@ Até os franceses, que compartilhavam com nosso país o apreço pela impenhorabi
 
 Dois meses.
 
-Convém escrever por extenso, para que o leitor daquele país não suponha tratar-se de erro de digitação.
+Convém escrever por extenso, para que o leitor do nosso país não suponha tratar-se de erro de digitação.
 
-Nenhum dos dois precisou instituir um regime constitucional de precatórios semelhante ao daquela pequena fábula. Ambos encontraram maneiras de conciliar a proteção do patrimônio público, a organização orçamentária e o cumprimento das decisões judiciais.
+Nenhum dos três europeus precisou instituir um regime constitucional de precatórios semelhante ao daquela pequena fábula. Todos encontraram maneiras de conciliar a proteção do patrimônio público, a organização orçamentária e o cumprimento das decisões judiciais.
 
-Naquele país, porém, ainda havia espaço para inovar: moratória de dez anos; depois de quinze anos; inadimplência; calote; e fica tudo por isso mesmo.
+No nosso país, porém, ainda havia espaço para inovar: moratória de dez anos; depois de quinze anos; inadimplência; calote; e fica tudo por isso mesmo. Há sempre um novo ajuste fiscal a sair da cartola.
 
 E o credor? Assiste a tudo isso bestializado, quando ainda não é chamado de estelionatário por ministros da suprema corte desse país.
 
