@@ -1,6 +1,6 @@
 {
   // Worker separado do site: só agenda a rotina do Stare decisis (o Iura Novit Curia não tem rodada automática desde 20/12/2026) no GitHub Actions
-  "name": "iura-novit-curia-cron",
+  "name": "stare-decisis-cron",
   "main": "worker.js",
   "compatibility_date": "2026-12-01",
   "workers_dev": false,
