@@ -5,7 +5,7 @@ import { TRIBUNAIS, dataBR } from '../lib';
 import { getCollection } from 'astro:content';
 const publicados = await getCollection('decisis', e => !e.data.rascunho);
 const ativos = TRIBUNAIS.filter(t => publicados.some(e => e.data.tribunal === t.nome));
-const { itens, atual } = Astro.props; // atual: slug do tribunal ou undefined
+const { itens, atual, orgao } = Astro.props; // atual: slug do tribunal ou undefined; orgao: nome por extenso
 ---
 <section class="qp-abre">
   <div class="qp-chapeu">Jurisprudência · Tribunais e conselhos</div>
@@ -26,4 +26,6 @@ const { itens, atual } = Astro.props; // atual: slug do tribunal ou undefined
         <p>{item.data.atualizado ? `Atualizado em ${dataBR(item.data.atualizado)}` : dataBR(item.data.data)}</p>
       </article>
     ))}</div>
-  : <p class="qp-aviso">{atual ? 'Nenhum informativo deste órgão ainda.' : 'Os primeiros informativos estão a caminho.'}</p>}
+  : atual
+  ? <p class="qp-texto">Ainda não há informativo {orgao ? `do ${orgao}` : 'deste órgão'} publicado aqui. O próximo boletim entra nesta página assim que for divulgado. Enquanto isso, veja <a href="/stare-decisis/">os informativos dos demais tribunais e conselhos</a>.</p>
+  : <p class="qp-aviso">Os primeiros informativos estão a caminho.</p>}

@@ -6,11 +6,13 @@ import { ordenarDecisis } from '../../../lib';
 import { TRIBUNAIS } from '../../../lib';
 export async function getStaticPaths() {
   const publicados = await getCollection('decisis', e => !e.data.rascunho);
-  return TRIBUNAIS.filter(t => publicados.some(e => e.data.tribunal === t.nome)).map((t) => ({ params: { tribunal: t.slug }, props: { t } }));
+  // Todo órgão acompanhado tem página, mesmo antes do primeiro informativo publicado:
+  // o endereço não some (e não vira 404) quando um órgão fica sem texto no ar.
+  return TRIBUNAIS.map((t) => ({ params: { tribunal: t.slug }, props: { t } }));
 }
 const { t } = Astro.props;
 const itens = ordenarDecisis(await getCollection('decisis', (e) => !e.data.rascunho && e.data.tribunal === t.nome));
 ---
-<Base titulo={`Stare decisis: ${t.nome}`} descricao={`Informativos de jurisprudência do ${t.extenso}.`}>
-  <ListaDecisis itens={itens} atual={t.slug} />
+<Base titulo={`Stare decisis: ${t.nome}`} descricao={`Informativos de jurisprudência do ${t.extenso}.`} noindex={itens.length === 0}>
+  <ListaDecisis itens={itens} atual={t.slug} orgao={t.extenso} />
 </Base>
