@@ -1,4 +1,5 @@
 ---
+import Recomendacoes from '../../components/Recomendacoes.astro';
 import Base from '../../layouts/Base.astro';
 import { imagemDe } from '../../og/secoes';
 import Titulo from '../../components/Titulo.astro';
@@ -14,6 +15,7 @@ const a = item.data;
 const { Content } = await render(item);
 ---
 <Base titulo={a.titulo} descricao={a.resumo} imagem={imagemDe('iura', item.id)} artigo={{ secao: 'Iura Novit Curia', publicado: a.data, atualizado: a.atualizado }}>
+  <div class="qp-com-coluna">
   <article class="qp-artigo">
     <div class="qp-chapeu"><a href="/iura-novit-curia/"><em>Iura Novit Curia</em></a>{a.edicao && <> · <span class="qp-etiqueta">{a.edicao}</span></>}</div>
     <Titulo texto={a.titulo} />
@@ -40,4 +42,6 @@ const { Content } = await render(item);
       </section>
     )}
   </article>
+  <Recomendacoes atual={item.id} colecao="iura" />
+  </div>
 </Base>

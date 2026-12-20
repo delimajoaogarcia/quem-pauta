@@ -237,3 +237,7 @@ img[src^="/gravuras/"],
 /* Revisão de 19/12/2026 */
 .qp-secao>header>a{white-space:nowrap}
 @media (max-width:480px){.qp-topo .qp-proposta{display:none}}
+.qp-paginas{display:flex;justify-content:space-between;align-items:center;gap:var(--s3);margin:var(--s7) 0 0;padding-top:var(--s4);border-top:3px solid var(--ink);font:500 13px var(--f-mono);text-transform:uppercase;letter-spacing:.04em}
+.qp-paginas a{font:700 15px var(--f-texto);text-transform:none;letter-spacing:0;min-height:44px;display:inline-flex;align-items:center}
+.qp-paginas span{color:var(--mute)}
+.qp-com-coluna .qp-artigo{max-width:var(--leitura)}

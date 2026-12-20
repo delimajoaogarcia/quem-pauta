@@ -1,0 +1,19 @@
+---
+// Páginas 2 em diante da lista de avulsos de um Poder
+import Base from '../../../../../layouts/Base.astro';
+import ListaAvulsos from '../../../../../components/ListaAvulsos.astro';
+import { getCollection } from 'astro:content';
+import { PODERES, paginar } from '../../../../../lib';
+export async function getStaticPaths() {
+  const todos = await getCollection('analises', (e) => !e.data.rascunho);
+  return PODERES.flatMap((p) => {
+    const itens = todos.filter((e) => (e.data as any).poder === p.nome).sort((a, b) => b.data.data.valueOf() - a.data.data.valueOf());
+    return paginar(itens).slice(1).map((pg) => ({ params: { poder: p.slug, n: String(pg.pagina) }, props: { ...pg, nome: p.nome } }));
+  });
+}
+const { itens, pagina, paginas, nome } = Astro.props;
+const { poder } = Astro.params;
+---
+<Base titulo={`Distribuição de avulsos: ${nome}, página ${pagina}`} descricao={`Textos do Quem pauta sobre o ${nome}.`}>
+  <ListaAvulsos itens={itens} atual={poder} pagina={pagina} paginas={paginas} base={`/avulsos/poder/${poder}/`} />
+</Base>

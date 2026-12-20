@@ -127,3 +127,10 @@ export const EXPLICACOES: Record<string, string> = {
   '/iura-novit-curia': 'Em latim, “o tribunal conhece o direito”. Aqui, as leis, decretos e demais atos novos do Diário Oficial da União.',
   '/obiter-dictum': 'Em latim, “dito de passagem”: a reflexão que não decide o caso. Aqui, a coluna autoral de João Garcia de Lima, de tom reflexivo.',
 };
+
+/** Paginação das listas de seção (revisão de 19/12/2026). */
+export const POR_PAGINA = 24;
+export const paginar = <T,>(itens: T[]) => {
+  const paginas = Math.max(1, Math.ceil(itens.length / POR_PAGINA));
+  return Array.from({ length: paginas }, (_, i) => ({ pagina: i + 1, paginas, itens: itens.slice(i * POR_PAGINA, (i + 1) * POR_PAGINA) }));
+};

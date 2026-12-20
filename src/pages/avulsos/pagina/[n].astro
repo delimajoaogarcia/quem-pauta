@@ -1,0 +1,15 @@
+---
+// Páginas 2 em diante da lista de avulsos
+import Base from '../../../layouts/Base.astro';
+import ListaAvulsos from '../../../components/ListaAvulsos.astro';
+import { getCollection } from 'astro:content';
+import { paginar } from '../../../lib';
+export async function getStaticPaths() {
+  const analises = (await getCollection('analises', (e) => !e.data.rascunho)).sort((a, b) => b.data.data.valueOf() - a.data.data.valueOf());
+  return paginar(analises).slice(1).map((p) => ({ params: { n: String(p.pagina) }, props: p }));
+}
+const { itens, pagina, paginas } = Astro.props;
+---
+<Base titulo={`Distribuição de avulsos: página ${pagina}`} descricao="Textos do Quem pauta sobre quem define a agenda do país.">
+  <ListaAvulsos itens={itens} pagina={pagina} paginas={paginas} />
+</Base>

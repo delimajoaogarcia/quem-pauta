@@ -1,20 +1,20 @@
 ---
 import { getCollection } from 'astro:content';
 import { dataBR, capaDe, playerDe, SITE } from '../lib';
-const { atual } = Astro.props; // id do item aberto, para não recomendá-lo
+import { SECOES, type Colecao } from '../og/secoes';
+// atual: id do item aberto, para não recomendá-lo; colecao: seção do texto aberto
+const { atual, colecao = 'analises' } = Astro.props as { atual: string; colecao?: Colecao };
 const publicados = (e) => !e.data.rascunho && e.id !== atual;
 const recentes = (a, b) => b.data.data.valueOf() - a.data.data.valueOf();
 // só entram vídeos já publicados (com player); o mais recente vai em destaque
 const publicadosV = SITE.pedidoDeVista ? await getCollection('videos', (e) => playerDe(e.data)) : [];
-// a coluna inteira só aparece quando houver pelo menos 3 vídeos publicados
+// os vídeos só entram quando houver pelo menos 3 publicados
 const MINIMO_VIDEOS = 3;
-const ativa = publicadosV.length >= MINIMO_VIDEOS;
-const videos = publicadosV.filter((e) => e.id !== atual).sort(recentes).slice(0, 3);
-const textos = [
-  ...(await getCollection('analises', publicados)).map((e) => ({ e, href: `/avulsos/${e.id}/`, secao: 'Avulso' })),
-  ...(await getCollection('obiter', publicados)).map((e) => ({ e, href: `/obiter-dictum/${e.id}/`, secao: 'Obiter dictum' })),
-  ...(await getCollection('notas', publicados)).map((e) => ({ e, href: `/notas-verbais/${e.id}/`, secao: 'Nota verbal' })),
-].sort((a, b) => recentes(a.e, b.e)).slice(0, 5);
+const videos = publicadosV.length >= MINIMO_VIDEOS ? publicadosV.filter((e) => e.id !== atual).sort(recentes).slice(0, 3) : [];
+// "Outros textos": os 5 mais recentes da mesma seção (revisão de 19/12/2026)
+const textos = (await getCollection(colecao, publicados)).sort(recentes).slice(0, 5)
+  .map((e) => ({ e, href: `/${SECOES[colecao].caminho}/${e.id}/`, secao: SECOES[colecao].nome }));
+const ativa = videos.length > 0 || textos.length > 0;
 ---
 {ativa && (
 <aside class="qp-coluna" aria-label="Recomendações" data-pagefind-ignore>
@@ -34,10 +34,10 @@ const textos = [
   )}
   {textos.length > 0 && (
     <section>
-      <div class="qp-chapeu">Outros textos</div>
+      <div class="qp-chapeu">Outros textos · {SECOES[colecao].nome}</div>
       <ul>
         {textos.map(({ e, href, secao }) => (
-          <li><a href={href}><small>{secao} · {dataBR(e.data.data)}</small><strong>{e.data.titulo}</strong></a></li>
+          <li><a href={href}><small>{dataBR(e.data.data)}</small><strong>{e.data.titulo}</strong></a></li>
         ))}
       </ul>
     </section>

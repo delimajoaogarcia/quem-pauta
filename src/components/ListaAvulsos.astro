@@ -2,7 +2,10 @@
 // Cabeçalho, filtro por Poder e lista da Distribuição de avulsos
 import CartaoAnalise from './CartaoAnalise.astro';
 import { PODERES } from '../lib';
-const { itens, atual } = Astro.props; // atual: slug do Poder ou undefined
+// itens: os textos desta página; atual: slug do Poder ou undefined
+// pagina / paginas / base: paginação (24 por página); base é o endereço da página 1
+const { itens, atual, pagina = 1, paginas = 1, base = '/avulsos/' } = Astro.props;
+const linkPagina = (n: number) => (n === 1 ? base : `${base}pagina/${n}/`);
 ---
 <section class="qp-abre">
   <div class="qp-chapeu">Textos</div>
@@ -16,3 +19,10 @@ const { itens, atual } = Astro.props; // atual: slug do Poder ou undefined
 {itens.length
   ? <div class="qp-grade">{itens.map((a) => <CartaoAnalise item={a} />)}</div>
   : <p class="qp-aviso">Nenhum texto deste Poder ainda.</p>}
+{paginas > 1 && (
+  <nav class="qp-paginas" aria-label="Páginas">
+    {pagina > 1 ? <a href={linkPagina(pagina - 1)} rel="prev">← Mais recentes</a> : <span></span>}
+    <span>Página {pagina} de {paginas}</span>
+    {pagina < paginas ? <a href={linkPagina(pagina + 1)} rel="next">Mais antigos →</a> : <span></span>}
+  </nav>
+)}
