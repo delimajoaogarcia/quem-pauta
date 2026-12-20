@@ -143,7 +143,8 @@ const glossario = defineCollection({
     sigla: vazio(z.string().optional()),
     area: z.enum(AREAS_GLOSSARIO),
     tituloSeo: vazio(z.string().optional()),
-    definicao: z.string(), // uma ou duas frases; aparece na lista e na descrição da página
+    descricaoSeo: vazio(z.string().optional()), // trecho do Google e da prévia; vazio, vale a definição
+    definicao: z.string(), // uma ou duas frases; aparece na página, na lista e nos dados estruturados
     relacionados: vazio(z.array(z.string()).default([])), // termos de outros verbetes, como estão no campo termo
     fontes: vazio(z.array(z.object({ nome: z.string(), url: vazio(z.string().url().optional()) })).default([])),
     rascunho: z.boolean().default(false),

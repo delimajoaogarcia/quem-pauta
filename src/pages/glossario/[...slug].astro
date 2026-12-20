@@ -24,7 +24,7 @@ const relacionados = [...diretos, ...inversos].slice(0, 8);
 const mencoes = await textosDoVerbete(item.id);
 const naPauta = mencoes.length > 0 ? mencoes : await textosRecentes();
 ---
-<Base termo={g.termo} titulo={g.tituloSeo?.trim() || (g.sigla ? `${g.termo} (${g.sigla}): o que é` : `${g.termo}: o que é`)} descricao={g.definicao} buscavel secaoBusca="Glossário">
+<Base termo={g.termo} titulo={g.tituloSeo?.trim() || (g.sigla ? `${g.termo} (${g.sigla}): o que é` : `${g.termo}: o que é`)} descricao={g.descricaoSeo?.trim() || g.definicao} definicao={g.definicao} buscavel secaoBusca="Glossário">
   <article class="qp-artigo qp-verbete-pagina">
     <div class="qp-chapeu"><a href="/glossario/">Glossário</a> · {g.area}</div>
     <h1>{g.termo}{g.sigla && <span class="qp-verbete-sigla"> ({g.sigla})</span>}</h1>
