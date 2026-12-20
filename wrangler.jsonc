@@ -3,6 +3,7 @@
   "name": "quem-pauta",
   "compatibility_date": "2026-12-01",
   "workers_dev": true,
+  "previews": {},
   // Domínios ligados ao site (os mesmos do painel)
   "routes": [
     { "pattern": "quempauta.com.br", "custom_domain": true },
