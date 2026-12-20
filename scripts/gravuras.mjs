@@ -2,7 +2,26 @@ import './fachadas-stf.mjs';
 import sharp from 'sharp';
 import { mkdir, readdir, writeFile } from 'node:fs/promises';
 
-const rules = [];
+const pasta = 'public/gravuras/';
+const pesos = new Map();
+async function salvar(pixels, width, height, channels, arquivo, mini) {
+  const base = sharp(pixels, {raw:{width,height,channels}})
+    .resize({width:mini ? 336 : 720, withoutEnlargement:true});
+  // Manter o traço mesmo quando o teto de peso não for atingível.
+  let bytes;
+  for (const quality of mini ? [80,78,75] : [85]) {
+    bytes = await base.clone().webp({quality, alphaQuality:mini ? quality : 90, effort:4}).toBuffer();
+    if (!mini || bytes.length <= 25000) break;
+  }
+  await writeFile(pasta+arquivo, bytes);
+  const tipo = arquivo.split('qp-')[0];
+  const resumo = pesos.get(tipo) ?? {arquivos:0, total:0, maior:0};
+  resumo.arquivos++;
+  resumo.total += bytes.length;
+  resumo.maior = Math.max(resumo.maior, bytes.length);
+  pesos.set(tipo, resumo);
+  if (mini && bytes.length>25000) console.warn('Miniatura acima de 25 kB',arquivo,bytes.length);
+}
 const clamp = v => Math.min(1, Math.max(0, v));
 function tinta(data, mode, width, cx, cy, radius) {
   const rgba = new Uint8ClampedArray(data.length / 3 * 4);
@@ -54,31 +73,30 @@ for (const name of await readdir(dir)) {
   const artigo='noite-artigo-'+name+'.webp';
   await sharp(tinta(data,'artigo',width),{raw:{width,height,channels:4}})
     .webp({quality:93}).toFile('public/gravuras/'+artigo);
-  rules.push('.qp-foto > img[src="/imagens/textos/'+name+'"]{--qp-noite:url("/gravuras/'+artigo+'")}');
-  if (right<=left) continue;
   const [cx,cy,radius]=circulos[name] ?? [(left+right)/2,(top+bottom)/2,Math.max(right-left,bottom-top)/2];
-  for (const mode of ['lista','destaque']) {
+  for (const mode of ['mini','lista','destaque']) {
     const file=mode+'-'+name+'.webp';
-    await sharp(tinta(data,mode,width,cx,cy,radius),{raw:{width,height,channels:4}})
-      .resize({width:960,withoutEnlargement:true}).webp({quality:91}).toFile('public/gravuras/noite-'+file);
-    rules.push('img[src="/gravuras/'+file+'"]{--qp-noite:url("/gravuras/noite-'+file+'")}');
+    const mini = mode==='mini';
+    await salvar(tinta(data,mode,width,cx,cy,radius),width,height,4,'noite-'+file,mini);
     const out=new Uint8ClampedArray(data);
     for (const p of mask) {
       const x=(p/3)%width, y=Math.floor(p/3/width);
-      const keep=mode==='lista'?0:0.74*Math.min(1,Math.max(0,0.70*radius+0.5-Math.hypot(x-cx,y-cy)));
+      const keep=mode!=='destaque'?0:0.74*Math.min(1,Math.max(0,0.70*radius+0.5-Math.hypot(x-cx,y-cy)));
       const v=Math.min(1,(data[p+1]-data[p+2]-8)/127)*(1-keep);
       out[p]-=13*v; out[p+1]+=21*v; out[p+2]+=157*v;
     }
-    await sharp(Buffer.from(out.buffer),{raw:{width,height,channels:3}}).resize({width:960,withoutEnlargement:true}).webp({quality:91}).toFile('public/gravuras/'+mode+'-'+name+'.webp');
+    await salvar(Buffer.from(out.buffer),width,height,3,file,mini);
   }
 }
 
+console.table(Object.fromEntries(pesos));
+// O template com picture escolhe o arquivo. Manter apenas as dimensões do tema.
 const img='img[src^="/gravuras/"]:is([src*="/lista-"],[src*="/destaque-"])';
-const style='{content:var(--qp-noite,normal);object-fit:contain}';
+const style='{object-fit:contain}';
 const mobile='{width:88%;margin-inline:auto;aspect-ratio:2/1}';
 function theme(root) {
-  return root+' .qp-foto > img[src^="/imagens/textos/qp-"]'+style+'\n'+root+' '+img+style+'\n@media(max-width:600px){'+root+' .qp-card-foto '+img+mobile+
+  return root+' .qp-foto img[src^="/imagens/textos/qp-"]'+style+'\n'+root+' '+img+style+'\n@media(max-width:600px){'+root+' .qp-card-foto '+img+mobile+
     root+' .qp-grade-home .qp-card:not(:first-child) .qp-card-foto '+img+'{width:100%;aspect-ratio:1}}';
 }
-await writeFile('public/gravuras/tinta.css',rules.join('\n')+'\n'+theme(':root[data-theme=dark]')+
+await writeFile('public/gravuras/tinta.css',theme(':root[data-theme=dark]')+
   '@media(prefers-color-scheme:dark){'+theme(':root:not([data-theme=light])')+'}');
