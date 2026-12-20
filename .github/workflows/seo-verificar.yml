@@ -42,7 +42,7 @@ jobs:
             fi
             sleep 12
           done
-          for url in "$site/glossario/ministerio" "$site/glossario/ministerio/" "$site/avulsos" "http://quempauta.com.br/glossario/ministerio/" "https://www.quempauta.com.br/glossario/ministerio/" "https://frc.quempauta.com.br/glossario/ministerio/" "$site/busca/" "$site/sitemap-index.xml"; do
+          for url in "$site/glossario/ministerio" "$site/glossario/ministerio/" "$site/avulsos" "http://quempauta.com.br/glossario/ministerio/" "https://www.quempauta.com.br/glossario/ministerio/" "$site/busca/" "$site/sitemap-index.xml"; do
             echo "$url"
             curl --max-time 10 -sS -o /dev/null -w '%{http_code} %{redirect_url}\n' "$url" || echo 'Falha de conexão'
           done

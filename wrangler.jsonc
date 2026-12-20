@@ -7,8 +7,7 @@
   // Domínios ligados ao site (os mesmos do painel)
   "routes": [
     { "pattern": "quempauta.com.br", "custom_domain": true },
-    { "pattern": "www.quempauta.com.br", "custom_domain": true },
-    { "pattern": "frc.quempauta.com.br", "custom_domain": true }
+    { "pattern": "www.quempauta.com.br", "custom_domain": true }
   ],
   "assets": {
     "directory": "./dist",
