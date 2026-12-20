@@ -488,6 +488,10 @@ content:
         label: Título para buscadores
         type: string
         description: 'Opcional. Sem o nome do site. O título visível continua sendo o termo.'
+      - name: descricaoSeo
+        label: Descrição para buscadores
+        type: text
+        description: 'Opcional. Trecho sob o título no Google e na prévia do WhatsApp. Vazio, vale a definição curta. Não muda a definição na página, na lista nem nos dados estruturados.'
       - name: definicao
         label: Definição curta
         description: Uma ou duas frases, em linguagem simples. Aparece na lista do glossário e na busca do Google.
