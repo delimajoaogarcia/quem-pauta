@@ -13,7 +13,7 @@ fontes:
     url: "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
   - nome: "Parlamento do Reino Unido, The two-House system"
     url: "https://www.parliament.uk/about/how/role/system/"
-rascunho: true
+rascunho: false
 ---
 
 **Por que votar duas vezes?** No Congresso brasileiro, cada Casa representa a população de um modo diferente. Na Câmara, o número de cadeiras por estado varia conforme a população, dentro dos limites constitucionais. No Senado, cada estado e o Distrito Federal elegem três representantes.

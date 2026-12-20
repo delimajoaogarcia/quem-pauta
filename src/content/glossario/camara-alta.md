@@ -13,7 +13,7 @@ fontes:
     url: "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
   - nome: "Parlamento do Reino Unido, The two-House system"
     url: "https://www.parliament.uk/about/how/role/system/"
-rascunho: true
+rascunho: false
 ---
 
 **A câmara alta manda na baixa?** A expressão identifica uma das Casas. A Constituição de cada país distribui as competências. No Brasil, por exemplo, o Senado decide se aprova a escolha de chefes de missão diplomática permanente indicados pelo presidente da República. A Câmara dos Deputados não participa dessa votação.

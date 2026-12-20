@@ -13,7 +13,7 @@ fontes:
     url: "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
   - nome: "Parlamento do Reino Unido, The two-House system"
     url: "https://www.parliament.uk/about/how/role/system/"
-rascunho: true
+rascunho: false
 ---
 
 **Como se distribuem as cadeiras no Brasil?** Os eleitores escolhem os deputados federais pelo sistema proporcional. A população de cada estado e do Distrito Federal orienta a distribuição das vagas, com um mínimo de oito e um máximo de 70 por unidade. O mandato dura quatro anos.
