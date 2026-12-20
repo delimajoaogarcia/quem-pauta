@@ -24,7 +24,10 @@ import Base from '../layouts/Base.astro';
       });
       const q = new URLSearchParams(location.search).get('q');
       if (q) ui.triggerSearch(q);
-      document.querySelector('#busca input')?.focus();
+      const campo = document.querySelector('#busca input');
+      // rótulo para leitor de tela (a interface do Pagefind só traz title)
+      campo?.setAttribute('aria-label', 'Buscar no Quem pauta');
+      campo?.focus();
     });
   </script>
 </Base>

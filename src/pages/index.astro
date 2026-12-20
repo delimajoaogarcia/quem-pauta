@@ -233,9 +233,14 @@ const [novo, ...outros] = videos;
     .qp-poder-home .qp-chapeu { display: block; }
     .qp-manchete img { width: clamp(72px, 22vw, 112px); }
     .qp-destaque :global(.qp-card) { margin-top: var(--s3); }
-    .qp-destaque :global(.qp-card:has(.qp-card-foto)) { display: grid; grid-template-columns: 32% 1fr; column-gap: var(--s3); }
-    .qp-destaque :global(.qp-card-foto) { grid-row: 1 / span 3; margin: 0; }
-    .qp-destaque :global(.qp-card-foto img) { aspect-ratio: 1; }
+    /* Fachadas da Praça: imagem inteira acima do título, para o prédio ser reconhecível (revisão de 19/12/2026) */
+    .qp-destaque :global(.qp-card-foto) { margin: 0 0 var(--s3); }
+  }
+  @media (min-width: 601px) and (max-width: 899px) {
+    /* Tablet: os três Poderes lado a lado, como no computador; as chamadas ocupam a largura toda abaixo */
+    .qp-avulsos-home { grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: var(--s4); }
+    .qp-poder-home { grid-column: 1 / -1; }
+    .qp-destaque :global(h3) { font-size: 19px; line-height: 1.2; }
   }
   @media (max-width: 700px) {
     .qp-capa .qp-obiter:has(.qp-obiter-figura), .qp-anteriores, .qp-indice article { grid-template-columns: 1fr; }

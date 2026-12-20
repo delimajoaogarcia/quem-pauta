@@ -234,3 +234,6 @@ img[src^="/gravuras/"],
   object-position:center;
   padding:clamp(3px,1.5%,12px);
 }
+/* Revisão de 19/12/2026 */
+.qp-secao>header>a{white-space:nowrap}
+@media (max-width:480px){.qp-topo .qp-proposta{display:none}}
