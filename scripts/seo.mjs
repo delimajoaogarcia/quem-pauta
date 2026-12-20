@@ -103,13 +103,11 @@ console.log('Notícias no sitemap:', recentes.length);
 
 // Endereço sem a barra final → endereço canônico, com redirecionamento definitivo (301).
 // Sem isto, o Cloudflare redireciona com 307 (temporário), e o Google trata as duas formas
-// como páginas diferentes. O glossário cabe numa regra só, porque a pasta dele só tem páginas;
-// as demais seções guardam também o rss.xml, então cada página tem a sua regra.
-// Limites do Cloudflare: 2.000 regras fixas e 100 com variável.
-const soltos = readdirSync(join(raiz, 'glossario'), { withFileTypes: true })
-  .filter(e => !e.isDirectory() && e.name !== 'index.html');
-if (soltos.length) throw Error('Arquivo solto em dist/glossario/, a regra do glossário o redirecionaria: ' + soltos[0].name);
-const fixas = paginas.filter(p => p !== '/' && !/^\/glossario\/[^/]+\/$/.test(p)).sort();
+// como páginas diferentes. Limites do Cloudflare: 2.000 regras fixas e 100 com variável.
+// Para não esbarrar no limite de fixas, cada pasta que guarda páginas leva uma regra com variável
+// (/avulsos/:pagina → /avulsos/:pagina/). Os arquivos soltos nessas pastas (como o rss.xml) vêm antes,
+// numa regra fixa que os serve como estão; as páginas de primeiro nível (/sobre) têm regra fixa própria.
+const LIMITE_FIXAS = 2000, LIMITE_VARIAVEIS = 100;
 // Páginas que saíram do ar e têm sucessora clara (o Search Console as acusa como 404).
 const aposentadas = {
   '/glossario/plebiscito-e-referendo/': '/glossario/plebiscito/', // verbete separado em 13/12/2026
@@ -118,10 +116,20 @@ for (const [antiga, nova] of Object.entries(aposentadas)) {
   if (rotas.has(antiga)) throw Error('Página aposentada voltou a existir; tire-a da lista: ' + antiga);
   if (!rotas.has(nova)) throw Error('Destino de redirecionamento inexistente: ' + nova);
 }
-const antigas = Object.entries(aposentadas).flatMap(([a, n]) => [`${a.slice(0, -1)} ${n} 301`, `${a} ${n} 301`]);
-const vagas = 2000 - antigas.length;
-if (fixas.length > vagas) console.warn('Redirecionamentos: só cabem 2.000 regras fixas; ficaram de fora', fixas.length - vagas);
-writeFileSync(join(raiz, '_redirects'),
-  [...antigas, ...fixas.slice(0, vagas).map(p => `${p.slice(0, -1)} ${p} 301`)].join('\n') +
-  '\n/glossario/:termo /glossario/:termo/ 301\n');
-console.log('Redirecionamentos 301:', antigas.length, 'de páginas aposentadas,', Math.min(fixas.length, vagas), 'fixos + glossário');
+const pastas = [...new Set(paginas.filter(p => p.split('/').length > 3).map(p => p.replace(/[^/]+\/$/, '')))].sort();
+const soltos = pastas.flatMap(pasta => readdirSync(join(raiz, pasta.slice(1)), { withFileTypes: true })
+  .filter(e => !e.isDirectory() && e.name !== 'index.html').map(e => pasta + e.name)).sort();
+const fixas = [
+  ...Object.entries(aposentadas).flatMap(([a, n]) => [`${a.slice(0, -1)} ${n} 301`, `${a} ${n} 301`]),
+  ...paginas.filter(p => p.split('/').length === 3).sort().map(p => `${p.slice(0, -1)} ${p} 301`),
+  ...soltos.map(arquivo => `${arquivo} ${arquivo} 200`),
+];
+const variaveis = pastas.map(pasta => `${pasta}:pagina ${pasta}:pagina/ 301`);
+// Aviso no registro da compilação (e anotação no GitHub Actions) a 75% e a 90% de cada limite.
+for (const [nome, usadas, limite] of [['fixas', fixas.length, LIMITE_FIXAS], ['com variável', variaveis.length, LIMITE_VARIAVEIS]]) {
+  const uso = usadas / limite;
+  if (uso > 1) throw Error(`Redirecionamentos: ${usadas} regras ${nome}, acima do limite de ${limite} do Cloudflare`);
+  if (uso >= 0.75) console.warn(`::warning::Redirecionamentos: ${usadas} regras ${nome} de ${limite} (${Math.round(uso * 100)}%)${uso >= 0.9 ? ' — perto do limite' : ''}`);
+}
+writeFileSync(join(raiz, '_redirects'), [...fixas, ...variaveis].join('\n') + '\n');
+console.log('Redirecionamentos:', fixas.length, 'fixos de', LIMITE_FIXAS, '·', variaveis.length, 'com variável de', LIMITE_VARIAVEIS);
