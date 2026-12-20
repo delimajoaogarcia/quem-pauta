@@ -52,9 +52,17 @@ export function nomesParaBusca(v: Verbete) {
 
 // Plural do núcleo do termo ("precatórios", "medidas provisórias", "tribunais de justiça").
 // Só muda as palavras antes da primeira preposição; termos com hífen ou sigla ficam como estão.
-const preposicoes = new Set(['de', 'do', 'da', 'dos', 'das', 'e', 'em', 'no', 'na', 'à', 'ao', 'por', 'para', 'sobre', 'entre', 'contra']);
+const preposicoes = new Set(['de', 'do', 'da', 'dos', 'das', 'e', 'ou', 'em', 'no', 'na', 'à', 'ao', 'por', 'para', 'sobre', 'entre', 'contra']);
+// Plurais que a regra geral erraria. "não" fica como está ("organizações não governamentais").
+const pluraisIrregulares: Record<string, string> = {
+  'não': 'não', 'acórdão': 'acórdãos', 'cidadão': 'cidadãos', 'órgão': 'órgãos', 'irmão': 'irmãos',
+  'cristão': 'cristãos', 'mão': 'mãos', 'órfão': 'órfãos', 'alemão': 'alemães', 'capitão': 'capitães',
+  'escrivão': 'escrivães', 'tabelião': 'tabeliães', 'pão': 'pães', 'juiz': 'juízes', 'país': 'países',
+};
+const comCaixa = (modelo: string, w: string) => modelo[0] === modelo[0].toUpperCase() ? w[0].toUpperCase() + w.slice(1) : w;
 const pluralPalavra = (w: string) =>
-  /^[A-ZÀ-Ý0-9]+$/.test(w) || /-/.test(w) ? undefined
+  pluraisIrregulares[w.toLowerCase()] ? comCaixa(w, pluraisIrregulares[w.toLowerCase()])
+  : /^[A-ZÀ-Ý0-9]+$/.test(w) || /-/.test(w) ? undefined
   : /ão$/i.test(w) ? w.slice(0, -2) + 'ões'
   : /[rz]$/i.test(w) ? w + 'es'
   : /[aeo]l$/i.test(w) ? w.slice(0, -1) + 'is'
@@ -64,6 +72,8 @@ const pluralPalavra = (w: string) =>
 export function plural(termo: string): string | undefined {
   const palavras = termo.trim().split(/\s+/);
   const fim = palavras.findIndex((w) => preposicoes.has(w.toLowerCase()));
+  // "Administração direta e indireta": o plural exigiria mexer nos dois lados do "e"; fica sem plural.
+  if (fim !== -1 && ['e', 'ou'].includes(palavras[fim].toLowerCase())) return;
   const nucleo = fim === -1 ? palavras : palavras.slice(0, fim);
   if (!nucleo.length) return;
   const plurais = nucleo.map(pluralPalavra);
@@ -232,7 +242,8 @@ function sentido(id: string, termo: string, antes: string, depois: string, texto
       break;
     case 'candidato':
       // Candidato de concurso público não é candidato a cargo eletivo
-      if (/concurso|aprovad[oa]s?\b|vagas?\b|edital|processo seletivo/iu.test(frase) ||
+      // Só contextos de seleção profissional: "vaga" e "aprovado" sozinhos também servem à eleição.
+      if (/concurso|processo seletivo|seleção pública|\bedital\b|nomeaç(?:ão|ões)/iu.test(frase) ||
           (/concurso/iu.test(texto) && !/eleiç|eleitor|partid|candidatura|a (?:presidente|governador|prefeit|deputad|senador|vereador)/iu.test(frase))) return;
       break;
     case 'pauta':
@@ -297,6 +308,8 @@ function verbetesNoTexto(texto: string, lista: Padrao[], colecao: Colecao): Map<
   return achados;
 }
 
+const pautaSubstantivo = /\bem pauta\b|\b(?:na|da|à|fora da) pauta d[aeo]s? (?:Câmara|Senado|Congresso|Supremo|STF|STJ|TSE|TST|plenário|Plenário|sessão|comissão|CCJ|Turma|Seção|tribunal)\b|\bretirad[oa]s? de pauta\b|\bpauta (?:de votações|do (?:dia|plenário|Plenário))\b/iu;
+
 let cache: Promise<{ verbetes: Verbete[]; textos: TextoComVerbetes[] }> | undefined;
 export function ligacoes() {
   cache ??= (async () => {
@@ -310,15 +323,24 @@ export function ligacoes() {
         const corpo = (e.body ?? '').replace(/<!--[\s\S]*?-->/gu, '\n');
         const links = Array.from(new Set(Array.from(corpo.matchAll(/\/glossario\/([a-z0-9-]+)(?=[/?#)"'\s]|$)/gi), (m) => m[1])));
         const achados = verbetesNoTexto(`${e.data.titulo}\n${(e.data as any).resumo ?? ''}\n${corpo}`, lista, c);
-        // As remissões da abertura (título e resumo, em todas as seções) só influem
-        // na ordem se o termo também tiver ocorrido no texto. Nunca inserem um verbete por si sós.
-        const abertura = verbetesNoTexto(`${e.data.titulo}\n${(e.data as any).resumo ?? ''}`, lista, c);
-        const relacionados = new Set([...abertura.keys()].flatMap(id => porId.get(id)?.relacionados ?? []));
+        // Ordem do quadro: termos do título e do resumo antes dos demais, e o termo específico
+        // (com mais de uma palavra ou sigla) antes do genérico.
+        // A abertura só ordena: nunca insere um verbete que não ocorreu no texto.
+        const resumo = (e.data as any).resumo ?? '';
+        const noTitulo = verbetesNoTexto(e.data.titulo, lista, c);
+        const noResumo = verbetesNoTexto(resumo, lista, c);
+        // "Hugo Motta pauta…" é o verbo, e "a pauta dos minerais" é agenda de governo: o verbete Pauta
+        // continua detectado, mas só ganha peso onde a abertura fala da pauta de votação.
+        if (!pautaSubstantivo.test(e.data.titulo)) noTitulo.delete('pauta');
+        if (!pautaSubstantivo.test(resumo)) noResumo.delete('pauta');
+        const relacionados = new Set([...noTitulo.keys(), ...noResumo.keys()].flatMap(id => porId.get(id)?.relacionados ?? []));
         const prioridade = (id: string) => {
           const v = porId.get(id)!;
-          if (abertura.has(id)) return 3;
-          if (relacionados.has(v.termo)) return 2;
-          return Number(/\s/.test(v.termo.trim()) || !!v.sigla);
+          const especifico = Number(/\s/.test(v.termo.trim()) || !!v.sigla);
+          // Pesos: título 4, resumo 2, termo específico 2, relacionado à abertura 1.
+          // Assim o termo do título vem primeiro, e um termo genérico do resumo empata com um específico do corpo.
+          return 4 * Number(noTitulo.has(id)) + 2 * Number(noResumo.has(id)) + 2 * especifico +
+            Number(relacionados.has(v.termo) && id !== 'pauta');
         };
         const ids = [...achados.keys()].sort((a, b) =>
           prioridade(b) - prioridade(a) || achados.get(b)! - achados.get(a)!);
@@ -337,7 +359,16 @@ export async function verbetesDoTexto(colecao: Colecao, id: string, max = 6) {
   const t = textos.find((x) => x.colecao === colecao && x.id === id);
   if (!t) return [];
   const ids = [...new Set([...t.links, ...t.verbetes])];
-  return ids.map((i) => verbetes.find((v) => v.id === i)).filter((v): v is Verbete => Boolean(v)).slice(0, max);
+  const lista = ids.map((i) => verbetes.find((v) => v.id === i)).filter((v): v is Verbete => Boolean(v));
+  // Sem repetir o genérico ao lado do específico: com "Emenda constitucional", "Emenda" sai do quadro.
+  const termo = (v: Verbete) => v.data.termo.toLowerCase();
+  const escolhidos: Verbete[] = [];
+  for (const v of lista) {
+    if (escolhidos.length >= max) break;
+    if (!t.links.includes(v.id) && lista.slice(0, max + 1).some((o) => o !== v && termo(o).startsWith(termo(v) + ' '))) continue;
+    escolhidos.push(v);
+  }
+  return escolhidos;
 }
 
 // Textos que tratam do verbete: primeiro os que linkam para ele, depois os que citam o termo; os mais recentes antes
