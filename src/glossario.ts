@@ -139,6 +139,10 @@ function sentido(id: string, termo: string, antes: string, depois: string, texto
     case 'civil-law':
     case 'distincao':
     case 'superacao':
+    // Conceitos de desenho institucional, comuns a parlamentos de qualquer país.
+    case 'bicameralismo':
+    case 'camara-alta':
+    case 'camara-baixa':
       return id;
     case 'procurador-geral-da-republica':
       if (termo === 'PGR') {
