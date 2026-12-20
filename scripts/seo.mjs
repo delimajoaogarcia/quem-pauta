@@ -107,8 +107,18 @@ const soltos = readdirSync(join(raiz, 'glossario'), { withFileTypes: true })
   .filter(e => !e.isDirectory() && e.name !== 'index.html');
 if (soltos.length) throw Error('Arquivo solto em dist/glossario/, a regra do glossário o redirecionaria: ' + soltos[0].name);
 const fixas = paginas.filter(p => p !== '/' && !/^\/glossario\/[^/]+\/$/.test(p)).sort();
-if (fixas.length > 2000) console.warn('Redirecionamentos: só cabem 2.000 regras fixas; ficaram de fora', fixas.length - 2000);
+// Páginas que saíram do ar e têm sucessora clara (o Search Console as acusa como 404).
+const aposentadas = {
+  '/glossario/plebiscito-e-referendo/': '/glossario/plebiscito/', // verbete separado em 13/12/2026
+};
+for (const [antiga, nova] of Object.entries(aposentadas)) {
+  if (rotas.has(antiga)) throw Error('Página aposentada voltou a existir; tire-a da lista: ' + antiga);
+  if (!rotas.has(nova)) throw Error('Destino de redirecionamento inexistente: ' + nova);
+}
+const antigas = Object.entries(aposentadas).flatMap(([a, n]) => [`${a.slice(0, -1)} ${n} 301`, `${a} ${n} 301`]);
+const vagas = 2000 - antigas.length;
+if (fixas.length > vagas) console.warn('Redirecionamentos: só cabem 2.000 regras fixas; ficaram de fora', fixas.length - vagas);
 writeFileSync(join(raiz, '_redirects'),
-  fixas.slice(0, 2000).map(p => `${p.slice(0, -1)} ${p} 301`).join('\n') +
+  [...antigas, ...fixas.slice(0, vagas).map(p => `${p.slice(0, -1)} ${p} 301`)].join('\n') +
   '\n/glossario/:termo /glossario/:termo/ 301\n');
-console.log('Redirecionamentos 301:', Math.min(fixas.length, 2000), 'fixos + glossário');
+console.log('Redirecionamentos 301:', antigas.length, 'de páginas aposentadas,', Math.min(fixas.length, vagas), 'fixos + glossário');
