@@ -4,7 +4,7 @@ import ChamadaBoletim from '../../components/ChamadaBoletim.astro';
 import { getCollection, render } from 'astro:content';
 import { dataBR } from '../../lib';
 import { SECOES } from '../../og/secoes';
-import { textosDoVerbete, textosRecentes } from '../../glossario';
+import { textosDoVerbete, textosDosRelacionados } from '../../glossario';
 export async function getStaticPaths() {
   const itens = await getCollection('glossario', (e) => !e.data.rascunho);
   return itens.map((item) => ({ params: { slug: item.id }, props: { item, todos: itens } }));
@@ -20,9 +20,11 @@ const diretos = g.relacionados
   .filter((x): x is (typeof todos)[number] => Boolean(x));
 const inversos = todos.filter((x) => x.id !== item.id && !diretos.includes(x) && x.data.relacionados.some((t) => mesmo(t, g.termo)));
 const relacionados = [...diretos, ...inversos].slice(0, 8);
-// "Na pauta": textos que linkam para o verbete ou citam o termo; sem nenhum, os mais recentes do site
+// "Na pauta": textos sobre o verbete, por relevância. Sem nenhum, textos sobre os verbetes de
+// "Veja também", com o rótulo "Na pauta · Temas relacionados". Sem nenhum desses, o bloco não aparece.
+// (Decisão de João em 20/12/2026, no lugar dos três textos mais recentes do site.)
 const mencoes = await textosDoVerbete(item.id);
-const naPauta = mencoes.length > 0 ? mencoes : await textosRecentes();
+const naPauta = mencoes.length > 0 ? mencoes : await textosDosRelacionados(relacionados.map((r) => r.id));
 ---
 <Base termo={g.termo} titulo={g.tituloSeo?.trim() || (g.sigla ? `${g.termo} (${g.sigla}): o que é` : `${g.termo}: o que é`)} descricao={g.definicao} buscavel secaoBusca="Glossário">
   <article class="qp-artigo qp-verbete-pagina">
@@ -44,7 +46,7 @@ const naPauta = mencoes.length > 0 ? mencoes : await textosRecentes();
     )}
     {naPauta.length > 0 && (
       <section class="qp-verbete-pauta" data-pagefind-ignore>
-        <h2>{mencoes.length > 0 ? 'Na pauta' : 'Mais recentes na pauta'}</h2>
+        <h2>{mencoes.length > 0 ? 'Na pauta' : 'Na pauta · Temas relacionados'}</h2>
         <ul>{naPauta.map((t) => (
           <li><a href={t.href}><small>{SECOES[t.colecao].nome} · {dataBR(t.data)}</small><strong>{t.titulo}</strong></a></li>
         ))}</ul>
