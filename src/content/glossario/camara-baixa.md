@@ -1,6 +1,6 @@
 ---
 termo: "Câmara baixa"
-area: "Internacional"
+area: "Legislativo"
 definicao: "Casa de representação popular em um Parlamento com duas câmaras. No Brasil, é a Câmara dos Deputados. No Reino Unido, é a Câmara dos Comuns."
 relacionados:
   - "Bicameralismo"

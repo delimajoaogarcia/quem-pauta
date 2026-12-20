@@ -1,6 +1,6 @@
 ---
 termo: "Câmara alta"
-area: "Internacional"
+area: "Legislativo"
 definicao: "Nome dado à segunda Casa de um Parlamento com duas câmaras. No Brasil, corresponde ao Senado Federal. No Reino Unido, à Câmara dos Lordes."
 relacionados:
   - "Bicameralismo"

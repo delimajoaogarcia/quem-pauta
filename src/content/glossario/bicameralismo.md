@@ -1,6 +1,6 @@
 ---
 termo: "Bicameralismo"
-area: "Internacional"
+area: "Legislativo"
 definicao: "Organização do Poder Legislativo em duas Casas. No Brasil, a Câmara dos Deputados e o Senado Federal formam o Congresso Nacional."
 relacionados:
   - "Câmara alta"
