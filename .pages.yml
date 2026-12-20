@@ -513,6 +513,10 @@ content:
           - name: url
             label: Link
             type: string
+      - name: atualizado
+        label: Atualizado em
+        type: date
+        description: 'Opcional. Data da última revisão do conteúdo do verbete. Vai para o sitemap, para o Google saber que a página mudou. Não aparece na página.'
       - name: rascunho
         label: Rascunho (não aparece no site)
         type: boolean
