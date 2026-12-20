@@ -97,3 +97,18 @@ const regras = readFileSync(robots, 'utf8').trimEnd();
 const anuncio = 'Sitemap: ' + site + '/sitemap-news.xml';
 if (!regras.includes(anuncio)) writeFileSync(robots, regras + '\n' + anuncio + '\n');
 console.log('Notícias no sitemap:', recentes.length);
+
+// Endereço sem a barra final → endereço canônico, com redirecionamento definitivo (301).
+// Sem isto, o Cloudflare redireciona com 307 (temporário), e o Google trata as duas formas
+// como páginas diferentes. O glossário cabe numa regra só, porque a pasta dele só tem páginas;
+// as demais seções guardam também o rss.xml, então cada página tem a sua regra.
+// Limites do Cloudflare: 2.000 regras fixas e 100 com variável.
+const soltos = readdirSync(join(raiz, 'glossario'), { withFileTypes: true })
+  .filter(e => !e.isDirectory() && e.name !== 'index.html');
+if (soltos.length) throw Error('Arquivo solto em dist/glossario/, a regra do glossário o redirecionaria: ' + soltos[0].name);
+const fixas = paginas.filter(p => p !== '/' && !/^\/glossario\/[^/]+\/$/.test(p)).sort();
+if (fixas.length > 2000) console.warn('Redirecionamentos: só cabem 2.000 regras fixas; ficaram de fora', fixas.length - 2000);
+writeFileSync(join(raiz, '_redirects'),
+  fixas.slice(0, 2000).map(p => `${p.slice(0, -1)} ${p} 301`).join('\n') +
+  '\n/glossario/:termo /glossario/:termo/ 301\n');
+console.log('Redirecionamentos 301:', Math.min(fixas.length, 2000), 'fixos + glossário');
