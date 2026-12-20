@@ -3,7 +3,11 @@ import { getCollection, type CollectionEntry } from 'astro:content';
 import { SECOES, type Colecao } from './og/secoes';
 
 export type Verbete = CollectionEntry<'glossario'>;
-export type TextoComVerbetes = { colecao: Colecao; id: string; titulo: string; href: string; data: Date; verbetes: string[]; links: string[] };
+export type TextoComVerbetes = {
+  colecao: Colecao; id: string; titulo: string; href: string; data: Date; verbetes: string[]; links: string[];
+  // Ocorrências de cada verbete no texto e verbetes do título, para ordenar o bloco Na pauta por relevância
+  ocorrencias: Record<string, number>; noTitulo: string[];
+};
 
 const L = 'A-Za-zÀ-ÿ0-9';
 const esc = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
@@ -344,7 +348,8 @@ export function ligacoes() {
         };
         const ids = [...achados.keys()].sort((a, b) =>
           prioridade(b) - prioridade(a) || achados.get(b)! - achados.get(a)!);
-        textos.push({ colecao: c, id: e.id, titulo: e.data.titulo, href: `/${SECOES[c].caminho}/${e.id}/`, data: e.data.data, verbetes: ids, links });
+        textos.push({ colecao: c, id: e.id, titulo: e.data.titulo, href: `/${SECOES[c].caminho}/${e.id}/`, data: e.data.data, verbetes: ids, links,
+          ocorrencias: Object.fromEntries(achados), noTitulo: [...noTitulo.keys()] });
       }
     }
     textos.sort((a, b) => b.data.valueOf() - a.data.valueOf());
@@ -371,15 +376,34 @@ export async function verbetesDoTexto(colecao: Colecao, id: string, max = 6) {
   return escolhidos;
 }
 
-// Textos que tratam do verbete: primeiro os que linkam para ele, depois os que citam o termo; os mais recentes antes
-export async function textosDoVerbete(id: string, max = 3) {
-  const { textos } = await ligacoes();
-  const linkam = textos.filter((t) => t.links.includes(id));
-  const citam = textos.filter((t) => !t.links.includes(id) && t.verbetes.includes(id));
-  return [...linkam, ...citam].slice(0, max);
+// Relevância de um texto para um verbete: link da redação, termo no título e número de menções.
+// Empate: o mais recente primeiro (a lista de textos já vem em ordem de data).
+function relevancia(t: TextoComVerbetes, id: string) {
+  return 4 * Number(t.links.includes(id)) + 3 * Number(t.noTitulo.includes(id)) + Math.min(t.ocorrencias[id] ?? 0, 3);
 }
 
-// Os textos mais recentes do site, para o verbete que ainda não aparece em nenhum
-export async function textosRecentes(max = 3) {
-  return (await ligacoes()).textos.slice(0, max);
+// Bloco Na pauta: os textos que tratam do próprio verbete, por relevância
+export async function textosDoVerbete(id: string, max = 3) {
+  const { textos } = await ligacoes();
+  return textos
+    .filter((t) => t.links.includes(id) || t.verbetes.includes(id))
+    .map((t, i) => ({ t, i, r: relevancia(t, id) }))
+    .sort((a, b) => b.r - a.r || a.i - b.i)
+    .slice(0, max).map(({ t }) => t);
+}
+
+// Na pauta · Temas relacionados: sem texto sobre o verbete, os textos que tratam dos verbetes
+// relacionados a ele (campo Relacionados e remissões inversas). Sem nenhum, o bloco não aparece.
+export async function textosDosRelacionados(ids: string[], max = 3) {
+  const { textos } = await ligacoes();
+  return textos
+    // Só conta o relacionado que é assunto do texto (no título ou com três menções),
+    // não a menção de passagem, mesmo com link.
+    .map((t, i) => ({ t, i, r: ids.reduce((soma, id) => {
+      const n = t.ocorrencias[id] ?? 0;
+      return soma + (t.noTitulo.includes(id) || n >= 3 ? relevancia(t, id) : 0);
+    }, 0) }))
+    .filter(({ r }) => r > 0)
+    .sort((a, b) => b.r - a.r || a.i - b.i)
+    .slice(0, max).map(({ t }) => t);
 }
