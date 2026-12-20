@@ -5,7 +5,7 @@ import CartaoVideo from '../../components/CartaoVideo.astro';
 import { getCollection, render } from 'astro:content';
 import { dataBR, playerDe, embedDe, capaDe, SITE } from '../../lib';
 export async function getStaticPaths() {
-  if (!SITE.pedidoDeVista) return []; // seção suspensa: nenhuma página de vídeo é gerada
+  // Seção suspensa: cada vídeo mantém o endereço, com um aviso de "em breve" (sem vídeo e fora do índice)
   const videos = await getCollection('videos');
   return videos.map((item) => ({ params: { slug: item.id }, props: { item } }));
 }
@@ -16,7 +16,19 @@ const embed = embedDe(v);
 const { Content } = await render(item);
 const outros = (await getCollection('videos')).filter((o) => o.id !== item.id)
   .sort((a, b) => b.data.data.valueOf() - a.data.data.valueOf()).slice(0, 3);
+const suspenso = !SITE.pedidoDeVista;
 ---
+{suspenso ? (
+<Base titulo={v.titulo} descricao={v.resumo} noindex>
+  <article class="qp-artigo" style="margin:var(--s7) auto">
+    <div class="qp-chapeu">Pedido de vista · Em breve</div>
+    <Titulo texto={v.titulo} destaque={v.titulo.split(' ').slice(-2).join(' ')} />
+    {v.resumo && <p class="qp-texto" style="font-size:19px">{v.resumo}</p>}
+    <p class="qp-texto">O Pedido de vista, a seção de vídeos do Quem pauta, está em pausa. Este vídeo volta ao ar quando a seção for retomada.</p>
+    <p class="qp-texto">Enquanto isso, os termos que ele explica estão no <a href="/glossario/">glossário</a>, e as novidades dos três Poderes, na <a href="/">página inicial</a>.</p>
+  </article>
+</Base>
+) : (
 <Base titulo={v.titulo} descricao={v.resumo} imagem={capaDe(v)} buscavel secaoBusca="Pedido de vista">
   <article style="margin:var(--s7) 0">
     <div class="qp-chapeu"><a href="/vista/" style="color:inherit;text-decoration:none">Pedido de vista</a> · {player ? <>Vídeo{v.duracao && ` · ${v.duracao}`}</> : 'Em breve'}</div>
@@ -41,3 +53,4 @@ const outros = (await getCollection('videos')).filter((o) => o.id !== item.id)
     </section>
   )}
 </Base>
+)}

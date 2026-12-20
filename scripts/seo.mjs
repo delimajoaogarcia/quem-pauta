@@ -52,6 +52,9 @@ for (const arquivo of arquivos) {
   const xml = readFileSync(caminho, 'utf8');
   const atualizado = xml.replace(/<url>[\s\S]*?<\/url>/g, bloco => {
     const url = bloco.match(/<loc>([^<]+)<\/loc>/)?.[1];
+    // Página marcada como noindex (ex.: órgão do Stare decisis ainda sem informativo) não vai para o sitemap.
+    const html = url?.startsWith(site + '/') ? readFileSync(join(raiz, url.slice(site.length + 1), 'index.html'), 'utf8') : '';
+    if (/<meta name="robots" content="noindex/.test(html)) return '';
     const artigo = artigos.get(url);
     if (!artigo) return bloco;
 
