@@ -37,6 +37,7 @@ const variantes: Record<string, string[]> = {
   'concertacao-salarial-colombia': ['Comissão Permanente de Concertação de Políticas Salariais e Trabalhistas'],
   'taxa-selic': ['Selic'],
   'destaque-stf': ['destaque no STF'],
+  'advocacia-geral-da-uniao': ['advogado-geral da União', 'advogada-geral da União'],
   'relator': ['relatora'],
   'emenda-constitucional': ['EC'],
   'lei-complementar': ['LC'],
@@ -49,10 +50,35 @@ export function nomesParaBusca(v: Verbete) {
   return [v.data.termo, v.data.sigla, ...(variantes[v.id] ?? [])].filter(Boolean).join(' ');
 }
 
+// Plural do núcleo do termo ("precatórios", "medidas provisórias", "tribunais de justiça").
+// Só muda as palavras antes da primeira preposição; termos com hífen ou sigla ficam como estão.
+const preposicoes = new Set(['de', 'do', 'da', 'dos', 'das', 'e', 'em', 'no', 'na', 'à', 'ao', 'por', 'para', 'sobre', 'entre', 'contra']);
+const pluralPalavra = (w: string) =>
+  /^[A-ZÀ-Ý0-9]+$/.test(w) || /-/.test(w) ? undefined
+  : /ão$/i.test(w) ? w.slice(0, -2) + 'ões'
+  : /[rz]$/i.test(w) ? w + 'es'
+  : /[aeo]l$/i.test(w) ? w.slice(0, -1) + 'is'
+  : /m$/i.test(w) ? w.slice(0, -1) + 'ns'
+  : /[aeiouáéíóú]$/i.test(w) ? w + 's'
+  : undefined;
+export function plural(termo: string): string | undefined {
+  const palavras = termo.trim().split(/\s+/);
+  const fim = palavras.findIndex((w) => preposicoes.has(w.toLowerCase()));
+  const nucleo = fim === -1 ? palavras : palavras.slice(0, fim);
+  if (!nucleo.length) return;
+  const plurais = nucleo.map(pluralPalavra);
+  if (plurais.some((w) => !w)) return;
+  return [...plurais, ...palavras.slice(nucleo.length)].join(' ');
+}
+
 type Padrao = { id: string; internacional: boolean; re: RegExp; tamanho: number };
 function padroes(verbetes: Verbete[]): Padrao[] {
+  // Um plural gerado nunca toma o lugar de um termo ou variante já cadastrado em outro verbete.
+  const jaUsados = new Set(verbetes.flatMap(({ id, data }) => [data.termo, ...(variantes[id] ?? [])].map((t) => t.trim().toLowerCase())));
   return verbetes.flatMap(({ id, data }) => {
     const termos = new Set([data.termo.trim(), ...(variantes[id] ?? [])]);
+    const p = plural(data.termo);
+    if (p && !jaUsados.has(p.toLowerCase())) termos.add(p);
     if (data.sigla && data.sigla.trim().length >= 3) termos.add(data.sigla.trim());
     return [...termos].map(t => ({
       id, internacional: data.area === 'Internacional', tamanho: t.length,
@@ -204,6 +230,14 @@ function sentido(id: string, termo: string, antes: string, depois: string, texto
     case 'redacao-final':
       if (/^\s+da (?:tese|decisão)/iu.test(depois)) return;
       break;
+    case 'candidato':
+      // Candidato de concurso público não é candidato a cargo eletivo
+      if (/concurso|aprovad[oa]s?\b|vagas?\b|edital|processo seletivo/iu.test(frase) ||
+          (/concurso/iu.test(texto) && !/eleiç|eleitor|partid|candidatura|a (?:presidente|governador|prefeit|deputad|senador|vereador)/iu.test(frase))) return;
+      break;
+    case 'pauta':
+      if (/\baviso\s+de\s+$/iu.test(antes)) return;
+      break;
     case 'cidadania':
       if (/-$|Justiça e de |Ação e /iu.test(antes)) return;
       break;
@@ -276,11 +310,9 @@ export function ligacoes() {
         const corpo = (e.body ?? '').replace(/<!--[\s\S]*?-->/gu, '\n');
         const links = Array.from(new Set(Array.from(corpo.matchAll(/\/glossario\/([a-z0-9-]+)(?=[/?#)"'\s]|$)/gi), (m) => m[1])));
         const achados = verbetesNoTexto(`${e.data.titulo}\n${(e.data as any).resumo ?? ''}\n${corpo}`, lista, c);
-        // As remissões da abertura só influem na ordem se o termo também
-        // tiver ocorrido no próprio texto. Nunca inserem um verbete por si sós.
-        const abertura = c === 'notas'
-          ? verbetesNoTexto(`${e.data.titulo}\n${e.data.resumo ?? ''}`, lista, c)
-          : new Map<string, number>();
+        // As remissões da abertura (título e resumo, em todas as seções) só influem
+        // na ordem se o termo também tiver ocorrido no texto. Nunca inserem um verbete por si sós.
+        const abertura = verbetesNoTexto(`${e.data.titulo}\n${(e.data as any).resumo ?? ''}`, lista, c);
         const relacionados = new Set([...abertura.keys()].flatMap(id => porId.get(id)?.relacionados ?? []));
         const prioridade = (id: string) => {
           const v = porId.get(id)!;
