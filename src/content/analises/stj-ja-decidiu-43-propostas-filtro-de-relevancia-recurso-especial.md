@@ -79,7 +79,7 @@ Segundo o presidente do STJ, foram apresentadas 48 propostas de reconhecimento d
 
 Esses números não medem quantos recursos especiais o STJ admite. As propostas são casos escolhidos para formar precedentes válidos para todo o país, e o tribunal recebeu 545.536 processos em 2026. Os recursos comuns continuam a ser julgados pelas turmas, com efeito só para as partes.
 
-Segundo o STJ, quando a questão ainda não está pacificada, o julgamento tem duas etapas: uma sessão virtual decide se há relevância, e uma sessão presencial julga o mérito depois. Quando o tribunal já tem entendimento consolidado, uma única sessão virtual pode reconhecer a relevância e reafirmar a jurisprudência. Reconhecida a relevância, o relator pode suspender por seis meses, prorrogáveis uma vez, os processos sobre o mesmo tema em todo o país.
+Segundo o STJ, quando a questão ainda não está pacificada, o julgamento tem duas etapas: uma sessão virtual decide se há relevância, e uma sessão presencial julga o mérito depois. Quando o tribunal já tem entendimento consolidado, uma única sessão virtual pode reconhecer a relevância e reafirmar a jurisprudência. Reconhecida a relevância, o relator pode, por decisão fundamentada, suspender total ou parcialmente por seis meses os processos pendentes no país que tratem da mesma questão. A suspensão admite uma única prorrogação de mais seis meses quando houver necessidade de audiência pública ou de participação de terceiros.
 
 ## A diferença para a repercussão geral
 
