@@ -22,18 +22,22 @@ fontes:
       Morgan Stanley (17 de dezembro de 2026)
     url: https://ca.finance.yahoo.com/news/ai-bond-boom-may-hit-211651358.html
   - nome: >-
-      Money Times, Anbima avalia que emissões externas movimentaram US$ 24,8
-      bilhões no primeiro semestre de 2026
-    url: https://www.moneytimes.com.br/anbima-avalia-que-emissoes-externas-movimentaram-us-248-bilhoes-no-primeiro-semestre-de-2026/
+      Federal Reserve, Federal Reserve issues FOMC statement (9 de dezembro de
+      2026)
+    url: https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm
+  - nome: >-
+      Anbima, Com R$ 361,8 bilhões em ofertas, mercado de capitais encerra o 1º
+      semestre de 2026 com volume recorde (27 de julho de 2026)
+    url: https://www.anbima.com.br/pt_br/imprensa/com-r-361-8-bilhoes-em-ofertas-mercado-de-capitais-encerra-o-1-semestre-de-2026-com-volume-recorde-8A2AB2969F870D89019FA53D5F7208D8-00.htm
 rascunho: true
 ---
-As empresas estadunidenses com **grau de investimento**, a faixa de notas de crédito considerada de menor risco, venderam US$ 1,99 trilhão em títulos de dívida em 2026 até 9 de dezembro, o maior volume anual já registrado nesse mercado, informou a Bloomberg. O que puxou o número foram operações gigantes de empresas de tecnologia e fabricantes de chips, que levantam dinheiro para a inteligência artificial (IA), segundo a agência. Para 2027, a corretora Citadel Securities projeta novo recorde, de US$ 2,3 trilhões, em nota a clientes vista pela Bloomberg.
+No mercado dos Estados Unidos, as empresas com **grau de investimento**, a faixa de notas de crédito considerada de menor risco, venderam US$ 1,99 trilhão em títulos de dívida em 2026 até 9 de dezembro, o maior volume anual já registrado nesse mercado, informou a Bloomberg. O que puxou o número foram operações gigantes de empresas de tecnologia e fabricantes de chips, que levantam dinheiro para a inteligência artificial (IA), segundo a agência. Para 2027, a corretora Citadel Securities projeta novo recorde, de US$ 2,3 trilhões, em nota a clientes vista pela Bloomberg.
 
 ## Quem pautou
 
-**Quem decide.** Os emissores são os **hyperscalers**, as grandes empresas de tecnologia que operam nuvens e centros de dados em escala mundial, e os fabricantes de chips. Em 2026, houve uma sequência de emissões de US$ 25 bilhões cada, segundo a Bloomberg. Anish Shah, chefe global de mercado de dívida do Morgan Stanley, disse à Bloomberg que, para essas empresas, velocidade e tamanho importam mais do que preço.
+**Quem decide.** Entre os grandes emissores estão as empresas de computação em nuvem, chamadas de **hyperscalers**, e os fabricantes de chips. Em 2026, houve uma sequência de emissões de US$ 25 bilhões cada, segundo a Bloomberg. Anish Shah, chefe global de mercado de dívida do Morgan Stanley, disse à Bloomberg que, para essas empresas, velocidade e tamanho importam mais do que preço.
 
-Pesa também o [Federal Reserve](https://quempauta.com.br/glossario/federal-reserve/) (Fed), o banco central estadunidense, que define o juro básico. O Fed [elevou a taxa em 9 de dezembro](https://quempauta.com.br/notas-verbais/fed-de-warsh-sobe-juros-e-contraria-pressao-de-trump/), a segunda alta do ano.
+Pesa também o [Federal Reserve](https://quempauta.com.br/glossario/federal-reserve/) (Fed), o banco central estadunidense, que define o juro básico. Em 9 de dezembro, o Fed [elevou a taxa](https://quempauta.com.br/notas-verbais/fed-de-warsh-sobe-juros-e-contraria-pressao-de-trump/) em 0,25 ponto, para a faixa de 4% a 4,25%, por 12 votos a 0.
 
 **Quem pôs o alerta na praça.** Jeff Eason, chefe de análise de crédito com grau de investimento da Citadel Securities, escreveu que o crédito passa por uma "regime shift" (mudança de regime), segundo a Bloomberg. Pela primeira vez desde a crise financeira global, afirma a nota, o mercado enfrenta ao mesmo tempo juros em alta e dúvidas sobre o retorno de um grande ciclo de investimento.
 
@@ -46,7 +50,7 @@ Pesa também o [Federal Reserve](https://quempauta.com.br/glossario/federal-rese
 
 A cifra é uma projeção da Citadel Securities para 2027 e cobre um universo específico: títulos novos de empresas com grau de investimento vendidos no mercado dos Estados Unidos, que soma US$ 8 trilhões em papéis, segundo a Bloomberg. Ela mede emissão, isto é, títulos vendidos no ano. Não inclui empréstimos bancários nem crédito privado, e não é o aumento da dívida das empresas.
 
-A IA é o principal motor, mas não o total. Para 2027, a Citadel projeta de US$ 250 bilhões a US$ 300 bilhões em títulos dos hyperscalers, mais de US$ 150 bilhões de centros de dados e mais de US$ 250 bilhões de fabricantes de chips. A soma dos pisos dá US$ 650 bilhões. A estimativa para os hyperscalers caiu: em agosto, era de US$ 300 bilhões a US$ 350 bilhões.
+A IA é o principal motor, mas não o total. Para 2027, a Citadel projeta de US$ 250 bilhões a US$ 300 bilhões em títulos dos hyperscalers, mais de US$ 150 bilhões de centros de dados e mais de US$ 250 bilhões de fabricantes de chips. A estimativa para os hyperscalers caiu: em agosto, era de US$ 300 bilhões a US$ 350 bilhões.
 
 O Morgan Stanley usa outra régua. O banco calcula que a IA responderá por mais de 15% de todo o capital levantado em 2027, em mercados públicos e privados, segundo a Bloomberg. Os dois números não se comparam diretamente.
 
@@ -62,4 +66,6 @@ Shah disse que 2027 pode estar muito perto do pico do ciclo e que o ritmo deve c
 
 ## E os emissores brasileiros
 
-As notas da Citadel e do Morgan Stanley tratam do mercado estadunidense e não citam o Brasil. O ponto de contato é o mercado externo de dívida, onde empresas brasileiras também buscam investidores. Elas captaram US$ 7,7 bilhões fora do país no primeiro semestre de 2026, ante US$ 8,4 bilhões um ano antes, segundo a Associação Brasileira das Entidades dos Mercados Financeiro e de Capitais (Anbima), em números reproduzidos pelo Money Times. A Anbima atribuiu a queda a episódios de estresse com dívidas corporativas e a um mercado de capitais doméstico mais ativo. Quanto mais as empresas se financiam no Brasil, menor a exposição direta ao preço do crédito em dólar.
+As análises da Citadel e do Morgan Stanley não citam o Brasil. O que segue é explicação do Quem pauta. Uma empresa brasileira que vende títulos em dólar disputa investidores com emissores de outros países. Se os títulos de empresas estadunidenses passarem a pagar mais, o investidor poderá exigir remuneração maior para comprar o papel brasileiro. O efeito depende do risco de cada empresa e das alternativas de financiamento que ela tiver no Brasil.
+
+No primeiro semestre de 2026, as empresas brasileiras captaram US$ 7,7 bilhões no mercado internacional, de um total de US$ 24,8 bilhões de todos os emissores do país, incluído o governo, segundo a Associação Brasileira das Entidades dos Mercados Financeiro e de Capitais (Anbima).
