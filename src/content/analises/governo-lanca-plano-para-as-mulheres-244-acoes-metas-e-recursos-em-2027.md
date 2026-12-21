@@ -32,6 +32,9 @@ fontes:
       Agência Brasil, Governo lança 4º Plano Nacional de Políticas para as
       Mulheres (17 de dezembro de 2026)
     url: https://agenciabrasil.ebc.com.br/radioagencia-nacional/politica/audio/2026-12/governo-lanca-4o-plano-nacional-de-politicas-para-mulheres
+  - nome: >-
+      Diário Oficial da União, Seção 1, 21 de dezembro de 2026, p. 91, Resolução
+      CNDM/MMULHERES nº 20, de 4 de dezembro de 2026
   - nome: Câmara dos Deputados, Dados Abertos, cadastro da deputada Jack Rocha
     url: https://dadosabertos.camara.leg.br/api/v2/deputados/220527
 rascunho: true
@@ -44,13 +47,13 @@ O Ministério das Mulheres lançou em 17 de dezembro de 2026 o 4º Plano Naciona
 
 **De onde vieram as ações.** Das 60 deliberações prioritárias da 5ª Conferência Nacional de Políticas para as Mulheres, de 2025, cujo processo teve 1.669 conferências e 5.007 propostas. A partir delas, 38 ministérios e órgãos federais apresentaram 1.327 propostas, reunidas nas 244 ações.
 
-**O ato formal.** Segundo a Agência Brasil, a cerimônia em Brasília marcou a assinatura da [portaria](https://quempauta.com.br/glossario/portaria/) que institui o plano.
+**O ato formal.** Segundo a Agência Brasil, a cerimônia em Brasília marcou a assinatura da [portaria](https://quempauta.com.br/glossario/portaria/) que institui o plano. O Diário Oficial da União de 21 de dezembro traz a resolução do Conselho Nacional dos Direitos da Mulher (CNDM), de 4 de dezembro, que aprova o texto do plano. Quem a assina é a própria ministra, que preside o conselho.
 
 **Quem decide daqui em diante.** O plano prevê uma instância colegiada do governo federal, conduzida pelo Ministério das Mulheres e formada pelos órgãos responsáveis pelas ações. Cabe a ela coordenar a elaboração do Plano de Ações da União e acompanhar a execução. A criação dessa instância é, ela mesma, uma das 244 ações. O dinheiro depende do orçamento de cada pasta.
 
 ## A quem interessa
 
-- **Conselho Nacional dos Direitos da Mulher (CNDM).** O plano o define como a instância de participação e controle social no âmbito nacional. No lançamento, a vice-presidenta do conselho, Iyá Sandrali Bueno, disse que a efetivação do plano passa pela garantia de recursos, pelo fortalecimento da participação social e pelo acompanhamento das ações, segundo o ministério.
+- **CNDM.** O plano o define como a instância de participação e controle social no âmbito nacional, e a resolução do conselho diz que ele acompanhará a implementação e a avaliação das metas por câmaras técnicas ou grupos de trabalho. No lançamento, a vice-presidenta do conselho, Iyá Sandrali Bueno, disse que a efetivação do plano passa pela garantia de recursos, pelo fortalecimento da participação social e pelo acompanhamento das ações, segundo o ministério.
 - **Bancada feminina da Câmara.** A deputada Jack Rocha (PT-ES), que representou a bancada na cerimônia, destacou a importância de assegurar recursos públicos para as redes de atendimento às mulheres, também segundo o ministério.
 
 ## O que o plano define e o que deixa para depois
@@ -75,6 +78,6 @@ O plano atravessa dois ciclos de planejamento: liga-se ao PPA 2024–2027 e pret
 
 ## Como será acompanhado
 
-O documento prevê uma matriz com compromissos, entregas, prazos e responsáveis, e um sistema de indicadores. Segundo o ministério, haverá relatórios anuais, uma avaliação intermediária em 2028 e uma avaliação final em 2030. Os conselhos de direitos das mulheres devem ter acesso periódico a informações sobre metas, execução, financiamento e resultados.
+O documento prevê uma matriz com compromissos, entregas, prazos e responsáveis, e um sistema de indicadores. Segundo o ministério, haverá relatórios anuais, uma avaliação intermediária em 2028 e uma avaliação final em 2030.
 
 Os primeiros sinais de execução a observar são a formalização da instância colegiada, a publicação do Plano de Ações da União, com metas e valores, e o que cada ministério reservar em seu orçamento.
