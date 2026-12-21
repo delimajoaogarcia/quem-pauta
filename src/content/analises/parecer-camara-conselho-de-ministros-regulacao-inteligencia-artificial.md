@@ -101,7 +101,7 @@ As duas versões organizam as regras pelo risco do uso. Há usos proibidos, como
 
 O substitutivo lista 16 hipóteses de alto risco, entre elas seleção de estudantes, diagnóstico médico, veículos autônomos e concessão de benefícios essenciais. Para qualquer sistema, a pessoa tem direito de saber que está conversando com uma IA. Nos de alto risco, o desenvolvedor faz uma avaliação de impacto antes de pôr o sistema no mercado e a entrega à unidade setorial, e o sistema fica sujeito a supervisão humana. Se ela for comprovadamente impossível ou exigir esforço desproporcional, o operador adota medidas alternativas eficazes.
 
-Um exemplo: a empresa que usa IA para triar currículos. Recrutamento e triagem de candidatos estão na lista de alto risco das duas versões. Pelo substitutivo, o candidato tem direito a uma explicação sobre a decisão, a contestá-la e a pedir revisão humana, levando-se em conta o contexto de uso. A reclamação pode ser levada à unidade setorial ou à Justiça.
+Um exemplo é a triagem de currículos. Recrutamento e triagem de candidatos estão na lista de alto risco das duas versões. Pelo substitutivo, o candidato tem direito a uma explicação sobre a decisão, a contestá-la e a pedir revisão humana, levando-se em conta o contexto de uso. A reclamação pode ser levada à unidade setorial ou à Justiça.
 
 ## O que falta
 
