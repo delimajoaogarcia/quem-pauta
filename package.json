@@ -4,7 +4,7 @@
   "description": "",
   "scripts": {
     "dev": "node scripts/gravuras.mjs && astro dev",
-    "build": "node scripts/gravuras.mjs && astro build && node scripts/seo.mjs && pagefind --site dist",
+    "build": "node scripts/teste-papel.mjs && node scripts/gravuras.mjs && astro build && node scripts/papel-originais.mjs && node scripts/seo.mjs && pagefind --site dist",
     "preview": "astro preview"
   },
   "dependencies": {
