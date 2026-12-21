@@ -42,7 +42,7 @@ fontes:
       AP, Israel’s prime minister condemns anti-government protest that turned
       violent (20 de dezembro de 2026)
     url: https://apnews.com/article/israel-government-protest-eisenkot-netanyahu-arabs-violence-c46b560cb621b69afe46182844da4b88
-rascunho: true
+rascunho: false
 ---
 Na noite de sábado, 19 de dezembro de 2026, grupos israelenses protestaram em Tel Aviv, com registro de atos violentos, contra o governo de Gadi Eisenkot, que tomou posse como [primeiro-ministro](https://quempauta.com.br/glossario/primeiro-ministro/) de Israel em 10 de dezembro, depois da eleição de 27 de outubro. Benjamin Netanyahu, o antecessor, falou aos manifestantes por vídeo e pediu que seus apoiadores continuem nas ruas até derrubar o governo, que chamou de "a government of lies, deceit, and broken trust" (um governo de mentiras, engano e quebra de confiança), informou a Reuters. No domingo, 20, Eisenkot disse ao gabinete que apoia o direito de protestar, mas que a violência é um limite que não pode ser ultrapassado, segundo a AP.
 
