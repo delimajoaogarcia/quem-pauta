@@ -1,8 +1,11 @@
 # Relógio do Stare decisis no Cloudflare
 
-> **Iura Novit Curia religado em 21/12/2026**, com duas rodadas: 11h (segunda a sexta) e 23h59 (todos
-> os dias). Gatilhos: `0 14 * * MON-FRI` e `59 2 * * *`. Os antigos, `0 13 * * MON-FRI` e `0 23 * * *`,
-> são ignorados pelo `worker.js` e podem ser apagados. O texto abaixo é o histórico da instalação.
+> **O Iura Novit Curia tem Worker próprio desde 21/12/2026:** ver `../cloudflare-iura/LEIA-ME.md`.
+>
+> **Iura Novit Curia fora deste Worker desde 20/12/2026.** João baixa o DOU e envia os PDFs na
+> conversa do projeto, e o rascunho é feito a partir deles. No painel do Worker, apague os gatilhos
+> `0 13 * * MON-FRI` e `0 23 * * *` (Settings › Trigger Events). O `worker.js` atual ignora essas
+> horas, caso os gatilhos fiquem. O texto abaixo é o histórico da instalação.
 >
 > Em 20/12/2026 o Worker foi renomeado de `iura-novit-curia-cron` para `stare-decisis-cron`
 > (Settings › General › Name). Gatilhos e segredo continuam os mesmos.
@@ -46,17 +49,6 @@ do Cloudflare permite 5 gatilhos por conta. Para ligar:
 
 Os agendamentos do próprio GitHub continuam no workflow como reserva. Uma rodada atrasada não
 duplica nada: a rotina pula as edições já vistas ou que já têm texto.
-
-## Aviso de DOU extra (Seção 1)
-
-De hora em hora, das 11h40 às 23h40 (Brasília), todos os dias, o Worker dispara `dou-extra.yml`. A
-rotina lê a lista de arquivos do dia no INLABS e abre uma issue quando há edição extra nova; o
-GitHub manda o e-mail. Não baixa o DOU nem gera rascunho. Para ligar:
-
-1. No Worker: Edit code › apague tudo › cole o `worker.js` novo › Deploy.
-2. Settings › Trigger Events › Add › Cron Triggers: `40 0-2,14-23 * * *`.
-
-Para desligar, basta apagar esse gatilho. O segredo `GITHUB_TOKEN` é o mesmo.
 
 ## Quando o token vencer
 

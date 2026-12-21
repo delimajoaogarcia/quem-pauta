@@ -1,7 +1,7 @@
 # Iura Novit Curia: lê a Seção 1 do DOU de um dia no INLABS e grava um rascunho em src/content/iura/
-# (aparece no Pages CMS). Duas rodadas, disparadas pelo Worker do Cloudflare desde 21/12/2026: 11h
-# (segunda a sexta, Seção 1 do dia) e 23h59 (todos os dias, edições extras). Também pode ser usado à
-# mão (aba Actions › Iura Novit Curia › Run workflow), por exemplo no modo verificar.
+# (aparece no Pages CMS). Quatro rodadas por dia, disparadas pelo Worker
+# iura-novit-curia-cron (automacao/iura-novit-curia/cloudflare-iura): 8h e 11h (Seção 1 do dia), 19h e
+# 23h50 (edições extras). Também pode ser usado à mão (aba Actions › Iura Novit Curia › Run workflow), por exemplo no modo verificar.
 name: Iura Novit Curia
 
 on:
@@ -58,6 +58,7 @@ jobs:
           git config user.name "Iura Novit Curia (automação)"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add src/content/iura public/imagens/iura 2>/dev/null || git add src/content/iura
+          git add automacao/iura-novit-curia/lidos 2>/dev/null || true
           if git diff --cached --quiet; then echo "Nada novo."; exit 0; fi
           git commit -m "Iura Novit Curia: rascunho do DOU"
           git pull --rebase origin "${GITHUB_REF_NAME}"
