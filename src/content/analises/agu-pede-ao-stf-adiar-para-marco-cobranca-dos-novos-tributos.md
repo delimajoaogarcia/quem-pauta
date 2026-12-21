@@ -8,6 +8,7 @@ resumo: >-
   de 1º de janeiro.
 imagem: /imagens/textos/qp-2112-calendario-tributario.webp
 credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
+descricao_imagem: "Calendário de mesa com duas folhas viradas e uma caneta-tinteiro."
 editoria: Análise
 poder: Executivo
 data: 2026-12-21T09:30
