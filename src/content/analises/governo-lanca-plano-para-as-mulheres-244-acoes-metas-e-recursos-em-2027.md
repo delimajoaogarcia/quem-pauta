@@ -1,8 +1,8 @@
 ---
 titulo: >-
-  Governo lança plano para as mulheres com 244 ações; metas e recursos, a
-  partir de 2027
-destaque: 244 ações
+  Governo lança plano para as mulheres com 244 ações; metas e recursos, a partir
+  de 2027
+destaque: plano para as mulheres
 resumo: >-
   O Ministério das Mulheres lançou em 17 de dezembro o 4º Plano Nacional de
   Políticas para as Mulheres, com 244 ações para 2027 a 2030. Metas,
@@ -10,14 +10,17 @@ resumo: >-
   Ações da União, a partir de 2027.
 imagem: /imagens/textos/qp-2112-plano-mulheres.webp
 credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
-descricao_imagem: "Três mulheres em uma conferência pública, uma delas falando ao microfone. Cena com personagens fictícias."
 editoria: Explica
 poder: Executivo
 data: 2026-12-21T09:50
 fontes:
-  - nome: Ministério das Mulheres, 4º Plano Nacional de Políticas para as Mulheres (íntegra em PDF)
+  - nome: >-
+      Ministério das Mulheres, 4º Plano Nacional de Políticas para as Mulheres
+      (íntegra em PDF)
     url: https://www.gov.br/mulheres/pt-br/central-de-conteudos/publicacoes/4o-plano-nacional-de-politicas-para-as-mulheres.pdf
-  - nome: Ministério das Mulheres, página do 4º Plano Nacional de Políticas para as Mulheres
+  - nome: >-
+      Ministério das Mulheres, página do 4º Plano Nacional de Políticas para as
+      Mulheres
     url: https://www.gov.br/mulheres/pt-br/acesso-a-informacao/acoes-e-programas/4pnpm
   - nome: >-
       Ministério das Mulheres, Após 13 anos, brasileiras têm um novo Plano
@@ -37,7 +40,7 @@ fontes:
       CNDM/MMULHERES nº 20, de 4 de dezembro de 2026
   - nome: Câmara dos Deputados, Dados Abertos, cadastro da deputada Jack Rocha
     url: https://dadosabertos.camara.leg.br/api/v2/deputados/220527
-rascunho: true
+rascunho: false
 ---
 O Ministério das Mulheres lançou em 17 de dezembro de 2026 o 4º Plano Nacional de Políticas para as Mulheres (**4º PNPM**), com 244 ações para o período de 2027 a 2030. O documento define prioridades e aponta os ministérios responsáveis por cada ação. A partir de 2027, um segundo instrumento, o **Plano de Ações da União**, deverá detalhar metas, indicadores, prazos e recursos. A execução dependerá do orçamento de cada órgão.
 
