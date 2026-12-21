@@ -1,0 +1,21 @@
+name: teste-dominio-com
+on:
+  push:
+    branches: [claude/project-thread-msc6wy-teste-com]
+jobs:
+  testar:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          for h in http://quempauta.com https://quempauta.com http://www.quempauta.com https://www.quempauta.com; do
+            for p in "/" "/glossario/ministerio/?utm_source=teste&x=1" "/iura-novit-curia/2026-12-19-dou/"; do
+              echo "== $h$p"
+              curl -sSIL --max-time 15 "$h$p" | grep -iE '^(HTTP/|location:)'
+            done
+          done
+          for d in quempauta.com www.quempauta.com; do
+            echo "== certificado $d"
+            echo | openssl s_client -connect $d:443 -servername $d 2>/dev/null | openssl x509 -noout -subject -issuer -enddate -ext subjectAltName
+          done
+          for t in A AAAA MX TXT CAA; do echo "== dig $t"; dig +short quempauta.com $t; done
+          dig +short www.quempauta.com
