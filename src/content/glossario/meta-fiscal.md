@@ -7,6 +7,7 @@ relacionados:
   - "Contingenciamento"
   - "Arcabouço fiscal"
   - "Resultado primário"
+  - "Lei de Responsabilidade Fiscal"
 fontes:
   - nome: "Lei Complementar 101/2000 (Lei de Responsabilidade Fiscal)"
     url: "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp101.htm"
