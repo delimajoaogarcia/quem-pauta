@@ -1,0 +1,36 @@
+# Teste temporário, autorizado por João em 21/12/2026: a lista de arquivos do dia no INLABS mostra
+# as edições extras? Só lê a lista, não baixa o DOU e não grava nada.
+name: Teste DOU extra
+on:
+  push:
+    branches: [claude/project-thread-u1pjyh]
+permissions: {}
+jobs:
+  teste:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      INLABS_EMAIL: ${{ secrets.INLABS_EMAIL }}
+      INLABS_SENHA: ${{ secrets.INLABS_SENHA }}
+    steps:
+      - run: |
+          cat > t.mjs <<'J'
+          const UA = 'Mozilla/5.0 (compatible; quem-pauta)';
+          const r = await fetch('https://inlabs.in.gov.br/logar.php', { method: 'POST', redirect: 'manual', signal: AbortSignal.timeout(30000),
+            headers: { 'content-type': 'application/x-www-form-urlencoded', 'user-agent': UA },
+            body: new URLSearchParams({ email: process.env.INLABS_EMAIL, password: process.env.INLABS_SENHA }) });
+          const ck = r.headers.getSetCookie().map((c) => /inlabs_session_cookie=([^;]+)/.exec(c)?.[1]).find(Boolean);
+          console.log('RES login', r.status, !!ck, 'segredos:', !!process.env.INLABS_EMAIL, !!process.env.INLABS_SENHA);
+          if (!ck) process.exit(1);
+          for (const d of ['2026-12-17', '2026-12-18', '2026-12-19', '2026-12-20', '2026-12-21']) {
+            const t0 = Date.now();
+            const p = await fetch(`https://inlabs.in.gov.br/index.php?p=${d}`, { signal: AbortSignal.timeout(30000), headers: { cookie: `inlabs_session_cookie=${ck}`, origem: '736372697074', 'user-agent': UA } });
+            const t = await p.text();
+            console.log('RES', d, p.status, t.length, Date.now() - t0, 'ms');
+            for (const tr of t.match(/<tr[\s\S]*?<\/tr>/g) ?? []) {
+              const s = tr.replace(/<[^>]+>/g, ' ').replace(/&nbsp;/g, ' ').replace(/\s+/g, ' ').trim();
+              if (/\.(pdf|zip)|do1/i.test(s)) console.log('RES   ', s.slice(0, 160));
+            }
+          }
+          J
+          node t.mjs
