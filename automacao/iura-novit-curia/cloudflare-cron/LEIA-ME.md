@@ -1,6 +1,8 @@
 # Relógio do Stare decisis no Cloudflare
 
-> **Iura Novit Curia sem rodada automática desde 20/12/2026.** João baixa o DOU e envia os PDFs na
+> **O Iura Novit Curia tem Worker próprio desde 21/12/2026:** ver `../cloudflare-iura/LEIA-ME.md`.
+>
+> **Iura Novit Curia fora deste Worker desde 20/12/2026.** João baixa o DOU e envia os PDFs na
 > conversa do projeto, e o rascunho é feito a partir deles. No painel do Worker, apague os gatilhos
 > `0 13 * * MON-FRI` e `0 23 * * *` (Settings › Trigger Events). O `worker.js` atual ignora essas
 > horas, caso os gatilhos fiquem. O texto abaixo é o histórico da instalação.

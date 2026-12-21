@@ -1,0 +1,11 @@
+{
+  // Worker separado do site: só agenda o Iura Novit Curia e o aviso de DOU extra no GitHub Actions
+  "name": "iura-novit-curia-cron",
+  "main": "worker.js",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": false,
+  "triggers": {
+    "crons": ["0 11,14,22 * * *", "50 2 * * *", "40 0-2,14-23 * * *"]
+  },
+  "observability": { "enabled": true }
+}

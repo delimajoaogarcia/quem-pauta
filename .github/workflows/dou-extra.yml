@@ -1,0 +1,34 @@
+# Aviso de edição extra da Seção 1 do DOU: lê a lista de arquivos do INLABS e abre uma issue, que o
+# GitHub manda por e-mail. Não baixa o DOU nem escreve rascunho (isso é do Iura Novit
+# Curia). Quem dispara é o Worker do Cloudflare; ver automacao/iura-novit-curia/cloudflare-iura.
+name: Aviso de DOU extra
+
+on:
+  workflow_dispatch:
+    inputs:
+      data:
+        description: 'dia do DOU, AAAA-MM-DD (vazio = ontem e hoje)'
+        type: string
+        default: ''
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: dou-extra
+  cancel-in-progress: false
+
+jobs:
+  avisar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Conferir o INLABS e avisar
+        env:
+          INLABS_EMAIL: ${{ secrets.INLABS_EMAIL }}
+          INLABS_SENHA: ${{ secrets.INLABS_SENHA }}
+          GITHUB_TOKEN: ${{ github.token }}
+          DATA: ${{ inputs.data }}
+        run: node automacao/dou-extra/avisar.mjs
