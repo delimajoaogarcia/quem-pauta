@@ -48,6 +48,17 @@ do Cloudflare permite 5 gatilhos por conta. Para ligar:
 Os agendamentos do próprio GitHub continuam no workflow como reserva. Uma rodada atrasada não
 duplica nada: a rotina pula as edições já vistas ou que já têm texto.
 
+## Aviso de DOU extra (Seção 1)
+
+De hora em hora, das 11h40 às 23h40 (Brasília), todos os dias, o Worker dispara `dou-extra.yml`. A
+rotina lê a lista de arquivos do dia no INLABS e abre uma issue quando há edição extra nova; o
+GitHub manda o e-mail. Não baixa o DOU nem gera rascunho. Para ligar:
+
+1. No Worker: Edit code › apague tudo › cole o `worker.js` novo › Deploy.
+2. Settings › Trigger Events › Add › Cron Triggers: `40 0-2,14-23 * * *`.
+
+Para desligar, basta apagar esse gatilho. O segredo `GITHUB_TOKEN` é o mesmo.
+
 ## Quando o token vencer
 
 O GitHub avisa por e-mail. Gere outro igual ao do passo 1 e troque o segredo `GITHUB_TOKEN`

@@ -9,6 +9,8 @@
 // Horários (o Cloudflare usa UTC; Brasília = UTC-3):
 //   0 10,11,15 * * MON-FRI → Stare decisis: 7h (gera), 8h (coleta o lote) e 12h (reserva com o Opus).
 //                       Um só gatilho com três horas, porque o plano gratuito tem 5 gatilhos por conta.
+//   40 0-2,14-23 * * * → aviso de DOU extra da Seção 1: de hora em hora, das 11h40 às 23h40, todos os
+//                       dias. Só lê a lista de arquivos do INLABS e avisa por e-mail; não gera rascunho.
 //
 // Segredo necessário no Worker: GITHUB_TOKEN (token fine-grained só deste repositório,
 // com permissão "Actions: Read and write").
@@ -17,6 +19,8 @@ const REPO = 'delimajoaogarcia/quem-pauta';
 // A rotina é escolhida pela hora (UTC) do disparo, e não pela grafia do gatilho no painel
 const HORAS_STARE_DECISIS = [10, 11, 15]; // 7h, 8h e 12h em Brasília
 const HORAS_IURA_DESLIGADAS = [13, 23];    // antigas rodadas do Iura (10h e 20h em Brasília)
+
+const MINUTO_DOU_EXTRA = 40;               // só o aviso de DOU extra roda no minuto 40
 
 async function chamarGitHub(env, workflow, inputs) {
   const resp = await fetch(`https://api.github.com/repos/${REPO}/actions/workflows/${workflow}/dispatches`, {
@@ -44,6 +48,11 @@ async function dispararStareDecisis(env, quando) {
 export default {
   async scheduled(evento, env) {
     const hora = new Date(evento.scheduledTime).getUTCHours();
+    if (new Date(evento.scheduledTime).getUTCMinutes() === MINUTO_DOU_EXTRA) {
+      await chamarGitHub(env, 'dou-extra.yml', {});
+      console.log('Aviso de DOU extra disparado');
+      return;
+    }
     if (HORAS_STARE_DECISIS.includes(hora)) {
       const agenda = await dispararStareDecisis(env, evento.scheduledTime);
       console.log(`Stare decisis disparado (agenda ${agenda})`);
