@@ -64,7 +64,7 @@ Provedores de aplicação são as plataformas, como redes sociais e serviços de
 
 ## Recomendação gratuita e impulsionamento pago
 
-A regra alcança a recomendação orgânica, isto é, a distribuição gratuita que o algoritmo faz de um conteúdo a pessoas que não seguem o perfil, com base em interesses e interações. É essa distribuição que as plataformas devem desligar para os perfis oficiais de campanha e para o que eles publicam.
+A regra alcança a distribuição automática de canais, perfis e publicações de campanha pelos sistemas de recomendação. Um exemplo é a sugestão de um vídeo a quem ainda não segue o candidato.
 
 O [impulsionamento](https://quempauta.com.br/glossario/impulsionamento/) pago, em que a campanha paga à plataforma para ampliar o alcance, continua permitido nas hipóteses da Lei das Eleições. A lei exige que ele seja identificado como tal e contratado só por partidos, coligações, candidatos e seus representantes.
 
