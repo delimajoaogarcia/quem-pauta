@@ -13,6 +13,7 @@ on:
   workflow_dispatch:
 permissions:
   contents: read
+  checks: read
 jobs:
   validar:
     if: github.event_name != 'push'
@@ -29,8 +30,26 @@ jobs:
   conferir-publicacao:
     if: github.event_name != 'pull_request'
     runs-on: ubuntu-latest
-    timeout-minutes: 6
+    timeout-minutes: 20
     steps:
+      - name: Esperar a publicação deste commit no Cloudflare
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -eu
+          # A conferência só vale para a versão publicada deste commit; antes, o site ainda mostra a anterior.
+          for tentativa in {1..60}; do
+            estado=$(gh api "repos/${{ github.repository }}/commits/${{ github.sha }}/check-runs" \
+              --jq '[.check_runs[] | select(.name | startswith("Workers Builds")) | (.conclusion // .status)] | first // "ausente"')
+            echo "Publicação no Cloudflare: $estado"
+            case "$estado" in
+              success) sleep 20; exit 0 ;;
+              failure|cancelled|timed_out|action_required) echo "::error::A publicação no Cloudflare terminou em $estado"; exit 1 ;;
+            esac
+            sleep 15
+          done
+          echo "::error::A publicação no Cloudflare não terminou em 15 minutos"; exit 1
       - name: Conferir sitemap e respostas HTTP após publicação
         shell: bash
         run: |
@@ -42,11 +61,18 @@ jobs:
             fi
             sleep 12
           done
-          for url in "$site/glossario/ministerio" "$site/glossario/ministerio/" "$site/avulsos" "http://quempauta.com.br/glossario/ministerio/" "https://www.quempauta.com.br/glossario/ministerio/" "$site/busca/" "$site/sitemap-index.xml"; do
+          for url in "$site/glossario/ministerio" "$site/glossario/ministerio/" "$site/avulsos" "http://quempauta.com.br/glossario/ministerio/" "https://www.quempauta.com.br/glossario/ministerio/" "$site/busca/" "$site/avulsos/rss.xml" "$site/sitemap-index.xml"; do
             echo "$url"
             curl --max-time 10 -sS -o /dev/null -w '%{http_code} %{redirect_url}\n' "$url" || echo 'Falha de conexão'
           done
           grep -q '/autor/joao-pedro-carvalho-garcia-de-lima/' mapa.xml
+          # Endereço sem barra: redirecionamento definitivo; feeds servidos como estão
+          test "$(curl -sS -o /dev/null -w '%{http_code}' "$site/glossario/ministerio")" = 301
+          for feed in rss.xml avulsos/rss.xml notas-verbais/rss.xml iura-novit-curia/rss.xml stare-decisis/rss.xml obiter-dictum/rss.xml; do
+            codigo="$(curl -sS -o /dev/null -w '%{http_code}' "$site/$feed")"
+            echo "$feed $codigo"
+            test "$codigo" = 200
+          done
           if grep -Eq '/(busca|vista)/</loc>|/tribunal/tse/</loc>' mapa.xml; then exit 1; fi
           curl -fsS "$site/glossario/ministerio/" -o pagina.html
           grep -q 'rel="canonical" href="https://quempauta.com.br/glossario/ministerio/"' pagina.html

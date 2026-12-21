@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import {readFileSync,readdirSync} from 'node:fs';
+import {readFileSync,readdirSync,existsSync} from 'node:fs';
 const ler = p => readFileSync('dist/'+p,'utf8');
 const site = 'https://quempauta.com.br';
 const mapa = readdirSync('dist').filter(p=>/^sitemap-\d+\.xml$/.test(p)).map(ler).join('\n');
@@ -25,6 +25,28 @@ for (const u of urls) {
     if (destino.origin===site && caminhos.has(destino.pathname+'/')) assert.fail(u+' → '+href);
   }
 }
+// noindex só enquanto a página não tem conteúdo; quando o conteúdo volta, ela volta ao índice e ao sitemap.
+const noindex = html => /<meta name="robots" content="noindex/.test(html);
+for (const t of readdirSync('dist/stare-decisis/tribunal')) {
+  const html = ler(`stare-decisis/tribunal/${t}/index.html`);
+  const temTexto = html.includes('class="qp-card"');
+  assert.equal(noindex(html), !temTexto, `stare-decisis/tribunal/${t}: noindex só pode valer sem informativo publicado`);
+  assert.equal(caminhos.has(`/stare-decisis/tribunal/${t}/`), temTexto, `stare-decisis/tribunal/${t}: sitemap`);
+}
+if (existsSync('dist/vista')) for (const v of readdirSync('dist/vista',{withFileTypes:true}).filter(e=>e.isDirectory())) {
+  const html = ler(`vista/${v.name}/index.html`);
+  const emBreve = html.includes('Pedido de vista · Em breve');
+  assert.equal(noindex(html), emBreve, `vista/${v.name}: noindex só no aviso de "em breve"`);
+  if (emBreve) assert(!html.includes('<video'), `vista/${v.name}: o aviso não exibe o vídeo`);
+}
+// Redirecionamentos: todo arquivo solto numa pasta com regra de variável tem regra própria antes dela.
+const regras = ler('_redirects').trim().split('\n').map(l => l.split(' '));
+const variaveis = regras.filter(([origem]) => origem.includes(':')).map(([origem]) => origem.replace(':pagina', ''));
+for (const pasta of variaveis) for (const e of readdirSync('dist' + pasta, {withFileTypes:true}))
+  if (!e.isDirectory() && e.name !== 'index.html') {
+    const i = regras.findIndex(([origem]) => origem === pasta + e.name);
+    assert(i >= 0 && i < regras.findIndex(([origem]) => origem === pasta + ':pagina'), `${pasta}${e.name} precisa de regra própria antes de ${pasta}:pagina`);
+  }
 assert.match(ler('glossario/ministerio/index.html'),/DefinedTerm/);
 assert.match(ler('glossario/index.html'),/DefinedTermSet/);
 assert.match(ler('autor/joao-pedro-carvalho-garcia-de-lima/index.html'),/ProfilePage/);
