@@ -4,8 +4,8 @@ titulo: >-
   artificial
 destaque: regulação da inteligência artificial
 resumo: >-
-  A Câmara tem na pauta de 21 de dezembro o projeto que regula a inteligência
-  artificial, com parecer que troca o comando da regulação. No texto do Senado,
+  A Câmara encerrou a sessão de 21 de dezembro sem votar o projeto que regula a
+  inteligência artificial. O parecer troca o comando da regulação. No texto do Senado,
   a coordenação é da ANPD; no parecer do relator, Aguinaldo Ribeiro, passa a um
   conselho de ministros presidido pela Casa Civil. Se a Câmara aprovar mudanças,
   o projeto volta ao Senado.
@@ -15,8 +15,14 @@ descricao_imagem: "Integrantes de um conselho reunidos diante de um grande micro
 editoria: Análise
 poder: Legislativo
 data: 2026-12-21T08:40
+atualizado: 2026-12-21
+nota: >-
+  Atualizado em 21 de dezembro de 2026, às 19h, com o resultado da sessão da
+  Câmara: o projeto não foi votado e continua pronto para a pauta do Plenário.
 fontes:
-  - nome: Câmara dos Deputados, pauta do Plenário de 21 de dezembro de 2026
+  - nome: >-
+      Câmara dos Deputados, pauta e resultado da sessão do Plenário de 21 de
+      dezembro de 2026
     url: https://www.camara.leg.br/evento-legislativo/85802
   - nome: >-
       Câmara dos Deputados, Ordem do Dia da sessão de 21 de dezembro de 2026
@@ -45,11 +51,15 @@ fontes:
       Agência Senado, Senado aprova regulamentação da inteligência artificial;
       texto vai à Câmara (10 de dezembro de 2024)
     url: https://www12.senado.leg.br/noticias/materias/2024/12/10/senado-aprova-regulamentacao-da-inteligencia-artificial-texto-vai-a-camara
+  - nome: >-
+      Agência Câmara, Projetos sobre Simples, misoginia e redução da maioridade
+      penal ficam para 2027, diz Motta (21 de dezembro de 2026)
+    url: https://www.camara.leg.br/noticias/1331940-projetos-sobre-simples-misoginia-e-reducao-da-maioridade-penal-ficam-para-2027-diz-motta
   - nome: ANPD, página institucional
     url: https://www.gov.br/anpd/pt-br/acesso-a-informacao/institucional
   - nome: >-
-      Regimento Interno da Câmara dos Deputados, texto atualizado (arts. 17, 155
-      e 157)
+      Regimento Interno da Câmara dos Deputados, texto atualizado (arts. 17,
+      105, 155 e 157)
     url: https://www2.camara.leg.br/legin/fed/rescad/1989/resolucaodacamaradosdeputados-17-21-setembro-1989-320110-normaatualizada-pl.html
   - nome: >-
       Câmara dos Deputados, Constituição Federal, texto atualizado (arts. 57, 65
@@ -58,21 +68,21 @@ fontes:
 principal: true
 rascunho: false
 ---
-O Plenário da Câmara dos Deputados tem na pauta desta segunda-feira, 21 de dezembro de 2026, às 10h, a discussão do Projeto de Lei 2.338/2023, que cria regras para o desenvolvimento e o uso da inteligência artificial (IA) no Brasil. O texto veio do Senado. O relator na Câmara propõe um [substitutivo](https://quempauta.com.br/glossario/substitutivo/) que muda quem comanda a regulação: sai a coordenação por uma agência e entra um conselho de ministros.
+A Câmara dos Deputados encerrou a sessão desta segunda-feira, 21 de dezembro de 2026, sem votar o Projeto de Lei 2.338/2023, que cria regras para o desenvolvimento e o uso da inteligência artificial (IA) no Brasil. O texto veio do Senado. O relator na Câmara propõe um [substitutivo](https://quempauta.com.br/glossario/substitutivo/) que muda quem comanda a regulação: sai a coordenação por uma agência e entra um conselho de ministros.
 
 ## Quem pautou
 
-**Com poder formal.** A [Ordem do Dia](https://quempauta.com.br/glossario/ordem-do-dia/) é definida pelo presidente da Câmara, deputado Hugo Motta (Republicanos-PB). O projeto é o quinto item da sessão.
+**Com poder formal.** A [Ordem do Dia](https://quempauta.com.br/glossario/ordem-do-dia/) é definida pelo presidente da Câmara, deputado Hugo Motta (Republicanos-PB). O projeto era o quinto item da sessão, mas não foi apreciado "em face do encerramento da Ordem do Dia", segundo o registro oficial.
 
 **Pediu a urgência.** Rodrigo Gambale (Podemos-SP) apresentou o pedido de [urgência](https://quempauta.com.br/glossario/urgencia/) em 15 de dezembro, e o Plenário o aprovou no dia seguinte. Com a urgência, o projeto pode ser votado sem que a [comissão especial](https://quempauta.com.br/glossario/comissao-especial/) criada para analisá-lo em 2025 tenha votado um [parecer](https://quempauta.com.br/glossario/parecer/).
 
-**Com parecer em Plenário.** O deputado Aguinaldo Ribeiro (PP-PB), relator na comissão especial desde maio de 2025, foi designado relator em Plenário e apresentou o parecer em 16 de dezembro, em nome da comissão. Ele recomenda aprovar o projeto e os 45 que tramitam junto com ele, na forma do substitutivo.
+**Com parecer em Plenário.** O deputado Aguinaldo Ribeiro (PP-PB), relator na comissão especial desde maio de 2025, foi designado relator em Plenário e apresentou o parecer em 16 de dezembro, em nome da comissão. Ele recomenda aprovar o projeto na forma do substitutivo.
 
 **De onde veio.** O projeto foi apresentado em 2023 pelo senador Rodrigo Pacheco (PSD-MG), então presidente do Senado, e aprovado pelos senadores em 10 de dezembro de 2024.
 
 ## A quem interessa
 
-- **Rodrigo Gambale**, autor do pedido de urgência, quer a votação direta em Plenário. O deputado Sóstenes Cavalcante (PL-RJ), líder do Partido Liberal (PL), apresentou em 15 de dezembro requerimentos para adiar a discussão e a votação e para que o mérito seja decidido em [votação nominal](https://quempauta.com.br/glossario/votacao-nominal/), com o registro de cada voto. Em 21 de dezembro, eles constavam como "em tramitação".
+- **Rodrigo Gambale**, autor do pedido de urgência, quer a votação direta em Plenário. O deputado Sóstenes Cavalcante (PL-RJ), líder do Partido Liberal (PL), apresentou em 15 de dezembro requerimentos para adiar a discussão e a votação e para que o mérito seja decidido em [votação nominal](https://quempauta.com.br/glossario/votacao-nominal/), com o registro de cada voto.
 - **O Poder Executivo** enviou em dezembro de 2025 um projeto próprio, o PL 6.237/2025, que tramita junto com o do Senado. O parecer do relator propõe aprová-lo na forma do substitutivo.
 
 ## Quem fiscalizaria, em cada versão
@@ -93,10 +103,12 @@ O substitutivo lista 16 hipóteses de alto risco, entre elas seleção de estuda
 
 Um exemplo: a empresa que usa IA para triar currículos. Recrutamento e triagem de candidatos estão na lista de alto risco das duas versões. Pelo substitutivo, o candidato tem direito a uma explicação sobre a decisão, a contestá-la e a pedir revisão humana, levando-se em conta o contexto de uso. A reclamação pode ser levada à unidade setorial ou à Justiça.
 
-## Em que hipótese o projeto volta ao Senado
+## O que falta
 
-O que está pautado é a discussão. A ficha do projeto registrava, em 21 de dezembro de 2026, 73 [emendas](https://quempauta.com.br/glossario/emenda/) apresentadas ao projeto, além de pedidos de [destaque](https://quempauta.com.br/glossario/destaque/), para votar trechos em separado.
+O projeto continua pronto para a pauta do Plenário, com 73 [emendas](https://quempauta.com.br/glossario/emenda/) apresentadas até 21 de dezembro de 2026. Não há nova data de votação. O fim da [legislatura](https://quempauta.com.br/glossario/legislatura/), em 31 de janeiro, não o arquiva: o Regimento preserva as propostas que ainda não tramitaram por três legislaturas completas.
 
-Pela Constituição, o projeto aprovado sem mudanças pela Casa revisora vai à [sanção](https://quempauta.com.br/glossario/sancao/) ou ao [veto](https://quempauta.com.br/glossario/veto/) do presidente da República. Se a Câmara aprovar o substitutivo ou qualquer emenda, o texto volta ao Senado, presidido pelo senador Davi Alcolumbre (União-AP), que decide sobre as mudanças feitas pelos deputados. Só depois o projeto segue para a sanção.
+Se for aprovado sem mudanças, o projeto vai à [sanção](https://quempauta.com.br/glossario/sancao/) ou ao [veto](https://quempauta.com.br/glossario/veto/) do presidente da República. Se a Câmara aprovar o substitutivo ou qualquer emenda, o texto volta ao Senado, presidido pelo senador Davi Alcolumbre (União-AP), que decide sobre as mudanças.
 
-A [sessão legislativa](https://quempauta.com.br/glossario/sessao-legislativa/) termina em 22 de dezembro. Depois dessa data, uma votação antes de fevereiro de 2027 depende de [convocação extraordinária](https://quempauta.com.br/glossario/convocacao-extraordinaria/) do Congresso.
+Motta disse que, concluída a pauta, a Câmara entraria em recesso e voltaria com a posse dos deputados eleitos, em fevereiro de 2027. Antes disso, uma votação depende de [convocação extraordinária](https://quempauta.com.br/glossario/convocacao-extraordinaria/) do Congresso.
+
+*Texto de véspera, atualizado em 21 de dezembro de 2026, às 19h, com o resultado da sessão.*

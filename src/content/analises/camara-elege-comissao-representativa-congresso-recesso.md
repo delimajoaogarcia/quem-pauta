@@ -2,9 +2,9 @@
 titulo: Câmara escolhe os deputados que vão representar o Congresso durante o recesso
 destaque: Congresso durante o recesso
 resumo: >-
-  A Câmara tem na pauta de 21 de dezembro a eleição dos deputados da Comissão
-  Representativa do Congresso, que atua no recesso, de 23 de dezembro a 31 de
-  janeiro. A comissão tem uma lista fechada de atribuições e não vota medidas
+  A Câmara elegeu em 21 de dezembro os deputados da Comissão Representativa do
+  Congresso, que atua no recesso, de 23 de dezembro a 31 de janeiro. A comissão
+  tem uma lista fechada de atribuições e não vota medidas
   provisórias nem vetos. O prazo das medidas provisórias fica suspenso no
   recesso, mas elas continuam valendo.
 imagem: /imagens/textos/qp-2112-comissao-representativa.webp
@@ -13,8 +13,14 @@ descricao_imagem: "Poucos parlamentares reunidos entre fileiras de bancadas vazi
 editoria: Explica
 poder: Legislativo
 data: 2026-12-21T08:50
+atualizado: 2026-12-21
+nota: >-
+  Atualizado em 21 de dezembro de 2026, às 19h, com o resultado da sessão da
+  Câmara: os 17 titulares e 16 suplentes foram eleitos por aclamação.
 fontes:
-  - nome: Câmara dos Deputados, pauta do Plenário de 21 de dezembro de 2026
+  - nome: >-
+      Câmara dos Deputados, pauta e resultado da sessão do Plenário de 21 de
+      dezembro de 2026
     url: https://www.camara.leg.br/evento-legislativo/85802
   - nome: >-
       Câmara dos Deputados, Ordem do Dia da sessão de 21 de dezembro de 2026
@@ -26,6 +32,10 @@ fontes:
       Câmara dos Deputados, OBJ 2/2026, lista de titulares e suplentes indicados
       para a Comissão Representativa (PDF)
     url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3218970
+  - nome: >-
+      Agência Câmara, Câmara aprova integrantes da comissão representativa do
+      Congresso Nacional (21 de dezembro de 2026)
+    url: https://www.camara.leg.br/noticias/1331993-camara-aprova-integrantes-da-comissao-representativa-do-congresso-nacional
   - nome: >-
       Resolução nº 3, de 1990-CN, que dispõe sobre a Comissão Representativa do
       Congresso Nacional (parte do Regimento Comum)
@@ -46,13 +56,13 @@ fontes:
     url: https://www2.camara.leg.br/legin/fed/rescad/1989/resolucaodacamaradosdeputados-17-21-setembro-1989-320110-normaatualizada-pl.html
 rascunho: false
 ---
-A Câmara dos Deputados incluiu na pauta do Plenário desta segunda-feira, 21 de dezembro de 2026, às 10h, a eleição dos deputados que vão integrar a Comissão Representativa do Congresso Nacional. É o grupo de deputados e senadores que responde pelo Legislativo durante o [recesso parlamentar](https://quempauta.com.br/glossario/recesso-parlamentar/). O mandato vai de 23 de dezembro de 2026 a 31 de janeiro de 2027. A comissão não substitui os plenários: o que ela pode decidir está numa lista fixada pelo Regimento Comum do Congresso.
+A Câmara dos Deputados elegeu nesta segunda-feira, 21 de dezembro de 2026, os deputados que vão integrar a Comissão Representativa do Congresso Nacional. É o grupo de deputados e senadores que responde pelo Legislativo durante o [recesso parlamentar](https://quempauta.com.br/glossario/recesso-parlamentar/). O mandato vai de 23 de dezembro de 2026 a 31 de janeiro de 2027. A comissão não substitui os plenários: o que ela pode decidir está numa lista fixada pelo Regimento Comum do Congresso.
 
 ## Quem pautou
 
-**A Mesa da Câmara.** A [Mesa Diretora](https://quempauta.com.br/glossario/mesa-diretora/), presidida pelo deputado Hugo Motta (Republicanos-PB), apresentou em 17 de dezembro a proposta de eleição, com os nomes indicados pelos partidos. Pelo Regimento Interno, cabe à Mesa conduzir a escolha, e a composição deve reproduzir, quando possível, o peso de cada partido e bloco na Casa. A eleição está na [Ordem do Dia](https://quempauta.com.br/glossario/ordem-do-dia/) de 21 de dezembro.
+**A Mesa da Câmara.** A [Mesa Diretora](https://quempauta.com.br/glossario/mesa-diretora/), presidida pelo deputado Hugo Motta (Republicanos-PB), apresentou em 17 de dezembro a proposta de eleição, com os nomes indicados pelos partidos. Pelo Regimento Interno, cabe à Mesa conduzir a escolha, e a composição deve reproduzir, quando possível, o peso de cada partido e bloco na Casa. Os nomes foram eleitos por aclamação, sem contagem de votos.
 
-**A lista.** A resolução que rege a comissão fala em 16 deputados. A proposta da Mesa traz 17 nomes na coluna de titulares: 16 num bloco de partidos e um em bloco separado, da Federação PSOL-Rede.
+**A lista.** Foram eleitos 17 titulares e 16 suplentes, embora a resolução que rege a comissão fale em 16 deputados. O Partido Liberal (PL) e a Federação PT-PCdoB-PV têm três titulares cada um, e o União Brasil, dois. PP, MDB, PSD, Republicanos, Podemos, Federação PSDB-Cidadania, PDT, PSB e Federação PSOL-Rede têm um cada. Entre os titulares estão os líderes Pedro Uczai (PT-SC) e Rodrigo Gambale (Podemos-SP).
 
 **De onde vem a regra.** A Constituição manda que a comissão seja eleita pelas duas Casas na última sessão ordinária do período legislativo. A Resolução nº 3, de 1990, do Congresso, que integra o Regimento Comum, fixa a composição em sete senadores e 16 deputados, com igual número de suplentes. O Senado, presidido pelo senador Davi Alcolumbre (União-AP), elege os seus.
 
@@ -85,3 +95,5 @@ Um exemplo é a Medida Provisória 1.407/2026, que trata do repasse de parte da 
 ## Por que o mandato termina em 31 de janeiro
 
 O recesso de fim de ano vai de 23 de dezembro a 1º de fevereiro. Em 2027, porém, começa uma nova legislatura: em 1º de fevereiro, os deputados e senadores eleitos em 2026 tomam posse e cada Casa elege a sua Mesa, em sessões preparatórias. A resolução exclui esses dias do mandato da comissão.
+
+*Texto de véspera, atualizado em 21 de dezembro de 2026, às 19h, com o resultado da eleição.*
