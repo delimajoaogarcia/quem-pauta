@@ -241,3 +241,5 @@ img[src^="/gravuras/"],
 .qp-paginas a{font:700 15px var(--f-texto);text-transform:none;letter-spacing:0;min-height:44px;display:inline-flex;align-items:center}
 .qp-paginas span{color:var(--mute)}
 .qp-com-coluna .qp-artigo{max-width:var(--leitura)}
+/* picture das gravuras (versões clara e noturna): não muda o layout da img */
+.qp-gravura{display:contents}

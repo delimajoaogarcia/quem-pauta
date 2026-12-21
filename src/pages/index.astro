@@ -1,5 +1,5 @@
 ---
-import { miniatura } from '../miniatura';
+import Gravura from '../components/Gravura.astro';
 import Base from '../layouts/Base.astro';
 import Titulo from '../components/Titulo.astro';
 import CartaoVideo from '../components/CartaoVideo.astro';
@@ -64,7 +64,7 @@ const [novo, ...outros] = videos;
                 <article class="qp-manchete">
                   {a.data.imagem && (
                     <a href={`/avulsos/${a.id}/`} tabindex="-1" aria-hidden="true">
-                      <img src={miniatura(a.data.imagem)} alt="" width="96" height="80" loading="lazy" />
+                      <Gravura src={a.data.imagem} uso="mini" alt="" width="96" height="80" loading="lazy" />
                     </a>
                   )}
                   <div>
@@ -131,7 +131,7 @@ const [novo, ...outros] = videos;
       <header><div><h2><em>Stare decisis</em></h2><p class="qp-secao-desc">{DESCRICOES['/stare-decisis']}</p><p class="qp-secao-expl">{EXPLICACOES['/stare-decisis']}</p></div><a href="/stare-decisis/">Todos os informativos</a></header>
       <div class="qp-grade qp-grade-home">{decisis.slice(0, 3).map((item, i) => (
         <article class="qp-card">
-          {item.data.imagem && <a class="qp-card-foto" href={`/stare-decisis/${item.id}/`} tabindex="-1" aria-hidden="true"><img src={miniatura(item.data.imagem, i === 0)} alt="" width="640" height="360" loading="lazy" /></a>}
+          {item.data.imagem && <a class="qp-card-foto" href={`/stare-decisis/${item.id}/`} tabindex="-1" aria-hidden="true"><Gravura src={item.data.imagem} uso={i === 0 ? 'destaque' : 'lista'} miniNoCelular={i > 0} alt="" width="640" height="360" loading="lazy" /></a>}
           <small><span class="qp-etiqueta"><a class="qp-poder" href={`/stare-decisis/tribunal/${item.data.tribunal.toLowerCase()}/`}>{item.data.tribunal}</a></span></small>
           <a href={`/stare-decisis/${item.id}/`}><h3>{item.data.titulo}</h3></a>
           <p>{item.data.atualizado ? `Atualizado em ${dataBR(item.data.atualizado)}` : dataBR(item.data.data)}</p>
@@ -143,7 +143,7 @@ const [novo, ...outros] = videos;
   {notas.length > 0 && (
     <section class="qp-secao">
       <header><div><h2>Notas verbais</h2><p class="qp-secao-desc">{DESCRICOES['/notas-verbais']}</p></div><a href="/notas-verbais/">Todas as notas</a></header>
-      <div class="qp-grade qp-grade-home">{notas.slice(0, 3).map((a, i) => <CartaoAnalise destaqueCapa={i === 0} item={a} base="/notas-verbais" />)}</div>
+      <div class="qp-grade qp-grade-home">{notas.slice(0, 3).map((a, i) => <CartaoAnalise destaqueCapa={i === 0} compacto={i > 0} item={a} base="/notas-verbais" />)}</div>
     </section>
   )}
 

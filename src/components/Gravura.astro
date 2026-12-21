@@ -1,0 +1,33 @@
+---
+// Gravura com as versões clara e noturna escolhidas pelo navegador (elemento picture).
+// O navegador baixa só a versão do tema em uso; antes, o CSS trocava a imagem e o
+// modo escuro baixava as duas (medição de 20/12/2026). Arquivos gerados por scripts/gravuras.mjs.
+// uso: 'mini' (até 336 px), 'lista' e 'destaque' (até 720 px) ou 'artigo' (original na matéria).
+// miniNoCelular: em telas de até 600 px usa a miniatura (cartões compactos da home).
+// Fotografias, Obiter dictum e imagens sem variantes saem como img comum.
+import { existsSync } from 'node:fs';
+interface Props {
+  src: string; uso: 'mini' | 'lista' | 'destaque' | 'artigo'; miniNoCelular?: boolean;
+  alt?: string; width?: number | string; height?: number | string; loading?: 'lazy' | 'eager';
+}
+const { src, uso, miniNoCelular = false, alt = '', ...resto } = Astro.props;
+const gravura = /^\/imagens\/textos\/qp-[a-z0-9-]+\.(jpg|png|webp)$/.test(src);
+const nome = src.split('/').pop();
+const existe = (u: string) => existsSync('public' + u);
+const v = (tipo: string) => `/gravuras/${tipo}-${nome}.webp`;
+const claro = uso === 'artigo' ? src : v(uso);
+const noite = uso === 'artigo' ? v('noite-artigo') : v('noite-' + uso);
+const usar = gravura && existe(claro) && existe(noite);
+const celular = usar && miniNoCelular && uso !== 'mini' && existe(v('mini')) && existe(v('noite-mini'));
+const ESCURO = '(prefers-color-scheme: dark)', CELULAR = '(max-width: 600px)';
+---
+{usar ? (
+  <picture class="qp-gravura">
+    {celular && <source media={`${CELULAR} and ${ESCURO}`} srcset={v('noite-mini')} />}
+    <source media={ESCURO} srcset={noite} />
+    {celular && <source media={CELULAR} srcset={v('mini')} />}
+    <img src={claro} alt={alt} {...resto} />
+  </picture>
+) : (
+  <img src={src} alt={alt} {...resto} />
+)}

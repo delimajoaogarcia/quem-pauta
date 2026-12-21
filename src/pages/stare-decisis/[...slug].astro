@@ -1,4 +1,5 @@
 ---
+import Gravura from '../../components/Gravura.astro';
 import Recomendacoes from '../../components/Recomendacoes.astro';
 import Base from '../../layouts/Base.astro';
 import { imagemDe } from '../../og/secoes';
@@ -24,7 +25,7 @@ const { Content } = await render(item);
     <div class="qp-meta">{[a.publicacao && a.edicao ? `${a.publicacao} nº ${a.edicao}` : a.publicacao, a.periodo].filter(Boolean).join(' · ')}{(a.publicacao || a.periodo) && ' · '}Publicado em {dataBR(a.data)}{a.atualizado && ` · atualizado em ${dataBR(a.atualizado)}`}</div>
     {a.imagem && (
       <figure class="qp-foto">
-        <img src={a.imagem} alt={a.descricao_imagem ?? ''} width="1600" height="900" />
+        <Gravura src={a.imagem} uso="artigo" alt={a.descricao_imagem ?? ''} width="1600" height="900" />
         {a.credito_imagem && <figcaption>{a.credito_imagem}</figcaption>}
       </figure>
     )}
