@@ -1,7 +1,7 @@
 ---
 termo: "Vigência"
 area: "Constituição"
-definicao: "O período em que uma norma está valendo e pode ser exigida."
+definicao: "O período em que uma norma está em vigor: da data em que começa a valer até ser revogada ou, se for temporária, até o fim do prazo."
 relacionados:
   - "Revogação"
   - "Regulamentação"
@@ -18,7 +18,7 @@ atualizado: 2026-12-21
 rascunho: false
 ---
 
-**O que quer dizer "vigente"?** Vigente é o que está valendo agora. Lei vigente é a que já pode ser exigida e ainda não foi revogada. O mesmo vale fora das leis: o [salário mínimo](/glossario/salario-minimo/) vigente é o que está em vigor hoje, e o período vigente de um contrato vai da data de início à data de término.
+**O que quer dizer "vigente"?** Vigente é o que está valendo agora. Lei vigente é a que já entrou em vigor e ainda não foi revogada. O mesmo vale fora das leis: o [salário mínimo](/glossario/salario-minimo/) vigente é o que está em vigor hoje, e o período vigente de um contrato vai da data de início à data de término.
 
 **Quando uma lei entra em vigor?** A lei entra em vigor na data que ela mesma indicar. Leis de pequena repercussão costumam valer desde a publicação. Se o texto não disser nada, a lei passa a valer no país 45 dias depois de publicada (art. 1º da Lei de Introdução às Normas do Direito Brasileiro).
 
@@ -28,6 +28,6 @@ rascunho: false
 
 **Vigência é o mesmo que eficácia?** Não: uma norma pode estar em vigor e ainda não produzir todos os efeitos, porque depende de [regulamentação](/glossario/regulamentacao/).
 
-**Quando a vigência termina?** A vigência termina quando outra lei a [revoga](/glossario/revogacao/) ou modifica, ou no prazo que a própria lei fixou, se for temporária. A lei revogada não volta a valer só porque a que a revogou deixou de existir, salvo se houver previsão expressa.
+**Quando a vigência termina?** A vigência termina quando outra lei a [revoga](/glossario/revogacao/), ou no prazo que a própria lei fixou, se for temporária. Quando a lei nova altera só uma parte, o resto da lei antiga continua em vigor. A lei revogada não volta a valer só porque a que a revogou deixou de existir, salvo se houver previsão expressa.
 
 **A lei nova vale para o que já aconteceu?** A lei nova tem efeito imediato, mas respeita o ato jurídico perfeito, o direito adquirido e a coisa julgada (art. 6º da Lei de Introdução).

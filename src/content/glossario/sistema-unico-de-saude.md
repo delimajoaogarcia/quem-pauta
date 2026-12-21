@@ -32,7 +32,7 @@ rascunho: false
 - **Estados:** 12% da arrecadação de impostos e de repasses definidos em lei complementar.
 - **Municípios:** 15% da arrecadação de impostos e de repasses definidos em lei complementar.
 
-O Distrito Federal, que reúne impostos de estado e de município, cumpre os dois últimos.
+O Distrito Federal, que reúne impostos de estado e de município, cumpre os dois últimos. Sobre os impostos que não puderem ser separados entre as duas bases, aplica no mínimo 12% (art. 8º da Lei Complementar 141/2012).
 
 **Hospital particular pode atender pelo SUS?** Pode, de forma complementar, por contrato ou convênio. As entidades filantrópicas e sem fins lucrativos têm preferência (art. 199).
 

@@ -25,7 +25,7 @@ rascunho: false
 
 **PGR é a pessoa ou o órgão?** A sigla PGR serve para a pessoa e para o órgão. O procurador-geral é quem ocupa o cargo. A [Procuradoria-Geral da República](/glossario/procuradoria-geral-da-republica/) é o órgão que ele dirige.
 
-**Como é escolhido?** O presidente da República indica um integrante da carreira com mais de 35 anos, e o Senado precisa aprovar o nome por maioria absoluta. A Constituição não exige lista tríplice para esse cargo, ao contrário do que faz com os procuradores-gerais dos estados (art. 128, §§ 1º e 3º).
+**Como é escolhido?** O presidente da República indica um integrante da carreira com mais de 35 anos, e o Senado precisa aprovar o nome por maioria absoluta. A Constituição não exige lista tríplice para esse cargo. Ela a exige para os procuradores-gerais de Justiça, que chefiam os Ministérios Públicos dos estados e o do Distrito Federal e Territórios (art. 128, §§ 1º e 3º).
 
 **Quanto tempo fica no cargo?** O mandato é de dois anos, com possibilidade de recondução. Cada recondução depende de nova aprovação do Senado.
 

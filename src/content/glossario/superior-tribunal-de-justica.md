@@ -31,4 +31,4 @@ rascunho: false
 
 **Como ele se organiza?** As seis turmas, de cinco ministros cada, julgam a maior parte dos recursos. As três seções reúnem duas turmas cada e são especializadas em direito público, privado e penal. A [Corte Especial](/glossario/corte-especial-do-stj/), com os 15 ministros mais antigos, julga as autoridades e resolve divergências internas.
 
-**Um exemplo.** Em dezembro de 2026, o STJ divulgou a tese de que [um e-mail sem confirmação de leitura serve para comprovar o atraso](/avulsos/tema-1488-stj-fixa-email-sem-prova-de-leitura-comprova-mora/) no pagamento de bem financiado com alienação fiduciária.
+**Um exemplo.** Em novembro de 2026, o STJ decidiu que [a notificação por e-mail pode comprovar o atraso](/avulsos/tema-1488-stj-fixa-email-sem-prova-de-leitura-comprova-mora/) no pagamento de bem financiado com alienação fiduciária. O credor precisa demonstrar o envio efetivo ao endereço eletrônico indicado pelo próprio devedor, mas não a leitura. As teses foram divulgadas em dezembro.
