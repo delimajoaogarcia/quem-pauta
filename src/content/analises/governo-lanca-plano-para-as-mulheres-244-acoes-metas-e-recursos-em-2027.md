@@ -1,7 +1,7 @@
 ---
 titulo: >-
-  Governo lança plano para as mulheres com 244 ações; metas e recursos ficam
-  para 2027
+  Governo lança plano para as mulheres com 244 ações; metas e recursos, a
+  partir de 2027
 destaque: 244 ações
 resumo: >-
   O Ministério das Mulheres lançou em 17 de dezembro o 4º Plano Nacional de
@@ -39,7 +39,7 @@ fontes:
     url: https://dadosabertos.camara.leg.br/api/v2/deputados/220527
 rascunho: true
 ---
-O Ministério das Mulheres lançou em 17 de dezembro de 2026 o 4º Plano Nacional de Políticas para as Mulheres (**4º PNPM**), com 244 ações para o período de 2027 a 2030. O documento define prioridades e aponta os ministérios responsáveis por cada ação. Metas, indicadores, prazos e recursos ficam para um segundo instrumento, o **Plano de Ações da União**, a ser elaborado a partir de 2027. É nessa segunda etapa que o plano ganha metas e dinheiro para virar [política pública](https://quempauta.com.br/glossario/politicas-publicas/).
+O Ministério das Mulheres lançou em 17 de dezembro de 2026 o 4º Plano Nacional de Políticas para as Mulheres (**4º PNPM**), com 244 ações para o período de 2027 a 2030. O documento define prioridades e aponta os ministérios responsáveis por cada ação. A partir de 2027, um segundo instrumento, o **Plano de Ações da União**, deverá detalhar metas, indicadores, prazos e recursos. A execução dependerá do orçamento de cada órgão.
 
 ## Quem pautou
 

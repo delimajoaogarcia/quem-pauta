@@ -63,7 +63,7 @@ O resultado é a **necessidade líquida de financiamento**: R$ 2,171 trilhões.
 
 ## Onde os juros entram
 
-Os juros aparecem três vezes: nos R$ 519,6 bilhões pagos nos vencimentos em mercado, nos R$ 131,3 bilhões da carteira do Banco Central e nos juros acumulados que entram na projeção do estoque.
+O plano mostra os juros sob duas perspectivas. Uma é o que vence em 2027: R$ 519,6 bilhões nos títulos em mercado e R$ 131,3 bilhões na carteira do Banco Central. A outra é o que se acumula no período e entra na projeção do estoque.
 
 O tipo de título pesa nesse custo. Em 2027, 56,7% dos vencimentos da dívida em mercado, ou R$ 1,177 trilhão, são de títulos de juros flutuantes, as Letras Financeiras do Tesouro (LFT), que acompanham a [taxa Selic](https://quempauta.com.br/glossario/taxa-selic/). O plano explica a origem dessa concentração: em 2020, o déficit da pandemia foi financiado em grande parte com títulos prefixados curtos, da ordem de R$ 539 bilhões; em 2021, parte relevante deles foi trocada por LFT de seis anos, que começam a vencer agora.
 
