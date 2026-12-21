@@ -10,6 +10,7 @@ resumo: >-
   trilhão.
 imagem: /imagens/textos/qp-2112-rolagem-divida.webp
 credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
+descricao_imagem: "Duas mãos apresentam um título antigo e outro novo, em alusão à rolagem da dívida pública."
 editoria: Explica
 poder: Executivo
 data: 2026-12-21T09:40
