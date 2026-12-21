@@ -1,11 +1,11 @@
 {
-  // Worker separado do site: só agenda o Stare decisis e o aviso de DOU extra (o Iura Novit Curia não tem rodada automática desde 20/12/2026) no GitHub Actions
+  // Worker separado do site: só agenda o Stare decisis, o Iura Novit Curia e o aviso de DOU extra no GitHub Actions
   "name": "stare-decisis-cron",
   "main": "worker.js",
   "compatibility_date": "2026-12-01",
   "workers_dev": false,
   "triggers": {
-    "crons": ["0 10,11,15 * * MON-FRI", "40 0-2,14-23 * * *"]
+    "crons": ["0 10,11,15 * * MON-FRI", "0 14 * * MON-FRI", "59 2 * * *", "40 0-2,14-23 * * *"]
   },
   "observability": { "enabled": true }
 }

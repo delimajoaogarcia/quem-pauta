@@ -334,8 +334,8 @@ async function ilustrar(arquivo) {
 
 // ---------- rodada ----------
 
-// Rodada das 10h: Seção 1 do dia (e edição extra, se já saiu) -> AAAA-MM-DD-dou.md.
-// Rodada das 20h: se o texto do dia já existe, lê só a edição extra (DO1E) e grava
+// Rodada das 11h: Seção 1 do dia (e edição extra, se já saiu) -> AAAA-MM-DD-dou.md.
+// Rodada das 23h59: se o texto do dia já existe, lê só a edição extra (DO1E) e grava
 // AAAA-MM-DD-dou-extra.md com os atos extras que ainda não estão no texto da manhã.
 const arquivoDia = path.join(PASTA_TEXTOS, `${DATA}-dou.md`);
 const arquivoExtra = path.join(PASTA_TEXTOS, `${DATA}-dou-extra.md`);
@@ -346,6 +346,9 @@ if (MODO === 'imagem') {
   process.exit(0);
 }
 const SO_EXTRA = textoDoDia !== null;
+// De manhã, com o texto do dia já feito (à mão, por exemplo), não grava a edição extra: o arquivo dela
+// é um só por dia, e as extras que saíssem depois ficariam de fora da rodada da noite.
+if (SO_EXTRA && process.env.RODADA === 'manha') { console.log(`O texto de ${DATA_BR} já existe; as edições extras ficam para a rodada das 23h59.`); process.exit(0); }
 const arquivoFinal = SO_EXTRA ? arquivoExtra : arquivoDia;
 if (SO_EXTRA && await fs.stat(arquivoExtra).catch(() => null)) { console.log(`Já existem os rascunhos de ${DATA_BR} (dia e edição extra); nada a fazer.`); process.exit(0); }
 const sessao = await entrarNoInlabs();

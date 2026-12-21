@@ -1,11 +1,11 @@
 # Iura Novit Curia: lê a Seção 1 do DOU de um dia no INLABS e grava um rascunho em src/content/iura/
-# (aparece no Pages CMS). Desde 20/12/2026 não há rodada automática: João baixa o DOU e envia os
-# PDFs na conversa do projeto, e o rascunho é feito a partir deles. Este workflow fica só para uso
-# manual (aba Actions › Iura Novit Curia › Run workflow), por exemplo no modo verificar.
+# (aparece no Pages CMS). Duas rodadas, disparadas pelo Worker do Cloudflare desde 21/12/2026: 11h
+# (segunda a sexta, Seção 1 do dia) e 23h59 (todos os dias, edições extras). Também pode ser usado à
+# mão (aba Actions › Iura Novit Curia › Run workflow), por exemplo no modo verificar.
 name: Iura Novit Curia
 
 on:
-  # Sem agendamento: nem do GitHub nem do Worker do Cloudflare (desligado para o Iura em 20/12/2026).
+  # Sem agendamento no GitHub, que atrasa horas: quem dispara é o Worker do Cloudflare.
   workflow_dispatch:
     inputs:
       modo:
@@ -15,6 +15,10 @@ on:
         options: [gerar, verificar, imagem]
       data:
         description: 'dia do DOU, AAAA-MM-DD (vazio = hoje)'
+        type: string
+        default: ''
+      rodada:
+        description: 'manha ou noite, preenchido pelo Worker (vazio = uso manual)'
         type: string
         default: ''
 
@@ -45,6 +49,7 @@ jobs:
           INLABS_SENHA: ${{ secrets.INLABS_SENHA }}
           MODO: ${{ inputs.modo || 'gerar' }}
           DATA: ${{ inputs.data }}
+          RODADA: ${{ inputs.rodada }}
           AGENDA: ${{ github.event.schedule }}
         run: node gerar.mjs
       - name: Gravar rascunho no repositório

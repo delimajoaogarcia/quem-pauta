@@ -1,9 +1,8 @@
 # Relógio do Stare decisis no Cloudflare
 
-> **Iura Novit Curia sem rodada automática desde 20/12/2026.** João baixa o DOU e envia os PDFs na
-> conversa do projeto, e o rascunho é feito a partir deles. No painel do Worker, apague os gatilhos
-> `0 13 * * MON-FRI` e `0 23 * * *` (Settings › Trigger Events). O `worker.js` atual ignora essas
-> horas, caso os gatilhos fiquem. O texto abaixo é o histórico da instalação.
+> **Iura Novit Curia religado em 21/12/2026**, com duas rodadas: 11h (segunda a sexta) e 23h59 (todos
+> os dias). Gatilhos: `0 14 * * MON-FRI` e `59 2 * * *`. Os antigos, `0 13 * * MON-FRI` e `0 23 * * *`,
+> são ignorados pelo `worker.js` e podem ser apagados. O texto abaixo é o histórico da instalação.
 >
 > Em 20/12/2026 o Worker foi renomeado de `iura-novit-curia-cron` para `stare-decisis-cron`
 > (Settings › General › Name). Gatilhos e segredo continuam os mesmos.
