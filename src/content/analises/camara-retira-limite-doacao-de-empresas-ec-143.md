@@ -9,7 +9,7 @@ resumo: >-
   volta desse financiamento, vetado pelo STF em 2015, ainda depende de uma lei
   que defina as condições.
 imagem: "/imagens/textos/qp-acervo-08-camara-retira-limite-doacao-de-e.jpg"
-credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
+credito_imagem: "Ilustração: Quem pauta/IA"
 descricao_imagem: "Gravura: Urna eleitoral ao lado de moedas."
 editoria: Análise
 poder: Legislativo

@@ -9,7 +9,7 @@ resumo: >-
   para Caracas, Guilherme Patriota, teve outra indicação rejeitada pelo Plenário
   do Senado em 2015.
 imagem: "/imagens/textos/qp-acervo-43-senado-sabatina-seis-embaixadore.jpg"
-credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
+credito_imagem: "Ilustração: Quem pauta/IA"
 descricao_imagem: "Gravura: Microfones diante de um globo terrestre."
 editoria: Análise
 poder: Legislativo

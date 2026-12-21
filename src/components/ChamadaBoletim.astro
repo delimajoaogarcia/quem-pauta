@@ -1,13 +1,13 @@
 ---
 import { SITE } from '../lib';
-// Chamada para o boletim Ordem do Dia (Substack). Não aparece se SITE.substack estiver vazio.
+// Chamada para o boletim O Grande Expediente (Substack). Não aparece se SITE.substack estiver vazio.
 const { origem = 'site' } = Astro.props; // de onde veio a inscrição: home ou texto
 const sep = SITE.substack.includes('?') ? '&' : '?';
 const href = SITE.substack && `${SITE.substack}${sep}utm_source=quempauta.com.br&utm_medium=${origem}`;
 ---
 {SITE.substack && (origem === 'home' ? (
   <aside class="qp-faixa" aria-labelledby="boletim-home" data-pagefind-ignore>
-    <h2 id="boletim-home">Ordem do Dia</h2>
+    <h2 id="boletim-home">O Grande Expediente</h2>
     <p>A agenda da semana nos três Poderes e no cenário internacional.</p>
     <div class="qp-faixa-acoes">
       <a class="qp-btn" href={href} rel="noopener"><svg class="qp-ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M22.539 8.242H1.46V5.406h21.08v2.836zM1.46 10.812V24L12 18.11 22.54 24V10.812H1.46zM22.54 0H1.46v2.836h21.08V0z"/></svg>Assinar gratuitamente</a>
@@ -15,7 +15,7 @@ const href = SITE.substack && `${SITE.substack}${sep}utm_source=quempauta.com.br
   </aside>
 ) : (
   <aside class="qp-boletim" aria-labelledby={`boletim-${origem}`} data-pagefind-ignore>
-    <div class="qp-chapeu">Ordem do Dia</div>
+    <div class="qp-chapeu">O Grande Expediente</div>
     <h2 id={`boletim-${origem}`}>Comece a semana sabendo quem pauta o Brasil.</h2>
     <p class="qp-texto">Receba uma seleção dos principais acontecimentos previstos nos três Poderes e no cenário internacional.</p>
     <p class="qp-boletim-nota">Gratuito. Uma edição por semana.</p>

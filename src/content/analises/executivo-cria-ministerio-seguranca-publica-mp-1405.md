@@ -35,7 +35,7 @@ fontes:
     url: https://www12.senado.leg.br/noticias/materias/2026/12/03/promulgada-emenda-da-seguranca-publica-lula-cria-ministerio-para-a-area
 rascunho: false
 imagem: "/imagens/textos/qp-acervo-18-executivo-cria-ministerio-segura.jpg"
-credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
+credito_imagem: "Ilustração: Quem pauta/IA"
 descricao_imagem: "Gravura: Escudo diante de um edifício público."
 ---
 ## Quem pautou

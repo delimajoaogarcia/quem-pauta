@@ -9,7 +9,7 @@ resumo: >-
   manhã de 21 de dezembro, quatro ministros tinham votado, com divergência
   também sobre se a ação deve ser examinada.
 imagem: /imagens/textos/qp-2112-celepar.webp
-credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
+credito_imagem: "Ilustração: Quem pauta/IA"
 descricao_imagem: "Dois armários de servidores de dados, com um cadeado na porta do primeiro."
 editoria: Análise
 poder: Judiciário

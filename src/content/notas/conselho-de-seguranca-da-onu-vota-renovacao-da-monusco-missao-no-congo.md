@@ -8,7 +8,7 @@ resumo: >-
   dar prioridade ao monitoramento do cessar-fogo, segundo a Security Council
   Report.
 imagem: "/imagens/textos/qp-acervo-65-conselho-de-seguranca-da-onu-vot.jpg"
-credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
+credito_imagem: "Ilustração: Quem pauta/IA"
 descricao_imagem: "Gravura: Capacete e ramo de oliveira."
 editoria: Análise
 regiao: África

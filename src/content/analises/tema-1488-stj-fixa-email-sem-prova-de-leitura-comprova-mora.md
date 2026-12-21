@@ -9,7 +9,7 @@ resumo: >-
   leitura. O credor precisa demonstrar, com registro técnico, que a mensagem foi
   aceita pelo sistema do endereço eletrônico indicado pelo próprio devedor.
 imagem: "/imagens/textos/qp-1812-email.jpg"
-credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
+credito_imagem: "Ilustração: Quem pauta/IA"
 descricao_imagem: "Gravura: Envelope aberto atrás de um teclado."
 editoria: Análise
 poder: Judiciário

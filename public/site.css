@@ -139,7 +139,7 @@ body{overflow-x:clip}
 /* Foto dos textos (avulsos, notas verbais, Iura): no topo do texto, com crédito; reduzida nos cartões */
 .qp-foto{margin:0 0 var(--s6)}
 .qp-foto img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
-.qp-foto figcaption{font:500 12px/1.4 var(--f-mono);color:var(--mute);text-align:right;margin-top:6px}
+.qp-foto figcaption{font:500 11px/1.4 var(--f-mono);color:var(--mute);text-align:right;margin-top:6px}
 .qp-card-foto{display:block;margin-bottom:var(--s3)}
 .qp-card-foto img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
 /* Refinamentos de usabilidade (dez/2026) */
@@ -198,7 +198,7 @@ body{overflow-x:clip}
 .qp-abre .qp-chapeu a{color:inherit;text-decoration:none}
 @media (max-width:600px){.qp-abre .qp-texto{font-size:17px;line-height:1.55;margin-bottom:var(--s4)}}
 
-/* Ordem do Dia: chamada de assinatura (home, fim dos textos) */
+/* O Grande Expediente: chamada de assinatura (home, fim dos textos) */
 .qp-boletim{border-top:3px solid var(--accent);padding-top:var(--s4);margin:var(--s7) 0}
 .qp-boletim h2{font:800 clamp(22px,2.4vw,28px)/1.2 var(--f-titulo);margin:0 0 var(--s3)}
 .qp-boletim .qp-texto{max-width:60ch;margin:0 0 var(--s2)}

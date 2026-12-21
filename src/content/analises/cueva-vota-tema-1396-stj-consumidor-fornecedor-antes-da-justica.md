@@ -9,7 +9,7 @@ resumo: >-
   Humberto Martins acompanhou o voto de Cueva e Nancy Andrighi pediu vista. A
   Corte Especial do STJ ainda não fixou tese.
 imagem: "/imagens/textos/qp-acervo-16-cueva-vota-tema-1396-stj-consumi.jpg"
-credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
+credito_imagem: "Ilustração: Quem pauta/IA"
 descricao_imagem: "Gravura: Fone com microfone sobre uma encomenda."
 editoria: Análise
 poder: Judiciário

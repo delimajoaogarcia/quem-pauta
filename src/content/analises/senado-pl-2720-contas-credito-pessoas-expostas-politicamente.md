@@ -8,7 +8,7 @@ resumo: >-
   crédito a alguém só pelo cargo que ocupa. O relator propõe retirar a pena de
   prisão e dar ao cliente o direito de recorrer no próprio banco.
 imagem: "/imagens/textos/qp-acervo-42-senado-pl-2720-contas-credito-pe.jpg"
-credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
+credito_imagem: "Ilustração: Quem pauta/IA"
 descricao_imagem: "Gravura: Caderneta bancária aberta e chave."
 editoria: Análise
 poder: Legislativo

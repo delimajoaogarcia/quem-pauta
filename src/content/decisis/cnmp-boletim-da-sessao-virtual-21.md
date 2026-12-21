@@ -16,7 +16,7 @@ fontes:
     url: https://cnmp.mp.br/portal/images/CALJ/Boletim_de_Sessao/Edio-n-21.-Ano-2026.-Virtual.pdf
 rascunho: false
 imagem: "/imagens/textos/qp-sede-cnmp-01.png"
-credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
+credito_imagem: "Ilustração: Quem pauta/IA"
 descricao_imagem: "Gravura: Entrada da sede do Conselho Nacional do Ministério Público."
 ---
 <!-- LACUNAS para o revisor (não aparece no site):

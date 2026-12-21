@@ -10,7 +10,7 @@ resumo: >-
   franceinfo o põe em terceiro lugar, atrás de Marine Le Pen e de Jean-Luc
   Mélenchon.
 imagem: "/imagens/textos/qp-acervo-68-david-lisnard-faz-primeiro-grand.jpg"
-credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
+credito_imagem: "Ilustração: Quem pauta/IA"
 descricao_imagem: "Gravura: Púlpito com microfones e Torre Eiffel ao fundo."
 editoria: Análise
 regiao: Europa

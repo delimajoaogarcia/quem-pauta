@@ -10,7 +10,7 @@ resumo: >-
   seguem correndo. A publicação do novo texto ainda aguardava confirmação na
   manhã de 17 de dezembro.
 imagem: "/imagens/textos/qp-acervo-09-cnj-aprova-suspensao-prazos-recu.jpg"
-credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
+credito_imagem: "Ilustração: Quem pauta/IA"
 descricao_imagem: "Gravura: Calendário de mesa e ampulheta."
 editoria: Análise
 poder: Judiciário

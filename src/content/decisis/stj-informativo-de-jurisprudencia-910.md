@@ -19,7 +19,7 @@ fontes:
     url: https://scon.stj.jus.br/SCON/GetPDFINFJ?edicao=0910
 rascunho: false
 imagem: "/imagens/textos/qp-sede-stj-01.png"
-credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
+credito_imagem: "Ilustração: Quem pauta/IA"
 descricao_imagem: "Gravura: Vista oblíqua do conjunto arquitetônico do STJ, com alas paralelas."
 ---
 <!-- LACUNAS para o revisor (não aparece no site):

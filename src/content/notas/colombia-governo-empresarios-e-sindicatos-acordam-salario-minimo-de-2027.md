@@ -9,7 +9,7 @@ resumo: >-
   primeiro acordo desde dezembro de 2022, segundo o jornal La República, e a
   CUT, uma das centrais sindicais, ficou de fora.
 imagem: "/imagens/textos/qp-acervo-64-colombia-governo-empresarios-e-s.jpg"
-credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
+credito_imagem: "Ilustração: Quem pauta/IA"
 descricao_imagem: "Gravura: Envelope de pagamento e moedas."
 editoria: Análise
 regiao: América do Sul

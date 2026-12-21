@@ -6,7 +6,7 @@ resumo: >-
   Federal sem vínculo com a causa. A mudança já constava da PEC do ajuste
   fiscal. O Código de Processo Civil ainda prevê a escolha do DF.
 imagem: "/imagens/textos/qp-acervo-10-congresso-ec-143-foro-df-acoes-c.jpg"
-credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
+credito_imagem: "Ilustração: Quem pauta/IA"
 descricao_imagem: "Gravura: Documento diante de uma fachada com colunas."
 editoria: Análise
 poder: Legislativo

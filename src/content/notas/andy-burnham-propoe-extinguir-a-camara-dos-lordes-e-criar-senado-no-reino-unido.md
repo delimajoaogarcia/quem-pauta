@@ -9,7 +9,7 @@ resumo: >-
   composição da nova casa partiria dos votos da próxima eleição geral. O governo
   ainda não apresentou o projeto ao Parlamento.
 imagem: "/imagens/textos/qp-1812-westminster.jpg"
-credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
+credito_imagem: "Ilustração: Quem pauta/IA"
 descricao_imagem: "Gravura: Palácio de Westminster e torre do relógio às margens do Tâmisa."
 editoria: Análise
 regiao: Europa

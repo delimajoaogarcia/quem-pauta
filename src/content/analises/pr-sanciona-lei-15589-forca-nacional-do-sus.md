@@ -6,7 +6,7 @@ resumo: >-
   2011. O texto exige recursos orçamentários específicos para manter e mobilizar
   as equipes, sem fixar valor.
 imagem: "/imagens/textos/qp-1812-sus.jpg"
-credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
+credito_imagem: "Ilustração: Quem pauta/IA"
 descricao_imagem: "Gravura: Ambulância com uma cruz na lateral."
 editoria: Análise
 poder: Executivo

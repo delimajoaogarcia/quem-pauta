@@ -58,7 +58,7 @@ fontes:
     url: https://www25.senado.leg.br/web/senadores/comissao-diretora
 rascunho: false
 imagem: "/imagens/textos/qp-acervo-26-hugo-motta-pauta-plp-226-emendas.jpg"
-credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
+credito_imagem: "Ilustração: Quem pauta/IA"
 descricao_imagem: "Gravura: Moedas distribuídas em pilhas."
 ---
 O Plenário da Câmara dos Deputados tem na pauta da sessão de 14 de dezembro de 2026, às 18h, o projeto de lei complementar (PLP) 226/2025. Ele muda uma regra das **emendas de bancada estadual**, as emendas ao Orçamento da União apresentadas em conjunto pelos deputados e senadores de cada estado. O projeto esteve na pauta das sessões de 8 a 11 de dezembro e não foi votado.

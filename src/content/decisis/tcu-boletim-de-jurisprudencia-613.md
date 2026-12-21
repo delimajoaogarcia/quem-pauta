@@ -16,7 +16,7 @@ fontes:
     url: https://contas.tcu.gov.br/egestao/ObterDocumentoSisdoc?codArqCatalogado=34163777
 rascunho: false
 imagem: "/imagens/textos/qp-sede-tcu-01.png"
-credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
+credito_imagem: "Ilustração: Quem pauta/IA"
 descricao_imagem: "Gravura: Fachada do Tribunal de Contas da União junto ao espelho de água."
 ---
 <!-- LACUNAS para o revisor (não aparece no site):

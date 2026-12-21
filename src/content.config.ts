@@ -26,7 +26,7 @@ const analises = defineCollection({
     resumo: z.string(),
     imagem: vazio(z.string().optional()), // gravura ou foto documental em /public/imagens; o rascunho sai sem imagem
     descricao_imagem: vazio(z.string().optional()), // texto alternativo, para leitores de tela
-    credito_imagem: vazio(z.string().optional()), // ex.: Ilustração: Quem pauta, com auxílio de IA; obrigatório quando há imagem
+    credito_imagem: vazio(z.string().optional()), // ex.: Ilustração: Quem pauta/IA; obrigatório quando há imagem
     editoria: z.string().default('Análise'),
     poder: vazio(z.enum(['Executivo', 'Legislativo', 'Judiciário']).optional()), // Poder central do texto
     data: dataHora, // dia e hora da publicação; define a ordem das listas
@@ -52,7 +52,7 @@ const notas = defineCollection({
     resumo: z.string(),
     imagem: vazio(z.string().optional()), // gravura ou foto documental em /public/imagens; o rascunho sai sem imagem
     descricao_imagem: vazio(z.string().optional()), // texto alternativo, para leitores de tela
-    credito_imagem: vazio(z.string().optional()), // ex.: Ilustração: Quem pauta, com auxílio de IA; obrigatório quando há imagem
+    credito_imagem: vazio(z.string().optional()), // ex.: Ilustração: Quem pauta/IA; obrigatório quando há imagem
     editoria: z.string().default('Análise'),
     regiao: vazio(z.enum(['América do Sul', 'América do Norte e Central', 'Europa', 'África', 'Oriente Médio', 'Ásia e Oceania', 'Multilateral']).optional()),
     data: dataHora, // dia e hora da publicação; define a ordem das listas
@@ -76,7 +76,7 @@ const decisis = defineCollection({
     resumo: z.string(),
     imagem: vazio(z.string().optional()), // gravura ou foto documental em /public/imagens; o rascunho sai sem imagem
     descricao_imagem: vazio(z.string().optional()), // texto alternativo, para leitores de tela
-    credito_imagem: vazio(z.string().optional()), // ex.: Ilustração: Quem pauta, com auxílio de IA; obrigatório quando há imagem
+    credito_imagem: vazio(z.string().optional()), // ex.: Ilustração: Quem pauta/IA; obrigatório quando há imagem
     tribunal: z.enum(['STF', 'STJ', 'TSE', 'TCU', 'CJF', 'CNJ', 'CNMP']), // tribunal ou conselho
     publicacao: vazio(z.string().optional()), // ex.: Informativo STF, Boletim de Jurisprudência
     edicao: vazio(z.coerce.string().optional()), // número da edição
@@ -95,7 +95,7 @@ const decisis = defineCollection({
     const vista = orgao === 'stf' ? 'justica' : orgao === 'stj' && Number(a.edicao) % 2 === 1 ? '02' : '01';
     return { ...a, atualizado, imagem: '/imagens/textos/qp-sede-' + orgao + '-' + vista + '.png',
       descricao_imagem: 'Gravura da sede do ' + a.tribunal + ' em Brasília.',
-      credito_imagem: 'Ilustração: Quem Pauta, com auxílio de IA' };
+      credito_imagem: 'Ilustração: Quem pauta/IA' };
   }),
 });
 
@@ -108,7 +108,7 @@ const iura = defineCollection({
     resumo: z.string(),
     imagem: vazio(z.string().optional()), // gravura ou foto documental em /public/imagens; o rascunho sai sem imagem
     descricao_imagem: vazio(z.string().optional()), // texto alternativo, para leitores de tela
-    credito_imagem: vazio(z.string().optional()), // ex.: Ilustração: Quem pauta, com auxílio de IA; obrigatório quando há imagem
+    credito_imagem: vazio(z.string().optional()), // ex.: Ilustração: Quem pauta/IA; obrigatório quando há imagem
     edicao: vazio(z.string().optional()), // ex.: DOU de 10/12/2026, Seção 1
     especies: vazio(z.array(z.string()).default([])), // espécies tratadas por extenso (Lei, Decreto...)
     data: z.coerce.date(),

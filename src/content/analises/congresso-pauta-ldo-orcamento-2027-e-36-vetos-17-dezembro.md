@@ -7,7 +7,7 @@ resumo: >-
   em uma semana, e o relatório final do Orçamento ainda não tinha sido votado na
   comissão em 14 de dezembro.
 imagem: "/imagens/textos/qp-acervo-13-congresso-pauta-ldo-orcamento-20.jpg"
-credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
+credito_imagem: "Ilustração: Quem pauta/IA"
 descricao_imagem: "Gravura: Dois volumes encadernados e campainha de mesa."
 editoria: Análise
 poder: Legislativo
