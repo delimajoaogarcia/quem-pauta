@@ -9,9 +9,9 @@ resumo: >-
   a coordenação é da ANPD; no parecer do relator, Aguinaldo Ribeiro, passa a um
   conselho de ministros presidido pela Casa Civil. Se a Câmara aprovar
   mudanças, o projeto volta ao Senado.
-imagem: ""
-credito_imagem: ""
-descricao_imagem: ""
+imagem: /imagens/textos/qp-2112-marco-ia.webp
+credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
+descricao_imagem: "Integrantes de um conselho reunidos diante de um grande microprocessador."
 editoria: Análise
 poder: Legislativo
 data: 2026-12-21T08:40

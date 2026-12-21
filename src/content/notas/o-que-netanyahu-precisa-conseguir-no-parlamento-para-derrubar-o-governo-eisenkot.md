@@ -8,9 +8,9 @@ resumo: >-
   protestem até derrubar o governo de Gadi Eisenkot, informou a Reuters. No
   parlamento de Israel, isso exige 61 dos 120 votos em favor de um governo
   alternativo. Na posse, bastaram a Eisenkot 58 votos a favor, contra 50.
-imagem: ''
-credito_imagem: ''
-descricao_imagem: ''
+imagem: /imagens/textos/qp-2112-tel-aviv.webp
+credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
+descricao_imagem: "Manifestantes e policiais frente a frente em uma via de Tel Aviv, sob um círculo amarelo dividido. Cena ilustrativa com personagens fictícios."
 editoria: Análise
 regiao: Oriente Médio
 data: '2026-12-21T09:00'

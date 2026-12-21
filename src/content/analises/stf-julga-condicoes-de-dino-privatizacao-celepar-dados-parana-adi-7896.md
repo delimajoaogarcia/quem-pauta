@@ -8,9 +8,9 @@ resumo: >-
   Celepar, estatal de tecnologia do Paraná, a regras de proteção de dados. Até a
   manhã de 21 de dezembro, quatro ministros tinham votado, com divergência
   também sobre se a ação deve ser examinada.
-imagem: ""
-credito_imagem: ""
-descricao_imagem: ""
+imagem: /imagens/textos/qp-2112-celepar.webp
+credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
+descricao_imagem: "Dois armários de servidores de dados, com um cadeado na porta do primeiro."
 editoria: Análise
 poder: Judiciário
 data: 2026-12-21T08:45

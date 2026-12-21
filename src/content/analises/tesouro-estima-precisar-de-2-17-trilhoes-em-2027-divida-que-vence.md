@@ -8,9 +8,9 @@ resumo: >-
   do governo federal em 2027. A maior parte são títulos da dívida interna que
   vencem no ano, e o estoque da dívida deve crescer entre R$ 1 trilhão e R$ 1,6
   trilhão.
-imagem: ""
-credito_imagem: ""
-descricao_imagem: ""
+imagem: /imagens/textos/qp-2112-rolagem-divida.webp
+credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
+descricao_imagem: "Duas mãos apresentam um título antigo e outro novo, em alusão à rolagem da dívida pública."
 editoria: Explica
 poder: Executivo
 data: 2026-12-21T09:40

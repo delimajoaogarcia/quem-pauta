@@ -6,9 +6,9 @@ resumo: >-
   de investimento nos Estados Unidos em 2027, um recorde, segundo a Bloomberg.
   A corretora prevê prêmio de risco maior; o Morgan Stanley vê o pico do ciclo
   perto de 2027.
-imagem: ''
-credito_imagem: ''
-descricao_imagem: ''
+imagem: /imagens/textos/qp-2112-credito-ia.webp
+credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
+descricao_imagem: "Centro de dados em construção, com guindaste, sistemas de resfriamento e torre de transmissão."
 editoria: Explica
 regiao: América do Norte e Central
 data: '2026-12-21T09:00'

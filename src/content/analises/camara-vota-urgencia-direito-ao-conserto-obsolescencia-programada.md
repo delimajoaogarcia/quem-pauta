@@ -9,9 +9,9 @@ resumo: >-
   só leva o texto direto ao Plenário. As obrigações para fabricantes só
   valerão se o projeto, que veio do Senado, virar lei, 180 dias depois da
   publicação.
-imagem: ""
-credito_imagem: ""
-descricao_imagem: ""
+imagem: /imagens/textos/qp-2112-direito-reparo.webp
+credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
+descricao_imagem: "Ventilador com a grade removida e uma chave de fenda ao lado."
 editoria: Análise
 poder: Legislativo
 data: 2026-12-21T08:45

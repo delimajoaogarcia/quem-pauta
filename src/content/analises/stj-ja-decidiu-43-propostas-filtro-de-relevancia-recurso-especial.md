@@ -8,9 +8,9 @@ resumo: >-
   relevância, em vigor desde 3 de setembro. O filtro exige que quem recorre ao
   tribunal mostre que a questão importa para além do próprio processo; a
   Constituição presume a relevância em cinco tipos de caso.
-imagem: ""
-credito_imagem: ""
-descricao_imagem: ""
+imagem: /imagens/textos/qp-2112-relevancia-stj.webp
+credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
+descricao_imagem: "Lupa sobre uma pilha de processos encadernados."
 editoria: Explica
 poder: Judiciário
 data: 2026-12-21T08:50

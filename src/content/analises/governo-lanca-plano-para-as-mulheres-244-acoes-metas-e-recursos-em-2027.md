@@ -8,9 +8,9 @@ resumo: >-
   Políticas para as Mulheres, com 244 ações para 2027 a 2030. Metas,
   indicadores, prazos e recursos serão definidos em outro documento, o Plano de
   Ações da União, a partir de 2027.
-imagem: ""
-credito_imagem: ""
-descricao_imagem: ""
+imagem: /imagens/textos/qp-2112-plano-mulheres.webp
+credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
+descricao_imagem: "Três mulheres em uma conferência pública, uma delas falando ao microfone. Cena com personagens fictícias."
 editoria: Explica
 poder: Executivo
 data: 2026-12-21T09:50

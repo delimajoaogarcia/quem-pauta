@@ -9,9 +9,9 @@ resumo: >-
   janeiro. A comissão tem uma lista fechada de atribuições e não vota medidas
   provisórias nem vetos. O prazo das medidas provisórias fica suspenso no
   recesso, mas elas continuam valendo.
-imagem: ""
-credito_imagem: ""
-descricao_imagem: ""
+imagem: /imagens/textos/qp-2112-comissao-representativa.webp
+credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
+descricao_imagem: "Poucos parlamentares reunidos entre fileiras de bancadas vazias durante o recesso."
 editoria: Explica
 poder: Legislativo
 data: 2026-12-21T08:50

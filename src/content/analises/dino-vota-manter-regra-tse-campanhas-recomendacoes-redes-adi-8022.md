@@ -8,9 +8,9 @@ resumo: >-
   perfis de campanha das recomendações automáticas das redes sociais. O
   julgamento virtual começou em 18 de dezembro e vai até 5 de fevereiro; até a
   manhã de 21 de dezembro, só o relator tinha votado.
-imagem: ""
-credito_imagem: ""
-descricao_imagem: ""
+imagem: /imagens/textos/qp-2112-propaganda-eleitoral.webp
+credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
+descricao_imagem: "Um megafone sai da tela de um celular e se conecta a três perfis de usuários."
 editoria: Análise
 poder: Judiciário
 data: 2026-12-21T08:40

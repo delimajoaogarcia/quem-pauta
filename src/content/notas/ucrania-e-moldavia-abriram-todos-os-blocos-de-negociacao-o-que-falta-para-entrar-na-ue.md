@@ -7,9 +7,9 @@ resumo: >-
   A União Europeia abriu em 18 de dezembro, com a Ucrânia e com a Moldávia, os
   dois últimos blocos da negociação de adesão. Falta fechar cada capítulo, com
   o aval de todos os 27 países, e ratificar um tratado em cada um deles.
-imagem: ''
-credito_imagem: ''
-descricao_imagem: ''
+imagem: /imagens/textos/qp-2112-adesao-ue.webp
+credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
+descricao_imagem: "Feixe de trigo diante de uma cancela parcialmente aberta com as estrelas da União Europeia."
 editoria: Explica
 regiao: Multilateral
 data: '2026-12-21T09:00'
