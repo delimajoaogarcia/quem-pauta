@@ -23,13 +23,27 @@ async function salvar(pixels, width, height, channels, arquivo, mini) {
       return borda(data,info.width,info.height);
     }
     let cor=await medir(bytes);
-    if (desvio(cor)>2) {
+    if (!cor) {
+      console.warn('Sem amostra clara suficiente na variante:',arquivo);
+    } else if (desvio(cor)>2) {
       const {data,info}=await base.clone().raw().toBuffer({resolveWithObject:true});
       const limpo=normalizar(data,borda(data,info.width,info.height));
-      bytes=await sharp(Buffer.from(limpo.buffer),{raw:info}).webp({lossless:true,effort:3}).toBuffer();
-      cor=await medir(bytes);
-      if (desvio(cor)>2) throw new Error(arquivo+' fora do papel: '+cor);
+      const limpa=sharp(Buffer.from(limpo.buffer),{raw:info});
+      for (const opcoes of [
+        {quality:mini ? 80 : 85,smartSubsample:true},
+        {quality:mini ? 85 : 90,smartSubsample:true},
+        {lossless:true,effort:3}
+      ]) {
+        bytes=await limpa.clone().webp(opcoes).toBuffer();
+        cor=await medir(bytes);
+        if (cor && desvio(cor)<=2) break;
+      }
+      if (!cor || desvio(cor)>2) throw new Error(arquivo+' fora do papel: '+cor);
     }
+  }
+  if (!noite && arquivo.endsWith('-qp-brb-banco-central.png.webp')) {
+    console.log(arquivo,bytes.length,'bytes');
+    if (bytes.length>(mini ? 25000 : 150000)) throw new Error('Peso excessivo em '+arquivo);
   }
   await writeFile(pasta+arquivo, bytes);
   const tipo = arquivo.split('qp-')[0];

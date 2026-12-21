@@ -15,6 +15,10 @@ for (const nome of await readdir(dir)) {
   if (channels!==3 && channels!==4) throw new Error('Canais inesperados em '+nome);
   const rgb=channels===3 ? data : await sharp(arquivo).removeAlpha().toColourspace('srgb').raw().toBuffer();
   const fundo=borda(rgb,width,height);
+  if (!fundo) {
+    console.warn('Sem amostra clara suficiente, original mantido:',nome);
+    continue;
+  }
   total++;
   if (desvio(fundo)<=2) continue;
   const limpo=normalizar(rgb,fundo);
@@ -27,9 +31,27 @@ for (const nome of await readdir(dir)) {
   const bytes=await (nome.endsWith('.png') ? img.png() : nome.endsWith('.jpg')
     ? img.jpeg({quality:97,chromaSubsampling:'4:4:4'}) : img.webp({lossless:true})).toBuffer();
   const final=borda(await sharp(bytes).removeAlpha().raw().toBuffer(),width,height);
-  if (desvio(final)>2) throw new Error(nome+' fora do papel: '+final);
+  if (!final || desvio(final)>2) throw new Error(nome+' fora do papel: '+final);
   await writeFile(arquivo,bytes);
   corrigidos++;
   console.log(nome,fundo,'→',final);
 }
 console.log('Originais claros verificados:',total,'corrigidos:',corrigidos);
+
+// Contraprova independente da borda, na cópia realmente servida ao leitor.
+// Região livre de edifícios e do disco solar na gravura do BRB de 19/12.
+const brb='qp-brb-banco-central.png';
+if (!protegidas.has(brb) && (await readdir(dir)).includes(brb)) {
+  const {data,info:{width,height}}=await sharp(dir+brb).removeAlpha().toColourspace('srgb')
+    .raw().toBuffer({resolveWithObject:true});
+  let pontos=0, conformes=0;
+  for (let y=Math.floor(height*.05);y<height*.15;y++) {
+    for (let x=Math.floor(width*.56);x<width*.65;x++) {
+      const i=3*(y*width+x);
+      pontos++;
+      if (desvio([data[i],data[i+1],data[i+2]])<=2) conformes++;
+    }
+  }
+  console.log('BRB: pixels no papel na amostra do céu',conformes,pontos);
+  if (!pontos || conformes/pontos<0.60) throw new Error('BRB: menos de 60% do céu amostrado no papel');
+}
