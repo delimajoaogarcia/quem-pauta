@@ -8,9 +8,10 @@ async function salvar(pixels, width, height, channels, arquivo, mini) {
   const base = sharp(pixels, {raw:{width,height,channels}})
     .resize({width:mini ? 336 : 720, withoutEnlargement:true});
   // Manter o traço mesmo quando o teto de peso não for atingível.
+  const noite = channels === 4;
   let bytes;
-  for (const quality of mini ? [80,78,75] : [85]) {
-    bytes = await base.clone().webp({quality, alphaQuality:mini ? quality : 90, effort:4}).toBuffer();
+  for (const quality of mini ? [80,78,75] : noite ? [80] : [85]) {
+    bytes = await base.clone().webp({quality, alphaQuality:noite ? 55 : 90, effort:4}).toBuffer();
     if (!mini || bytes.length <= 25000) break;
   }
   await writeFile(pasta+arquivo, bytes);
@@ -27,18 +28,21 @@ function tinta(data, mode, width, cx, cy, radius) {
   const rgba = new Uint8ClampedArray(data.length / 3 * 4);
   for (let i=0, j=0; i<data.length; i+=3, j+=4) {
     const r=data[i], g=data[i+1], b=data[i+2];
-    const ink=clamp((223-(0.3*r+0.6*g+0.1*b))/202);
+    const yellow=r>=g ? clamp((g-b-28)/112) : 0;
+    const ink=clamp((223-20*yellow-(0.3*r+0.6*g+0.1*b))/202);
+    // A densidade das hachuras continua visível nas áreas de petróleo.
     const teal=clamp((Math.min(g,b)-r-7)/52);
-    const alpha=Math.max(ink,teal*0.89);
-    const disk=mode==='artigo'
-      ? (r>=g ? 0.58*clamp((g-b-28)/112) : 0)
-      : mode==='destaque' && r>=g && g-b>8
-      ? 0.48*clamp((g-b-8)/127)*clamp(0.70*radius+0.5-Math.hypot(i/3%width-cx,Math.floor(i/3/width)-cy)) : 0;
+    const alpha=Math.max(ink,teal*0.42);
+    // O amarelo já vem misturado ao papel. Recuperar a cobertura antes
+    // de aplicar a cor da marca, sem escurecer o centro do círculo.
+    const disk=mode==='artigo' ? yellow
+      : mode==='destaque' && yellow
+      ? 0.90*yellow*clamp(0.70*radius+0.5-Math.hypot(i/3%width-cx,Math.floor(i/3/width)-cy)) : 0;
     const back=disk*(1-alpha), total=alpha+back;
     if (!total) continue;
-    rgba[j]=((236-167*teal)*alpha+255*back)/total;
-    rgba[j+1]=((231-28*teal)*alpha+216*back)/total;
-    rgba[j+2]=((214-20*teal)*alpha+74*back)/total;
+    rgba[j]=((239-179*teal)*alpha+255*back)/total;
+    rgba[j+1]=((233-35*teal)*alpha+216*back)/total;
+    rgba[j+2]=((220-28*teal)*alpha+74*back)/total;
     rgba[j+3]=255*total;
   }
   return Buffer.from(rgba.buffer);
