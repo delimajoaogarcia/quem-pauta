@@ -9,6 +9,7 @@ resumo: >-
   recesso, mas elas continuam valendo.
 imagem: /imagens/textos/qp-2112-comissao-representativa.webp
 credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
+descricao_imagem: "Poucos parlamentares reunidos entre fileiras de bancadas vazias durante o recesso."
 editoria: Explica
 poder: Legislativo
 data: 2026-12-21T08:50
