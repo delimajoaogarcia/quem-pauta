@@ -126,6 +126,11 @@ const frases = [
   ['O MP ouviu o PL.', '', 'ministerio-publico medida-provisoria projeto-de-lei'],
   ['<!-- STF e MONUSCO --> [leia](https://example.org/BCE) e bce', '', 'monusco banco-central-europeu supremo-tribunal-federal'],
   ['A taxa de juros e o tema do encontro', '', 'taxa tema'],
+  ['O estoque da dívida cresceu com a rolagem.', 'estoque rolagem-da-divida', 'fluxo'],
+  ['O déficit é um fluxo que aumenta a dívida.', 'fluxo', 'estoque'],
+  ['O estoque de medicamentos e o fluxo de caixa da empresa.', '', 'estoque fluxo'],
+  ['O fluxo de caixa comporta a dívida.', '', 'fluxo'],
+  ['A rolagem da página ficou lenta.', '', 'rolagem-da-divida'],
   ['A Comissão de Constituição e Justiça e de Cidadania', 'comissao-de-constituicao-e-justica', 'cidadania'],
 ];
 for (const [s, sim, nao] of frases) verificar(s, [...verbetesNoTexto(s, lista, 'analises').keys()], sim, nao);

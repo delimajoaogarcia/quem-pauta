@@ -40,6 +40,7 @@ const variantes: Record<string, string[]> = {
   'tribunal-constitucional-coreia-do-sul': ['Tribunal Constitucional'],
   'concertacao-salarial-colombia': ['Comissão Permanente de Concertação de Políticas Salariais e Trabalhistas'],
   'taxa-selic': ['Selic'],
+  'rolagem-da-divida': ['rolagem', 'rolagem da dívida pública', 'refinanciamento da dívida', 'refinanciamento da dívida pública'],
   'destaque-stf': ['destaque no STF'],
   'advocacia-geral-da-uniao': ['advogado-geral da União', 'advogada-geral da União'],
   'relator': ['relatora'],
@@ -227,6 +228,14 @@ function sentido(id: string, termo: string, antes: string, depois: string, texto
       return /popular|eleitor|urna|plebiscito|população/iu.test(frase) ? id : undefined;
     case 'tema':
       return !notas && /^\s+(?:n[º°.]?\s*)?\d/u.test(depois) ? id : undefined;
+    // Estoque, fluxo e rolagem só no sentido das contas públicas, não no de mercadorias, caixa ou capitais.
+    case 'rolagem-da-divida':
+      return !notas && /dívida|títulos? públicos?/iu.test(texto) ? id : undefined;
+    case 'estoque':
+      return !notas && /dívida/iu.test(frase) ? id : undefined;
+    case 'fluxo':
+      if (/^\s+(?:de (?:caixa|capita(?:l|is)|pessoas|dados|processos|trabalho|veículos)|migratóri|cambia|comercia)/iu.test(depois)) return;
+      return !notas && /dívida|déficit|superávit|contas públicas|resultado (?:primário|nominal)/iu.test(frase) ? id : undefined;
     case 'taxa':
       return !notas && /tribut|poder de polícia|serviço público|fiscalização/iu.test(frase) && !/^\s+de (?:juros|câmbio|inflação)/iu.test(depois) ? id : undefined;
     case 'federacao':
