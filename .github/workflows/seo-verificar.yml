@@ -68,7 +68,11 @@ jobs:
           grep -q '/autor/joao-pedro-carvalho-garcia-de-lima/' mapa.xml
           # Endereço sem barra: redirecionamento definitivo; feeds servidos como estão
           test "$(curl -sS -o /dev/null -w '%{http_code}' "$site/glossario/ministerio")" = 301
-          test "$(curl -sS -o /dev/null -w '%{http_code}' "$site/avulsos/rss.xml")" = 200
+          for feed in rss.xml avulsos/rss.xml notas-verbais/rss.xml iura-novit-curia/rss.xml stare-decisis/rss.xml obiter-dictum/rss.xml; do
+            codigo="$(curl -sS -o /dev/null -w '%{http_code}' "$site/$feed")"
+            echo "$feed $codigo"
+            test "$codigo" = 200
+          done
           if grep -Eq '/(busca|vista)/</loc>|/tribunal/tse/</loc>' mapa.xml; then exit 1; fi
           curl -fsS "$site/glossario/ministerio/" -o pagina.html
           grep -q 'rel="canonical" href="https://quempauta.com.br/glossario/ministerio/"' pagina.html
