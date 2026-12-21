@@ -108,6 +108,10 @@ content:
           - name: url
             label: Link
             type: string
+      - name: principal
+        label: Destaque da coluna na capa (só no dia da publicação)
+        type: boolean
+        default: false
       - name: rascunho
         label: Rascunho (não aparece no site)
         type: boolean
@@ -202,6 +206,10 @@ content:
           - name: url
             label: Link
             type: string
+      - name: principal
+        label: Destaque da coluna na capa (só no dia da publicação)
+        type: boolean
+        default: false
       - name: rascunho
         label: Rascunho (não aparece no site)
         type: boolean

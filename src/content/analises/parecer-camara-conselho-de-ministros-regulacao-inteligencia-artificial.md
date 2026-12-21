@@ -55,6 +55,7 @@ fontes:
       Câmara dos Deputados, Constituição Federal, texto atualizado (arts. 57, 65
       e 66)
     url: https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html
+principal: true
 rascunho: false
 ---
 O Plenário da Câmara dos Deputados tem na pauta desta segunda-feira, 21 de dezembro de 2026, às 10h, a discussão do Projeto de Lei 2.338/2023, que cria regras para o desenvolvimento e o uso da inteligência artificial (IA) no Brasil. O texto veio do Senado. O relator na Câmara propõe um [substitutivo](https://quempauta.com.br/glossario/substitutivo/) que muda quem comanda a regulação: sai a coordenação por uma agência e entra um conselho de ministros.

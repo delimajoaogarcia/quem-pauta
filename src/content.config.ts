@@ -33,6 +33,7 @@ const analises = defineCollection({
     atualizado: vazio(z.coerce.date().optional()),
     nota: vazio(z.string().optional()), // nota de atualização visível ao leitor: o que mudou e quando
     fontes: vazio(z.array(z.object({ nome: z.string(), url: vazio(z.string().url().optional()) })).default([])),
+    principal: z.boolean().default(false), // destaque da coluna na capa, só no dia em que foi publicado
     rascunho: z.boolean().default(false),
   // O painel preenche "Atualizado em" com a data do dia: só vale se for depois da publicação
   }).transform((a) => ({
@@ -58,6 +59,7 @@ const notas = defineCollection({
     data: dataHora, // dia e hora da publicação; define a ordem das listas
     atualizado: vazio(z.coerce.date().optional()),
     fontes: vazio(z.array(z.object({ nome: z.string(), url: vazio(z.string().url().optional()) })).default([])),
+    principal: z.boolean().default(false), // destaque da seção na capa, só no dia em que foi publicado
     rascunho: z.boolean().default(false),
   }).transform((a) => ({
     ...a,

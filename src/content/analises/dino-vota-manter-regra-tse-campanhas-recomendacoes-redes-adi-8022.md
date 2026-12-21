@@ -35,6 +35,7 @@ fontes:
       Planalto, Lei nº 9.504, de 30 de setembro de 1997 (Lei das Eleições, arts.
       57-A a 57-C)
     url: https://www.planalto.gov.br/ccivil_03/leis/l9504.htm
+principal: true
 rascunho: false
 ---
 O Supremo Tribunal Federal (STF) começou a julgar em 18 de dezembro de 2026 se o Tribunal Superior Eleitoral (TSE) podia obrigar as redes sociais a tirar os perfis de campanha dos seus sistemas de recomendação. O relator, ministro Flávio Dino, votou por manter a regra. O julgamento ocorre no [plenário virtual](https://quempauta.com.br/glossario/plenario-virtual/), em que os ministros depositam os votos por escrito dentro de um prazo, e está previsto para terminar em 5 de fevereiro de 2027. Até a manhã de 21 de dezembro de 2026, só o voto do relator estava registrado.
