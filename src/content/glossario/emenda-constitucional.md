@@ -22,14 +22,14 @@ rascunho: false
 
 **Qual é a diferença entre PEC e emenda constitucional?** A [PEC](/glossario/proposta-de-emenda-a-constituicao/) é a proposta, enquanto ainda está em votação. Aprovada e promulgada, ela vira emenda, recebe um número e passa a fazer parte da Constituição.
 
-**Quem pode propor?** O presidente da República, um terço dos deputados ou dos senadores, ou mais da metade das assembleias legislativas dos estados (art. 60 da Constituição).
+**Quem pode propor uma emenda?** Podem propor o presidente da República, um terço dos deputados ou dos senadores, ou mais da metade das assembleias legislativas dos estados (art. 60 da Constituição).
 
-**Como é aprovada?** Em dois turnos na Câmara e dois no Senado, sempre com três quintos dos votos: 308 deputados e 49 senadores.
+**Como é aprovada?** A emenda é aprovada em dois turnos na Câmara e dois no Senado, sempre com três quintos dos votos: 308 deputados e 49 senadores.
 
-**Quem promulga?** As Mesas da Câmara e do Senado, em conjunto. O presidente da República não sanciona nem veta emendas (art. 60, § 3º).
+**Quem promulga?** As Mesas da Câmara e do Senado promulgam a emenda, em conjunto. O presidente da República não sanciona nem veta emendas (art. 60, § 3º).
 
-**O que uma emenda não pode fazer?** Abolir as [cláusulas pétreas](/glossario/clausula-petrea/): a forma federativa de Estado, o voto direto, secreto, universal e periódico, a separação dos Poderes e os direitos e garantias individuais. A Constituição também não pode ser emendada durante intervenção federal, estado de defesa ou estado de sítio. Uma proposta rejeitada só pode voltar na sessão legislativa seguinte.
+**O que uma emenda não pode fazer?** Uma emenda não pode abolir as [cláusulas pétreas](/glossario/clausula-petrea/): a forma federativa de Estado, o voto direto, secreto, universal e periódico, a separação dos Poderes e os direitos e garantias individuais. A Constituição também não pode ser emendada durante intervenção federal, estado de defesa ou estado de sítio. Uma proposta rejeitada só pode voltar na sessão legislativa seguinte.
 
 **Um exemplo.** A Emenda Constitucional 143, do ajuste fiscal, passou pelo Senado em 10 de dezembro de 2026 e pela Câmara no dia 11, quando foi promulgada. Entre outros pontos, ela [mudou o lugar onde se pode processar a União](/avulsos/congresso-ec-143-foro-df-acoes-contra-uniao/).
 
-**Quais tratados têm status de emenda?** Os de direitos humanos aprovados com o mesmo rito, em dois turnos e por três quintos em cada Casa (art. 5º, § 3º). A lista do Planalto, consultada em 21 de dezembro de 2026, tem três: a Convenção sobre os Direitos das Pessoas com Deficiência, com seu Protocolo Facultativo, o Tratado de Marraqueche, que facilita o acesso de pessoas cegas a livros, e a Convenção Interamericana contra o Racismo.
+**Quais tratados têm status de emenda?** Têm status de emenda os tratados de direitos humanos aprovados com o mesmo rito, em dois turnos e por três quintos em cada Casa (art. 5º, § 3º). A lista do Planalto, consultada em 21 de dezembro de 2026, tem três: a Convenção sobre os Direitos das Pessoas com Deficiência, com seu Protocolo Facultativo, o Tratado de Marraqueche, que facilita o acesso de pessoas cegas a livros, e a Convenção Interamericana contra o Racismo.

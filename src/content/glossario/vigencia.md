@@ -18,16 +18,16 @@ atualizado: 2026-12-21
 rascunho: false
 ---
 
-**O que quer dizer "vigente"?** Que está valendo agora. Lei vigente é a que já pode ser exigida e ainda não foi revogada. O mesmo vale fora das leis: o [salário mínimo](/glossario/salario-minimo/) vigente é o que está em vigor hoje, e o período vigente de um contrato vai da data de início à data de término.
+**O que quer dizer "vigente"?** Vigente é o que está valendo agora. Lei vigente é a que já pode ser exigida e ainda não foi revogada. O mesmo vale fora das leis: o [salário mínimo](/glossario/salario-minimo/) vigente é o que está em vigor hoje, e o período vigente de um contrato vai da data de início à data de término.
 
-**Quando uma lei entra em vigor?** Na data que ela mesma indicar. Leis de pequena repercussão costumam valer desde a publicação. Se o texto não disser nada, a lei passa a valer no país 45 dias depois de publicada (art. 1º da Lei de Introdução às Normas do Direito Brasileiro).
+**Quando uma lei entra em vigor?** A lei entra em vigor na data que ela mesma indicar. Leis de pequena repercussão costumam valer desde a publicação. Se o texto não disser nada, a lei passa a valer no país 45 dias depois de publicada (art. 1º da Lei de Introdução às Normas do Direito Brasileiro).
 
-**O que é vacatio legis?** É o intervalo entre a publicação e a entrada em vigor, que dá tempo para as pessoas conhecerem a regra. A contagem inclui o dia da publicação e o último dia do prazo, e a lei passa a valer no dia seguinte (art. 8º da Lei Complementar 95/1998).
+**O que é vacatio legis?** *Vacatio legis* é o intervalo entre a publicação da lei e a entrada em vigor, que dá tempo para as pessoas conhecerem a regra. A contagem inclui o dia da publicação e o último dia do prazo, e a lei passa a valer no dia seguinte (art. 8º da Lei Complementar 95/1998).
 
 **Um exemplo.** A Lei 15.484, que regulamentou o filtro de relevância do STJ, saiu em 4 de agosto de 2026 e previa 30 dias de espera. O prazo terminou em 2 de setembro, e a lei [entrou em vigor em 3 de setembro](/avulsos/stj-ja-decidiu-43-propostas-filtro-de-relevancia-recurso-especial/).
 
-**Vigência é o mesmo que eficácia?** Não. Uma norma pode estar em vigor e ainda não produzir todos os efeitos, porque depende de [regulamentação](/glossario/regulamentacao/).
+**Vigência é o mesmo que eficácia?** Não: uma norma pode estar em vigor e ainda não produzir todos os efeitos, porque depende de [regulamentação](/glossario/regulamentacao/).
 
-**Quando a vigência termina?** Quando outra lei a [revoga](/glossario/revogacao/) ou modifica, ou no prazo que a própria lei fixou, se for temporária. A lei revogada não volta a valer só porque a que a revogou deixou de existir, salvo se houver previsão expressa.
+**Quando a vigência termina?** A vigência termina quando outra lei a [revoga](/glossario/revogacao/) ou modifica, ou no prazo que a própria lei fixou, se for temporária. A lei revogada não volta a valer só porque a que a revogou deixou de existir, salvo se houver previsão expressa.
 
-**A lei nova vale para o que já aconteceu?** Ela tem efeito imediato, mas respeita o ato jurídico perfeito, o direito adquirido e a coisa julgada (art. 6º da Lei de Introdução).
+**A lei nova vale para o que já aconteceu?** A lei nova tem efeito imediato, mas respeita o ato jurídico perfeito, o direito adquirido e a coisa julgada (art. 6º da Lei de Introdução).

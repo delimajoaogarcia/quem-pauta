@@ -29,9 +29,9 @@ rascunho: false
 
 **Quem recebe primeiro?** Têm preferência os créditos alimentares, que vêm de salários, aposentadorias, pensões e indenizações por morte ou invalidez. Entre eles, passam à frente os de quem tem 60 anos ou mais, doença grave ou deficiência, até o triplo do limite da requisição de pequeno valor. O que exceder esse teto volta à ordem normal. Dentro de cada grupo, vale a ordem de apresentação.
 
-**Qual é a diferença entre precatório e RPV?** O valor. A requisição de pequeno valor (RPV) paga dívidas menores, fora da fila dos precatórios. Contra a União, o limite é de 60 salários mínimos. Estados e municípios fixam o seu em lei, que não pode ser menor que o maior benefício do INSS. Sem essa lei, valem 40 salários mínimos para os estados e 30 para os municípios. O prazo do Código de Processo Civil para o pagamento é de dois meses.
+**Qual é a diferença entre precatório e RPV?** A diferença é o valor da dívida: a requisição de pequeno valor (RPV) paga as menores, fora da fila dos precatórios. Contra a União, o limite é de 60 salários mínimos. Estados e municípios fixam o seu em lei, que não pode ser menor que o maior benefício do INSS. Sem essa lei, valem 40 salários mínimos para os estados e 30 para os municípios. O prazo do Código de Processo Civil para o pagamento é de dois meses.
 
-**O que mudou com a Emenda Constitucional 136/2025?** Ela antecipou a data de apresentação, que era 2 de abril. Também limitou o que estados, Distrito Federal e municípios pagam por ano: de 1% a 5% da [receita corrente líquida](/glossario/receita-corrente-liquida/), conforme o tamanho da dívida em atraso. Quem quiser pode pagar mais, se reservar verba para isso. A Ordem dos Advogados do Brasil contesta a emenda no STF, na ADI 7.873, que em 21 de dezembro de 2026 ainda aguardava julgamento.
+**O que mudou com a Emenda Constitucional 136/2025?** A Emenda 136 antecipou de 2 de abril para 1º de fevereiro a data de apresentação. Também limitou o que estados, Distrito Federal e municípios pagam por ano: de 1% a 5% da [receita corrente líquida](/glossario/receita-corrente-liquida/), conforme o tamanho da dívida em atraso. Quem quiser pode pagar mais, se reservar verba para isso. A Ordem dos Advogados do Brasil contesta a emenda no STF, na ADI 7.873, que em 21 de dezembro de 2026 ainda aguardava julgamento.
 
 **E com a Emenda Constitucional 143/2026?** Promulgada em 11 de dezembro de 2026, ela criou duas etapas que podem adiar o pagamento:
 
@@ -40,4 +40,4 @@ rascunho: false
 
 Os critérios da revisão dependem de ato do Executivo, baseado em diretrizes do CNJ. Também cabe ao Executivo definir o que é "valor elevado". A composição da câmara depende de lei. Veja [como a proposta foi votada e quem a contestou](/avulsos/pec-ajuste-fiscal-alcolumbre-motta-precatorios-oab/).
 
-**Como consultar um precatório?** No site do tribunal que o expediu. O CNJ obriga os tribunais a publicar a lista em ordem cronológica, com número, valor e posição de cada precatório, sem o nome do credor.
+**Como consultar um precatório?** A consulta é feita no site do tribunal que expediu o precatório. O CNJ obriga os tribunais a publicar a lista em ordem cronológica, com número, valor e posição de cada precatório, sem o nome do credor.

@@ -7,6 +7,7 @@ relacionados:
   - "Lei de Diretrizes Orçamentárias"
   - "Comissão Mista de Orçamento"
   - "Emenda parlamentar"
+  - "Precatório"
 fontes:
   - nome: "Constituição Federal de 1988"
     url: "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"

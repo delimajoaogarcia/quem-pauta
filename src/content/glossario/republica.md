@@ -22,11 +22,11 @@ rascunho: false
 
 **Qual é a diferença entre república e monarquia?** Na república, quem chefia o Estado ocupa o cargo por tempo determinado. Na [monarquia](/glossario/monarquia/), o cargo costuma ser vitalício e passar por herança. No Brasil, o mandato do presidente é de quatro anos (art. 82 da Constituição).
 
-**República é o mesmo que presidencialismo?** Não. República é a [forma de governo](/glossario/forma-de-governo/), que trata de como se chega à chefia do Estado e por quanto tempo. [Presidencialismo](/glossario/presidencialismo/) é o [sistema de governo](/glossario/sistema-de-governo/), que trata da relação entre o Executivo e o Legislativo.
+**República é o mesmo que presidencialismo?** Não: república é a [forma de governo](/glossario/forma-de-governo/), que trata de como se chega à chefia do Estado e por quanto tempo. [Presidencialismo](/glossario/presidencialismo/) é o [sistema de governo](/glossario/sistema-de-governo/), que trata da relação entre o Executivo e o Legislativo.
 
-**O que quer dizer República Federativa do Brasil?** É o nome oficial do país. "Federativa" indica que ele é uma [federação](/glossario/federacao/), formada pela união indissolúvel dos estados, dos municípios e do Distrito Federal (art. 1º).
+**O que quer dizer República Federativa do Brasil?** República Federativa do Brasil é o nome oficial do país. "Federativa" indica que ele é uma [federação](/glossario/federacao/), formada pela união indissolúvel dos estados, dos municípios e do Distrito Federal (art. 1º).
 
-**Desde quando o Brasil é uma república?** Desde 15 de novembro de 1889, quando o Decreto 1 a proclamou "provisoriamente". Em 21 de abril de 1993, um [plebiscito](/glossario/plebiscito/) confirmou a escolha: a república teve 43,9 milhões de votos, e a monarquia, 6,8 milhões.
+**Desde quando o Brasil é uma república?** O Brasil é uma república desde 15 de novembro de 1889, quando o Decreto 1 a proclamou "provisoriamente". Em 21 de abril de 1993, um [plebiscito](/glossario/plebiscito/) confirmou a escolha: a república teve 43,9 milhões de votos, e a monarquia, 6,8 milhões.
 
 **O que se espera de quem governa numa república?** Que use o poder no interesse público, deixe o cargo no fim do mandato e responda pelo que fez. Por isso a Constituição prevê os crimes de responsabilidade do presidente (art. 85), que podem levar ao [impeachment](/glossario/impeachment/).
 
