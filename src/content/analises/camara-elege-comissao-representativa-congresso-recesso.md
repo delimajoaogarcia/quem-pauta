@@ -46,13 +46,13 @@ fontes:
     url: https://www2.camara.leg.br/legin/fed/rescad/1989/resolucaodacamaradosdeputados-17-21-setembro-1989-320110-normaatualizada-pl.html
 rascunho: true
 ---
-A primeira votação da pauta do Plenário da Câmara dos Deputados nesta segunda-feira, 21 de dezembro de 2026, às 10h, é a eleição dos deputados que vão integrar a Comissão Representativa do Congresso Nacional. É o grupo de deputados e senadores que responde pelo Legislativo durante o [recesso parlamentar](https://quempauta.com.br/glossario/recesso-parlamentar/). O mandato vai de 23 de dezembro de 2026 a 31 de janeiro de 2027. A comissão não substitui os plenários: o que ela pode decidir está numa lista fixada pelo Regimento Comum do Congresso.
+A Câmara dos Deputados incluiu na pauta do Plenário desta segunda-feira, 21 de dezembro de 2026, às 10h, a eleição dos deputados que vão integrar a Comissão Representativa do Congresso Nacional. É o grupo de deputados e senadores que responde pelo Legislativo durante o [recesso parlamentar](https://quempauta.com.br/glossario/recesso-parlamentar/). O mandato vai de 23 de dezembro de 2026 a 31 de janeiro de 2027. A comissão não substitui os plenários: o que ela pode decidir está numa lista fixada pelo Regimento Comum do Congresso.
 
 ## Quem pautou
 
-**A Mesa da Câmara.** A [Mesa Diretora](https://quempauta.com.br/glossario/mesa-diretora/), presidida pelo deputado Hugo Motta (Republicanos-PB), apresentou em 17 de dezembro a proposta de eleição, com os nomes indicados pelos partidos. Pelo Regimento Interno, cabe à Mesa conduzir a escolha, e a composição deve reproduzir, quando possível, o peso de cada partido e bloco na Casa. A eleição abre a [Ordem do Dia](https://quempauta.com.br/glossario/ordem-do-dia/) de 21 de dezembro.
+**A Mesa da Câmara.** A [Mesa Diretora](https://quempauta.com.br/glossario/mesa-diretora/), presidida pelo deputado Hugo Motta (Republicanos-PB), apresentou em 17 de dezembro a proposta de eleição, com os nomes indicados pelos partidos. Pelo Regimento Interno, cabe à Mesa conduzir a escolha, e a composição deve reproduzir, quando possível, o peso de cada partido e bloco na Casa. A eleição está na [Ordem do Dia](https://quempauta.com.br/glossario/ordem-do-dia/) de 21 de dezembro.
 
-**A lista.** A proposta traz 17 titulares. O Partido Liberal (PL) e a Federação PT-PCdoB-PV têm três nomes cada um, e o União Brasil, dois. PP, MDB, PSD, Republicanos, Podemos, Federação PSDB-Cidadania, PDT, PSB e Federação PSOL-Rede têm um cada. Há 16 suplentes e uma vaga de suplente em aberto. A resolução que rege a comissão fala em 16 deputados; na lista da Mesa, a vaga da Federação PSOL-Rede aparece em bloco separado.
+**A lista.** A resolução que rege a comissão fala em 16 deputados. A proposta da Mesa traz 17 nomes na coluna de titulares: 16 num bloco de partidos e um em bloco separado, da Federação PSOL-Rede.
 
 **De onde vem a regra.** A Constituição manda que a comissão seja eleita pelas duas Casas na última sessão ordinária do período legislativo. A Resolução nº 3, de 1990, do Congresso, que integra o Regimento Comum, fixa a composição em sete senadores e 16 deputados, com igual número de suplentes. O Senado, presidido pelo senador Davi Alcolumbre (União-AP), elege os seus.
 
@@ -74,15 +74,13 @@ Ter a comissão eleita não significa que ela vá se reunir. A página do Congre
 
 A lista da resolução não inclui a votação de [medidas provisórias](https://quempauta.com.br/glossario/medida-provisoria/), de vetos presidenciais nem de propostas de emenda à Constituição. Um exemplo: a derrubada de um [veto](https://quempauta.com.br/glossario/veto/) exige sessão conjunta de deputados e senadores, o que a comissão não pode fazer.
 
-Para matérias assim, a saída durante o recesso é a [convocação extraordinária](https://quempauta.com.br/glossario/convocacao-extraordinaria/) do Congresso. Em caso de urgência ou interesse público relevante, ela pode ser feita pelo presidente da República, pelos presidentes da Câmara e do Senado ou a pedido da maioria dos membros das duas Casas, e precisa da aprovação da maioria absoluta de cada uma. O Congresso convocado só delibera sobre o tema da convocação. O mandato da Comissão Representativa não é suspenso nesse período.
+Para matérias assim, a saída durante o recesso é a [convocação extraordinária](https://quempauta.com.br/glossario/convocacao-extraordinaria/) do Congresso. Em caso de urgência ou interesse público relevante, ela pode ser feita pelo presidente da República, pelos presidentes da Câmara e do Senado ou a pedido da maioria dos membros das duas Casas, e precisa da aprovação da maioria absoluta de cada uma. O Congresso convocado só delibera sobre o tema da convocação e sobre as medidas provisórias em vigor, que entram automaticamente na pauta. O mandato da Comissão Representativa não é suspenso nesse período.
 
 ## O que acontece com as medidas provisórias
 
 A medida provisória tem força de lei desde a publicação e continua valendo durante o recesso. O que para é o relógio. A Constituição dá ao Congresso 60 dias, prorrogáveis por mais 60, para votar cada medida, e determina que a contagem fique suspensa nos períodos de recesso.
 
 Um exemplo é a Medida Provisória 1.407/2026, que trata do repasse de parte da arrecadação das loterias a entidades esportivas e à promoção do turismo. Em 21 de dezembro, ela estava no 12º dia de tramitação. Com a suspensão, a página do Congresso indica 20 de março de 2027 como o fim dos primeiros 60 dias. Naquela data, 18 medidas provisórias estavam na fase de comissão mista.
-
-Se houver convocação extraordinária, as medidas provisórias em vigor entram automaticamente na pauta.
 
 ## Por que o mandato termina em 31 de janeiro
 

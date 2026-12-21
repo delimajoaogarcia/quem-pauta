@@ -6,9 +6,9 @@ destaque: direito ao conserto
 resumo: >-
   A Câmara tem na pauta de 21 de dezembro o pedido de urgência para o projeto
   que proíbe a obsolescência programada e cria o direito ao reparo. A urgência
-  só leva o texto direto ao Plenário. As obrigações para fabricantes dependem
-  da aprovação do projeto, que veio do Senado, e valeriam 180 dias depois da
-  publicação da lei.
+  só leva o texto direto ao Plenário. As obrigações para fabricantes só
+  valerão se o projeto, que veio do Senado, virar lei, 180 dias depois da
+  publicação.
 imagem: ""
 credito_imagem: ""
 descricao_imagem: ""
@@ -58,7 +58,7 @@ fontes:
     url: https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html
 rascunho: true
 ---
-O Plenário da Câmara dos Deputados tem na pauta desta segunda-feira, 21 de dezembro de 2026, às 10h, um pedido de [urgência](https://quempauta.com.br/glossario/urgencia/) para o Projeto de Lei 805/2024. O projeto, que veio do Senado, altera o Código de Defesa do Consumidor para proibir a obsolescência programada, que é a redução proposital da vida útil de um produto, e para criar o direito ao reparo. São duas decisões diferentes: a urgência define o caminho do projeto na Câmara, e só a aprovação do texto cria obrigações.
+O Plenário da Câmara dos Deputados tem na pauta desta segunda-feira, 21 de dezembro de 2026, às 10h, um pedido de [urgência](https://quempauta.com.br/glossario/urgencia/) para o Projeto de Lei 805/2024. O projeto, que veio do Senado, altera o Código de Defesa do Consumidor para proibir a obsolescência programada, que é a redução proposital da vida útil de um produto, e para criar o direito ao reparo. A urgência pode acelerar a votação. As novas obrigações só valerão se o projeto virar lei e entrar em vigor.
 
 ## Quem pautou
 
@@ -84,7 +84,7 @@ A urgência pedida, a do artigo 155 do Regimento Interno, muda esse caminho. Ela
 
 Aprovar a urgência não aprova o projeto. Se o requerimento for rejeitado ou não for votado, o texto segue nas comissões.
 
-## O que o projeto obriga
+## O que mudaria com o texto do Senado
 
 A descrição abaixo é a do texto aprovado pelo Senado, que é o que está na Câmara.
 
