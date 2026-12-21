@@ -10,10 +10,12 @@ resumo: >-
   alternativo. Na posse, bastaram a Eisenkot 58 votos a favor, contra 50.
 imagem: /imagens/textos/qp-2112-knesset.webp
 credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
-descricao_imagem: "Fachada do Knesset, em Jerusalém, com um rasgo simbólico que atravessa a gravura e o círculo amarelo ao fundo."
+descricao_imagem: >-
+  Fachada do Knesset, em Jerusalém, com um rasgo simbólico que atravessa a
+  gravura e o círculo amarelo ao fundo.
 editoria: Análise
 regiao: Oriente Médio
-data: '2026-12-21T09:00'
+data: 2026-12-21T09:00
 fontes:
   - nome: >-
       Knesset, Knesset Plenum votes in favor of establishment of the 38th
@@ -33,22 +35,22 @@ fontes:
       2026, atualizada em 20 de dezembro)
     url: https://www.investing.com/news/world-news/netanyahu-calls-for-toppling-of-eisenkots-government-as-tel-aviv-protests-again-turn-violent-5096679
   - nome: >-
-      AP, Thousands protest in Tel Aviv in largest demonstration since
-      Eisenkot took office (20 de dezembro de 2026)
+      AP, Thousands protest in Tel Aviv in largest demonstration since Eisenkot
+      took office (20 de dezembro de 2026)
     url: https://apnews.com/article/israel-government-protest-eisenkot-netanyahu-arabs-e297850b3e5ef2697bd247180a929dd9
   - nome: >-
       AP, Israel’s prime minister condemns anti-government protest that turned
       violent (20 de dezembro de 2026)
     url: https://apnews.com/article/israel-government-protest-eisenkot-netanyahu-arabs-violence-c46b560cb621b69afe46182844da4b88
-rascunho: true
+rascunho: false
 ---
-Na noite de sábado, 19 de dezembro de 2026, milhares de pessoas protestaram em Tel Aviv contra o governo de Gadi Eisenkot, que tomou posse como [primeiro-ministro](https://quempauta.com.br/glossario/primeiro-ministro/) de Israel em 10 de dezembro, depois da eleição de 27 de outubro. Benjamin Netanyahu, o antecessor, falou à multidão por vídeo e pediu que os apoiadores continuem nas ruas até derrubar o governo, que chamou de "a government of lies, deceit, and broken trust" (um governo de mentiras, engano e quebra de confiança), informou a Reuters. No domingo, 20, Eisenkot disse ao gabinete que apoia o direito de protestar, mas que a violência é um limite que não pode ser ultrapassado, segundo a AP.
+Na noite de sábado, 19 de dezembro de 2026, grupos israelenses protestaram em Tel Aviv, com registro de atos violentos, contra o governo de Gadi Eisenkot, que tomou posse como [primeiro-ministro](https://quempauta.com.br/glossario/primeiro-ministro/) de Israel em 10 de dezembro, depois da eleição de 27 de outubro. Benjamin Netanyahu, o antecessor, falou aos manifestantes por vídeo e pediu que seus apoiadores continuem nas ruas até derrubar o governo, que chamou de "a government of lies, deceit, and broken trust" (um governo de mentiras, engano e quebra de confiança), informou a Reuters. No domingo, 20, Eisenkot disse ao gabinete que apoia o direito de protestar, mas que a violência é um limite que não pode ser ultrapassado, segundo a AP.
 
 Na posse, em 10 de dezembro, 58 deputados apoiaram o governo de Eisenkot, 50 votaram contra e 11 se abstiveram. Para substituí-lo por uma moção de desconfiança, a oposição precisa reunir pelo menos 61 dos 120 deputados do [Knesset](https://quempauta.com.br/glossario/knesset/), o parlamento de Israel, em torno de uma alternativa que já apresente ministros, distribuição de funções e diretrizes. Quem votou contra Eisenkot pode rejeitar também a alternativa. A [nota de 10 de dezembro](https://quempauta.com.br/notas-verbais/eisenkot-e-o-novo-knesset-comecam-a-desfazer-o-legado-de-netanyahu/) mostrou como o governo se formou.
 
 ## Quem pautou
 
-**Com voto ou poder formal.** **Benjamin Netanyahu**, deputado pelo Likud, partido de direita, hoje líder da oposição, convocou os protestos e discursou no de sábado por transmissão ao vivo, de um local próximo, segundo a AP. Ele chama o novo governo de ilegítimo, informou a agência. As manifestações começaram no sábado anterior, depois que Netanyahu pediu protestos contra o governo e contra o apoio que ele recebe de partidos de maioria árabe, segundo a Reuters. Na quarta-feira, 16, Netanyahu condenou a violência e pediu respeito à lei, sem encerrar os ataques ao governo e aos partidos árabes, informou a Reuters.
+**Fora das quatro linhas.** **Benjamin Netanyahu**, deputado pelo Likud, partido de direita, hoje líder da oposição, convocou os protestos e discursou no de sábado por transmissão ao vivo, de um local próximo, segundo a AP. Ele chama o novo governo de ilegítimo, informou a agência. As manifestações começaram no sábado anterior, depois que Netanyahu pediu protestos contra o governo e contra o apoio que ele recebe de partidos de maioria árabe, segundo a Reuters. Na quarta-feira, 16, Netanyahu condenou a violência e pediu respeito à lei, sem encerrar os ataques ao governo e aos partidos árabes, informou a Reuters.
 
 **Gadi Eisenkot**, primeiro-ministro, líder do partido Yashar, não citou Netanyahu ao falar no domingo. O ministro da Segurança Pública, **Yair Golan**, que comanda a polícia nacional, acusou o ex-primeiro-ministro de incentivar a violência para obter ganho político, segundo a AP. O Likud condenou a fala de Golan, informou a agência.
 
