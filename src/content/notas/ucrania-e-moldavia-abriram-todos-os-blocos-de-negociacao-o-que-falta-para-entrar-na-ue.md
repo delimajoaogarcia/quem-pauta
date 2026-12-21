@@ -5,14 +5,13 @@ titulo: >-
 destaque: Ucrânia e Moldávia
 resumo: >-
   A União Europeia abriu em 18 de dezembro, com a Ucrânia e com a Moldávia, os
-  dois últimos blocos da negociação de adesão. Falta fechar cada capítulo, com
-  o aval de todos os 27 países, e ratificar um tratado em cada um deles.
-imagem: /imagens/textos/qp-2112-cancela-ue.webp
+  dois últimos blocos da negociação de adesão. Falta fechar cada capítulo, com o
+  aval de todos os 27 países, e ratificar um tratado em cada um deles.
+imagem: /imagens/Cancela europeia com selo estrelado.png
 credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
-descricao_imagem: "Cancela parcialmente aberta com as doze estrelas da União Europeia na base e um círculo amarelo ao fundo."
 editoria: Explica
 regiao: Multilateral
-data: '2026-12-21T09:00'
+data: 2026-12-21T09:00
 fontes:
   - nome: Comissão Europeia, Steps towards joining
     url: https://enlargement.ec.europa.eu/enlargement-policy/steps-towards-joining_en
@@ -21,12 +20,12 @@ fontes:
   - nome: Comissão Europeia, Chapters of the acquis
     url: https://enlargement.ec.europa.eu/enlargement-policy/conditions-membership/chapters-acquis_en
   - nome: >-
-      AP, Ukraine opens talks on remaining policy areas in EU membership bid
-      (18 de dezembro de 2026)
+      AP, Ukraine opens talks on remaining policy areas in EU membership bid (18
+      de dezembro de 2026)
     url: https://apnews.com/article/eu-ukraine-membership-accession-talks-1b958276a53b2865b253668e6a3a11d8
   - nome: >-
-      Kyiv Post, Moldova Could Close Up to 25 EU Accession Chapters in 2027,
-      Kos Says (19 de dezembro de 2026)
+      Kyiv Post, Moldova Could Close Up to 25 EU Accession Chapters in 2027, Kos
+      Says (19 de dezembro de 2026)
     url: https://www.kyivpost.com/post/93436
   - nome: Kyiv Post, Hungary and Slovakia Drop Vetoes on Ukraine’s EU Membership Bid
     url: https://www.kyivpost.com/post/93237
@@ -34,7 +33,7 @@ fontes:
       Kyiv Post, EU Nears Deal to Open All Ukraine Accession Clusters (15 de
       dezembro de 2026)
     url: https://www.kyivpost.com/post/92995
-rascunho: true
+rascunho: false
 ---
 Em 18 de dezembro de 2026, em Bruxelas, a [União Europeia](https://quempauta.com.br/glossario/uniao-europeia/) (UE) abriu com a Ucrânia e com a Moldávia, em conferências separadas, os dois últimos blocos temáticos da negociação de adesão. Os dois países pediram para entrar no bloco em 2022, depois da invasão russa da Ucrânia. Agora, cada um negocia em todas as seis frentes, mas precisa demonstrar separadamente que cumpre as condições para encerrar cada capítulo. Não há data de entrada.
 
