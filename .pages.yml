@@ -57,7 +57,7 @@ content:
           media: imagens
       - name: credito_imagem
         label: Crédito da imagem
-        description: 'Ex.: Ilustração: Quem pauta, com auxílio de IA. Para fotos, indicar autor e agência.'
+        description: 'Ex.: Ilustração: Quem pauta/IA. Para fotos, indicar autor e agência.'
         type: string
       - name: descricao_imagem
         label: Descrição da imagem
@@ -155,7 +155,7 @@ content:
           media: imagens
       - name: credito_imagem
         label: Crédito da imagem
-        description: 'Ex.: Ilustração: Quem pauta, com auxílio de IA. Para fotos, indicar autor e agência.'
+        description: 'Ex.: Ilustração: Quem pauta/IA. Para fotos, indicar autor e agência.'
         type: string
       - name: descricao_imagem
         label: Descrição da imagem
@@ -245,7 +245,7 @@ content:
           media: imagens
       - name: credito_imagem
         label: Crédito da imagem
-        description: 'Ex.: Ilustração: Quem pauta, com auxílio de IA. Para fotos, indicar autor e agência.'
+        description: 'Ex.: Ilustração: Quem pauta/IA. Para fotos, indicar autor e agência.'
         type: string
       - name: descricao_imagem
         label: Descrição da imagem
@@ -339,7 +339,7 @@ content:
           media: imagens
       - name: credito_imagem
         label: Crédito da imagem
-        description: 'Ex.: Ilustração: Quem pauta, com auxílio de IA. Para fotos, indicar autor e agência.'
+        description: 'Ex.: Ilustração: Quem pauta/IA. Para fotos, indicar autor e agência.'
         type: string
       - name: descricao_imagem
         label: Descrição da imagem

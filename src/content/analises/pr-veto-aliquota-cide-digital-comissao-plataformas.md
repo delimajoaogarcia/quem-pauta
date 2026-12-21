@@ -6,7 +6,7 @@ resumo: >-
   texto permite ao Executivo reduzir a alíquota depois da sanção. Quanto
   incidiria sobre uma venda de R$ 100?
 imagem: "/imagens/textos/qp-acervo-41-pr-veto-aliquota-cide-digital-co.jpg"
-credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
+credito_imagem: "Ilustração: Quem pauta/IA"
 descricao_imagem: "Gravura: Celular com carrinho de compras na tela."
 editoria: Explica
 poder: Executivo

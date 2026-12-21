@@ -10,7 +10,7 @@ resumo: >-
   comissão especial criada em 2025 para analisar o projeto ainda não votou
   parecer.
 imagem: "/imagens/textos/qp-acervo-27-hugo-motta-pauta-urgencia-pl-233.jpg"
-credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
+credito_imagem: "Ilustração: Quem pauta/IA"
 descricao_imagem: "Gravura: Processador e circuitos eletrônicos."
 editoria: Análise
 poder: Legislativo

@@ -9,7 +9,7 @@ resumo: >-
   dezembro. Em três meses, o banco passou a prever preços mais altos e
   crescimento menor, com a Selic parada em 13,75% ao ano.
 imagem: "/imagens/textos/qp-acervo-06-banco-central-relatorio-de-polit.jpg"
-credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
+credito_imagem: "Ilustração: Quem pauta/IA"
 descricao_imagem: "Gravura: Cesta de alimentos com etiqueta de preço."
 editoria: Explica
 poder: Executivo

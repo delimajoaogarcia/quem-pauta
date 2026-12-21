@@ -9,7 +9,7 @@ resumo: >-
   Público não pode ser condenado a pagar as despesas do processo e os honorários
   do advogado da parte vencedora.
 imagem: "/imagens/textos/qp-acervo-37-moraes-pauta-embargos-tema-1382.jpg"
-credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
+credito_imagem: "Ilustração: Quem pauta/IA"
 descricao_imagem: "Gravura: Documento dobrado com selo e caneta."
 editoria: Análise
 poder: Judiciário

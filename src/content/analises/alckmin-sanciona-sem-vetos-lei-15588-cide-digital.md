@@ -9,7 +9,7 @@ resumo: >-
   duas cobranças começam em 1º de abril de 2027, e o Executivo já pode reduzir a
   alíquota de 5% da Cide-Digital por ato próprio.
 imagem: "/imagens/textos/qp-acervo-03-alckmin-sanciona-sem-vetos-lei-1.jpg"
-credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
+credito_imagem: "Ilustração: Quem pauta/IA"
 descricao_imagem: "Gravura: Celular e pilhas de moedas."
 editoria: Análise
 poder: Executivo

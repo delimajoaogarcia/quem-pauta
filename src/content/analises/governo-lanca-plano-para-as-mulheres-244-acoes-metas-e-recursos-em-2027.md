@@ -9,7 +9,7 @@ resumo: >-
   indicadores, prazos e recursos serão definidos em outro documento, o Plano de
   Ações da União, a partir de 2027.
 imagem: /imagens/textos/qp-2112-plano-mulheres.webp
-credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
+credito_imagem: "Ilustração: Quem pauta/IA"
 descricao_imagem: "Três mulheres em uma conferência pública, uma delas falando ao microfone. Cena com personagens fictícias."
 editoria: Explica
 poder: Executivo

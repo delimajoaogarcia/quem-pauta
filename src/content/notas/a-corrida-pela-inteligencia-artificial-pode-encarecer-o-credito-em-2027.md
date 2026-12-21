@@ -7,7 +7,7 @@ resumo: >-
   corretora prevê prêmio de risco maior; o Morgan Stanley vê o pico do ciclo
   perto de 2027.
 imagem: /imagens/textos/qp-2112-credito-ia.webp
-credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
+credito_imagem: "Ilustração: Quem pauta/IA"
 descricao_imagem: >-
   Centro de dados em construção, com guindaste, sistemas de resfriamento e torre
   de transmissão.

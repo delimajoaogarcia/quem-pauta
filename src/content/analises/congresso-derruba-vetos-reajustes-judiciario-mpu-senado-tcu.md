@@ -10,7 +10,7 @@ resumo: >-
   no Senado e no Tribunal de Contas da União, voltam as tabelas de 2027 em
   diante, e continua vetado o pagamento com efeito desde o início de 2026.
 imagem: "/imagens/textos/qp-1812-reajustes.jpg"
-credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
+credito_imagem: "Ilustração: Quem pauta/IA"
 descricao_imagem: "Gravura: Contracheques e pilhas de moedas."
 editoria: Análise
 poder: Legislativo

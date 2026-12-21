@@ -47,7 +47,7 @@ fontes:
     url: https://legis.senado.leg.br/atividade/comissoes/comissao/34/
 rascunho: false
 imagem: "/imagens/textos/qp-acervo-24-governo-anuncia-projeto-supersal.jpg"
-credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
+credito_imagem: "Ilustração: Quem pauta/IA"
 descricao_imagem: "Gravura: Régua sobre um maço de cédulas."
 ---
 O Ministério da Fazenda anunciou em 7 de dezembro de 2026 que o plano fiscal do governo será complementado por um projeto de lei para combater os **supersalários** no serviço público. No dia seguinte, o líder do governo na Câmara, deputado Paulo Pimenta, do Partido dos Trabalhadores (PT) do Rio Grande do Sul, disse que o projeto será enviado sem esperar o fim do prazo que o Congresso tem para tratar do tema e que o governo quer aprová-lo até o fim do ano. Até 11 de dezembro, nenhum registro oficial mostra o envio, o número ou o texto desse projeto.

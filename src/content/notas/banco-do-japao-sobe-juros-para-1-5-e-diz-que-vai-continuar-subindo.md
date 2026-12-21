@@ -6,7 +6,7 @@ resumo: >-
   1,5% ao ano. A mudança vale a partir de 21 de dezembro. O ritmo de novas altas
   dependerá da evolução da economia, dos preços e das condições financeiras.
 imagem: "/imagens/textos/qp-1812-iene.jpg"
-credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
+credito_imagem: "Ilustração: Quem pauta/IA"
 descricao_imagem: "Gravura: Pilhas de moedas com o símbolo do iene."
 editoria: Análise
 regiao: Ásia e Oceania

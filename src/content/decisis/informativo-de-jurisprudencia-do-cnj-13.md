@@ -18,7 +18,7 @@ fontes:
     url: https://atos.cnj.jus.br/files/original203927202610196ad67fffb0e52.pdf
 rascunho: false
 imagem: "/imagens/textos/qp-sede-cnj-01.png"
-credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
+credito_imagem: "Ilustração: Quem pauta/IA"
 descricao_imagem: "Gravura: Fachada envidraçada da sede do Conselho Nacional de Justiça."
 ---
 <!-- LACUNAS para o revisor (não aparece no site):

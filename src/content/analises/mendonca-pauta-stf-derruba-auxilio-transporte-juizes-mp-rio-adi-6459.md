@@ -9,7 +9,7 @@ resumo: >-
   6480. A decisão foi unânime. Quem recebeu de boa-fé não devolve, e os
   pagamentos cessam no marco fixado pelo tribunal no Tema 966.
 imagem: "/imagens/textos/qp-acervo-33-mendonca-pauta-stf-derruba-auxil.jpg"
-credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
+credito_imagem: "Ilustração: Quem pauta/IA"
 descricao_imagem: "Gravura: Bilhete de ônibus, martelo e livro."
 editoria: Análise
 poder: Judiciário

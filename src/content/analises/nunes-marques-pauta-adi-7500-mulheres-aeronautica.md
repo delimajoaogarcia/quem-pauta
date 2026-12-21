@@ -7,7 +7,7 @@ resumo: >-
   11 a 18 de dezembro de 2026; o caso tinha sido retirado de pauta duas vezes no
   ano, e os votos ainda não são públicos.
 imagem: "/imagens/textos/qp-acervo-39-nunes-marques-pauta-adi-7500-mul.jpg"
-credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
+credito_imagem: "Ilustração: Quem pauta/IA"
 descricao_imagem: "Gravura: Capacete com óculos de aviador e avião."
 editoria: Análise
 poder: Judiciário

@@ -53,7 +53,7 @@ fontes:
     url: https://legis.senado.leg.br/dadosabertos/composicao/mesaSF.json
 rascunho: false
 imagem: "/imagens/textos/qp-acervo-25-hugo-motta-pauta-82-cargos-de-ju.jpg"
-credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
+credito_imagem: "Ilustração: Quem pauta/IA"
 descricao_imagem: "Gravura: Fileira de cadeiras vazias em tribunal."
 ---
 O Plenário da Câmara dos Deputados tem na pauta de 11 de dezembro de 2026 o projeto de lei (PL) 8.132/2014, que cria 82 cargos de juiz nos **Tribunais Regionais Federais (TRFs)**, a segunda instância da Justiça Federal, da 1ª à 5ª Região. O projeto foi enviado pelo Superior Tribunal de Justiça (STJ) em 2014.

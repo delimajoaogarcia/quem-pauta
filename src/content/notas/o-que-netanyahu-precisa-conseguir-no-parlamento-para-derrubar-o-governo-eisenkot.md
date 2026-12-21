@@ -9,7 +9,7 @@ resumo: >-
   parlamento de Israel, isso exige 61 dos 120 votos em favor de um governo
   alternativo. Na posse, bastaram a Eisenkot 58 votos a favor, contra 50.
 imagem: /imagens/textos/qp-2112-knesset.webp
-credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
+credito_imagem: "Ilustração: Quem pauta/IA"
 descricao_imagem: >-
   Fachada do Knesset, em Jerusalém, com um rasgo simbólico que atravessa a
   gravura e o círculo amarelo ao fundo.

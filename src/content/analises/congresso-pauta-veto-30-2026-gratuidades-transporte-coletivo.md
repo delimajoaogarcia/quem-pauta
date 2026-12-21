@@ -9,7 +9,7 @@ resumo: >-
   repassar o custo aos demais passageiros; o Executivo vetou por entender que a
   regra cria despesa sem fonte e pode inviabilizar gratuidades em vigor.
 imagem: "/imagens/textos/qp-acervo-15-congresso-pauta-veto-30-2026-gra.jpg"
-credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
+credito_imagem: "Ilustração: Quem pauta/IA"
 descricao_imagem: "Gravura: Ônibus urbano e cartão de transporte."
 editoria: Análise
 poder: Legislativo

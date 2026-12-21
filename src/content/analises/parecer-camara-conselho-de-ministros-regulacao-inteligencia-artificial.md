@@ -10,7 +10,7 @@ resumo: >-
   conselho de ministros presidido pela Casa Civil. Se a Câmara aprovar mudanças,
   o projeto volta ao Senado.
 imagem: /imagens/textos/qp-2112-marco-ia.webp
-credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
+credito_imagem: "Ilustração: Quem pauta/IA"
 descricao_imagem: "Integrantes de um conselho reunidos diante de um grande microprocessador."
 editoria: Análise
 poder: Legislativo

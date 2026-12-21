@@ -48,7 +48,7 @@ fontes:
     url: https://www12.senado.leg.br/noticias/materias/2026/04/06/sancionado-reajuste-para-o-ministerio-publico-da-uniao
 rascunho: false
 imagem: "/imagens/textos/qp-acervo-12-congresso-pauta-ldo-2027-e-vetos.jpg"
-credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
+credito_imagem: "Ilustração: Quem pauta/IA"
 descricao_imagem: "Gravura: Caneta sobre a pauta de uma sessão legislativa."
 ---
 ## Quem pautou

@@ -9,7 +9,7 @@ resumo: >-
   vencem no ano, e o estoque da dívida deve crescer entre R$ 1 trilhão e R$ 1,6
   trilhão.
 imagem: /imagens/textos/qp-2112-rolagem-divida.webp
-credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
+credito_imagem: "Ilustração: Quem pauta/IA"
 descricao_imagem: "Duas mãos apresentam um título antigo e outro novo, em alusão à rolagem da dívida pública."
 editoria: Explica
 poder: Executivo

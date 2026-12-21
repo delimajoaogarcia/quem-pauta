@@ -10,7 +10,7 @@ resumo: >-
   de os dois lados notificarem que concluíram seus procedimentos internos. A
   entrada em vigor plena depende do Parlamento Europeu.
 imagem: "/imagens/textos/qp-acervo-71-india-e-uniao-europeia-assinam-a.jpg"
-credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
+credito_imagem: "Ilustração: Quem pauta/IA"
 descricao_imagem: "Gravura: Navio porta-contêineres e guindaste."
 editoria: Análise
 regiao: Multilateral

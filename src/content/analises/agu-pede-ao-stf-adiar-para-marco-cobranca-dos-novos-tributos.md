@@ -7,7 +7,7 @@ resumo: >-
   Seletivo. Enquanto o relator, ministro Dias Toffoli, não decidir, vale a data
   de 1º de janeiro.
 imagem: /imagens/textos/qp-2112-calendario-tributario.webp
-credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
+credito_imagem: "Ilustração: Quem pauta/IA"
 descricao_imagem: "Calendário de mesa com duas folhas viradas e uma caneta-tinteiro."
 editoria: Análise
 poder: Executivo

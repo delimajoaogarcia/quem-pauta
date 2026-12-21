@@ -9,7 +9,7 @@ resumo: >-
   virtual. Com isso o caso sai do sistema eletrônico e passa a depender de uma
   data no plenário presencial, ainda não marcada.
 imagem: "/imagens/textos/qp-acervo-36-moraes-destaca-recursos-marco-te.jpg"
-credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
+credito_imagem: "Ilustração: Quem pauta/IA"
 descricao_imagem: "Gravura: Rio sinuoso em meio à floresta."
 editoria: Análise
 poder: Judiciário

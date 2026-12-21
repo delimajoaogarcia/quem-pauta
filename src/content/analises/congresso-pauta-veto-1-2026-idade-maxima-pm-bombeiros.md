@@ -8,7 +8,7 @@ resumo: >-
   saúde ou de outras especializações; o governo vetou por entender que o teto
   único fere a autonomia dos estados, que hoje definem o limite.
 imagem: "/imagens/textos/qp-acervo-14-congresso-pauta-veto-1-2026-idad.jpg"
-credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
+credito_imagem: "Ilustração: Quem pauta/IA"
 descricao_imagem: "Gravura: Capacete de bombeiro diante de um quartel."
 editoria: Análise
 poder: Legislativo

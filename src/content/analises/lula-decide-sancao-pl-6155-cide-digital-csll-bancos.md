@@ -9,7 +9,7 @@ resumo: >-
   bancos a 25%. O projeto é do líder do governo na Câmara, Paulo Pimenta, e foi
   aprovado nas duas Casas em quatro dias.
 imagem: "/imagens/textos/qp-acervo-29-lula-decide-sancao-pl-6155-cide.jpg"
-credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
+credito_imagem: "Ilustração: Quem pauta/IA"
 descricao_imagem: "Gravura: Banco e computador portátil."
 editoria: Análise
 poder: Executivo

@@ -9,7 +9,7 @@ resumo: >-
   2008 em diante já estão na versão nova; produção ambulatorial, nascimentos e
   mortalidade ainda apareciam sem o selo de migração em 17 de dezembro.
 imagem: "/imagens/textos/qp-acervo-35-ministerio-da-saude-lanca-tabnet.jpg"
-credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
+credito_imagem: "Ilustração: Quem pauta/IA"
 descricao_imagem: "Gravura: Tela com cruz médica e gráfico."
 editoria: Explica
 poder: Executivo

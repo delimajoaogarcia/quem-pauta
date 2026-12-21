@@ -13,7 +13,7 @@ export const SITE = {
   dailymotionPlayer: '',
   // Contato público (Email Routing da Cloudflare encaminha para o e-mail pessoal)
   email: 'contato@quempauta.com.br',
-  // Ordem do Dia, boletim semanal no Substack. Vazio = a chamada de assinatura some do site inteiro.
+  // O Grande Expediente, boletim semanal no Substack. Vazio = a chamada de assinatura some do site inteiro.
   substack: 'https://quempauta.substack.com/subscribe',
   // Instagram do canal. Vazio = o botão some.
   instagram: 'https://www.instagram.com/quempauta/',

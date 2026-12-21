@@ -5,7 +5,7 @@ resumo: >-
   A pasta vai coordenar o comitê que escolhe os projetos prioritários. A Casa
   Civil segue à frente do colegiado que define os critérios para essa escolha.
 imagem: "/imagens/textos/qp-acervo-34-minas-e-energia-pauta-minerais-c.jpg"
-credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
+credito_imagem: "Ilustração: Quem pauta/IA"
 descricao_imagem: "Gravura: Cristais e martelo de geólogo."
 editoria: Análise
 poder: Executivo

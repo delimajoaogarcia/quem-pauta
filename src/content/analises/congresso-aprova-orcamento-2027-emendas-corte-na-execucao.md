@@ -7,7 +7,7 @@ resumo: >-
   despesas ocorra por bloqueio de dotações durante a execução de 2027. O texto
   segue para sanção.
 imagem: "/imagens/textos/qp-1812-congresso-orcamento.jpg"
-credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
+credito_imagem: "Ilustração: Quem pauta/IA"
 descricao_imagem: "Gravura: Livro de contas aberto diante do Congresso Nacional, em Brasília."
 editoria: Análise
 poder: Legislativo

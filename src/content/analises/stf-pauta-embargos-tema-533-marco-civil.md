@@ -35,7 +35,7 @@ fontes:
     url: https://noticias.stf.jus.br/postsnoticias/posse-gestao-2025-2027-ministro-edson-fachin-assume-presidencia-do-stf-na-segunda-29/
 rascunho: false
 imagem: "/imagens/textos/qp-acervo-44-stf-pauta-embargos-tema-533-marc.jpg"
-credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
+credito_imagem: "Ilustração: Quem pauta/IA"
 descricao_imagem: "Gravura: Computador com balões de conversa."
 ---
 O Supremo Tribunal Federal (STF) marcou para 16 de dezembro de 2026 o desfecho dos recursos contra a tese do **Tema 533**, que define quando uma plataforma digital responde pelo que os usuários publicam. Segundo a notícia do STF sobre a pauta de dezembro, o Plenário "deve concluir o julgamento", e o resultado da votação virtual "será proclamado em sessão presencial".

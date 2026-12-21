@@ -52,7 +52,7 @@ fontes:
     url: https://www.globaltimes.cn/page/202612/1375967.shtml
 rascunho: false
 imagem: "/imagens/textos/qp-acervo-70-fed-de-warsh-sobe-juros-e-contra.jpg"
-credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
+credito_imagem: "Ilustração: Quem pauta/IA"
 descricao_imagem: "Gravura: Moedas ao lado de um gráfico de colunas crescentes."
 ---
 ## Quem pautou
