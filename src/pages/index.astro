@@ -1,5 +1,4 @@
 ---
-import { existsSync } from 'node:fs';
 import Gravura from '../components/Gravura.astro';
 import Base from '../layouts/Base.astro';
 import Titulo from '../components/Titulo.astro';
@@ -14,9 +13,7 @@ const analises = (await getCollection('analises', (e) => !e.data.rascunho)).sort
 // Praça dos Três Poderes. A fachada pertence à coluna e independe da pauta.
 const fachadas: Record<string, string> = {
   Executivo: 'planalto-01.png',
-  Legislativo: existsSync('public/imagens/textos/qp-praca-congresso-02.webp')
-    ? 'congresso-02.webp'
-    : 'congresso-01.png',
+  Legislativo: 'congresso-02.png',
   Judiciário: 'stf-justica.png',
 };
 const destaques = PODERES.flatMap(({ nome }) => {
