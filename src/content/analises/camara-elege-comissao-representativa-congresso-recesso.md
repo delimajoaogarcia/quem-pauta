@@ -1,8 +1,6 @@
 ---
-titulo: >-
-  Câmara escolhe os deputados que vão representar o Congresso durante o
-  recesso
-destaque: representar o Congresso
+titulo: Câmara escolhe os deputados que vão representar o Congresso durante o recesso
+destaque: Congresso durante o recesso
 resumo: >-
   A Câmara tem na pauta de 21 de dezembro a eleição dos deputados da Comissão
   Representativa do Congresso, que atua no recesso, de 23 de dezembro a 31 de
@@ -11,7 +9,6 @@ resumo: >-
   recesso, mas elas continuam valendo.
 imagem: /imagens/textos/qp-2112-comissao-representativa.webp
 credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
-descricao_imagem: "Poucos parlamentares reunidos entre fileiras de bancadas vazias durante o recesso."
 editoria: Explica
 poder: Legislativo
 data: 2026-12-21T08:50
@@ -25,8 +22,8 @@ fontes:
   - nome: Câmara dos Deputados, ficha de tramitação do OBJ 2/2026
     url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667184
   - nome: >-
-      Câmara dos Deputados, OBJ 2/2026, lista de titulares e suplentes
-      indicados para a Comissão Representativa (PDF)
+      Câmara dos Deputados, OBJ 2/2026, lista de titulares e suplentes indicados
+      para a Comissão Representativa (PDF)
     url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3218970
   - nome: >-
       Resolução nº 3, de 1990-CN, que dispõe sobre a Comissão Representativa do
@@ -34,7 +31,9 @@ fontes:
     url: https://www2.camara.leg.br/legin/fed/rescon/1990/resolucao-3-21-novembro-1990-497950-publicacaooriginal-1-pl.html
   - nome: Congresso Nacional, Comissão Representativa
     url: https://www.congressonacional.leg.br/comissoes-mistas/comissao-representativa
-  - nome: Congresso Nacional, Glossário de Termos Legislativos, Comissão Representativa
+  - nome: >-
+      Congresso Nacional, Glossário de Termos Legislativos, Comissão
+      Representativa
     url: https://www.congressonacional.leg.br/legislacao-e-publicacoes/glossario-legislativo/-/legislativo/termo/comissao_representativa
   - nome: Congresso Nacional, medidas provisórias em tramitação
     url: https://www.congressonacional.leg.br/materias/medidas-provisorias
@@ -44,7 +43,7 @@ fontes:
     url: https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html
   - nome: Regimento Interno da Câmara dos Deputados, texto atualizado (art. 224)
     url: https://www2.camara.leg.br/legin/fed/rescad/1989/resolucaodacamaradosdeputados-17-21-setembro-1989-320110-normaatualizada-pl.html
-rascunho: true
+rascunho: false
 ---
 A Câmara dos Deputados incluiu na pauta do Plenário desta segunda-feira, 21 de dezembro de 2026, às 10h, a eleição dos deputados que vão integrar a Comissão Representativa do Congresso Nacional. É o grupo de deputados e senadores que responde pelo Legislativo durante o [recesso parlamentar](https://quempauta.com.br/glossario/recesso-parlamentar/). O mandato vai de 23 de dezembro de 2026 a 31 de janeiro de 2027. A comissão não substitui os plenários: o que ela pode decidir está numa lista fixada pelo Regimento Comum do Congresso.
 
