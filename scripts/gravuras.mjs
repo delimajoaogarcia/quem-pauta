@@ -1,4 +1,6 @@
+import {protegidas} from './obiter-gravuras.mjs';
 import './fachadas-stf.mjs';
+import {borda,desvio,normalizar,retirarAmarelo} from './papel.mjs';
 import sharp from 'sharp';
 import { mkdir, readdir, writeFile } from 'node:fs/promises';
 
@@ -13,6 +15,21 @@ async function salvar(pixels, width, height, channels, arquivo, mini) {
   for (const quality of mini ? [80,78,75] : noite ? [80] : [85]) {
     bytes = await base.clone().webp({quality, alphaQuality:noite ? 55 : 90, effort:4}).toBuffer();
     if (!mini || bytes.length <= 25000) break;
+  }
+  if (!noite) {
+    // Medir o arquivo decodificado, inclusive nas tentativas de reduzir o peso.
+    async function medir(buffer) {
+      const {data,info}=await sharp(buffer).raw().toBuffer({resolveWithObject:true});
+      return borda(data,info.width,info.height);
+    }
+    let cor=await medir(bytes);
+    if (desvio(cor)>2) {
+      const {data,info}=await base.clone().raw().toBuffer({resolveWithObject:true});
+      const limpo=normalizar(data,borda(data,info.width,info.height));
+      bytes=await sharp(Buffer.from(limpo.buffer),{raw:info}).webp({lossless:true,effort:3}).toBuffer();
+      cor=await medir(bytes);
+      if (desvio(cor)>2) throw new Error(arquivo+' fora do papel: '+cor);
+    }
   }
   await writeFile(pasta+arquivo, bytes);
   const tipo = arquivo.split('qp-')[0];
@@ -59,8 +76,10 @@ const circulos = {
   'qp-1812-westminster.jpg':[337,175,145]
 };
 for (const name of await readdir(dir)) {
+  if (protegidas.has(name)) continue;
   if (!/^qp-[a-z0-9-]+\.(jpg|png|webp)$/.test(name)) continue;
   const {data,info:{width,height}} = await sharp(dir+name).removeAlpha().toColourspace('srgb').raw().toBuffer({resolveWithObject:true});
+  const claro=normalizar(data,borda(data,width,height));
   let left=width, right=0, top=height, bottom=0;
   const mask=[];
   for (let p=0;p<data.length;p+=3) {
@@ -82,12 +101,11 @@ for (const name of await readdir(dir)) {
     const file=mode+'-'+name+'.webp';
     const mini = mode==='mini';
     await salvar(tinta(data,mode,width,cx,cy,radius),width,height,4,'noite-'+file,mini);
-    const out=new Uint8ClampedArray(data);
+    const out=new Uint8ClampedArray(claro);
     for (const p of mask) {
       const x=(p/3)%width, y=Math.floor(p/3/width);
       const keep=mode!=='destaque'?0:0.74*Math.min(1,Math.max(0,0.70*radius+0.5-Math.hypot(x-cx,y-cy)));
-      const v=Math.min(1,(data[p+1]-data[p+2]-8)/127)*(1-keep);
-      out[p]-=13*v; out[p+1]+=21*v; out[p+2]+=157*v;
+      retirarAmarelo(out,p,keep);
     }
     await salvar(Buffer.from(out.buffer),width,height,3,file,mini);
   }
