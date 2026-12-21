@@ -1,17 +1,16 @@
 ---
 titulo: >-
-  Câmara decide se vota com urgência o projeto que cria o direito ao conserto
-  de produtos
-destaque: direito ao conserto
+  Câmara decide se vota com urgência o projeto que cria o direito ao conserto de
+  produtos
+destaque: se vota com urgência
 resumo: >-
   A Câmara tem na pauta de 21 de dezembro o pedido de urgência para o projeto
   que proíbe a obsolescência programada e cria o direito ao reparo. A urgência
-  só leva o texto direto ao Plenário. As obrigações para fabricantes só
-  valerão se o projeto, que veio do Senado, virar lei, 180 dias depois da
-  publicação.
+  só leva o texto direto ao Plenário. As obrigações para fabricantes só valerão
+  se o projeto, que veio do Senado, virar lei, 180 dias depois da publicação.
 imagem: /imagens/textos/qp-2112-direito-reparo.webp
 credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
-descricao_imagem: "Ventilador com a grade removida e uma chave de fenda ao lado."
+descricao_imagem: Ventilador com a grade removida e uma chave de fenda ao lado.
 editoria: Análise
 poder: Legislativo
 data: 2026-12-21T08:45
@@ -53,10 +52,10 @@ fontes:
       152, 155 e 157)
     url: https://www2.camara.leg.br/legin/fed/rescad/1989/resolucaodacamaradosdeputados-17-21-setembro-1989-320110-normaatualizada-pl.html
   - nome: >-
-      Câmara dos Deputados, Constituição Federal, texto atualizado (arts. 57,
-      65 e 66)
+      Câmara dos Deputados, Constituição Federal, texto atualizado (arts. 57, 65
+      e 66)
     url: https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html
-rascunho: true
+rascunho: false
 ---
 O Plenário da Câmara dos Deputados tem na pauta desta segunda-feira, 21 de dezembro de 2026, às 10h, um pedido de [urgência](https://quempauta.com.br/glossario/urgencia/) para o Projeto de Lei 805/2024. O projeto, que veio do Senado, altera o Código de Defesa do Consumidor para proibir a obsolescência programada, que é a redução proposital da vida útil de um produto, e para criar o direito ao reparo. A urgência pode acelerar a votação. As novas obrigações só valerão se o projeto virar lei e entrar em vigor.
 
