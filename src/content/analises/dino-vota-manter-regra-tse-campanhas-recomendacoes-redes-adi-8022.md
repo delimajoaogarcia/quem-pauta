@@ -2,7 +2,7 @@
 titulo: >-
   Dino vota por manter regra do TSE que tira campanhas das recomendações das
   redes
-destaque: Dino vota
+destaque: manter regra do TSE
 resumo: >-
   O ministro Flávio Dino votou no STF por manter a regra do TSE que exclui
   perfis de campanha das recomendações automáticas das redes sociais. O
@@ -10,14 +10,13 @@ resumo: >-
   manhã de 21 de dezembro, só o relator tinha votado.
 imagem: /imagens/textos/qp-2112-propaganda-eleitoral.webp
 credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
-descricao_imagem: "Um megafone sai da tela de um celular e se conecta a três perfis de usuários."
 editoria: Análise
 poder: Judiciário
 data: 2026-12-21T08:40
 fontes:
   - nome: >-
-      STF, voto do relator, ministro Flávio Dino, na ADI 8022 (sessão virtual
-      de 18 de dezembro de 2026 a 5 de fevereiro de 2027, PDF)
+      STF, voto do relator, ministro Flávio Dino, na ADI 8022 (sessão virtual de
+      18 de dezembro de 2026 a 5 de fevereiro de 2027, PDF)
     url: https://digital.stf.jus.br/decisoes-monocraticas/api/public/votos/673721/conteudo.pdf
   - nome: STF, ADI 8022, andamentos, partes e sessão virtual
     url: https://portal.stf.jus.br/processos/detalhe.asp?incidente=7706603
@@ -32,10 +31,10 @@ fontes:
   - nome: STF, Confira os destaques do Plenário Virtual (18 de dezembro de 2026)
     url: https://noticias.stf.jus.br/postsnoticias/confira-os-destaques-do-plenario-virtual-31/
   - nome: >-
-      Planalto, Lei nº 9.504, de 30 de setembro de 1997 (Lei das Eleições,
-      arts. 57-A a 57-C)
+      Planalto, Lei nº 9.504, de 30 de setembro de 1997 (Lei das Eleições, arts.
+      57-A a 57-C)
     url: https://www.planalto.gov.br/ccivil_03/leis/l9504.htm
-rascunho: true
+rascunho: false
 ---
 O Supremo Tribunal Federal (STF) começou a julgar em 18 de dezembro de 2026 se o Tribunal Superior Eleitoral (TSE) podia obrigar as redes sociais a tirar os perfis de campanha dos seus sistemas de recomendação. O relator, ministro Flávio Dino, votou por manter a regra. O julgamento ocorre no [plenário virtual](https://quempauta.com.br/glossario/plenario-virtual/), em que os ministros depositam os votos por escrito dentro de um prazo, e está previsto para terminar em 5 de fevereiro de 2027. Até a manhã de 21 de dezembro de 2026, só o voto do relator estava registrado.
 
