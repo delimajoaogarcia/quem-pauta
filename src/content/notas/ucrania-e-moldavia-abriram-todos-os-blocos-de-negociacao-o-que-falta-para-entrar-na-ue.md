@@ -9,6 +9,7 @@ resumo: >-
   aval de todos os 27 países, e ratificar um tratado em cada um deles.
 imagem: /imagens/Cancela europeia com selo estrelado.png
 credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
+descricao_imagem: "Cancela entreaberta, com a barra listrada erguida e um selo com as estrelas da União Europeia no poste, diante de um círculo amarelo."
 editoria: Explica
 regiao: Multilateral
 data: 2026-12-21T09:00
