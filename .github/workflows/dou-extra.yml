@@ -33,4 +33,4 @@ jobs:
           INLABS_SENHA: ${{ secrets.INLABS_SENHA }}
           GITHUB_TOKEN: ${{ github.token }}
           DATA: ${{ inputs.data || '2026-12-19' }}
-        run: node automacao/dou-extra/avisar.mjs && node automacao/dou-extra/avisar.mjs # TESTE
+        run: node automacao/dou-extra/avisar.mjs TESTE# TESTE
