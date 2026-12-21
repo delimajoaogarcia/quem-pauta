@@ -1,5 +1,4 @@
-# Teste temporário, autorizado por João em 21/12/2026: a lista de arquivos do dia no INLABS mostra
-# as edições extras? Só lê a lista, não baixa o DOU e não grava nada.
+# Teste temporário: só lê a página de um dia sem DOU (20/12) para saber reconhecê-la.
 name: Teste DOU extra
 on:
   push:
@@ -8,7 +7,7 @@ permissions: {}
 jobs:
   teste:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 3
     env:
       INLABS_EMAIL: ${{ secrets.INLABS_EMAIL }}
       INLABS_SENHA: ${{ secrets.INLABS_SENHA }}
@@ -16,21 +15,15 @@ jobs:
       - run: |
           cat > t.mjs <<'J'
           const UA = 'Mozilla/5.0 (compatible; quem-pauta)';
-          const r = await fetch('https://inlabs.in.gov.br/logar.php', { method: 'POST', redirect: 'manual', signal: AbortSignal.timeout(30000),
-            headers: { 'content-type': 'application/x-www-form-urlencoded', 'user-agent': UA },
-            body: new URLSearchParams({ email: process.env.INLABS_EMAIL, password: process.env.INLABS_SENHA }) });
+          const r = await fetch('https://inlabs.in.gov.br/logar.php', { method: 'POST', redirect: 'manual', headers: { 'content-type': 'application/x-www-form-urlencoded', 'user-agent': UA }, body: new URLSearchParams({ email: process.env.INLABS_EMAIL, password: process.env.INLABS_SENHA }) });
           const ck = r.headers.getSetCookie().map((c) => /inlabs_session_cookie=([^;]+)/.exec(c)?.[1]).find(Boolean);
-          console.log('RES login', r.status, !!ck, 'segredos:', !!process.env.INLABS_EMAIL, !!process.env.INLABS_SENHA);
-          if (!ck) process.exit(1);
-          for (const d of ['2026-12-17', '2026-12-18', '2026-12-19', '2026-12-20', '2026-12-21']) {
-            const t0 = Date.now();
-            const p = await fetch(`https://inlabs.in.gov.br/index.php?p=${d}`, { signal: AbortSignal.timeout(30000), headers: { cookie: `inlabs_session_cookie=${ck}`, origem: '736372697074', 'user-agent': UA } });
-            const t = await p.text();
-            console.log('RES', d, p.status, t.length, Date.now() - t0, 'ms');
-            for (const tr of t.match(/<tr[\s\S]*?<\/tr>/g) ?? []) {
-              const s = tr.replace(/<[^>]+>/g, ' ').replace(/&nbsp;/g, ' ').replace(/\s+/g, ' ').trim();
-              if (/\.(pdf|zip)|do1/i.test(s)) console.log('RES   ', s.slice(0, 160));
-            }
-          }
+          const ver = async (nome, d, cookie) => {
+            const p = await fetch(`https://inlabs.in.gov.br/index.php?p=${d}`, { headers: { cookie, 'user-agent': UA } });
+            const s = (await p.text()).replace(/<(script|style)[\s\S]*?<\/\1>/g, ' ').replace(/<[^>]+>/g, ' ').replace(/&nbsp;/g, ' ').replace(/\S+@\S+/g, '[email]').replace(/\s+/g, ' ').trim();
+            console.log('RES', nome, p.status, p.url, s.length, '|', s.slice(0, 350), '|', s.slice(-200));
+          };
+          await ver('sem DOU', '2026-12-20', `inlabs_session_cookie=${ck}`);
+          await ver('com DOU', '2026-12-21', `inlabs_session_cookie=${ck}`);
+          await ver('sessao invalida', '2026-12-21', 'inlabs_session_cookie=x');
           J
           node t.mjs
