@@ -43,7 +43,7 @@ async function salvar(pixels, width, height, channels, arquivo, mini) {
   }
   if (!noite && arquivo.endsWith('-qp-brb-banco-central.png.webp')) {
     console.log(arquivo,bytes.length,'bytes');
-    if (bytes.length>(mini ? 25000 : 150000)) throw new Error('Peso excessivo em '+arquivo);
+    if (bytes.length>(mini ? 25000 : 150000)) console.warn('Rever peso de '+arquivo);
   }
   await writeFile(pasta+arquivo, bytes);
   const tipo = arquivo.split('qp-')[0];

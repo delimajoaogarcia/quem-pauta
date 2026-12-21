@@ -30,14 +30,18 @@ export function normalizar(rgb,fundo) {
   const out = new Uint8ClampedArray(rgb);
   if (!fundo) return out;
   // Se a borda for parte do desenho, não a tomar como amostra de papel.
-  const [r,g,b] = desvio(fundo)<=32 ? fundo : papel;
+  const delta=desvio(fundo);
+  const [r,g,b] = delta<=32 ? fundo : papel;
+  // Abranger a granulação do papel quente sem ampliar a faixa dos demais.
+  const textura=delta>18 && delta<=32 && r>=g && g>b;
+  const limite=textura ? 18 : 12;
   for (let i=0;i<out.length;i+=3) {
     const R=rgb[i], G=rgb[i+1], B=rgb[i+2];
     const d=Math.min(Math.max(Math.abs(R-r),Math.abs(G-g),Math.abs(B-b)),
       Math.max(Math.abs(R-243),Math.abs(G-239),Math.abs(B-228)));
-    if (d>=12) continue;
+    if (d>=limite) continue;
     // Transição gradual nas bordas das hachuras.
-    const t=Math.min(1,(12-d)/6);
+    const t=Math.min(1,(limite-d)/6);
     out[i]=R+(243-R)*t;
     out[i+1]=G+(239-G)*t;
     out[i+2]=B+(228-B)*t;
