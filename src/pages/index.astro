@@ -12,16 +12,16 @@ const videos = SITE.pedidoDeVista ? (await getCollection('videos')).sort(porData
 const analises = (await getCollection('analises', (e) => !e.data.rascunho)).sort(porData);
 // Praça dos Três Poderes. A fachada pertence à coluna e independe da pauta.
 const fachadas: Record<string, string> = {
-  Executivo: 'planalto-01',
-  Legislativo: 'congresso-01',
-  Judiciário: 'stf-justica',
+  Executivo: 'planalto-01.png',
+  Legislativo: 'congresso-02.png',
+  Judiciário: 'stf-justica.png',
 };
 const destaques = PODERES.flatMap(({ nome }) => {
   const textos = analises.filter(a => a.data.poder === nome);
   const atual = textos[0];
   if (!atual) return [];
   const vista = fachadas[nome];
-  return [{ ...atual, data: { ...atual.data, imagem: '/imagens/textos/qp-praca-' + vista + '.png' } }];
+  return [{ ...atual, data: { ...atual.data, imagem: '/imagens/textos/qp-praca-' + vista } }];
 });
 // Agrupa as chamadas pelo Poder do destaque, em ordem de publicação.
 const colunas = destaques.map(destaque => ({
