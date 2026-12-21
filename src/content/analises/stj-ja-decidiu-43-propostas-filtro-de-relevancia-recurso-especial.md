@@ -10,14 +10,14 @@ resumo: >-
   Constituição presume a relevância em cinco tipos de caso.
 imagem: /imagens/textos/qp-2112-relevancia-stj.webp
 credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
-descricao_imagem: "Lupa sobre uma pilha de processos encadernados."
+descricao_imagem: Lupa sobre uma pilha de processos encadernados.
 editoria: Explica
 poder: Judiciário
 data: 2026-12-21T08:50
 fontes:
   - nome: >-
-      STJ, STJ registra 7,41 decisões por minuto em 2026 e inicia novo ciclo
-      com relevância (18 de dezembro de 2026)
+      STJ, STJ registra 7,41 decisões por minuto em 2026 e inicia novo ciclo com
+      relevância (18 de dezembro de 2026)
     url: https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias/2026/18122026-STJ-registra-7-41-decisoes-por-minuto-em-2026-e-inicia-novo-ciclo-com-relevancia.aspx
   - nome: Planalto, Emenda Constitucional nº 125, de 14 de julho de 2022
     url: https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc125.htm
@@ -38,10 +38,10 @@ fontes:
   - nome: Planalto, Constituição Federal (arts. 102, § 3º, e 105, §§ 2º e 3º)
     url: https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm
   - nome: >-
-      Planalto, Lei nº 13.105, de 16 de março de 2015 (Código de Processo
-      Civil, arts. 1.035 e 1.035-A)
+      Planalto, Lei nº 13.105, de 16 de março de 2015 (Código de Processo Civil,
+      arts. 1.035 e 1.035-A)
     url: https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm
-rascunho: true
+rascunho: false
 ---
 O [Superior Tribunal de Justiça](https://quempauta.com.br/glossario/superior-tribunal-de-justica/) (STJ) fechou 2026 com 43 propostas decididas no regime da relevância, o filtro que passou a valer em 3 de setembro para os recursos que chegam ao tribunal. O balanço foi apresentado em 18 de dezembro de 2026, na sessão que encerrou o ano. O regime exige que quem apresenta um [recurso especial](https://quempauta.com.br/glossario/recurso-especial/), o recurso que leva ao STJ a discussão sobre a interpretação de uma lei federal, demonstre que a questão importa para além do próprio processo.
 
