@@ -50,7 +50,7 @@ Na posse, em 10 de dezembro, 58 deputados apoiaram o governo de Eisenkot, 50 vot
 
 ## Quem pautou
 
-**Fora das quatro linhas.** **Benjamin Netanyahu**, deputado pelo Likud, partido de direita, hoje líder da oposição, convocou os protestos e discursou no de sábado por transmissão ao vivo, de um local próximo, segundo a AP. Ele chama o novo governo de ilegítimo, informou a agência. As manifestações começaram no sábado anterior, depois que Netanyahu pediu protestos contra o governo e contra o apoio que ele recebe de partidos de maioria árabe, segundo a Reuters. Na quarta-feira, 16, Netanyahu condenou a violência e pediu respeito à lei, sem encerrar os ataques ao governo e aos partidos árabes, informou a Reuters.
+**Dentro ou fora das quatro linhas?** **Benjamin Netanyahu**, deputado pelo Likud, partido de direita, hoje líder da oposição, convocou os protestos e discursou no de sábado por transmissão ao vivo, de um local próximo, segundo a AP. Ele chama o novo governo de ilegítimo, informou a agência. As manifestações começaram no sábado anterior, depois que Netanyahu pediu protestos contra o governo e contra o apoio que ele recebe de partidos de maioria árabe, segundo a Reuters. Na quarta-feira, 16, Netanyahu condenou a violência e pediu respeito à lei, sem encerrar os ataques ao governo e aos partidos árabes, informou a Reuters.
 
 **Gadi Eisenkot**, primeiro-ministro, líder do partido Yashar, não citou Netanyahu ao falar no domingo. O ministro da Segurança Pública, **Yair Golan**, que comanda a polícia nacional, acusou o ex-primeiro-ministro de incentivar a violência para obter ganho político, segundo a AP. O Likud condenou a fala de Golan, informou a agência.
 

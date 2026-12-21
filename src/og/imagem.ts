@@ -4,6 +4,8 @@ import satori from 'satori';
 import { Resvg } from '@resvg/resvg-js';
 import { readFileSync, existsSync } from 'node:fs';
 import sharp from 'sharp';
+// @ts-ignore: módulo JS sem tipos, o mesmo usado na geração das variantes
+import { borda, normalizar } from '../../scripts/papel.mjs';
 
 const fonte = (arquivo: string) => readFileSync(new URL(`./fontes/${arquivo}`, `file://${process.cwd()}/src/og/`));
 const FONTES = [
@@ -59,8 +61,16 @@ export async function gravuraPNG(imagem: string) {
   if (!imagem.startsWith('/')) return null;
   const arquivo = `${process.cwd()}/public${imagem}`;
   if (!existsSync(arquivo)) return null;
+  // Gravuras: uniformizar o papel em #f3efe4 antes de montar o quadro, como nas variantes do site
+  // (scripts/papel.mjs). O arquivo de public/ fica intacto. Fotografias não passam por aqui.
+  let entrada = sharp(arquivo);
+  if (/^\/imagens\/textos\/qp-[a-z0-9-]+\.(jpg|png|webp)$/.test(imagem)) {
+    const { data, info } = await sharp(arquivo).flatten({ background: PAPEL }).toColourspace('srgb').raw().toBuffer({ resolveWithObject: true });
+    const limpo = normalizar(data, borda(data, info.width, info.height));
+    entrada = sharp(Buffer.from(limpo.buffer), { raw: { width: info.width, height: info.height, channels: 3 } });
+  }
   // margem de 30 px em volta, para a composição aparecer inteira (docs/gravuras.md)
-  return sharp(arquivo)
+  return entrada
     .flatten({ background: PAPEL })
     .resize(1140, 570, { fit: 'contain', background: PAPEL, kernel: 'lanczos3' })
     .extend({ top: 30, bottom: 30, left: 30, right: 30, background: PAPEL })
