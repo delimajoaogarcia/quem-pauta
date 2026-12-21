@@ -10,7 +10,6 @@ resumo: >-
   trilhão.
 imagem: /imagens/textos/qp-2112-rolagem-divida.webp
 credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
-descricao_imagem: "Duas mãos apresentam um título antigo e outro novo, em alusão à rolagem da dívida pública."
 editoria: Explica
 poder: Executivo
 data: 2026-12-21T09:40
@@ -23,12 +22,11 @@ fontes:
     url: https://cdn.tesouro.gov.br/sistemas-internos/apex/producao/sistemas/thot/arquivos/publicacoes/56587_1792888/PAF%202027.pdf
   - nome: >-
       Ministério da Fazenda, Tesouro Nacional estima necessidade de R$ 2,17
-      trilhões para financiar o Governo Federal em 2027 (18 de dezembro de
-      2026)
+      trilhões para financiar o Governo Federal em 2027 (18 de dezembro de 2026)
     url: https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/tesouro-nacional-estima-necessidade-de-r-2-17-trilhoes-para-financiar-o-governo-federal-em-2027
   - nome: Planalto, Constituição Federal (art. 167, III)
     url: https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm
-rascunho: true
+rascunho: false
 ---
 O [Tesouro Nacional](https://quempauta.com.br/glossario/tesouro-nacional/) estima que o governo federal terá de financiar R$ 2,171 trilhões em 2027. O número está no Plano Anual de Financiamento (**PAF**), divulgado em 18 de dezembro de 2026. A maior parte não é gasto novo: R$ 2,047 trilhões são títulos da dívida interna, nas mãos de investidores, que vencem ao longo do ano. O governo paga esses títulos, em grande parte, com o dinheiro da venda de títulos novos. É a chamada **rolagem** da dívida.
 
