@@ -8,7 +8,6 @@ resumo: >-
   de 1º de janeiro.
 imagem: /imagens/textos/qp-2112-calendario-tributario.webp
 credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
-descricao_imagem: "Calendário de mesa com duas folhas viradas e uma caneta-tinteiro."
 editoria: Análise
 poder: Executivo
 data: 2026-12-21T09:30
@@ -18,8 +17,8 @@ fontes:
       homologação do acordo (19 de dezembro de 2026)
     url: https://redir.stf.jus.br/paginadorpub/paginador.jsp?docTP=TP&docID=803876109&prcID=7761308
   - nome: >-
-      STF, ADIs 8053 e 8071, Instrumento de Acordo e Composição Judicial
-      (anexo da petição)
+      STF, ADIs 8053 e 8071, Instrumento de Acordo e Composição Judicial (anexo
+      da petição)
     url: https://redir.stf.jus.br/paginadorpub/paginador.jsp?docTP=TP&docID=803876110&prcID=7761308
   - nome: >-
       STF, ADIs 8053 e 8071, Ofício SEI nº 66614/2026/MF, da Procuradoria-Geral
@@ -46,24 +45,26 @@ fontes:
       identifica o ministro da Fazenda)
     url: https://www.tesourotransparente.gov.br/publicacoes/plano-anual-de-financiamento-paf/2027/114
   - nome: >-
-      Planalto, Emenda Constitucional nº 132, de 20 de dezembro de 2023 (art.
-      22 e ADCT, arts. 125 a 130)
+      Planalto, Emenda Constitucional nº 132, de 20 de dezembro de 2023 (art. 22
+      e ADCT, arts. 125 a 130)
     url: https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc132.htm
   - nome: Planalto, Lei Complementar nº 214, de 16 de janeiro de 2025 (art. 542)
     url: https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp214.htm
   - nome: >-
-      Planalto, Lei Complementar nº 73, de 10 de fevereiro de 1993 (Lei
-      Orgânica da AGU, art. 4º, III)
+      Planalto, Lei Complementar nº 73, de 10 de fevereiro de 1993 (Lei Orgânica
+      da AGU, art. 4º, III)
     url: https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp73.htm
   - nome: >-
       Planalto, Decreto-Lei nº 4.657, de 4 de setembro de 1942 (Lei de
       Introdução às Normas do Direito Brasileiro, art. 26)
     url: https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm
-  - nome: Planalto, Lei nº 13.105, de 16 de março de 2015 (Código de Processo Civil, art. 3º)
+  - nome: >-
+      Planalto, Lei nº 13.105, de 16 de março de 2015 (Código de Processo Civil,
+      art. 3º)
     url: https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm
   - nome: Planalto, Lei nº 9.868, de 10 de novembro de 1999 (Lei das ADIs, art. 10)
     url: https://www.planalto.gov.br/ccivil_03/leis/l9868.htm
-rascunho: true
+rascunho: false
 ---
 A [Advocacia-Geral da União](https://quempauta.com.br/glossario/advocacia-geral-da-uniao/) (AGU) pediu ao [Supremo Tribunal Federal](https://quempauta.com.br/glossario/supremo-tribunal-federal/) (STF), em 19 de dezembro de 2026, que homologue um acordo para adiar de 1º de janeiro para 1º de março de 2027 o início da cobrança da Contribuição sobre Bens e Serviços (**CBS**), da alíquota de 0,1% do Imposto sobre Bens e Serviços (**IBS**) e do [Imposto Seletivo](https://quempauta.com.br/glossario/imposto-seletivo/). Na véspera, o Plenário havia mantido, por 7 votos a 3, a decisão que negou esse adiamento às confederações empresariais. Enquanto o relator, ministro Dias Toffoli, não decidir sobre o acordo, vale a data de 1º de janeiro.
 
