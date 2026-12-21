@@ -4,18 +4,23 @@ titulo: >-
   referendo
 destaque: Toffoli nega liminar
 resumo: >-
-  O ministro Dias Toffoli, do STF, negou em 16 de dezembro de 2026 a liminar das
-  ADIs 8053 e 8071, que pediam o adiamento da cobrança da CBS. A cobrança segue
-  prevista para 1º de janeiro de 2027, e a decisão ainda será submetida ao
-  Plenário.
+  Em 16 de dezembro, Dias Toffoli negou a liminar nas ADIs 8053 e 8071.
+  O Plenário confirmou a decisão no dia 18. Em 21 de dezembro, o relator
+  homologou um acordo que adiou a nova etapa da cobrança para março de 2027.
 imagem: "/imagens/textos/qp-acervo-46-toffoli-nega-liminar-cbs-adi-805.jpg"
 credito_imagem: "Ilustração: Quem pauta/IA"
 descricao_imagem: "Gravura: Recibo de compras e moeda com sinal de porcentagem."
 editoria: Análise
 poder: Judiciário
 data: 2026-12-16T12:10
-atualizado: 2026-12-16
+atualizado: 2026-12-21
 fontes:
+  - nome: STF, Plenário mantém a negativa de liminar (18 de dezembro de 2026)
+    url: https://noticias.stf.jus.br/postsnoticias/stf-confirma-inicio-da-cobranca-de-cbs-e-ibs-em-janeiro-de-2027/
+  - nome: UOL, homologação do acordo e convocação do referendo (21 de dezembro de 2026)
+    url: https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/21/toffoli-homologa-acordo-da-tributaria-e-pede-sessao-virtual-no-recesso.ghtm
+  - nome: Folha de S.Paulo, decisão de Toffoli e ressalva ao acordo (21 de dezembro de 2026)
+    url: https://www1.folha.uol.com.br/mercado/2026/12/toffoli-da-aval-a-adiamento-da-reforma-tributaria-e-pede-confirmacao-do-plenario-do-stf.shtml
   - nome: >-
       STF, decisão do ministro Dias Toffoli nas medidas cautelares das ADIs 8053
       e 8071 (16 de dezembro de 2026)
@@ -54,6 +59,10 @@ fontes:
     url: https://www.planalto.gov.br/ccivil_03/leis/l9868.htm
 rascunho: false
 ---
+**Atualização de 21 de dezembro de 2026.** Em 18 de dezembro, o [Plenário do STF confirmou a negativa de liminar](https://noticias.stf.jus.br/postsnoticias/stf-confirma-inicio-da-cobranca-de-cbs-e-ibs-em-janeiro-de-2027/) relatada abaixo. Em 21 de dezembro, Dias Toffoli homologou, com uma ressalva, um acordo posterior que adia para **1º de março de 2027** a nova etapa da cobrança. A decisão individual já produz efeitos e aguarda referendo do Plenário. [Veja o novo calendário e o que ainda depende de votação](https://quempauta.com.br/avulsos/agu-pede-ao-stf-adiar-para-marco-cobranca-dos-novos-tributos/).
+
+*Segue o texto original de 16 de dezembro.*
+
 A duas semanas do início da cobrança da Contribuição sobre Bens e Serviços (**CBS**), o tributo federal que substitui o PIS e a Cofins, o ministro Dias Toffoli, do Supremo Tribunal Federal (STF), negou nesta quarta-feira, 16 de dezembro de 2026, os pedidos de quatro confederações empresariais para adiar a nova etapa da [reforma tributária do consumo](https://quempauta.com.br/glossario/reforma-tributaria-do-consumo/). A cobrança continua prevista para 1º de janeiro de 2027. O relator indicou que a decisão vá a referendo do Plenário, em sessão extraordinária virtual.
 
 ## Quem pautou
