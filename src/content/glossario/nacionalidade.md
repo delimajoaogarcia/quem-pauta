@@ -16,6 +16,8 @@ fontes:
   - nome: "Lei 6.015/1973 (Lei de Registros Públicos), art. 54, § 4º"
     url: "https://www.planalto.gov.br/ccivil_03/leis/l6015compilada.htm"
   - nome: "André Rehbein Sathler e outros, 200 termos para entender a Constituição (Edições Câmara, 2026)"
+  - nome: "Resolução CNJ 155/2012, art. 15"
+    url: "https://atos.cnj.jus.br/atos/detalhar/57"
 atualizado: 2026-12-21
 rascunho: false
 ---

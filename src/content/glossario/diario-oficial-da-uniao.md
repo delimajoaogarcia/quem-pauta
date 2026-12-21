@@ -13,8 +13,8 @@ fontes:
     url: "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/decreto/D9215.htm"
   - nome: "Decreto-Lei 4.657/1942 (Lei de Introdução às normas do Direito Brasileiro), art. 1º"
     url: "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
-  - nome: "Portaria 268/2009 da Imprensa Nacional, arts. 2º a 5º (seções do DOU)"
-    url: "https://www.gov.br/defesa/pt-br/arquivos/File/legislacao/emcfa/portarias/268a_2009.pdf"
+  - nome: "Portaria IN/CC/PR 1/2024 (Imprensa Nacional), arts. 28 a 32 e 43"
+    url: "https://www.in.gov.br/web/dou/-/portaria-in/cc/pr-n-1-de-2-de-janeiro-de-2024-535536962"
   - nome: "Diário Oficial da União (Imprensa Nacional)"
     url: "https://www.in.gov.br/"
 atualizado: 2026-12-21
