@@ -15,6 +15,10 @@ editoria: Análise
 poder: Judiciário
 data: 2026-12-21T08:45
 fontes:
+  - nome: >-
+      STF, decisão do ministro Flávio Dino na tutela provisória incidental da
+      ADI 7896 (22 de fevereiro de 2026, PDF de 23 páginas)
+    url: https://portal.stf.jus.br/processos/downloadPeca.asp?id=15384207872&ext=.pdf
   - nome: STF, ADI 7896, andamentos, decisões, partes e sessão virtual
     url: https://portal.stf.jus.br/processos/detalhe.asp?incidente=7427660
   - nome: >-
@@ -53,27 +57,30 @@ A decisão em exame é uma [liminar](https://quempauta.com.br/glossario/liminar/
 
 ## A quem interessa
 
-- **PT e PSOL.** Sustentam, segundo o STF, que a lei paranaense invade a competência da União para legislar sobre proteção de dados pessoais e afronta o direito à proteção de dados e o dever do Estado de garantir a segurança pública, por permitir a transferência a particulares de sistemas e bases com informações fiscais, educacionais, de saúde e policiais. O governo do Paraná afirma, em nota de 6 de fevereiro de 2026, anterior à liminar, que os dados continuam sendo dos cidadãos, que o Estado seguirá como controlador deles e que a Celepar atuará como operadora, limitada às instruções dos órgãos estaduais.
-- **Governo do Paraná.** Defende a venda como forma de melhorar os serviços digitais e de permitir que a empresa invista e concorra no mercado, segundo a mesma nota. Para o ministro Flávio Dino, a lei estadual trata da venda do controle de forma genérica e não garante de forma clara o direito à proteção de dados.
+- **PT e PSOL.** Sustentam que a lei paranaense invade a competência da União para legislar sobre proteção de dados pessoais e afronta o direito à proteção de dados e o dever do Estado de garantir a segurança pública, por permitir a transferência a particulares de sistemas e bancos de dados fiscais, educacionais, de saúde e policiais. Pediram a suspensão da autorização de venda. O governador do Paraná respondeu, no processo, que a lei trata da organização administrativa do estado e não cria regras sobre proteção de dados.
+- **Governo do Paraná.** Afirma que a Celepar atua como operadora de dados por força dos contratos com o Estado, seja qual for a composição acionária, e que a venda não a dispensa de cumprir a [Lei Geral de Proteção de Dados](https://quempauta.com.br/glossario/lei-geral-de-protecao-de-dados/) (LGPD). Diz ainda que os dados de segurança pública, 52% do total, passarão a ser geridos só pela Secretaria de Segurança Pública. Para o ministro Flávio Dino, a lei trata da venda do controle de forma genérica, o que não permite concluir que o direito à proteção de dados será observado.
+- **Advocacia-Geral da União (AGU).** Pediu que a ação não fosse examinada e, se fosse, que a lei recebesse interpretação que obrigue a desestatização a seguir a legislação federal de proteção de dados e preserve o controle público das bases de segurança pública.
+- **Agência Nacional de Proteção de Dados (ANPD).** Admitida no processo para dar informações ao tribunal, pediu o reconhecimento de que pode exigir relatório de impacto à proteção de dados e de que sua fiscalização continua antes, durante e depois da troca de controle.
 
 ## Venda, infraestrutura e dados
 
-São três coisas diferentes, e a liminar trata sobretudo da terceira.
+**A venda.** A lei autoriza o governo a vender a empresa, inclusive o controle acionário. O edital de 6 de fevereiro de 2026 previa leilão na B3, a bolsa de São Paulo, em 17 de março, com todas as ações do Estado em lote único e valor mínimo de R$ 1,3 bilhão.
 
-**A venda da empresa.** O edital publicado pelo governo estadual em 6 de fevereiro de 2026 previa leilão na B3, a bolsa de São Paulo, em 17 de março, com a venda de todas as ações do Estado em lote único e valor mínimo de R$ 1,3 bilhão. A liminar não proibiu a desestatização: condicionou o processo ao cumprimento da [Lei Geral de Proteção de Dados](https://quempauta.com.br/glossario/lei-geral-de-protecao-de-dados/) (LGPD) e da Política Nacional de Segurança Pública.
+**A infraestrutura.** A lei condiciona a venda à manutenção da sede no Paraná e das estruturas físicas de armazenamento e processamento de dados no estado por pelo menos dez anos. O Estado ficaria com uma ação de classe especial, com poder de veto sobre esses dois pontos.
 
-**A infraestrutura.** Segundo o governo, o Estado manteria uma ação de classe especial, com poder de veto sobre a mudança da sede e sobre a transferência das estruturas físicas de armazenamento e processamento de dados, que devem ficar no Paraná por pelo menos dez anos, contados da publicação da lei.
-
-**A responsabilidade pelos dados.** Na LGPD, controlador é quem decide como os dados pessoais são tratados, e operador é quem os trata em nome do controlador. A lei também diz que um banco de dados usado para segurança pública, defesa nacional ou investigação criminal não pode ser tratado em sua totalidade por empresa privada, a não ser que o capital dela seja todo público.
+**A responsabilidade pelos dados.** Na LGPD, controlador é quem decide como os dados pessoais são tratados, e operador é quem os trata em nome do controlador. A lei também diz que um banco de dados de segurança pública, defesa nacional ou investigação criminal não pode ser tratado em sua totalidade por empresa privada, a não ser que o capital dela seja todo público.
 
 ## O que a liminar exige
 
-Segundo o STF, a decisão determina que:
+O relator não suspendeu a lei, como pediam os partidos. Deu a ela uma interpretação com quatro condições:
 
-- o Paraná preserve o controle dos sistemas e os poderes de fiscalização sobre dados pessoais sensíveis e sobre os tratados para segurança pública, defesa nacional, segurança estadual ou investigação e repressão de crimes;
-- o Estado elabore um relatório de impacto à proteção de dados específico para a troca de controle da empresa;
-- o relatório seja enviado à Agência Nacional de Proteção de Dados (ANPD), para análise e sugestão de padrões e boas práticas.
+- a desestatização deve observar a LGPD e a lei da Política Nacional de Segurança Pública;
+- o Paraná deve preservar o controle dos sistemas e das bases de dados sensíveis e de segurança pública, sem transferi-los por inteiro a empresa privada;
+- o Estado deve manter a fiscalização direta sobre o tratamento desses dados, sem prejuízo da ANPD;
+- antes de a venda avançar, o Estado deve fazer um relatório de impacto à proteção de dados específico para a troca de controle e submetê-lo à ANPD.
+
+A decisão mandou o governador, a Celepar e a B3 manterem suspensos os próximos passos administrativos até nova análise do STF, que ocorrerá quando o cumprimento das condições for demonstrado.
 
 ## O que o julgamento decide
 
-O Plenário decide apenas se a liminar continua valendo. A constitucionalidade da lei paranaense fica para o julgamento final da ação. O caso trata de uma lei e de uma empresa do Paraná, e a decisão provisória não fixa regra para outras estatais de tecnologia.
+O Plenário decide apenas se a liminar continua valendo. A constitucionalidade da lei paranaense fica para o julgamento final. O caso trata de uma lei e de uma empresa do Paraná, e a decisão provisória não fixa regra para outras estatais de tecnologia.
