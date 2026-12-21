@@ -10,8 +10,6 @@ on:
         description: 'dia do DOU, AAAA-MM-DD (vazio = ontem e hoje)'
         type: string
         default: ''
-  push: # TESTE
-    branches: [claude/project-thread-u1pjyh] # TESTE
 
 permissions:
   contents: read
@@ -32,5 +30,5 @@ jobs:
           INLABS_EMAIL: ${{ secrets.INLABS_EMAIL }}
           INLABS_SENHA: ${{ secrets.INLABS_SENHA }}
           GITHUB_TOKEN: ${{ github.token }}
-          DATA: ${{ inputs.data || '2026-12-19' }}
-        run: node automacao/dou-extra/avisar.mjs TESTE# TESTE
+          DATA: ${{ inputs.data }}
+        run: node automacao/dou-extra/avisar.mjs
