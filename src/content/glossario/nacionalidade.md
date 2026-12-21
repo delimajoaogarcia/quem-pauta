@@ -20,10 +20,10 @@ atualizado: 2026-12-21
 rascunho: false
 ---
 
-**Qual é a diferença entre nacionalidade e naturalidade?** A nacionalidade liga a pessoa a um país. A naturalidade indica o município de origem. No registro de nascimento, a família pode escolher como naturalidade a cidade onde a criança nasceu ou aquela em que a mãe morava, desde que fique no Brasil. Num currículo ou formulário, quem nasceu em Belo Horizonte e é brasileiro escreve: nacionalidade brasileira, naturalidade Belo Horizonte (MG).
+**Qual é a diferença entre nacionalidade e naturalidade?** A nacionalidade liga a pessoa a um país. A naturalidade indica o município de origem. Ao registrar o nascimento, o declarante pode escolher o município onde a criança nasceu ou aquele em que a mãe residia na data do nascimento, desde que o município escolhido fique no Brasil. Num currículo ou formulário, quem nasceu em Belo Horizonte e é brasileiro escreve: nacionalidade brasileira, naturalidade Belo Horizonte (MG).
 
-**Quem é brasileiro nato?** Em regra, quem nasce no Brasil, mesmo com pais estrangeiros, salvo se um deles estiver aqui a serviço do próprio país. Também pode ser nato quem nasce no exterior e tem pai ou mãe brasileiros, nas condições do art. 12 da Constituição.
+**Quem é brasileiro nato?** Quem nasce no Brasil é brasileiro nato. A exceção alcança os filhos de pais estrangeiros quando ao menos um deles está a serviço de seu próprio país. Também pode ser brasileiro nato quem nasce no exterior e tem pai ou mãe brasileiros, nas condições do art. 12 da Constituição.
 
 **E o naturalizado?** É o estrangeiro que obtém a nacionalidade brasileira. A naturalização ordinária exige, entre outras condições, quatro anos de residência, prazo que pode cair em alguns casos. Alguns cargos são reservados aos natos, como os de presidente da República e de ministro do STF.
 
-**Ter outra nacionalidade faz perder a brasileira?** Desde a Emenda Constitucional 131/2023, não por si só. A perda ocorre a pedido da própria pessoa, desde que ela não fique sem nenhuma nacionalidade, ou quando a Justiça cancela a naturalização por fraude ou por atentado contra a ordem constitucional.
+**Ter outra nacionalidade faz perder a brasileira?** Não. A aquisição de outra nacionalidade, por si só, não provoca a perda da brasileira. Desde a Emenda Constitucional 131/2023, a perda pode ocorrer por dois caminhos. Um é o pedido expresso do interessado à autoridade brasileira competente, salvo se resultar em apatridia, a situação de quem não tem nenhuma nacionalidade. O outro é o cancelamento judicial da naturalização, em razão de fraude relacionada ao processo de naturalização ou de atentado contra a ordem constitucional e o Estado Democrático.

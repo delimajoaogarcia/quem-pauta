@@ -126,6 +126,12 @@ const legislativo = /\b(?:Câmara|Senado|deputad[oa]|senadora?|bancada|comissão
 const brNotas = new Set(['lei-complementar', 'crime-de-responsabilidade']);
 const stf = /\bSTF\b|Supremo Tribunal Federal/u;
 
+// Contexto imediato de Estoque, Fluxo e Rolagem.
+const complemento = /^\s+(?:[a-zà-ÿ]+\s+)?(?:d[aeo]s?|n[ao]s?)\s+/iu;
+const complementoFiscal = /^\s+(?:(?:total|atual|bruto|líquido)\s+)?d[aeo]s?\s+(?:dívida|débitos da União|títulos (?:públicos|da dívida|do Tesouro)|precatórios|restos a pagar)(?![A-Za-zÀ-ÿ])/iu;
+// Dívida privada, ou de estados e municípios com a União: outro assunto.
+const dividaDeOutros = /^(?:\s+d[aeo]s?\s+dívidas?)?\s+(?:privada|bancária|d[aeo]s?\s+(?:empresas?|companhias?|famílias|estados|municípios|clube|consumidor(?:es)?))(?![A-Za-zÀ-ÿ])/iu;
+
 function sentido(id: string, termo: string, antes: string, depois: string, texto: string, secao: Colecao, internacional: boolean): string | undefined {
   const frase = antes + termo + depois;
   const notas = secao === 'notas';
@@ -134,6 +140,9 @@ function sentido(id: string, termo: string, antes: string, depois: string, texto
   const judicial = tribunal.test(frase);
   const parlamento = legislativo.test(frase);
   const regra = contextos.get(id);
+  // Até 45 caracteres de cada lado, sem passar de vírgula ou de oração com "enquanto", "mas" etc.
+  const corte = /[,:()]|\s(?:enquanto|mas|porém|embora)\s/iu;
+  const perto = (antes.split(corte).pop() ?? '').slice(-45) + termo + depois.split(corte)[0].slice(0, 45);
   if (/^(?:EC|LC|PL|MP)$/.test(termo) && (notas || !/^\s+(?:n[º°.]?\s*)?\d/u.test(depois))) return;
   switch (id) {
     case 'common-law':
@@ -228,14 +237,21 @@ function sentido(id: string, termo: string, antes: string, depois: string, texto
       return /popular|eleitor|urna|plebiscito|população/iu.test(frase) ? id : undefined;
     case 'tema':
       return !notas && /^\s+(?:n[º°.]?\s*)?\d/u.test(depois) ? id : undefined;
-    // Estoque, fluxo e rolagem só no sentido das contas públicas, não no de mercadorias, caixa ou capitais.
+    // Estoque, fluxo e rolagem só no sentido das contas públicas. Quem decide é o complemento da
+    // expressão ("estoque da dívida", "estoque de medicamentos"). Sem complemento, vale o trecho
+    // imediato da frase, nunca a frase ou o texto inteiros.
     case 'rolagem-da-divida':
-      return !notas && /dívida|títulos? públicos?/iu.test(texto) ? id : undefined;
+      if (notas || dividaDeOutros.test(depois)) return;
+      if (/dívida/iu.test(termo) || complementoFiscal.test(depois)) return id;
+      return !complemento.test(depois) && /\b(?:dívida|títulos?|Tesouro)(?![A-Za-zÀ-ÿ])/iu.test(perto) ? id : undefined;
     case 'estoque':
-      return !notas && /dívida/iu.test(frase) ? id : undefined;
+      if (notas || dividaDeOutros.test(depois)) return;
+      if (complementoFiscal.test(depois)) return id;
+      return !complemento.test(depois) && /\b(?:dívida pública|dívida federal|rolagem)(?![A-Za-zÀ-ÿ])/iu.test(perto) ? id : undefined;
     case 'fluxo':
-      if (/^\s+(?:de (?:caixa|capita(?:l|is)|pessoas|dados|processos|trabalho|veículos)|migratóri|cambia|comercia)/iu.test(depois)) return;
-      return !notas && /dívida|déficit|superávit|contas públicas|resultado (?:primário|nominal)/iu.test(frase) ? id : undefined;
+      if (notas || /^\s+(?:migratóri|cambia|comercia|diári|turístic|polític)/iu.test(depois)) return;
+      if (complemento.test(depois)) return /^\s+d[aeo]s?\s+(?:receitas?|despesas?|juros|dívida pública|contas públicas)(?![A-Za-zÀ-ÿ])/iu.test(depois) ? id : undefined;
+      return /(?<![A-Za-zÀ-ÿ])(?:déficit|superávit|dívida pública|resultado primário)(?![A-Za-zÀ-ÿ])/iu.test(perto) ? id : undefined;
     case 'taxa':
       return !notas && /tribut|poder de polícia|serviço público|fiscalização/iu.test(frase) && !/^\s+de (?:juros|câmbio|inflação)/iu.test(depois) ? id : undefined;
     case 'federacao':

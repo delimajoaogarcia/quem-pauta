@@ -43,13 +43,21 @@ const {textos} = await ligacoes();
 const lista = padroes(verbetes);
 const ids = new Set(verbetes.map(v => v.id));
 assert.equal(textos.length, arquivos.filter(v => secoes.includes(v.sec)).length);
+// Ordem do quadro aprovada no PR 138: links da redação primeiro, depois os termos por prioridade, até
+// seis, sem o genérico ao lado do específico ("Emenda" sai quando há "Emenda constitucional").
+const termoDe = i => verbetes.find(v => v.id === i).data.termo.toLowerCase();
+const conferirQuadro = (t, quadro) => {
+  const todos = [...new Set([...t.links, ...t.verbetes])];
+  const repetido = i => !t.links.includes(i) && todos.slice(0, 7).some(o => termoDe(o).startsWith(termoDe(i) + ' '));
+  assert.deepEqual(quadro, todos.filter(i => !repetido(i)).slice(0, 6), t.id);
+};
 for (const t of textos) {
   const todos = [...new Set([...t.links, ...t.verbetes])];
   for (const i of todos) {
     assert.ok(ids.has(i), t.id + ' → ' + i);
     assert.ok((await textosDoVerbete(i, textos.length)).includes(t), t.id);
   }
-  assert.deepEqual((await verbetesDoTexto(t.colecao, t.id)).map(v => v.id), todos.slice(0, 6));
+  conferirQuadro(t, (await verbetesDoTexto(t.colecao, t.id)).map(v => v.id));
   if (process.argv.includes('--listar')) console.log(t.colecao, t.id, todos.join(' '));
 }
 const verificar = (rotulo, encontrados, sim, nao) => {
@@ -131,6 +139,15 @@ const frases = [
   ['O estoque de medicamentos e o fluxo de caixa da empresa.', '', 'estoque fluxo'],
   ['O fluxo de caixa comporta a dívida.', '', 'fluxo'],
   ['A rolagem da página ficou lenta.', '', 'rolagem-da-divida'],
+  ['A dívida da empresa aumentou enquanto o estoque de medicamentos diminuiu.', '', 'estoque'],
+  ['A dívida da empresa aumentou e o estoque diminuiu.', '', 'estoque'],
+  ['A rolagem da página apresenta os dados da dívida pública.', '', 'rolagem-da-divida'],
+  ['A rolagem da dívida das empresas ficou mais cara.', '', 'rolagem-da-divida'],
+  ['O refinanciamento da dívida dos estados foi aprovado.', '', 'rolagem-da-divida'],
+  ['É a chamada rolagem da dívida.', 'rolagem-da-divida', ''],
+  ['O estoque total da dívida e o estoque de precatórios.', 'estoque', ''],
+  ['O estoque ou o fluxo diário do cliente chega a US$ 10 mil.', '', 'estoque fluxo'],
+  ['O fluxo de pacientes caiu com o déficit do hospital.', '', 'fluxo'],
   ['A Comissão de Constituição e Justiça e de Cidadania', 'comissao-de-constituicao-e-justica', 'cidadania'],
 ];
 for (const [s, sim, nao] of frases) verificar(s, [...verbetesNoTexto(s, lista, 'analises').keys()], sim, nao);
@@ -154,7 +171,7 @@ if (process.argv.includes('--dist')) {
     const pagina = ler(rotas[t.colecao] + '/' + t.id);
     const quadro = pagina.match(/<aside class="qp-no-glossario"[^>]*>([\s\S]*?)<\/aside>/)?.[1] ?? '';
     const destinos = [...quadro.matchAll(/href="\/glossario\/([^/"]+)\/"/g)].map(m => m[1]);
-    assert.deepEqual(destinos, [...new Set([...t.links, ...t.verbetes])].slice(0, 6), t.id);
+    conferirQuadro(t, destinos);
   }
   console.log('HTML conferido para todos os verbetes e quadros No glossário.');
 }

@@ -21,6 +21,6 @@ rascunho: false
 
 **E o ministro?** Orienta e coordena a pasta, expede instruções para a execução das leis e assina, com o presidente, os decretos da sua área (art. 87 da Constituição). O presidente o escolhe e o demite livremente. A regra geral exige ser brasileiro, ter mais de 21 anos e estar no exercício dos direitos políticos.
 
-**Como se cria um ministério?** Por lei (art. 88). O presidente também pode usar uma [medida provisória](/glossario/medida-provisoria/), que vale de imediato, mas depende do Congresso para virar lei. Foi o que ocorreu em 3 de dezembro de 2026, quando a [Medida Provisória 1.405](/avulsos/executivo-cria-ministerio-seguranca-publica-mp-1405/) criou o Ministério da Segurança Pública.
+**Como se cria um ministério?** Por lei (art. 88). O presidente também pode usar uma [medida provisória](/glossario/medida-provisoria/), que tem força de lei desde a publicação, mas depende do Congresso para se converter em lei. Foi o que ocorreu com a [Medida Provisória 1.405/2026](/avulsos/executivo-cria-ministerio-seguranca-publica-mp-1405/), editada em 3 de dezembro e publicada no dia seguinte, que criou o Ministério da Segurança Pública.
 
 **Ministério Público é um ministério?** Não. Apesar do nome, o [Ministério Público](/glossario/ministerio-publico/) é uma instituição autônoma, que não integra o governo nem obedece ao presidente da República.

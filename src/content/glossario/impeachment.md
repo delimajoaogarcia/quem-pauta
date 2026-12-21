@@ -17,7 +17,7 @@ fontes:
     url: "https://www2.camara.leg.br/legin/fed/rescad/1989/resolucaodacamaradosdeputados-17-21-setembro-1989-320110-normaatualizada-pl.html"
   - nome: "STF, Informativo 818 (ADPF 378, rito do impeachment)"
     url: "https://www.stf.jus.br/arquivo/informativo/documento/informativo818.htm"
-  - nome: "Resolução do Senado Federal 35/2016"
+  - nome: "Resolução do Senado Federal 35/2016 e sentença do processo de impeachment"
     url: "https://www2.camara.leg.br/legin/fed/ressen/2016/resolucao-35-31-agosto-2016-783556-publicacaooriginal-151006-pl.html"
 atualizado: 2026-12-21
 rascunho: false

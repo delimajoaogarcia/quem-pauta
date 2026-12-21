@@ -14,6 +14,8 @@ fontes:
     url: "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
   - nome: "Regimento Interno da Câmara dos Deputados, art. 109"
     url: "https://www2.camara.leg.br/legin/fed/rescad/1989/resolucaodacamaradosdeputados-17-21-setembro-1989-320110-normaatualizada-pl.html"
+  - nome: "Congresso Nacional, Glossário de Termos Legislativos, Projeto de Resolução do Congresso Nacional (PRN)"
+    url: "https://www.congressonacional.leg.br/legislacao-e-publicacoes/glossario-legislativo/-/legislativo/termo/projeto_de_resolucao_do_congresso_nacional_prn"
 atualizado: 2026-12-21
 rascunho: false
 ---
