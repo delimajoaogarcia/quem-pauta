@@ -27,6 +27,7 @@ fontes:
     url: https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/dezembro/tesouro-nacional-estima-necessidade-de-r-2-17-trilhoes-para-financiar-o-governo-federal-em-2027
   - nome: Planalto, Constituição Federal (art. 167, III)
     url: https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm
+principal: true
 rascunho: false
 ---
 O [Tesouro Nacional](https://quempauta.com.br/glossario/tesouro-nacional/) estima que o governo federal terá de financiar R$ 2,171 trilhões em 2027. O número está no Plano Anual de Financiamento (**PAF**), divulgado em 18 de dezembro de 2026. A maior parte não é gasto novo: R$ 2,047 trilhões são títulos da dívida interna, nas mãos de investidores, que vencem ao longo do ano. O governo paga esses títulos, em grande parte, com o dinheiro da venda de títulos novos. É a chamada **rolagem** da dívida.

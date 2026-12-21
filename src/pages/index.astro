@@ -16,8 +16,15 @@ const fachadas: Record<string, string> = {
   Legislativo: 'congresso-02.png',
   Judiciário: 'stf-justica.png',
 };
+// Destaque da coluna: o texto marcado como "principal" no dia mais recente da coluna;
+// sem marcação, o mais recente. A marcação vence no dia seguinte, quando entram textos novos.
+const dia = (e: any) => e.data.data.toISOString().slice(0, 10);
+const primeiroDoDia = <T extends { data: any }>(textos: T[]): T[] => {
+  const marcado = textos.find(t => t.data.principal && dia(t) === dia(textos[0]));
+  return marcado ? [marcado, ...textos.filter(t => t !== marcado)] : textos;
+};
 const destaques = PODERES.flatMap(({ nome }) => {
-  const textos = analises.filter(a => a.data.poder === nome);
+  const textos = primeiroDoDia(analises.filter(a => a.data.poder === nome));
   const atual = textos[0];
   if (!atual) return [];
   const vista = fachadas[nome];
@@ -28,7 +35,7 @@ const colunas = destaques.map(destaque => ({
   destaque,
   manchetes: analises.filter(a => a.data.poder === destaque.data.poder && a.id !== destaque.id).slice(0, 2),
 }));
-const notas = (await getCollection('notas', (e) => !e.data.rascunho)).sort(porData);
+const notas = primeiroDoDia((await getCollection('notas', (e) => !e.data.rascunho)).sort(porData));
 const decisis = ordenarDecisis(await getCollection('decisis', (e) => !e.data.rascunho));
 const iura = ordenarIura(await getCollection('iura', (e) => !e.data.rascunho));
 const obiter = (await getCollection('obiter', (e) => !e.data.rascunho)).sort(porData);

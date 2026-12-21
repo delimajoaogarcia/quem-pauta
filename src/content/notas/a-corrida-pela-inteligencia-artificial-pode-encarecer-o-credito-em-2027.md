@@ -31,6 +31,7 @@ fontes:
       Anbima, Com R$ 361,8 bilhões em ofertas, mercado de capitais encerra o 1º
       semestre de 2026 com volume recorde (27 de julho de 2026)
     url: https://www.anbima.com.br/pt_br/imprensa/com-r-361-8-bilhoes-em-ofertas-mercado-de-capitais-encerra-o-1-semestre-de-2026-com-volume-recorde-8A2AB2969F870D89019FA53D5F7208D8-00.htm
+principal: true
 rascunho: false
 ---
 No mercado dos Estados Unidos, as empresas com **grau de investimento**, a faixa de notas de crédito considerada de menor risco, venderam US$ 1,99 trilhão em títulos de dívida em 2026 até 9 de dezembro, o maior volume anual já registrado nesse mercado, informou a Bloomberg. O que puxou o número foram operações gigantes de empresas de tecnologia e fabricantes de chips, que levantam dinheiro para a inteligência artificial (IA), segundo a agência. Para 2027, a corretora Citadel Securities projeta novo recorde, de US$ 2,3 trilhões, em nota a clientes vista pela Bloomberg.
