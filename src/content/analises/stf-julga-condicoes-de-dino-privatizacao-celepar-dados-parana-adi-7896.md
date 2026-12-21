@@ -2,7 +2,7 @@
 titulo: >-
   STF julga se mantém condições de Dino para privatizar empresa de dados do
   Paraná
-destaque: condições de Dino
+destaque: STF julga se mantém
 resumo: >-
   O STF julga até 5 de fevereiro se mantém a decisão que condicionou a venda da
   Celepar, estatal de tecnologia do Paraná, a regras de proteção de dados. Até a
@@ -10,7 +10,6 @@ resumo: >-
   também sobre se a ação deve ser examinada.
 imagem: /imagens/textos/qp-2112-celepar.webp
 credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
-descricao_imagem: "Dois armários de servidores de dados, com um cadeado na porta do primeiro."
 editoria: Análise
 poder: Judiciário
 data: 2026-12-21T08:45
@@ -32,14 +31,14 @@ fontes:
       para leilão de desestatização da Celepar (6 de fevereiro de 2026)
     url: https://www.parana.pr.gov.br/aen/Noticia/Governo-do-Parana-publica-edital-para-leilao-de-desestatizacao-da-Celepar
   - nome: >-
-      Planalto, Lei nº 13.709, de 14 de agosto de 2018 (Lei Geral de Proteção
-      de Dados Pessoais, arts. 4º e 5º)
+      Planalto, Lei nº 13.709, de 14 de agosto de 2018 (Lei Geral de Proteção de
+      Dados Pessoais, arts. 4º e 5º)
     url: https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm
   - nome: >-
       Planalto, Lei nº 13.675, de 11 de junho de 2018 (Política Nacional de
       Segurança Pública e Defesa Social)
     url: https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13675.htm
-rascunho: true
+rascunho: false
 ---
 O Supremo Tribunal Federal (STF) julga, em sessão virtual aberta em 18 de dezembro de 2026, se mantém a decisão do ministro Flávio Dino que impôs condições à privatização da Companhia de Tecnologia da Informação e Comunicação do Paraná (Celepar). A [estatal](https://quempauta.com.br/glossario/empresa-estatal/) opera sistemas e aplicativos do governo paranaense. A sessão está prevista para terminar em 5 de fevereiro de 2027.
 
