@@ -1,17 +1,19 @@
 ---
 titulo: A corrida pela inteligência artificial pode encarecer o crédito em 2027?
-destaque: encarecer o crédito
+destaque: corrida pela inteligência artificial
 resumo: >-
   A Citadel Securities projeta US$ 2,3 trilhões em títulos de empresas com grau
-  de investimento nos Estados Unidos em 2027, um recorde, segundo a Bloomberg.
-  A corretora prevê prêmio de risco maior; o Morgan Stanley vê o pico do ciclo
+  de investimento nos Estados Unidos em 2027, um recorde, segundo a Bloomberg. A
+  corretora prevê prêmio de risco maior; o Morgan Stanley vê o pico do ciclo
   perto de 2027.
 imagem: /imagens/textos/qp-2112-credito-ia.webp
 credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
-descricao_imagem: "Centro de dados em construção, com guindaste, sistemas de resfriamento e torre de transmissão."
+descricao_imagem: >-
+  Centro de dados em construção, com guindaste, sistemas de resfriamento e torre
+  de transmissão.
 editoria: Explica
 regiao: América do Norte e Central
-data: '2026-12-21T09:00'
+data: 2026-12-21T09:00
 fontes:
   - nome: >-
       Bloomberg (via Yahoo Finance), Citadel Securities Warns Credit ‘Regime
@@ -29,7 +31,7 @@ fontes:
       Anbima, Com R$ 361,8 bilhões em ofertas, mercado de capitais encerra o 1º
       semestre de 2026 com volume recorde (27 de julho de 2026)
     url: https://www.anbima.com.br/pt_br/imprensa/com-r-361-8-bilhoes-em-ofertas-mercado-de-capitais-encerra-o-1-semestre-de-2026-com-volume-recorde-8A2AB2969F870D89019FA53D5F7208D8-00.htm
-rascunho: true
+rascunho: false
 ---
 No mercado dos Estados Unidos, as empresas com **grau de investimento**, a faixa de notas de crédito considerada de menor risco, venderam US$ 1,99 trilhão em títulos de dívida em 2026 até 9 de dezembro, o maior volume anual já registrado nesse mercado, informou a Bloomberg. O que puxou o número foram operações gigantes de empresas de tecnologia e fabricantes de chips, que levantam dinheiro para a inteligência artificial (IA), segundo a agência. Para 2027, a corretora Citadel Securities projeta novo recorde, de US$ 2,3 trilhões, em nota a clientes vista pela Bloomberg.
 
