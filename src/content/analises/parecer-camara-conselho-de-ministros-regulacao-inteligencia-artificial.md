@@ -2,16 +2,15 @@
 titulo: >-
   Parecer na Câmara passa a ministros o comando da regulação da inteligência
   artificial
-destaque: comando da regulação
+destaque: regulação da inteligência artificial
 resumo: >-
   A Câmara tem na pauta de 21 de dezembro o projeto que regula a inteligência
   artificial, com parecer que troca o comando da regulação. No texto do Senado,
   a coordenação é da ANPD; no parecer do relator, Aguinaldo Ribeiro, passa a um
-  conselho de ministros presidido pela Casa Civil. Se a Câmara aprovar
-  mudanças, o projeto volta ao Senado.
+  conselho de ministros presidido pela Casa Civil. Se a Câmara aprovar mudanças,
+  o projeto volta ao Senado.
 imagem: /imagens/textos/qp-2112-marco-ia.webp
 credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
-descricao_imagem: "Integrantes de um conselho reunidos diante de um grande microprocessador."
 editoria: Análise
 poder: Legislativo
 data: 2026-12-21T08:40
@@ -25,9 +24,9 @@ fontes:
   - nome: Câmara dos Deputados, ficha de tramitação do PL 2338/2023
     url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2487262
   - nome: >-
-      Câmara dos Deputados, Parecer Preliminar de Plenário nº 2 ao PL
-      2338/2023, do deputado Aguinaldo Ribeiro, com substitutivo (PDF, 16 de
-      dezembro de 2026)
+      Câmara dos Deputados, Parecer Preliminar de Plenário nº 2 ao PL 2338/2023,
+      do deputado Aguinaldo Ribeiro, com substitutivo (PDF, 16 de dezembro de
+      2026)
     url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3218504
   - nome: >-
       Câmara dos Deputados, PL 2338/2023, texto aprovado pelo Senado Federal
@@ -48,14 +47,14 @@ fontes:
   - nome: ANPD, página institucional
     url: https://www.gov.br/anpd/pt-br/acesso-a-informacao/institucional
   - nome: >-
-      Regimento Interno da Câmara dos Deputados, texto atualizado (arts. 17,
-      155 e 157)
+      Regimento Interno da Câmara dos Deputados, texto atualizado (arts. 17, 155
+      e 157)
     url: https://www2.camara.leg.br/legin/fed/rescad/1989/resolucaodacamaradosdeputados-17-21-setembro-1989-320110-normaatualizada-pl.html
   - nome: >-
-      Câmara dos Deputados, Constituição Federal, texto atualizado (arts. 57,
-      65 e 66)
+      Câmara dos Deputados, Constituição Federal, texto atualizado (arts. 57, 65
+      e 66)
     url: https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html
-rascunho: true
+rascunho: false
 ---
 O Plenário da Câmara dos Deputados tem na pauta desta segunda-feira, 21 de dezembro de 2026, às 10h, a discussão do Projeto de Lei 2.338/2023, que cria regras para o desenvolvimento e o uso da inteligência artificial (IA) no Brasil. O texto veio do Senado. O relator na Câmara propõe um [substitutivo](https://quempauta.com.br/glossario/substitutivo/) que muda quem comanda a regulação: sai a coordenação por uma agência e entra um conselho de ministros.
 
