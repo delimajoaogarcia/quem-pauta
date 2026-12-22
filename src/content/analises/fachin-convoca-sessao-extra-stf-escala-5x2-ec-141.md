@@ -13,8 +13,23 @@ resumo: >-
 editoria: Análise
 poder: Judiciário
 data: 2026-12-12T13:00
-atualizado: 2026-12-12
+atualizado: 2026-12-22
+nota: >-
+  Atualizado em 22 de dezembro de 2026 com o resultado do julgamento, concluído
+  em 15 de dezembro: o Plenário do STF julgou os pedidos procedentes em parte,
+  por maioria, e manteve em 16 de dezembro o início da nova jornada. Entraram o
+  aviso no alto do texto, a seção "Atualização", no fim, e duas fontes oficiais.
+  O título, o resumo e o restante do texto continuam como publicados em 12 de
+  dezembro.
 fontes:
+  - nome: >-
+      STF, certidão de julgamento da ADI 8.041, com a decisão do Plenário na
+      sessão virtual de 14 e 15/12/2026 (PDF)
+    url: https://portal.stf.jus.br/processos/downloadPeca.asp?id=15393192642&ext=.pdf
+  - nome: >-
+      STF Notícias, STF decide que escala 5×2 começa a valer nesta quarta (16)
+      (15/12/2026, editada em 16/12/2026 com a conclusão do julgamento)
+    url: https://noticias.stf.jus.br/postsnoticias/stf-tem-maioria-para-manter-inicio-da-jornada-5x2-nesta-quarta-feira-16/
   - nome: STF, andamento da ADI 8.041 (despachos de 10 e 11/12/2026)
     url: https://portal.stf.jus.br/processos/detalhe.asp?incidente=7740896
   - nome: STF, andamento da ADI 8.042
@@ -68,6 +83,8 @@ imagem: "/imagens/textos/qp-acervo-19-fachin-convoca-sessao-extra-stf.jpg"
 credito_imagem: "Ilustração: Quem pauta/IA"
 descricao_imagem: "Gravura: Agenda semanal e capacete de trabalho."
 ---
+**Atualização de 22 de dezembro de 2026:** o STF concluiu o julgamento em 15 de dezembro e manteve em 16 de dezembro o início da nova jornada. O resultado está no fim da página. O texto a seguir foi publicado em 12 de dezembro, antes da sessão.
+
 O Plenário do Supremo Tribunal Federal (STF) julga, das 9h de segunda-feira, 14 de dezembro de 2026, às 23h59 de terça-feira (15), quatro ações diretas de inconstitucionalidade (ADIs) sobre a **Emenda Constitucional 141/2026**. A emenda reduz a jornada máxima de 44 para 40 horas semanais e garante dois dias de repouso remunerado por semana, sem redução de salário. Segundo o STF, o texto extingue a escala de seis dias de trabalho por um de descanso (6x1). O julgamento é do mérito (a decisão definitiva), em sessão virtual extraordinária.
 
 A primeira etapa começa em 16 de dezembro, dois meses depois da publicação da emenda: a jornada passa a 42 horas semanais, com os dois dias de repouso. O limite de 40 horas vale a partir de 16 de dezembro de 2027.
@@ -99,3 +116,19 @@ A descrição segue o resumo oficial do STF, e não a íntegra. A liminar, de 12
 ## O que o Plenário decide
 
 Segundo o STF, não estão em discussão a flexibilização da emenda nem a autorização para manter a escala 6x1. Estão em discussão o prazo da primeira etapa, os pontos da liminar, a perda imediata de validade das cláusulas de acordos que preveem a escala 6x1 e o pedido da AGU.
+
+## Atualização: STF manteve o início em 16 de dezembro
+
+O julgamento terminou às 23h59 de 15 de dezembro de 2026. Por maioria, o Plenário julgou procedentes em parte os pedidos das quatro ações e manteve o cronograma da emenda: 42 horas semanais e dois dias de repouso a partir de 16 de dezembro. O decreto e as portarias que a regulamentam continuam aplicáveis no que forem compatíveis com ela, na interpretação dada pelo tribunal.
+
+Acompanharam Dino os ministros Cármen Lúcia, Alexandre de Moraes, Gilmar Mendes, Dias Toffoli, Cristiano Zanin e Nunes Marques. Três ficaram vencidos em parte. Fux, seguido por André Mendonça, propôs adiar o início para 13 de fevereiro de 2027. Fachin votou por manter o cronograma, mas entendeu que a jornada de 8 horas e 24 minutos sem hora extra depende de acordo ou convenção coletiva.
+
+O que a decisão final diz sobre os pontos da liminar:
+
+- **Jornada diária:** mantida a regra. Sem autorização coletiva até 15 de dezembro de 2026, são admitidas cinco jornadas de até 8 horas e 24 minutos, sem hora extra pelos 24 minutos, até 15 de dezembro de 2027.
+- **Folgas:** em regra, os dois dias são usufruídos na mesma semana, um deles de preferência no domingo. O adiamento é excepcional, depende de acordo ou convenção coletiva e não pode suprimir nenhum dos dois dias. Regimes de compensação já previstos em lei ou regulamento continuam válidos, se compatíveis com a emenda.
+- **Acordos coletivos:** as cláusulas incompatíveis com a emenda perderam efeito em 16 de dezembro. O prazo de 90 dias para rever contrapartidas foi mantido e pode ser prorrogado excepcionalmente, por protesto judicial. Salários e pisos não podem ser reduzidos.
+- **Estatais:** mantido o entendimento da liminar. Empregados de empresas públicas e sociedades de economia mista que atuam em concorrência seguem o regime previsto na emenda para os de empresas privadas, sem controle de jornada, se tiverem formação superior e a remuneração mínima exigida.
+- **Congresso:** mantido o apelo para que regulamente os regimes diferenciados e as regras para micro e pequenas empresas. A decisão não repete, nesses dois pontos, o prazo de 180 dias da liminar. Até que haja lei, as micro e pequenas empresas seguem as regras gerais da emenda.
+
+*Texto de véspera, publicado em 12 de dezembro e atualizado em 22 de dezembro de 2026 com o resultado do julgamento.*
