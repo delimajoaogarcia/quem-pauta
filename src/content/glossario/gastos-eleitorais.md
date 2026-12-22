@@ -2,6 +2,8 @@
 termo: "Gastos eleitorais"
 area: "Eleições"
 definicao: "Despesas feitas para viabilizar uma campanha, como produção de material gráfico, contratação de pessoal e aluguel de espaços."
+relacionados:
+  - "Marqueteiro"
 fontes:
   - nome: "Constituição Federal de 1988"
     url: "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"

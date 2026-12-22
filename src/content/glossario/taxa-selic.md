@@ -6,6 +6,7 @@ relacionados:
   - "Copom"
   - "Banco Central do Brasil"
   - "Taxa dos fed funds"
+  - "Federal Reserve"
 fontes:
   - nome: "Lei Complementar 179/2021 (autonomia do Banco Central)"
     url: "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp179.htm"

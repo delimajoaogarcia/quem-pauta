@@ -2,6 +2,9 @@
 termo: "Marketing eleitoral"
 area: "Eleições"
 definicao: "Planejamento da comunicação de uma candidatura com o eleitorado. Envolve identificar demandas, selecionar propostas, organizar mensagens e escolher os meios de divulgação adequados a cada público."
+relacionados:
+  - "Marqueteiro"
+  - "Pesquisa eleitoral"
 fontes:
   - nome: "Constituição Federal de 1988"
     url: "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"

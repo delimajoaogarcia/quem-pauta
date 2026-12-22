@@ -4,6 +4,7 @@ area: "Eleições"
 definicao: "Reunião formal em que o partido escolhe candidaturas e delibera sobre alianças permitidas."
 relacionados:
   - "Justiça Eleitoral"
+  - "Prévia partidária"
 fontes:
   - nome: "Constituição Federal de 1988"
     url: "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"

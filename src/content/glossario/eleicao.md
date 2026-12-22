@@ -6,6 +6,7 @@ relacionados:
   - "Tribunal Superior Eleitoral"
   - "Sistema proporcional"
   - "Sistema majoritário"
+  - "Pleito eleitoral"
 fontes:
   - nome: "Constituição Federal de 1988"
     url: "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"

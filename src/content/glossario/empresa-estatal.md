@@ -5,6 +5,7 @@ definicao: "Empresa controlada pelo poder público, na forma de empresa pública
 relacionados:
   - "Administração direta e indireta"
   - "Servidor público"
+  - "Autarquia"
 fontes:
   - nome: "Lei 13.303/2016 (Lei das Estatais)"
     url: "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2016/lei/l13303.htm"

@@ -7,6 +7,7 @@ relacionados:
   - "Copom"
   - "Comitê Federal de Mercado Aberto"
   - "Conselho do BCE"
+  - "Federal Reserve"
 fontes:
   - nome: "BCE, O que é um banco central?"
     url: "https://www.ecb.europa.eu/ecb-and-you/explainers/tell-me/html/what-is-a-central-bank.pt.html"

@@ -4,6 +4,7 @@ area: "Eleições"
 definicao: "Fase anterior ao início permitido da propaganda eleitoral. É possível debater ideias e anunciar a intenção de concorrer, respeitados os limites legais, inclusive a proibição de pedido explícito de voto."
 relacionados:
   - "Propaganda eleitoral"
+  - "Prévia partidária"
 fontes:
   - nome: "Constituição Federal de 1988"
     url: "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"

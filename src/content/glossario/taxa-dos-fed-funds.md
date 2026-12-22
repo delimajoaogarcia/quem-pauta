@@ -5,6 +5,7 @@ definicao: "Juro que instituições financeiras cobram umas das outras por empr�
 relacionados:
   - "Comitê Federal de Mercado Aberto"
   - "Taxa Selic"
+  - "Federal Reserve"
 fontes:
   - nome: "Federal Reserve, comitê de mercado aberto"
     url: "https://www.federalreserve.gov/monetarypolicy/fomc.htm"

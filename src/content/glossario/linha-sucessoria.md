@@ -5,6 +5,7 @@ definicao: "A ordem de quem assume a Presidência da República na falta do pres
 relacionados:
   - "Presidente da Câmara"
   - "Presidente do Senado"
+  - "Posse"
 fontes:
   - nome: "Constituição Federal de 1988"
     url: "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"

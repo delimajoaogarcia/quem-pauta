@@ -7,6 +7,7 @@ relacionados:
   - "Tratado internacional"
   - "Decreto"
   - "Resolução"
+  - "Regulamentação"
 fontes:
   - nome: "Senado Federal, tramitação do PDL 136/2024 e promulgação do Decreto Legislativo 269/2026"
     url: "https://www25.senado.leg.br/web/atividade/materias/-/materia/165464"
