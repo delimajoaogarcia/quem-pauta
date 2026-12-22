@@ -1,0 +1,31 @@
+# Teste temporário: como o XML do INLABS identifica a letra da edição extra? Só lê.
+name: Teste DOU extra
+on:
+  push:
+    branches: [claude/project-thread-u1pjyh]
+permissions: {}
+jobs:
+  teste:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    env:
+      INLABS_EMAIL: ${{ secrets.INLABS_EMAIL }}
+      INLABS_SENHA: ${{ secrets.INLABS_SENHA }}
+    steps:
+      - run: |
+          cat > t.mjs <<'J'
+          import fs from 'node:fs';
+          const UA = 'Mozilla/5.0 (compatible; quem-pauta)';
+          const r = await fetch('https://inlabs.in.gov.br/logar.php', { method: 'POST', redirect: 'manual', headers: { 'content-type': 'application/x-www-form-urlencoded', 'user-agent': UA }, body: new URLSearchParams({ email: process.env.INLABS_EMAIL, password: process.env.INLABS_SENHA }) });
+          const ck = r.headers.getSetCookie().map((c) => /inlabs_session_cookie=([^;]+)/.exec(c)?.[1]).find(Boolean);
+          for (const d of ['2026-12-17', '2026-12-18', '2026-12-19', '2026-12-21']) {
+            const z = await fetch(`https://inlabs.in.gov.br/index.php?p=${d}&dl=${d}-DO1E.zip`, { headers: { cookie: `inlabs_session_cookie=${ck}`, origem: '736372697074', 'user-agent': UA } });
+            fs.writeFileSync(`${d}.zip`, Buffer.from(await z.arrayBuffer()));
+          }
+          J
+          node t.mjs
+          for d in 2026-12-17 2026-12-18 2026-12-19 2026-12-21; do
+            mkdir x$d; unzip -q -d x$d $d.zip; echo "RES $d"
+            grep -ohE '<article [^>]*>' -r x$d | grep -oE '(pubName|editionNumber|numberPage)="[^"]*"' | grep -v numberPage | sort | uniq -c | sed 's/^/RES  /'
+          done
+          grep -ohE '<article [^>]*>' -r x2026-12-19 | head -1 | sed 's/^/RES /'
