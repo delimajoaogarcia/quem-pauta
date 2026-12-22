@@ -2,6 +2,9 @@
 termo: "Livre iniciativa"
 area: "Constituição"
 definicao: "Liberdade de empreender, organizar atividades econômicas e escolher formas de produção."
+relacionados:
+  - "Valores sociais do trabalho e da livre iniciativa"
+  - "Ordem econômica (na Constituição)"
 fontes:
   - nome: "Constituição Federal de 1988"
     url: "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"

@@ -6,6 +6,7 @@ relacionados:
   - "Emenda impositiva"
   - "Transferência especial"
   - "Lei Orçamentária Anual"
+  - "Empenho"
 fontes:
   - nome: "Constituição Federal de 1988"
     url: "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"

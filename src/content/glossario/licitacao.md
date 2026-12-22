@@ -4,6 +4,7 @@ area: "Executivo"
 definicao: "O procedimento que a administração pública usa para escolher quem vai fornecer bens, prestar serviços ou fazer obras, com igualdade entre os concorrentes."
 relacionados:
   - "Princípios da administração pública"
+  - "Administração pública"
 fontes:
   - nome: "Constituição Federal de 1988"
     url: "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"

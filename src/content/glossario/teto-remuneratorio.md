@@ -4,6 +4,7 @@ area: "Orçamento"
 definicao: "O valor máximo que um servidor ou agente público pode receber: o subsídio de ministro do STF."
 relacionados:
   - "Supersalário"
+  - "Servidor público"
 fontes:
   - nome: "Constituição Federal de 1988"
     url: "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"

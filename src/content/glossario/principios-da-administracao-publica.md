@@ -5,6 +5,8 @@ definicao: "As regras gerais que toda a administração pública deve seguir: le
 relacionados:
   - "Administração direta e indireta"
   - "Teto remuneratório"
+  - "Administração pública"
+  - "Improbidade administrativa"
 fontes:
   - nome: "Constituição Federal de 1988"
     url: "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"

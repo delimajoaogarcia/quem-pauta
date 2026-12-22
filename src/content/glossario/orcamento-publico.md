@@ -4,6 +4,8 @@ area: "Orçamento"
 definicao: "Instrumento de planejamento e controle que reúne previsões de receitas e autorizações de despesas."
 relacionados:
   - "Plano Plurianual"
+  - "Empenho"
+  - "Tribunal de Contas da União"
 fontes:
   - nome: "Constituição Federal de 1988"
     url: "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"

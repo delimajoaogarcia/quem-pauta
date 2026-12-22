@@ -6,6 +6,7 @@ definicao: "A parte da Constituição com regras de transição e regras tempor�
 relacionados:
   - "Constituição Federal"
   - "Lei Orçamentária Anual"
+  - "Renúncia de receita"
 fontes:
   - nome: "Ato das Disposições Constitucionais Transitórias (ADCT)"
     url: "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm#adct"

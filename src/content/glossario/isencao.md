@@ -4,6 +4,7 @@ area: "Orçamento"
 definicao: "Benefício instituído por lei que afasta a cobrança de um tributo em situações determinadas."
 relacionados:
   - "Tributo"
+  - "Renúncia de receita"
 fontes:
   - nome: "Constituição Federal de 1988"
     url: "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
