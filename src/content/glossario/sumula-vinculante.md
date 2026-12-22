@@ -1,7 +1,7 @@
 ---
 termo: "Súmula vinculante"
 area: "Judiciário"
-definicao: "Súmula do STF que obriga todo o Judiciário e a administração pública."
+definicao: "Enunciado aprovado pelo STF que vincula os demais órgãos do Poder Judiciário e a administração pública direta e indireta de todas as esferas de governo."
 relacionados:
   - "Súmula"
   - "Reclamação"
@@ -17,6 +17,8 @@ atualizado: 2026-12-22
 rascunho: false
 ---
 
-É aprovada por dois terços dos ministros, depois de reiteradas decisões sobre matéria constitucional (art. 103-A da Constituição e Lei 11.417/2006). Quem a descumpre pode ser alvo de reclamação direto no STF. A proposta é chamada de PSV.
+É aprovada por dois terços dos ministros, depois de reiteradas decisões sobre matéria constitucional (art. 103-A da Constituição e Lei 11.417/2006). A proposta é chamada de PSV.
 
-**Um exemplo.** Em dezembro de 2026, o STF aprovou por unanimidade uma súmula vinculante que [exige estimativa de impacto fiscal](/avulsos/sumula-do-stf-exige-estimativa-de-impacto-despesa-obrigatoria-renuncia-de-receita/) nas leis que criam despesa obrigatória ou [renúncia de receita](/glossario/renuncia-de-receita/). A proposta era a PSV 150. O enunciado só passa a obrigar depois de publicado.
+Cabe [reclamação](/glossario/reclamacao-constitucional/) ao STF contra decisão judicial ou ato administrativo que contrarie a súmula ou a aplique indevidamente. Contra ato ou omissão da administração pública, é preciso antes esgotar as vias administrativas (art. 7º da Lei 11.417/2006).
+
+**Um exemplo.** Em dezembro de 2026, o STF aprovou por unanimidade uma súmula vinculante que [exige estimativa de impacto fiscal](/avulsos/sumula-do-stf-exige-estimativa-de-impacto-despesa-obrigatoria-renuncia-de-receita/) durante o processo legislativo. A regra vale para a lei ou o ato normativo que crie ou altere despesa obrigatória ou implique [renúncia de receita](/glossario/renuncia-de-receita/). A proposta era a PSV 150. O enunciado só passa a ter efeito vinculante com a publicação oficial.
