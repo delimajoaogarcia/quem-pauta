@@ -3,10 +3,15 @@
 // manda o e-mail. Em seguida, dispara o Iura Novit Curia para escrever o rascunho dessa edição, e ele
 // responde na mesma issue. Esta rotina não baixa o DOU nem usa IA.
 //
+// Edição normal: se a Seção 1 de hoje já está no INLABS e ainda não foi lida, também dispara o Iura, sem
+// e-mail. Cobre o dia em que o INLABS atrasa e as rodadas das 8h e 11h não acham nada.
+//
 // O que já foi avisado fica no título das issues, então rodar de novo não repete aviso.
 // Uso: node avisar.mjs            confere ontem e hoje (horário de Brasília)
 //      DATA=2026-12-19 node avisar.mjs   confere só esse dia
 // Precisa de INLABS_EMAIL, INLABS_SENHA, GITHUB_TOKEN (issues e actions: write) e GITHUB_REPOSITORY.
+
+import fs from 'node:fs';
 
 const { INLABS_EMAIL, INLABS_SENHA, GITHUB_TOKEN, GITHUB_REPOSITORY, DATA } = process.env;
 const AVISAR = 'delimajoaogarcia';
@@ -32,8 +37,9 @@ async function entrar() {
   return sessao;
 }
 
-// Devolve as letras das extras da Seção 1. Dia sem DOU mostra a lista geral de pastas: sem extras.
-async function extrasDoDia(sessao, data) {
+// Devolve as letras das extras da Seção 1 e se a edição normal já saiu. Dia sem DOU mostra a lista
+// geral de pastas: nem uma coisa nem outra.
+async function edicoesDoDia(sessao, data) {
   const r = await fetch(`${INLABS}/index.php?p=${data}`, {
     headers: { cookie: `inlabs_session_cookie=${sessao}`, 'user-agent': UA },
     signal: AbortSignal.timeout(30000),
@@ -44,7 +50,10 @@ async function extrasDoDia(sessao, data) {
     throw new Error(`o INLABS não mostrou a lista de arquivos de ${emBR(data)} (status ${r.status})`);
   }
   const nome = new RegExp(`${data.replaceAll('-', '_')}_ASSINADO_do1_extra_([A-Z]+)\\.pdf`, 'gi');
-  return [...new Set([...html.matchAll(nome)].map((m) => m[1].toUpperCase()))].sort();
+  return {
+    letras: [...new Set([...html.matchAll(nome)].map((m) => m[1].toUpperCase()))].sort(),
+    normal: html.includes(`${data}-DO1.zip`), // o arquivo que o Iura lê
+  };
 }
 
 async function lerInlabs(datas) {
@@ -52,7 +61,7 @@ async function lerInlabs(datas) {
     try {
       const sessao = await entrar();
       const dias = [];
-      for (const data of datas) dias.push({ data, letras: await extrasDoDia(sessao, data) });
+      for (const data of datas) dias.push({ data, ...(await edicoesDoDia(sessao, data)) });
       return dias;
     } catch (erro) {
       if (tentativa === 3) throw erro;
@@ -94,12 +103,23 @@ try {
   process.exit(0);
 }
 
-for (const { data, letras } of dias) {
+const chamarIura = (inputs) => github('actions/workflows/iura-novit-curia.yml/dispatches', { ref: 'main', inputs: { modo: 'gerar', ...inputs } });
+// O Iura já leu o dia, ou João já fez o texto à mão
+const jaLido = (data) => [`src/content/iura/${data}-dou.md`, `automacao/iura-novit-curia/lidos/${data}.json`]
+  .some((arquivo) => fs.existsSync(new URL(`../../${arquivo}`, import.meta.url)));
+
+for (const { data, letras, normal } of dias) {
   const prefixo = `DOU extra de ${emBR(data)}, Seção 1: `;
   const avisadas = new Set(titulos.filter((t) => t.startsWith(prefixo)).flatMap((t) => t.slice(prefixo.length).split(', ')));
   const novas = letras.filter((l) => !avisadas.has(l));
   console.log(`${emBR(data)}: extras ${letras.join(', ') || 'nenhuma'}; novas ${novas.join(', ') || 'nenhuma'}`);
-  if (!novas.length) continue;
+  if (!novas.length) {
+    if (normal && data === diaEmBrasilia(0) && !jaLido(data)) {
+      await chamarIura({ data, rodada: 'manha' });
+      console.log('   Seção 1 do dia ainda não lida: Iura disparado');
+    }
+    continue;
+  }
   const [a, m, d] = data.split('-');
   const issue = await avisar(prefixo + novas.join(', '), [
     `Edição extra nova na Seção 1: **${novas.join(', ')}**. No dia, até agora: ${letras.join(', ')}.`,
@@ -111,8 +131,5 @@ for (const { data, letras } of dias) {
   ]);
   // A rodada "noite" lê só o que ainda não foi lido no dia, então as das 19h e 23h50 não repetem o texto.
   // Se este disparo falhar, elas ficam de reserva.
-  await github('actions/workflows/iura-novit-curia.yml/dispatches', {
-    ref: 'main',
-    inputs: { modo: 'gerar', data, rodada: 'noite', aviso: String(issue.number) },
-  });
+  await chamarIura({ data, rodada: 'noite', aviso: String(issue.number) });
 }
