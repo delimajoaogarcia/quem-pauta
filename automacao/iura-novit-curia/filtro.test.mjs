@@ -24,7 +24,9 @@ const FICA_FORA = [
   ['nomeação sem ementa', 'Portaria', 'PORTARIA Nº 10, DE 1º DE DEZEMBRO DE 2026', 'Ministério da Saúde', '', 'O MINISTRO, no uso das atribuições que lhe confere a lei de licitações, resolve: Art. 1º Nomear Fulano para o cargo.'],
   ['tarifa de um aeroporto', 'Portaria', 'PORTARIA Nº 20.492, DE 11 DE DEZEMBRO DE 2026', 'Ministério de Portos e Aeroportos/Agência Nacional de Aviação Civil', '', 'resolve: Art. 1º Reajustar a Receita Teto do Aeroporto Santos Dumont.'],
   ['aditivo de uma concessão', 'Deliberação', 'DELIBERAÇÃO ANTT Nº 364, DE 16 DE DEZEMBRO DE 2026', 'Ministério dos Transportes/Agência Nacional de Transportes Terrestres', 'Art. 1º Fica aprovada a celebração do 1º Termo Aditivo ao Contrato de Concessão.'],
+  ['empresa sem número de ato (Anvisa)', 'Resolução', 'NOVA FARMA DROGARIAS LIMITADA / 37.895.053/0026-86', 'Ministério da Saúde/Agência Nacional de Vigilância Sanitária/Coordenação de Autorização de Funcionamento de Empresas', '25351.591456/2022-31 / 7950175'],
 ];
 for (const [nome, especie, ...a] of ENTRA) test(`entra: ${nome}`, () => { const r = ato(...a); assert.equal(r.entra, true, r.motivo); assert.equal(r.especie, especie); });
 for (const [nome, ...a] of FICA_FORA) test(`fica fora: ${nome}`, () => assert.equal(ato(...a).entra, false));
 test('ementa que só cita a norma leva o trecho dos dispositivos à triagem', () => assert.match(ato(...ENTRA[1].slice(2)).trecho, /regime próprio/));
+test('alteração de circular também leva o trecho dos dispositivos', () => assert.match(ato('Resolução', 'RESOLUÇÃO SUSEP nº 112, de 18 de dezembro de 2026', 'Superintendência de Seguros Privados', 'Altera a Circular Susep n° 605, de 28 de maio de 2020.', 'resolve: Art. 1º A Circular Susep nº 605 passa a vigorar com nova redação.').trecho, /passa a vigorar/));
