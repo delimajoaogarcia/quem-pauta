@@ -56,7 +56,7 @@ fontes:
       Planalto, Lei nº 9.605, de 12 de fevereiro de 1998 (Lei de Crimes
       Ambientais, arts. 54 e 75)
     url: https://www.planalto.gov.br/ccivil_03/leis/l9605.htm
-principal: false
+principal: true
 rascunho: false
 ---
 O óleo que chegou às praias da Paraíba, de Pernambuco e do Rio Grande do Norte em dezembro ainda não tem origem conhecida. Enquanto o poluidor não é identificado, a resposta cabe à União, aos estados e aos municípios, cada um dentro da sua competência. Até 19 de dezembro, o governo federal contava nove municípios atingidos. Em Pitimbu (PB), o mais afetado, foram recolhidas cerca de cinco toneladas de resíduos.
