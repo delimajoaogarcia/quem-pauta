@@ -10,6 +10,9 @@ fontes:
   - nome: "CNMP, Boletim da Sessão Virtual nº 23"
     url: "https://cnmp.mp.br/portal/images/CALJ/Boletim_de_Sessao/Edio-n-23.-Ano-2026.-Virtual.pdf"
 rascunho: true
+imagem: "/imagens/textos/qp-sede-cnmp-23.webp"
+credito_imagem: "Ilustração: Quem pauta/IA"
+descricao_imagem: "Gravura: Fachada da sede do Conselho Nacional do Ministério Público em Brasília."
 ---
 
 <!-- LACUNAS para o revisor (não aparece no site):

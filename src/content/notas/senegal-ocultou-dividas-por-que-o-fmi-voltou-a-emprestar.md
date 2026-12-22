@@ -5,9 +5,9 @@ resumo: >-
   O FMI aprovou em 21 de dezembro cerca de US$ 2 bilhões para o Senegal, após
   o governo atual revelar dívidas não informadas até 2023. A maior parte do
   dinheiro depende de revisões do programa.
-imagem: ''
-credito_imagem: ''
-descricao_imagem: ''
+imagem: "/imagens/textos/qp-2212-senegal-fmi.webp"
+credito_imagem: "Ilustração: Quem pauta/IA"
+descricao_imagem: "Gravura: Livro-caixa aberto sobre cédulas."
 editoria: Explica
 regiao: África
 data: '2026-12-22T09:00'

@@ -5,9 +5,9 @@ resumo: >-
   O Senado aprovou em 21 de dezembro o projeto que leva atividades artísticas e
   culturais ao currículo das escolas públicas. A União apoiará os estados e
   municípios que aderirem, na forma de um regulamento.
-imagem: ""
-credito_imagem: ""
-descricao_imagem: ""
+imagem: "/imagens/textos/qp-2212-cultura-escolas.webp"
+credito_imagem: "Ilustração: Quem pauta/IA"
+descricao_imagem: "Gravura: Violão apoiado em uma carteira escolar."
 editoria: Explica
 poder: Legislativo
 data: 2026-12-22T09:00

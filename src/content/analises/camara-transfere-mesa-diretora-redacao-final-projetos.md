@@ -5,9 +5,9 @@ resumo: >-
   A Mesa Diretora da Câmara vai escrever a versão definitiva dos textos
   aprovados pelos deputados a partir de 1º de fevereiro. Hoje, a tarefa cabe,
   como regra, à Comissão de Constituição e Justiça.
-imagem: ""
-credito_imagem: ""
-descricao_imagem: ""
+imagem: "/imagens/textos/qp-2212-redacao-final.webp"
+credito_imagem: "Ilustração: Quem pauta/IA"
+descricao_imagem: "Gravura: Máquina de escrever com uma folha em branco."
 editoria: Análise
 poder: Legislativo
 data: 2026-12-22T09:10

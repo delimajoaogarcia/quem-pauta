@@ -46,6 +46,9 @@ fontes:
       Conitec, Relatório de Recomendação nº 1.114, sobre o concizumabe (2026)
     url: https://www.gov.br/conitec/pt-br/midias/relatorios/2026/relatorio-de-recomendacao-no-1-114-concizumabe
 rascunho: true
+imagem: "/imagens/textos/qp-2212-anvisa-pediatria.webp"
+credito_imagem: "Ilustração: Quem pauta/IA"
+descricao_imagem: "Gravura: Mochila escolar ao lado de uma caneta autoinjetora."
 ---
 A Agência Nacional de Vigilância Sanitária (Anvisa), [agência reguladora](https://quempauta.com.br/glossario/agencia-reguladora/) do setor, ampliou em 21 de dezembro de 2026 o uso em crianças de dois medicamentos já registrados no país:
 

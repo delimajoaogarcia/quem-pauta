@@ -5,9 +5,9 @@ resumo: >-
   O Senado aprovou em 21 de dezembro o projeto que reajusta taxas da Justiça do
   Trabalho sem correção desde 2002 e prevê aumento anual pela inflação. O texto
   vai à sanção e também cria um fundo para financiar esse ramo do Judiciário.
-imagem: ""
-credito_imagem: ""
-descricao_imagem: ""
+imagem: "/imagens/textos/qp-2212-custas-trabalhistas.webp"
+credito_imagem: "Ilustração: Quem pauta/IA"
+descricao_imagem: "Gravura: Engrenagem ao lado de moedas empilhadas."
 editoria: Análise
 poder: Legislativo
 data: 2026-12-22T09:05

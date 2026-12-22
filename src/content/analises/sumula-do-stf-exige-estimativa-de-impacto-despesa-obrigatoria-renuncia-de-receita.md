@@ -43,6 +43,9 @@ fontes:
     url: https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp101.htm
 principal: true
 rascunho: true
+imagem: "/imagens/textos/qp-2212-impacto-fiscal.webp"
+credito_imagem: "Ilustração: Quem pauta/IA"
+descricao_imagem: "Gravura: Ábaco sobre um documento enrolado e amarrado com uma fita."
 ---
 O Supremo Tribunal Federal (STF) aprovou uma [súmula vinculante](https://quempauta.com.br/glossario/sumula-vinculante/), enunciado que obriga os demais juízes e a administração pública, sobre leis que pesam no orçamento. Pelo texto, é inconstitucional a lei ou o ato normativo que crie ou altere despesa obrigatória, ou implique [renúncia de receita](https://quempauta.com.br/glossario/renuncia-de-receita/), sem que a estimativa do impacto orçamentário e financeiro tenha sido apresentada durante o processo legislativo.
 

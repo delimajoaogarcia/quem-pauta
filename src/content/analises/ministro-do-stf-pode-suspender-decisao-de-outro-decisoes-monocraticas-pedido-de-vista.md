@@ -37,6 +37,9 @@ fontes:
       Dallagnol (17/12/2026)
     url: https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fux-manda-restabelecer-validade-de-diplomacao-de-deltan-dallagnol
 rascunho: true
+imagem: "/imagens/textos/qp-2212-decisoes-monocraticas.webp"
+credito_imagem: "Ilustração: Quem pauta/IA"
+descricao_imagem: "Gravura: Duas canetas-tinteiro frente a frente, com uma gota de tinta entre as pontas."
 ---
 O Supremo Tribunal Federal (STF) começou a julgar em 21 de dezembro de 2026 se um ministro pode, sozinho, suspender ou derrubar a decisão de outro. No mesmo dia, o ministro André Mendonça fez um [pedido de vista](https://quempauta.com.br/glossario/pedido-de-vista/), que dá mais tempo para examinar o caso, e o julgamento parou. Só dois ministros votaram, em sentidos opostos. Ainda não há resposta do tribunal.
 

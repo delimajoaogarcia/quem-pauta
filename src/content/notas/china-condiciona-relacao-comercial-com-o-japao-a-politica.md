@@ -5,9 +5,9 @@ resumo: >-
   A China disse em 21 de dezembro a empresários japoneses que a cooperação
   econômica exige uma base política sólida. O comércio entre os dois países
   cresce, apesar da crise sobre Taiwan e das restrições chinesas.
-imagem: ''
-credito_imagem: ''
-descricao_imagem: ''
+imagem: "/imagens/textos/qp-2212-china-japao.webp"
+credito_imagem: "Ilustração: Quem pauta/IA"
+descricao_imagem: "Gravura: Navio porta-contêineres entre duas formações rochosas."
 editoria: Análise
 regiao: Ásia e Oceania
 data: '2026-12-22T09:10'

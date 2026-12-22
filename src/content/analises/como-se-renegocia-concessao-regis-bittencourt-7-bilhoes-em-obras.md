@@ -39,6 +39,9 @@ fontes:
     url: https://www.camara.leg.br/noticias/1272018-comissao-debate-falta-de-manutencao-e-seguranca-em-trecho-da-br-116-em-sao-paulo/
 principal: true
 rascunho: true
+imagem: "/imagens/textos/qp-2212-regis-bittencourt.webp"
+credito_imagem: "Ilustração: Quem pauta/IA"
+descricao_imagem: "Gravura: Caminhão em trecho sinuoso da Régis Bittencourt entre encostas arborizadas."
 ---
 O contrato da Rodovia Régis Bittencourt, trecho da BR-116 entre São Paulo e Curitiba, foi refeito antes do vencimento, previsto para 2033. A Agência Nacional de Transportes Terrestres (ANTT), [agência reguladora](https://quempauta.com.br/glossario/agencia-reguladora/) do setor, e a EPR Participações S.A. assinaram em 17 de dezembro de 2026 o **termo aditivo** que prevê mais de R$ 7 bilhões em investimentos ao longo de 15 anos. No dia 19, o pedágio dos automóveis passou de R$ 4,30 para R$ 5,10, e as motocicletas ficaram isentas.
 

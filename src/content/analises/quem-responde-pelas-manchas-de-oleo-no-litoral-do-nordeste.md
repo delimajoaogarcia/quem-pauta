@@ -54,6 +54,9 @@ fontes:
       Ambientais, arts. 54 e 75)
     url: https://www.planalto.gov.br/ccivil_03/leis/l9605.htm
 rascunho: true
+imagem: "/imagens/textos/qp-2212-oleo-nordeste.webp"
+credito_imagem: "Ilustração: Quem pauta/IA"
+descricao_imagem: "Gravura: Concha manchada de petróleo na areia da praia."
 ---
 O óleo que chegou às praias da Paraíba, de Pernambuco e do Rio Grande do Norte em dezembro ainda não tem origem conhecida. Enquanto o poluidor não é identificado, a resposta cabe à União, aos estados e aos municípios, cada um dentro da sua competência. Até 19 de dezembro, o governo federal contava nove municípios atingidos. Em Pitimbu (PB), o mais afetado, foram recolhidas cerca de cinco toneladas de resíduos.
 

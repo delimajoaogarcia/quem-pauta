@@ -5,9 +5,9 @@ resumo: >-
   Com desemprego de 10%, o presidente do Chile, José Antonio Kast, trocou em 18
   de dezembro os ministros do Trabalho, da Economia e da Energia. A própria base
   cobrava mudanças, e a Câmara manteve um auxílio que o governo rejeita.
-imagem: ''
-credito_imagem: ''
-descricao_imagem: ''
+imagem: "/imagens/textos/qp-2212-emprego-chile.webp"
+credito_imagem: "Ilustração: Quem pauta/IA"
+descricao_imagem: "Gravura: Botas de trabalho gastas e capacete de obra."
 editoria: Análise
 regiao: América do Sul
 data: '2026-12-22T09:20'
