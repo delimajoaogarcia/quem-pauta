@@ -5,12 +5,12 @@ resumo: >-
   Com desemprego de 10%, o presidente do Chile, José Antonio Kast, trocou em 18
   de dezembro os ministros do Trabalho, da Economia e da Energia. A própria base
   cobrava mudanças, e a Câmara manteve um auxílio que o governo rejeita.
-imagem: "/imagens/textos/qp-2212-emprego-chile.webp"
+imagem: /imagens/textos/qp-2212-emprego-chile.webp
 credito_imagem: "Ilustração: Quem pauta/IA"
 descricao_imagem: "Gravura: Botas de trabalho gastas e capacete de obra."
 editoria: Análise
 regiao: América do Sul
-data: '2026-12-22T09:20'
+data: 2026-12-22T09:20
 fontes:
   - nome: >-
       Instituto Nacional de Estatísticas do Chile (INE), La tasa de desocupación
@@ -46,16 +46,16 @@ fontes:
       económico (16 de dezembro de 2026)
     url: https://www.latercera.com/politica/noticia/kast-decide-remocion-de-rau-en-medio-de-tensiones-del-equipo-economico-y-tras-rebelion-oficialista-por-desempleo/
   - nome: >-
-      La Tercera, Reajuste del sector público: Cámara propina revés al gobierno y
-      envía IFE por cesantía a mixta (21 de dezembro de 2026)
+      La Tercera, Reajuste del sector público: Cámara propina revés al gobierno
+      y envía IFE por cesantía a mixta (21 de dezembro de 2026)
     url: https://www.latercera.com/politica/noticia/reajuste-del-sector-publico-camara-envia-ife-por-cesantia-y-capitalizacion-de-tvn-a-comision-mixta/
   - nome: >-
       Pauta, IFE para cesantes: Cámara rechaza eliminarlo (21 de dezembro de
       2026)
     url: https://www.pauta.cl/actualidad/2026/12/21/ife-para-cesantes-camara-rechaza-eliminarlo-y-su-futuro-se-definira-en-comision-mixta.html
   - nome: >-
-      El Dínamo, Chile Vamos se suma a presión de Republicanos (15 de dezembro de
-      2026)
+      El Dínamo, Chile Vamos se suma a presión de Republicanos (15 de dezembro
+      de 2026)
     url: https://www.eldinamo.cl/politica/2026/12/15/chile-vamos-se-suma-a-presion-de-republicanos-y-piden-a-kast-adelantar-cambio-de-gabinete/
   - nome: >-
       El Dínamo, Republicanos reconoce “incomodidad” con mayor peso de Chile
@@ -66,21 +66,24 @@ fontes:
       dezembro de 2026)
     url: https://www.eldinamo.cl/politica/2026/12/21/schalper-debuta-con-hoja-de-ruta-para-recuperar-empleo-pero-sin-respaldo-cerrado-de-la-derecha/
   - nome: >-
-      Diario y Radio Universidad de Chile, Schalper compromete mantener cronograma
-      de las 40 horas y CUT rechaza propuestas de flexibilización laboral (21 de dezembro de 2026)
+      Diario y Radio Universidad de Chile, Schalper compromete mantener
+      cronograma de las 40 horas y CUT rechaza propuestas de flexibilización
+      laboral (21 de dezembro de 2026)
     url: https://radio.uchile.cl/2026/12/21/schalper-compromete-mantener-cronograma-de-las-40-horas-y-cut-rechaza-propuestas-de-flexibilizacion-laboral/
   - nome: >-
-      El Periodista, Schalper llega reforzado: Kast anuncia paquete de medidas (18 de dezembro de 2026)
+      El Periodista, Schalper llega reforzado: Kast anuncia paquete de medidas
+      (18 de dezembro de 2026)
     url: https://www.elperiodista.cl/2026/12/schalper-llega-reforzado-kast-anuncia-paquete-de-medidas-y-mas-recursos-economicos-para-afrontar-crisis-laboral/
   - nome: >-
       BioBioChile, Cadem: 73% cree que cambio de gabinete es un “ajuste menor”
       (20 de dezembro de 2026)
     url: https://www.biobiochile.cl/noticias/nacional/chile/2026/12/20/cadem-73-cree-que-cambio-de-gabinete-es-un-ajuste-menor-y-67-no-apoya-nombramiento-de-diputados.shtml
   - nome: >-
-      BioBioChile, Tricel proclama oficialmente a José Antonio Kast (5 de janeiro
-      de 2026)
+      BioBioChile, Tricel proclama oficialmente a José Antonio Kast (5 de
+      janeiro de 2026)
     url: https://www.biobiochile.cl/noticias/nacional/chile/2026/01/05/tricel-proclama-oficialmente-a-jose-antonio-kast-como-presidente-electo.shtml
-rascunho: true
+principal: false
+rascunho: false
 ---
 Um ano depois de vencer a eleição com 58% dos votos, o presidente do Chile, José Antonio Kast, enfrenta desemprego de 10% e cobranças dos partidos que o apoiam. Em 18 de dezembro de 2026, ele trocou os ministros do Trabalho, da Economia e da Energia, na quarta mudança de gabinete em nove meses de governo. Três dias depois, a Câmara manteve um auxílio a desempregados que o governo tenta barrar.
 
