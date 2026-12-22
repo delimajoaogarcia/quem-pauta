@@ -37,7 +37,9 @@ rascunho: false
 
 A dispensa alcança a compensação. A estimativa de impacto continua obrigatória.
 
-**A regra nova vale para benefícios antigos?** Não: o art. 164-B não se aplica às normas editadas nem às propostas aprovadas até a promulgação da emenda (art. 7º da EC 143). Para elas valem as exigências anteriores, da LRF e do art. 113 do [ADCT](/glossario/ato-das-disposicoes-constitucionais-transitorias/), que desde 2016 cobra a estimativa. A emenda também prevê exceção para medidas federais contra choques no preço da energia (art. 6º).
+**A regra nova vale para benefícios antigos?** A regra não alcança o que já estava aprovado, mas vale para a prorrogação ou a ampliação feita depois. As exigências do § 1º do art. 164-B não alcançam as normas editadas nem as propostas aprovadas até a promulgação da emenda (art. 7º da EC 143). Para elas valem as regras anteriores, da LRF e do art. 113 do [ADCT](/glossario/ato-das-disposicoes-constitucionais-transitorias/), que desde 2016 cobra a estimativa. Se um benefício antigo for ampliado ou prorrogado agora, a proposta precisa cumprir o art. 164-B, salvo nas exceções que ele prevê.
+
+**Há regra especial para choques de energia?** Sim: a renúncia continua a ser compensada, mas de outro modo. Quando o Executivo federal abre mão de receita para conter os efeitos de um choque no mercado internacional de energia causado por conflitos geopolíticos, pode usar como compensação o aumento extraordinário de receita que o próprio choque trouxe à União (art. 6º da EC 143).
 
 **O que a LRF ainda exige?** O benefício deve atender à LDO e, quando depende de compensação, só entra em vigor depois que ela é implementada (art. 14). Desde a Lei Complementar 224/2025, o benefício a empresas também precisa de metas de desempenho e de prazo, em regra de até cinco anos (art. 14-A). As exigências do art. 14 não alcançam as mudanças de alíquota que o Executivo pode fazer nos impostos de importação, de exportação, sobre produtos industrializados (IPI) e sobre operações financeiras (IOF).
 

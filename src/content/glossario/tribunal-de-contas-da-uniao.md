@@ -18,7 +18,7 @@ atualizado: 2026-12-22
 rascunho: false
 ---
 
-**O que o TCU faz?** O TCU fiscaliza o uso do dinheiro e dos bens federais, em auxílio ao [Congresso Nacional](/glossario/congresso-nacional/), que é o titular do [controle externo](/glossario/controle-externo/). Entre as tarefas do art. 71 da Constituição estão julgar as contas de quem administra recursos federais, fazer auditorias, examinar a legalidade de admissões e aposentadorias e fiscalizar verbas da União repassadas a estados, Distrito Federal e municípios.
+**O que o TCU faz?** O TCU fiscaliza o uso do dinheiro e dos bens federais, em auxílio ao [Congresso Nacional](/glossario/congresso-nacional/), que é o titular do [controle externo](/glossario/controle-externo/). Entre as tarefas do art. 71 da Constituição estão julgar as contas de quem administra recursos federais, fazer auditorias e fiscalizar verbas da União repassadas a estados, Distrito Federal e municípios. O tribunal também examina, para fins de registro, a legalidade das admissões de pessoal, exceto as nomeações para cargos em comissão, e das aposentadorias, reformas e pensões.
 
 **O TCU julga as contas do presidente da República?** Não: o tribunal emite um parecer prévio, em até 60 dias, e quem julga é o Congresso (arts. 71, I, e 49, IX). O parecer orienta a decisão dos parlamentares.
 

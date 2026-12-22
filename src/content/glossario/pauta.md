@@ -31,10 +31,10 @@ rascunho: false
 **Pauta, agenda e ordem do dia são a mesma coisa?** Os três termos se aproximam, mas têm usos diferentes:
 
 - **Pauta** é a lista de itens marcados para uma sessão ou um período.
-- **[Ordem do dia](/glossario/ordem-do-dia/)** é a parte da sessão reservada às votações e, nos regimentos, também a lista do que será votado nela.
+- **[Ordem do dia](/glossario/ordem-do-dia/)** é a parte da sessão destinada à discussão e à votação das matérias, e também a lista dos assuntos previstos para essa etapa.
 - **[Agenda](/glossario/agenda/)**, na política pública, é o conjunto de temas que recebem a atenção de quem decide. Um assunto pode estar na agenda por anos sem entrar na pauta.
 
-**Estar na pauta garante a votação?** Não: a sessão pode terminar antes, a votação pode ser adiada e o item pode ser retirado. Na Câmara, matérias da ordem do dia que não foram apreciadas passam para a sessão seguinte, com precedência sobre as novas (art. 86, § 2º, do Regimento Interno).
+**Estar na pauta garante a votação?** Não: a sessão pode terminar antes, a votação pode ser adiada e o item pode ser retirado. Na Câmara, as matérias da pauta da sessão ordinária anterior que não foram apreciadas voltam à ordem do dia, com precedência sobre as outras do mesmo grupo (art. 86, § 2º, do Regimento Interno).
 
 **O que acontece quando um item é retirado de pauta?** Ele deixa de ser votado naquele momento, sem ser rejeitado nem arquivado, e pode voltar depois. Na Câmara, a retirada pode ser pedida por requerimento, votado em plenário (art. 117, VI). Em disputas acirradas, esse pedido também serve à [obstrução](/glossario/obstrucao/).
 

@@ -32,7 +32,7 @@ rascunho: false
 
 Os militares seguem regime próprio.
 
-**Como se entra no serviço público?** A entrada é por concurso, tanto para cargo efetivo quanto para emprego público (art. 37, II, da Constituição). As exceções principais são os cargos em comissão, de livre nomeação e exoneração, e a contratação por tempo determinado para necessidade temporária (art. 37, IX).
+**Como se entra no serviço público?** A entrada é por concurso, tanto para cargo efetivo quanto para emprego público (art. 37, II, da Constituição). As exceções principais são os cargos em comissão, de livre nomeação e exoneração, e a contratação por tempo determinado, nos casos previstos em lei, para atender a necessidade temporária de excepcional interesse público (art. 37, IX).
 
 **Quem tem estabilidade?** O servidor concursado de cargo efetivo, depois de três anos de exercício e de aprovação em avaliação especial (art. 41). Ele ainda pode perder o cargo por sentença definitiva, por processo administrativo com ampla defesa, por avaliação periódica de desempenho, na forma de lei complementar, ou para reduzir gasto excessivo com pessoal (art. 169).
 
@@ -40,6 +40,6 @@ Os militares seguem regime próprio.
 
 **Quais são os deveres do servidor público?** No governo federal, o art. 116 da Lei 8.112/1990 lista, entre outros: trabalhar com zelo, ser assíduo e pontual, tratar as pessoas com urbanidade, atender o público com presteza, guardar sigilo sobre assunto da repartição, cumprir ordens superiores, salvo as manifestamente ilegais, e denunciar irregularidades. Estados, Distrito Federal e municípios têm estatutos próprios.
 
-**Todo servidor segue o mesmo regime?** Não: cada ente pode adotar o regime estatutário ou o da CLT. O STF validou, em 6 de novembro de 2024, a emenda de 1998 que acabou com a obrigação de um regime único (ADI 2135). A decisão vale dali em diante e proibiu mudar o regime de quem já era servidor.
+**Todo servidor segue o mesmo regime?** Não: cada ente pode adotar, por lei, o regime estatutário ou o da CLT, respeitadas as exigências que a Constituição faz para determinadas carreiras. O STF validou, em 6 de novembro de 2024, a emenda de 1998 que acabou com a obrigação de um regime único (ADI 2135). A decisão vale dali em diante e proibiu mudar o regime de quem já era servidor.
 
 **Um exemplo.** Em dezembro de 2026, o Decreto 13.208 autorizou a [nomeação de 950 aprovados em concursos](/avulsos/decreto-13208-autoriza-950-nomeacoes-ibama-354/) federais, 354 deles no Ibama.

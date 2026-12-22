@@ -11,6 +11,8 @@ relacionados:
 fontes:
   - nome: "Lei 4.320/1964 (normas de direito financeiro)"
     url: "https://www.planalto.gov.br/ccivil_03/leis/l4320.htm"
+  - nome: "Lei 14.133/2021 (Lei de Licitações e Contratos), art. 145"
+    url: "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
   - nome: "Congresso Nacional, Glossário de Termos Orçamentários (tipos de empenho)"
     url: "https://www.congressonacional.leg.br/legislacao-e-publicacoes/glossario-orcamentario/-/orcamentario/lista/E"
   - nome: "Portal da Transparência, Execução da despesa pública"
@@ -19,7 +21,7 @@ atualizado: 2026-12-22
 rascunho: false
 ---
 
-**Como funciona o pagamento por empenho?** O governo reserva o dinheiro, confere a entrega e só então paga. São três etapas, previstas na Lei 4.320/1964:
+**Como funciona o pagamento por empenho?** Em regra, o governo reserva parte do orçamento, verifica se o bem foi entregue ou o serviço foi prestado e só então paga. São três etapas, previstas na Lei 4.320/1964:
 
 1. **Empenho:** a autoridade reserva no orçamento o valor daquela despesa (art. 58). Nenhuma despesa pode ser feita sem empenho prévio (art. 60), e o valor não pode passar do crédito disponível (art. 59).
 2. **Liquidação:** o órgão verifica se o bem foi entregue ou o serviço foi prestado, com base no contrato, na nota de empenho e nos comprovantes (art. 63).
@@ -33,7 +35,9 @@ rascunho: false
 - **Por estimativa:** valor que não se conhece antes, como contas de água e luz.
 - **Global:** valor conhecido, pago em parcelas, como um contrato de limpeza com mensalidade fixa.
 
-**Dinheiro empenhado já foi pago?** Não: ele está reservado, e o pagamento depende da entrega e da liquidação. Um empenho também pode ser anulado. Por isso, ao acompanhar uma [emenda parlamentar](/glossario/emenda-parlamentar/) ou uma obra, vale olhar os três valores: empenhado, liquidado e pago.
+**Dinheiro empenhado já foi pago?** Não: o empenho reserva crédito do orçamento, que é a autorização para gastar, e não garante que haja dinheiro em caixa naquele momento. O pagamento vem depois da liquidação, e o empenho ainda pode ser anulado. Por isso, ao acompanhar uma [emenda parlamentar](/glossario/emenda-parlamentar/) ou uma obra, vale olhar os três valores: empenhado, liquidado e pago.
+
+**O governo pode pagar antes da entrega?** Só como exceção: a Lei 14.133/2021 proíbe o pagamento antecipado nos contratos, salvo se ele trouxer economia sensível ou for indispensável para obter o bem ou o serviço. A antecipação precisa ser justificada antes e estar prevista no edital ou no contrato direto (art. 145).
 
 **O que acontece se o ano acabar antes do pagamento?** O que foi empenhado e não foi pago até 31 de dezembro pode ser inscrito em [restos a pagar](/glossario/restos-a-pagar/) e quitado nos anos seguintes (art. 36).
 
