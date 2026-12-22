@@ -1,6 +1,6 @@
 ---
 termo: "Agente público"
-tituloSeo: "Agente público: o que é, quem é e quais são os tipos?"
+tituloSeo: "Agente público: o que é e quais são os tipos?"
 descricaoSeo: "Agente público é quem exerce função pública, mesmo por tempo limitado ou sem salário. Veja os tipos, a diferença para servidor e como o conceito muda em cada lei."
 area: "Executivo"
 definicao: "Toda pessoa que exerce função pública, de forma permanente ou temporária, com ou sem remuneração. O alcance exato do conceito depende da lei aplicada."

@@ -23,6 +23,8 @@ fontes:
     url: "https://mjp.univ-perp.fr/constit/sahel2024.htm"
   - nome: "Constituição Federal de 1988"
     url: "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+  - nome: "Convenção de Viena sobre o Direito dos Tratados (Decreto 7.030/2009), arts. 54 e 56"
+    url: "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2009/decreto/d7030.htm"
   - nome: "Consolidação das Leis do Trabalho, art. 535"
     url: "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm"
 atualizado: 2026-12-22
@@ -34,7 +36,7 @@ rascunho: false
 - **Confederação:** cada membro continua a ser um Estado soberano. O vínculo nasce de um pacto entre eles, e as decisões comuns costumam depender da aceitação de cada um.
 - **[Federação](/glossario/federacao/):** há um só Estado soberano, organizado por uma Constituição. Os entes têm autonomia, não soberania.
 
-**Um Estado pode sair da confederação?** Em regra, sim, porque conserva a soberania, mas as condições dependem do instrumento que criou a associação. Alguns textos não tratam da saída. Os Artigos da Confederação dos Estados Unidos, por exemplo, falavam em "união perpétua". Na federação, a separação não é admitida: no Brasil, a união é indissolúvel (art. 1º da Constituição).
+**Um Estado pode sair da confederação?** A saída depende do pacto que criou a confederação e das regras de direito internacional aplicáveis. Conservar a soberania não garante, por si só, o direito de se retirar por decisão unilateral. Alguns pactos fixam condições para a saída, e outros não tratam do assunto. Pela Convenção de Viena sobre o Direito dos Tratados, a retirada segue o que o tratado prevê ou o consentimento de todas as partes (art. 54). Se o tratado nada diz, ela só cabe quando se comprova que as partes a admitiam ou quando esse direito decorre da natureza do tratado (art. 56). Na federação, a separação não é admitida: no Brasil, a união é indissolúvel (art. 1º da Constituição).
 
 **Quais são exemplos de confederação?** Há dois casos históricos muito citados e um atual:
 

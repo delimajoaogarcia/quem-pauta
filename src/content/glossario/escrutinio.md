@@ -16,7 +16,7 @@ fontes:
     url: "https://www.tse.jus.br/comunicacao/noticias/2026/Outubro/glossario-eleitoral-explica-o-que-e-escrutinio"
   - nome: "Lei 4.737/1965 (Código Eleitoral), arts. 82 e 158"
     url: "https://www.planalto.gov.br/ccivil_03/leis/l4737compilado.htm"
-  - nome: "Regimento Interno da Câmara dos Deputados, arts. 7º e 188"
+  - nome: "Regimento Interno da Câmara dos Deputados, arts. 7º e 184 a 188"
     url: "https://www2.camara.leg.br/legin/fed/rescad/1989/resolucaodacamaradosdeputados-17-21-setembro-1989-320110-normaatualizada-pl.html"
   - nome: "Constituição Federal de 1988"
     url: "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
@@ -36,7 +36,7 @@ Na urna eletrônica, a soma da seção é automática e sai no [boletim de urna]
 
 **O que é escrutínio secreto?** Escrutínio secreto é a votação em que não se revela como cada pessoa votou. A Constituição garante voto secreto ao eleitor (art. 14). No Senado, também é secreta a votação que aprova autoridades, como ministros do STF e o procurador-geral da República (art. 52, III).
 
-**E escrutínio público?** Escrutínio público é a votação aberta, em que se sabe o voto de cada um. O Regimento da Câmara a chama de votação ostensiva, e a [votação nominal](/glossario/votacao-nominal/) registra o nome e o voto de cada parlamentar. A perda de mandato de deputado ou senador deixou de ser decidida em voto secreto com a Emenda Constitucional 76/2013.
+**E escrutínio público?** Escrutínio público é a votação feita sem sigilo. Na Câmara dos Deputados, ela se chama ostensiva e pode ser simbólica ou nominal (art. 184 do Regimento Interno). Na simbólica, o resultado vem da manifestação coletiva dos presentes: quem é a favor permanece sentado. Na [nominal](/glossario/votacao-nominal/), ficam registrados o nome e o voto de cada parlamentar. A perda de mandato de deputado ou senador deixou de ser decidida em voto secreto com a Emenda Constitucional 76/2013.
 
 **O que são primeiro e segundo escrutínio?** Primeiro e segundo escrutínio são as rodadas de uma mesma votação. Na eleição da [Mesa](/glossario/mesa-diretora/) da Câmara, feita em escrutínio secreto, vence no primeiro quem tem maioria absoluta. Se ninguém alcançar, os dois mais votados disputam o segundo, decidido por maioria simples (art. 7º do Regimento Interno).
 

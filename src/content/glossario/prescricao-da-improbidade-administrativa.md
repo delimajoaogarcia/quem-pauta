@@ -21,6 +21,8 @@ fontes:
     url: "https://portal.stf.jus.br/processos/detalhe.asp?incidente=6475588"
   - nome: "STF, ADI 7156 (decisão de 1º de julho de 2026)"
     url: "https://portal.stf.jus.br/processos/detalhe.asp?incidente=6396615"
+  - nome: "STF, Informativo 1.225 (reforma da Lei de Improbidade, ADIs 7.156 e 7.236)"
+    url: "https://jurisprudencia.stf.jus.br/pages/search?base=informativos&buscaExata=true&classeNumeroIncidente=ADI%207236%20MC-Ref&isAdvanced=true&page=1&pageSize=10&pesquisa_inteiro_teor=false&plural=true&radicais=false&sinonimo=true&sort=_score&sortBy=desc"
   - nome: "STF, Tema 1.199 (aplicação da reforma no tempo)"
     url: "https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=1199"
   - nome: "STF, Tema 897 (ressarcimento por ato doloso)"
@@ -47,7 +49,7 @@ A suspensão e a interrupção valem para todos os que participaram do ato (§ 6
 
 **O que é a prescrição intercorrente?** A prescrição intercorrente é a que ocorre durante o processo, quando o prazo se completa entre um desses marcos e o seguinte. O juiz deve reconhecê-la mesmo sem pedido, depois de ouvir o [Ministério Público](/glossario/ministerio-publico/) (art. 23, § 8º).
 
-**O que o STF decidiu em 2026?** O STF derrubou a regra que reduzia o prazo à metade depois de cada interrupção. A Lei 14.230/2021 previa que a contagem recomeçasse por quatro anos. Em 1º de julho de 2026, por maioria, o tribunal declarou inconstitucional essa redução e fixou em 20 anos o prazo máximo de prescrição (ADIs 7.156 e 7.236). Com isso, depois da interrupção o prazo volta a correr por oito anos, respeitado o teto. Os marcos que dependem de decisão judicial, questionados na ADI 7.156, foram mantidos por unanimidade. Em consulta feita em 22 de dezembro de 2026, o acórdão, com os fundamentos completos, ainda não constava como publicado.
+**O que o STF decidiu em 2026?** O STF derrubou a regra que reduzia o prazo à metade depois de cada interrupção. A Lei 14.230/2021 previa que a contagem recomeçasse por quatro anos. Em 1º de julho de 2026, por maioria, o tribunal declarou inconstitucional essa redução e fixou em 20 anos o prazo máximo de prescrição (ADIs 7.156 e 7.236). Com isso, depois da interrupção o prazo volta a correr por inteiro, oito anos, respeitado o teto (Informativo 1.225 do STF). Os marcos que dependem de decisão judicial, questionados na ADI 7.156, foram mantidos por unanimidade. Em consulta feita em 22 de dezembro de 2026, o acórdão, com os fundamentos completos, ainda não constava como publicado.
 
 **A reforma de 2021 vale para casos antigos?** Os novos prazos de prescrição não retroagem: os marcos criados pela reforma se aplicam a partir da publicação da lei, em 26 de outubro de 2021 (Tema 1.199 do STF). A forma de contar o prazo de fatos anteriores a essa data ainda gera divergência.
 

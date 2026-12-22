@@ -19,6 +19,8 @@ fontes:
     url: "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/decreto/D12374.htm"
   - nome: "Lei 9.801/1999 (perda de cargo por excesso de despesa)"
     url: "https://www.planalto.gov.br/ccivil_03/leis/l9801.htm"
+  - nome: "STF, Tema 545 (fundações públicas)"
+    url: "https://portal.stf.jus.br/jurisprudenciaRepercussao/verAndamentoProcesso.asp?incidente=4312969&numeroProcesso=716378&classeProcesso=RE&numeroTema=545"
   - nome: "STF, Tema 1.157 (estabilidade excepcional e efetividade)"
     url: "https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=1157"
 atualizado: 2026-12-22
@@ -50,7 +52,7 @@ Se a Justiça anula a demissão, o servidor é reintegrado (art. 41, § 2º). Se
 - **Estabilidade:** é garantia do servidor, adquirida depois.
 - **Vitaliciedade:** é proteção mais forte, dada a carreiras como a de juiz e a de membro do Ministério Público. Depois de adquirida, só se perde o cargo por sentença definitiva (arts. 95, I, e 128, § 5º, I, "a"). Para juízes de primeiro grau e membros do Ministério Público, vem depois de dois anos de exercício.
 
-**Há servidor estável sem concurso?** Sim, em um caso excepcional: quem estava no serviço público havia pelo menos cinco anos seguidos em 5 de outubro de 1988 (art. 19 do ADCT). Essa estabilidade não torna o servidor efetivo nem lhe dá os direitos próprios de cargo efetivo, segundo o STF (Tema 1.157).
+**Há servidor estável sem concurso?** Sim, em um caso excepcional. O art. 19 do ADCT deu estabilidade a servidores civis da administração direta, das autarquias e das fundações de direito público que, sem concurso, estavam em exercício havia pelo menos cinco anos seguidos em 5 de outubro de 1988. Ficaram de fora, em regra, os ocupantes de cargos de confiança ou em comissão (§ 2º) e os professores de nível superior (§ 3º). Os empregados das [fundações públicas](/glossario/fundacao-publica/) de direito privado também não têm esse direito, segundo o STF (Tema 545). Essa estabilidade não transforma o servidor em titular de cargo efetivo (Tema 1.157).
 
 **E quem é contratado pela CLT?** A estabilidade de quem é contratado pela CLT depende da entidade que contrata. Veja [empregado público](/glossario/empregado-publico/).
 
