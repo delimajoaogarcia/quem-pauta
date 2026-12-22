@@ -2,15 +2,15 @@
 titulo: O Senegal ocultou dívidas. Por que o FMI voltou a emprestar?
 destaque: FMI voltou a emprestar
 resumo: >-
-  O FMI aprovou em 21 de dezembro cerca de US$ 2 bilhões para o Senegal, após
-  o governo atual revelar dívidas não informadas até 2023. A maior parte do
+  O FMI aprovou em 21 de dezembro cerca de US$ 2 bilhões para o Senegal, após o
+  governo atual revelar dívidas não informadas até 2023. A maior parte do
   dinheiro depende de revisões do programa.
-imagem: "/imagens/textos/qp-2212-senegal-fmi.webp"
+imagem: /imagens/textos/qp-2212-senegal-fmi.webp
 credito_imagem: "Ilustração: Quem pauta/IA"
 descricao_imagem: "Gravura: Livro-caixa aberto sobre cédulas."
 editoria: Explica
 regiao: África
-data: '2026-12-22T09:00'
+data: 2026-12-22T09:00
 fontes:
   - nome: >-
       FMI, IMF Executive Board Approves US$2 Billion Extended Credit Facility
@@ -18,8 +18,7 @@ fontes:
     url: https://www.imf.org/en/news/articles/2026/12/22/pr26426-imf-executive-board-approves-us-2-billion-ecf-arrangement-for-senegal
   - nome: >-
       FMI, IMF Executive Board Considers Senegal’s Misreporting and Breach of
-      Obligations Under Article VIII, Section 5 (21 de dezembro
-      de 2026)
+      Obligations Under Article VIII, Section 5 (21 de dezembro de 2026)
     url: https://www.imf.org/en/news/articles/2026/12/22/pr26425-imf-board-considers-senegal-misreporting-under-pci-sba-sbcf-ecf-eff-rsf-and-article-8-breach
   - nome: FMI, The Extended Credit Facility (ECF)
     url: https://www.imf.org/en/about/factsheets/sheets/2023/extended-credit-facility-ecf
@@ -34,10 +33,12 @@ fontes:
       waives ‘deliberate’ misreporting (21 de dezembro de 2026)
     url: https://www.investing.com/news/economy-news/imf-approves-2-billion-senegal-programme-waives-deliberate-misreporting-5099378
   - nome: >-
-      Daba Finance (via allAfrica), Sénégal: Le pays adopte le budget 2027 par décret (16
-      de dezembro de 2026)
+      Daba Finance (via allAfrica), Sénégal: Le pays adopte le budget 2027 par
+      décret (16 de dezembro de 2026)
     url: https://fr.allafrica.com/stories/202612160685.html
-  - nome: SenePlus, Pastef met en garde le FMI et le pouvoir (21 de dezembro de 2026)
+  - nome: >-
+      SenePlus, Pastef met en garde le FMI et le pouvoir (21 de dezembro de
+      2026)
     url: https://www.seneplus.com/article/pastef-met-en-garde-le-fmi-et-le-pouvoir
   - nome: >-
       SocialNetLink, Diomaye Faye says debt treatment will not touch savings,
@@ -47,7 +48,8 @@ fontes:
       Seneweb, “Hidden” debt: Macky Sall defends himself, Abdourahmane Sarr
       responds (30 de setembro de 2025)
     url: https://www.seneweb.com/en/news/Economie/dette-cachee-macky-sall-se-defend-abdourahmane-sarr-lui-repond_n_469487.html
-rascunho: true
+principal: false
+rascunho: false
 ---
 O Fundo Monetário Internacional (FMI) aprovou em 21 de dezembro de 2026 um empréstimo de cerca de US$ 2 bilhões ao Senegal, em 36 meses. Na mesma data, concluiu que o país informou, sob o governo anterior, déficits e dívidas de 2019 a 2023 menores do que os reais, em um caso "deliberate and coordinated in nature" (deliberado e coordenado). O Fundo dispensou o Senegal de devolver antes do prazo o que recebeu com base nesses números, em vista das correções já feitas e de novos compromissos.
 
