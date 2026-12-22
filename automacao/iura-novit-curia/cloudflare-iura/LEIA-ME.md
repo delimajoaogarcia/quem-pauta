@@ -5,10 +5,10 @@ Worker próprio (`iura-novit-curia-cron`), pedido por João em 21/12/2026. O `st
 
 | Horário (Brasília) | O que faz |
 |---|---|
-| 8h e 11h | Rascunho da Seção 1 do dia. Se o INLABS ainda não a tem, ou se o texto do dia já existe, não grava nada |
-| 19h | Rascunho das extras que não estão no texto do dia. Se o texto do dia ainda não existe, faz o do dia |
-| 23h50 | Rascunho das extras que saíram depois (`-dou-extra-2.md`, se já houver um) |
-| 11h40 às 23h40, de hora em hora | Aviso de extra por e-mail (`dou-extra.yml`), sem rascunho |
+| 8h, 11h, 19h e 23h50 | Lê o que ainda não foi lido no dia. Com a edição normal, grava `-dou.md`; só com extras, `-dou-extra.md` (depois `-dou-extra-2.md` etc.). Sem nada novo, não grava nem gasta API |
+| 11h40 às 23h40, de hora em hora | Vê a lista do INLABS (`dou-extra.yml`). Extra nova: e-mail e rascunho na hora. Edição normal ainda não lida: rascunho na hora, sem e-mail. O que não deu para ler é tentado de novo na hora seguinte |
+
+O registro do que já foi lido fica em `../lidos/AAAA-MM-DD.json`, com a edição normal e as extras em separado.
 
 ## Instalação (uma vez)
 

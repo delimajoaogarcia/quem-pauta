@@ -18,12 +18,21 @@ on:
         type: string
         default: ''
       rodada:
-        description: 'manha ou noite, preenchido pelo Worker (vazio = uso manual)'
+        description: 'preenchido nas rodadas automáticas (vazio = uso manual)'
+        type: string
+        default: ''
+      extras:
+        description: 'letras das extras vistas no INLABS, preenchido pela rotina do aviso'
+        type: string
+        default: ''
+      aviso:
+        description: 'número da issue do aviso de DOU extra, preenchido pela rotina do aviso'
         type: string
         default: ''
 
 permissions:
   contents: write
+  issues: write # responde na issue do aviso de DOU extra
 
 concurrency:
   group: iura-novit-curia
@@ -35,6 +44,8 @@ jobs:
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }} # o mais novo do branch: a rodada pode ter esperado outra terminar
       - uses: actions/setup-node@v4
         with:
           node-version: 22
@@ -42,6 +53,7 @@ jobs:
         working-directory: automacao/iura-novit-curia
         run: npm ci
       - name: Ler o DOU e gerar o rascunho
+        id: gerar
         working-directory: automacao/iura-novit-curia
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY_IURA || secrets.ANTHROPIC_API_KEY }}  # chave própria da seção, se existir
@@ -50,9 +62,11 @@ jobs:
           MODO: ${{ inputs.modo || 'gerar' }}
           DATA: ${{ inputs.data }}
           RODADA: ${{ inputs.rodada }}
+          EXTRAS: ${{ inputs.extras }}
           AGENDA: ${{ github.event.schedule }}
         run: node gerar.mjs
       - name: Gravar rascunho no repositório
+        id: gravar
         if: ${{ (inputs.modo || 'gerar') != 'verificar' }}
         run: |
           git config user.name "Iura Novit Curia (automação)"
@@ -60,6 +74,38 @@ jobs:
           git add src/content/iura public/imagens/iura 2>/dev/null || git add src/content/iura
           git add automacao/iura-novit-curia/lidos 2>/dev/null || true
           if git diff --cached --quiet; then echo "Nada novo."; exit 0; fi
+          rascunho=$(git diff --cached --name-only -- src/content/iura | head -n 1)
           git commit -m "Iura Novit Curia: rascunho do DOU"
           git pull --rebase origin "${GITHUB_REF_NAME}"
           git push origin "HEAD:${GITHUB_REF_NAME}"
+          echo "rascunho=$rascunho" >> "$GITHUB_OUTPUT"
+      - name: Responder no aviso de DOU extra
+        if: ${{ always() && inputs.aviso != '' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+          AVISO: ${{ inputs.aviso }}
+          SITUACAO: ${{ job.status }}
+          RESULTADO: ${{ steps.gerar.outputs.resultado }}
+          EDICAO: ${{ steps.gerar.outputs.edicao }}
+          FALTAM: ${{ steps.gerar.outputs.faltam }}
+          RASCUNHO: ${{ steps.gravar.outputs.rascunho }}
+          RODADA_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          if [ "$SITUACAO" != success ] || [ -z "$RESULTADO" ]; then
+            texto="Falha: o Iura Novit Curia não conseguiu fazer o rascunho. A próxima verificação tenta de novo."
+          elif [ "$RESULTADO" = rascunho ]; then
+            texto="Rascunho pronto no Pages CMS: \`$(basename "$RASCUNHO")\` ($EDICAO)."
+          elif [ "$RESULTADO" = indisponivel ]; then
+            texto=""
+          else
+            texto="${EDICAO:-Edição já lida}: nenhum ato normativo relevante novo, por isso não há rascunho."
+          fi
+          # Outra edição pode ter sido lida nesta rodada sem que a extra anunciada já esteja disponível
+          if [ -n "$FALTAM" ] && [ "$SITUACAO" = success ]; then
+            texto="${texto:+$texto }Extra $FALTAM ainda não disponível para leitura no INLABS. A próxima verificação tenta de novo."
+          fi
+          # Não repete a mesma resposta (e o e-mail) a cada nova tentativa
+          if gh api "repos/$GITHUB_REPOSITORY/issues/$AVISO/comments?per_page=100" --jq '.[].body' | grep -qF "$texto"; then exit 0; fi
+          gh api "repos/$GITHUB_REPOSITORY/issues/$AVISO/comments" -f body="$texto
+
+          Detalhes: $RODADA_URL"

@@ -90,7 +90,6 @@ async function entrarNoInlabs() {
   return sessao;
 }
 
-let DO1_INDISPONIVEL = false;
 async function baixarSecao(sessao, secao) {
   const url = `https://inlabs.in.gov.br/index.php?p=${DATA}&dl=${DATA}-${secao}.zip`;
   const r = await fetch(url, { headers: { cookie: `inlabs_session_cookie=${sessao}`, origem: '736372697074', 'user-agent': UA } });
@@ -102,7 +101,7 @@ async function baixarSecao(sessao, secao) {
   const fimDeSemana = [0, 6].includes(new Date(`${DATA}T12:00:00Z`).getUTCDay());
   if (!(bytes[0] === 0x50 && bytes[1] === 0x4b) && (secao === 'DO1E' || fimDeSemana)) return null;
   // Dia útil sem a Seção 1 no INLABS: o DOU ainda não foi carregado lá. Não é erro da rotina.
-  if (!(bytes[0] === 0x50 && bytes[1] === 0x4b)) { DO1_INDISPONIVEL = true; return null; }
+  if (!(bytes[0] === 0x50 && bytes[1] === 0x4b)) { console.log(`::warning::O DOU de ${DATA_BR} (Seção 1) ainda não está no INLABS; a próxima rodada tenta de novo.`); return null; }
   return unzipSync(bytes);
 }
 
@@ -131,6 +130,7 @@ function lerAtos(arquivos) {
       id: atributo(xml, 'idMateria') || atributo(xml, 'id') || nome,
       tipo: entidades(atributo(xml, 'artType')),
       orgao: entidades(atributo(xml, 'artCategory')),
+      letra: /-([A-Z]+)$/.exec(atributo(xml, 'editionNumber'))?.[1] ?? '', // edição extra: "238-G" -> G
       pagina: atributo(xml, 'numberPage'),
       link: entidades(atributo(xml, 'pdfPage')) || LEITURA_DO_DIA,
       identifica, ementa, texto,
@@ -334,11 +334,15 @@ async function ilustrar(arquivo) {
 
 // ---------- rodada ----------
 
-// Rodadas do Worker: "manha" (8h e 11h) faz a Seção 1 do dia -> AAAA-MM-DD-dou.md. "noite" (19h e
-// 23h50) lê só a edição extra (DO1E) quando o texto do dia já existe -> AAAA-MM-DD-dou-extra.md, e
-// -dou-extra-2.md etc. para o que sair depois. Se o texto do dia ainda não existe, faz o do dia.
-// Sem RODADA (uso manual), vale a regra antiga: no máximo um texto do dia e um de extras.
+// Cada rodada automática (RODADA preenchida) lê o que ainda não foi lido no dia. A edição normal e as
+// extras são controladas em separado, em lidos/AAAA-MM-DD.json, porque uma extra pode aparecer no
+// INLABS antes da normal:
+//   - edição normal lida nesta rodada -> AAAA-MM-DD-dou.md (com as extras ainda não lidas, se houver)
+//   - só extras -> AAAA-MM-DD-dou-extra.md, depois -dou-extra-2.md etc.
+// Sem RODADA (uso manual), o registro de lidos é ignorado e vale um texto do dia e um de extras.
+// EXTRAS traz as letras que o aviso viu na lista do INLABS, para saber se alguma ainda não dá para ler.
 const RODADA = process.env.RODADA ?? '';
+const EXTRAS_ESPERADAS = (process.env.EXTRAS ?? '').split(',').map((l) => l.trim()).filter(Boolean);
 const existentes = (await fs.readdir(PASTA_TEXTOS)).filter((n) => n.startsWith(`${DATA}-dou`) && n.endsWith('.md'));
 const arquivoDia = path.join(PASTA_TEXTOS, `${DATA}-dou.md`);
 const extrasGravadas = existentes.filter((n) => n.startsWith(`${DATA}-dou-extra`)).length;
@@ -348,43 +352,60 @@ if (MODO === 'imagem') {
   for (const n of existentes) await ilustrar(path.join(PASTA_TEXTOS, n));
   process.exit(0);
 }
-const SO_EXTRA = existentes.includes(`${DATA}-dou.md`);
-const arquivoFinal = SO_EXTRA ? arquivoExtra : arquivoDia;
-if (SO_EXTRA && RODADA === 'manha') { console.log(`O texto de ${DATA_BR} já existe; as edições extras ficam para as rodadas das 19h e das 23h50.`); process.exit(0); }
-if (SO_EXTRA && !RODADA && extrasGravadas) { console.log(`Já existem os rascunhos de ${DATA_BR} (dia e edição extra); nada a fazer.`); process.exit(0); }
 
-// Atos já lidos em rodadas anteriores do dia, para não repetir ato nem gastar API à toa. Ficam fora do
-// texto porque a revisão pode cortar ou reescrever o que a rotina listou.
-const arquivoLidos = path.join(AQUI, 'lidos', `${DATA}.json`);
-const lidos = new Set(JSON.parse(await fs.readFile(arquivoLidos, 'utf8').catch(() => '[]')));
-const marcarLidos = async () => {
-  if (MODO !== 'gerar') return;
-  await fs.mkdir(path.dirname(arquivoLidos), { recursive: true });
-  await fs.writeFile(arquivoLidos, `${JSON.stringify([...new Set([...lidos, ...atos.map((a) => a.id)])])}\n`);
+// Para a resposta na issue do aviso: resultado (rascunho, sem_ato ou indisponivel; vazio = falha), a edição
+// lida e as extras esperadas que ainda não dá para ler, mesmo quando outra edição rendeu rascunho.
+let faltam = [];
+let edicaoLida = '';
+const informar = async (resultado) => {
+  if (process.env.GITHUB_OUTPUT) await fs.appendFile(process.env.GITHUB_OUTPUT, `resultado=${resultado}\nedicao=${edicaoLida}\nfaltam=${faltam.join(', ')}\n`);
 };
+const encerrar = async (resultado, mensagem) => { await informar(resultado); console.log(mensagem); process.exit(0); };
+
+// Os atos lidos ficam fora do texto porque a revisão pode cortar ou reescrever o que a rotina listou
+const arquivoLidos = path.join(AQUI, 'lidos', `${DATA}.json`);
+const gravado = JSON.parse(await fs.readFile(arquivoLidos, 'utf8').catch(() => '{}'));
+// Até 21/12/2026 o arquivo era só a lista de atos
+const lidos = { normal: false, extras: [], atos: [], ...(Array.isArray(gravado) ? { atos: gravado } : gravado) };
+const NORMAL_JA_LIDA = existentes.includes(`${DATA}-dou.md`) || (RODADA !== '' && lidos.normal);
+if (NORMAL_JA_LIDA && !RODADA && extrasGravadas) await encerrar('sem_ato', `Já existem os rascunhos de ${DATA_BR} (dia e edição extra); nada a fazer.`);
 
 const sessao = await entrarNoInlabs();
-const atos = [];
-for (const secao of SO_EXTRA ? ['DO1E'] : ['DO1', 'DO1E']) { // DO1E: edição extra da Seção 1
+const lerSecao = async (secao) => {
   const arquivos = await baixarSecao(sessao, secao);
-  if (arquivos) atos.push(...lerAtos(arquivos).map((a) => ({ ...a, secao })));
-}
-// Dia útil em que o INLABS ainda não tem a Seção 1: termina sem erro (e sem e-mail de falha) e não
-// grava nada, nem a edição extra, para a próxima rodada fazer o texto completo do dia.
-if (DO1_INDISPONIVEL) {
-  console.log(`::warning::O DOU de ${DATA_BR} (Seção 1) ainda não está no INLABS. Nada gravado; a próxima rodada tenta de novo.`);
-  process.exit(0);
-}
+  return arquivos && lerAtos(arquivos).map((a) => ({ ...a, secao }));
+};
+const normal = NORMAL_JA_LIDA ? null : await lerSecao('DO1');
+const extras = await lerSecao('DO1E'); // edição extra da Seção 1
+const todos = [...(normal ?? []), ...(extras ?? [])];
+const letrasLidas = [...new Set([...lidos.extras, ...(extras ?? []).map((a) => a.letra).filter(Boolean)])].sort();
+faltam = EXTRAS_ESPERADAS.filter((l) => !letrasLidas.includes(l));
+if (faltam.length) console.log(`::warning::Extra ${faltam.join(', ')} de ${DATA_BR} ainda não disponível para leitura no INLABS; a próxima rodada tenta de novo.`);
+const marcarLidos = async () => {
+  if (MODO !== 'gerar') return;
+  const registro = { normal: NORMAL_JA_LIDA || lidos.normal || normal !== null, extras: letrasLidas, atos: [...new Set([...lidos.atos, ...todos.map((a) => a.id)])] };
+  await fs.mkdir(path.dirname(arquivoLidos), { recursive: true });
+  await fs.writeFile(arquivoLidos, `${JSON.stringify(registro)}\n`);
+};
+
 // Deixa de fora o que já foi lido em outra rodada ou já está num texto do dia, inclusive feito à mão
 const igualar = (s) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
 const textosDoDia = igualar((await Promise.all(existentes.map((n) => fs.readFile(path.join(PASTA_TEXTOS, n), 'utf8')))).join('\n'));
-for (let i = atos.length - 1; i >= 0; i--) {
-  const nome = igualar(atos[i].identifica);
-  if ((RODADA && lidos.has(atos[i].id)) || (SO_EXTRA && /\d/.test(nome) && nome.length > 15 && textosDoDia.includes(nome))) atos.splice(i, 1);
+const atos = todos.filter((a) => {
+  const nome = igualar(a.identifica);
+  if (RODADA && lidos.atos.includes(a.id)) return false;
+  return !(/\d/.test(nome) && nome.length > 15 && textosDoDia.includes(nome));
+});
+if (!atos.length) {
+  if (todos.length) await marcarLidos();
+  await encerrar(faltam.length ? 'indisponivel' : 'sem_ato', `Nada novo na Seção 1 em ${DATA_BR}.`);
 }
-if (!atos.length) { console.log(SO_EXTRA ? `Sem edição extra nova da Seção 1 em ${DATA_BR}.` : `Sem DOU Seção 1 novo em ${DATA_BR}.`); process.exit(0); }
-// Só atos de edição extra (sábado, ou dia já lido): o texto diz que é edição extra
-const EDICAO = atos.every((a) => a.secao === 'DO1E') ? `DOU de ${DATA_BR}, Seção 1, edição extra` : `DOU de ${DATA_BR}, Seção 1`;
+const arquivoFinal = normal ? arquivoDia : arquivoExtra;
+const letras = [...new Set(atos.map((a) => a.letra).filter(Boolean))].sort();
+const nomeExtras = letras.length > 1 ? `edições extras ${letras.slice(0, -1).join(', ')} e ${letras.at(-1)}` : `edição extra${letras.length ? ` ${letras[0]}` : ''}`;
+const temExtra = atos.some((a) => a.secao === 'DO1E');
+const EDICAO = `DOU de ${DATA_BR}, Seção 1${normal ? (temExtra ? `, e ${nomeExtras}` : '') : `, ${nomeExtras}`}`;
+edicaoLida = EDICAO;
 
 const candidatos = atos
   .map((a) => ({ ...a, especie: especieDe(a) }))
@@ -396,7 +417,7 @@ if (MODO !== 'gerar') {
   const tipos = Object.entries(Object.groupBy(atos, (a) => a.tipo)).map(([t, l]) => [t, l.length]).sort((x, y) => y[1] - x[1]);
   console.log(`   tipos no dia: ${tipos.map(([t, n]) => `${t} (${n})`).join(', ')}`);
   candidatos.forEach((a) => console.log(`   · [${a.especie}] ${a.identifica} | ${a.ementa.slice(0, 120)}`)); process.exit(0); }
-if (!candidatos.length) { await marcarLidos(); console.log('Nenhum ato normativo no dia; nenhum rascunho gravado.'); process.exit(0); }
+if (!candidatos.length) { await marcarLidos(); await encerrar('sem_ato', 'Nenhum ato normativo no dia; nenhum rascunho gravado.'); }
 
 const client = new Anthropic();
 const triagem = await fs.readFile(path.join(AQUI, 'triagem.md'), 'utf8');
@@ -412,7 +433,7 @@ const { escolhidos } = await chamar(client, triagem,
   `${EDICAO}. Atos que passaram pelo filtro de tipo:\n${listaTriagem}\n\nManchetes recentes nos portais oficiais do governo central:\n${manchetesTexto}`,
   ESQUEMA_TRIAGEM, 4000, TENTATIVAS_TRIAGEM);
 const selecionados = escolhidos.filter((e) => candidatos[e.n]).map((e) => ({ ...candidatos[e.n], motivo: e.motivo }));
-if (!selecionados.length) { await marcarLidos(); console.log('A triagem não achou ato de direito público relevante; nenhum rascunho gravado.'); process.exit(0); }
+if (!selecionados.length) { await marcarLidos(); await encerrar('sem_ato', 'A triagem não achou ato de direito público relevante; nenhum rascunho gravado.'); }
 console.log(`   escolhidos: ${selecionados.map((a) => a.identifica).join('; ')}`);
 
 // Etapa 3: redação dos atos escolhidos
@@ -467,5 +488,6 @@ const md = [
 await fs.mkdir(PASTA_TEXTOS, { recursive: true });
 await fs.writeFile(arquivoFinal, md);
 await marcarLidos();
+await informar('rascunho');
 console.log(`Gravado src/content/iura/${path.basename(arquivoFinal)}`);
 if (process.env.FOTO === '1') await ilustrar(arquivoFinal); // rascunho sem imagem: a gravura entra na revisão
