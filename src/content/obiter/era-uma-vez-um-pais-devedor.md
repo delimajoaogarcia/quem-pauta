@@ -7,8 +7,8 @@ resumo: |-
   Prudente! Libera este penhor nos autos! 
 
   Getúlio! Abra a porta dos teus cofres!
-tituloSeo: 'Por que é tão difícil receber precatórios no Brasil?'
-descricaoSeo: 'Moratórias, fila e acordo com 40% de desconto: em tom de fábula, João Garcia de Lima mostra por que o credor de precatório espera tanto ou aceita menos.'
+tituloSeo: 'Precatórios: será que vou receber em vida?'
+descricaoSeo: 'O Estado deve cem e oferece sessenta. Em tom de fábula, João Garcia de Lima ironiza o risco de morrer na fila dos precatórios sem receber.'
 imagem: /imagens/e1cb9f16-254f-4c7b-937f-628f9a04e523.webp
 descricao_imagem: 'Busto de mármore com os olhos vendados sobre uma mesa, ao lado de uma ampulheta, livros antigos e um prato de moedas douradas.'
 data: 2026-12-19
