@@ -7,6 +7,8 @@ resumo: |-
   Prudente! Libera este penhor nos autos! 
 
   Getúlio! Abra a porta dos teus cofres!
+tituloSeo: 'Precatórios: por que aceitar menos para receber antes?'
+descricaoSeo: 'O Estado deve cem e oferece sessenta. João Garcia de Lima ironiza a espera pelo pagamento de precatórios e o deságio de 40% previsto em alguns editais.'
 imagem: /imagens/e1cb9f16-254f-4c7b-937f-628f9a04e523.webp
 data: 2026-12-19
 rascunho: false

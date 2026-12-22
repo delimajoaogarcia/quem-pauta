@@ -48,19 +48,19 @@ for (const pasta of variaveis) for (const e of readdirSync('dist' + pasta, {with
     const i = regras.findIndex(([origem]) => origem === pasta + e.name);
     assert(i >= 0 && i < regras.findIndex(([origem]) => origem === pasta + ':pagina'), `${pasta}${e.name} precisa de regra própria antes de ${pasta}:pagina`);
   }
-// Avulsos: os campos de busca mudam só <title> e meta description; vazios, valem a manchete e o resumo.
+// Avulsos e Obiter dictum: os campos de busca mudam só <title> e meta description; vazios, valem a manchete e o resumo.
 const entidades = {amp:'&',lt:'<',gt:'>',quot:'"',apos:"'"};
 const texto = s => s?.replace(/&#(x?)([\da-f]+);/gi,(_,x,n)=>String.fromCodePoint(parseInt(n,x?16:10))).replace(/&(amp|lt|gt|quot|apos);/g,(_,n)=>entidades[n]);
-let comBusca = 0;
-const avulsos = JSON.parse(execFileSync('python3',['-c',`
+const artigos = JSON.parse(execFileSync('python3',['-c',`
 from pathlib import Path
 import json, yaml
-d = {p.stem: yaml.safe_load(p.read_text(encoding="utf-8").split("---", 2)[1]) for p in Path("src/content/analises").glob("*.md")}
+d = {f"{secao}/{p.stem}": yaml.safe_load(p.read_text(encoding="utf-8").split("---", 2)[1]) for pasta, secao in [("analises", "avulsos"), ("obiter", "obiter-dictum")] for p in Path("src/content", pasta).glob("*.md")}
 print(json.dumps(d, default=str, ensure_ascii=False))
 `],{encoding:'utf8',maxBuffer:32*1024*1024}));
-for (const [id,d] of Object.entries(avulsos)) {
+let comBusca = 0;
+for (const [id,d] of Object.entries(artigos)) {
   if (d.rascunho) continue;
-  const pagina = `avulsos/${id}/index.html`;
+  const pagina = `${id}/index.html`;
   const html = ler(pagina);
   const meta = (tipo,nome) => texto(html.match(new RegExp(`<meta ${tipo}="${nome}" content="([^"]*)"`))?.[1]);
   const artigo = Array.from(html.matchAll(/<script[^>]*type="application\/ld\+json"[^>]*>(.*?)<\/script>/gs),m=>JSON.parse(m[1])).find(x=>x['@type']==='NewsArticle');
@@ -72,7 +72,7 @@ for (const [id,d] of Object.entries(avulsos)) {
   assert.equal(artigo.description,d.resumo,pagina+' description dos dados estruturados');
   if (d.tituloSeo || d.descricaoSeo) comBusca++;
 }
-console.log('Avulsos com título ou descrição de busca:',comBusca);
+console.log('Avulsos e colunas com título ou descrição de busca:',comBusca);
 assert.match(ler('glossario/ministerio/index.html'),/DefinedTerm/);
 assert.match(ler('glossario/index.html'),/DefinedTermSet/);
 assert.match(ler('autor/joao-pedro-carvalho-garcia-de-lima/index.html'),/ProfilePage/);
