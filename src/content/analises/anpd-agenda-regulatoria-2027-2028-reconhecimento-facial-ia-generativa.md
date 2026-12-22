@@ -2,7 +2,7 @@
 titulo: >-
   ANPD prevê levar a voto em 2028 regras para reconhecimento facial e IA
   generativa
-destaque: ANPD
+destaque: reconhecimento facial
 resumo: >-
   A agência que cuida da proteção de dados aprovou, em 21 de dezembro, a lista
   de 21 temas que pretende regular nos próximos dois anos. Seis deles, entre os
