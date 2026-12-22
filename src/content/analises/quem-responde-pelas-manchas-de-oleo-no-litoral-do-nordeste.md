@@ -2,9 +2,12 @@
 titulo: Quem responde pelas manchas de óleo no litoral do Nordeste?
 destaque: Quem responde
 resumo: >-
-  Municípios limpam as praias, estados avaliam o banho de mar e a União
-  coordena o monitoramento e investiga a origem do óleo. Por lei, a conta é do
-  poluidor, ainda não identificado.
+  Municípios limpam as praias, estados avaliam o banho de mar e a União coordena
+  o monitoramento e investiga a origem do óleo. Por lei, a conta é do poluidor,
+  ainda não identificado.
+imagem: /imagens/textos/qp-2212-oleo-nordeste.webp
+credito_imagem: "Ilustração: Quem pauta/IA"
+descricao_imagem: "Gravura: Concha manchada de petróleo na areia da praia."
 editoria: Explica
 poder: Executivo
 data: 2026-12-22T09:00
@@ -42,8 +45,8 @@ fontes:
       Contingência, arts. 5º, 7º, 9º, 16 e 18)
     url: https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2022/decreto/D10950.htm
   - nome: >-
-      Planalto, Lei nº 9.966, de 28 de abril de 2000 (Lei do Óleo, arts. 22,
-      23, 25 e 27)
+      Planalto, Lei nº 9.966, de 28 de abril de 2000 (Lei do Óleo, arts. 22, 23,
+      25 e 27)
     url: https://www.planalto.gov.br/ccivil_03/leis/l9966.htm
   - nome: >-
       Planalto, Lei nº 6.938, de 31 de agosto de 1981 (Política Nacional do Meio
@@ -53,10 +56,8 @@ fontes:
       Planalto, Lei nº 9.605, de 12 de fevereiro de 1998 (Lei de Crimes
       Ambientais, arts. 54 e 75)
     url: https://www.planalto.gov.br/ccivil_03/leis/l9605.htm
-rascunho: true
-imagem: "/imagens/textos/qp-2212-oleo-nordeste.webp"
-credito_imagem: "Ilustração: Quem pauta/IA"
-descricao_imagem: "Gravura: Concha manchada de petróleo na areia da praia."
+principal: false
+rascunho: false
 ---
 O óleo que chegou às praias da Paraíba, de Pernambuco e do Rio Grande do Norte em dezembro ainda não tem origem conhecida. Enquanto o poluidor não é identificado, a resposta cabe à União, aos estados e aos municípios, cada um dentro da sua competência. Até 19 de dezembro, o governo federal contava nove municípios atingidos. Em Pitimbu (PB), o mais afetado, foram recolhidas cerca de cinco toneladas de resíduos.
 
