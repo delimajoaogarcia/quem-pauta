@@ -9,6 +9,10 @@ resumo: >-
   orçamento. A regra vale também para renúncia de receita, alcança União,
   Estados, Distrito Federal e Municípios e passa a obrigar juízes e
   administração quando for publicada.
+tituloSeo: 'Súmula vinculante do STF sobre impacto fiscal (PSV 150): texto completo'
+descricaoSeo: >-
+  Leia o enunciado completo da súmula vinculante do STF que exige estimativa de
+  impacto em leis sobre despesa e renúncia de receita e veja o que mudou no texto.
 imagem: /imagens/textos/qp-2212-impacto-fiscal.webp
 credito_imagem: "Ilustração: Quem pauta/IA"
 descricao_imagem: "Gravura: Ábaco sobre um documento enrolado e amarrado com uma fita."
@@ -47,7 +51,7 @@ fontes:
 principal: true
 rascunho: false
 ---
-O Supremo Tribunal Federal (STF) aprovou uma [súmula vinculante](https://quempauta.com.br/glossario/sumula-vinculante/), enunciado que obriga os demais juízes e a administração pública, sobre leis que pesam no orçamento. Pelo texto, é inconstitucional a lei ou o ato normativo que crie ou altere despesa obrigatória, ou implique [renúncia de receita](https://quempauta.com.br/glossario/renuncia-de-receita/), sem que a estimativa do impacto orçamentário e financeiro tenha sido apresentada durante o processo legislativo.
+O Supremo Tribunal Federal (STF) aprovou uma [súmula vinculante](https://quempauta.com.br/glossario/sumula-vinculante/), enunciado que obriga os demais juízes e a administração pública, sobre leis que pesam no orçamento. Pelo texto, é inconstitucional a lei ou o ato normativo que crie ou altere despesa obrigatória, ou implique [renúncia de receita](https://quempauta.com.br/glossario/renuncia-de-receita/), sem que a estimativa do impacto orçamentário e financeiro tenha sido apresentada durante o processo legislativo. [Leia o enunciado completo](#o-enunciado-completo).
 
 A votação terminou em 18 de dezembro de 2026, em [sessão virtual](https://quempauta.com.br/glossario/sessao-virtual/), e foi unânime. O Quem pauta explicou a proposta [quando o julgamento começou](https://quempauta.com.br/avulsos/gilmar-mendes-e-fachin-levam-ao-plenario-sumula-impacto-fiscal-psv-150).
 
@@ -66,13 +70,15 @@ Flávio Dino acompanhou com ressalvas. Ele propôs acrescentar que a mesma disci
 
 Também participaram, como [*amici curiae*](https://quempauta.com.br/glossario/amicus-curiae/) (terceiros que levam argumentos ao tribunal), a Confederação Nacional de Municípios, a Frente Nacional de Prefeitas e Prefeitos e a Associação Brasileira de Instituições de Previdência Estaduais e Municipais.
 
-## O que mudou no texto
+## O enunciado completo
 
-A primeira versão tratava como inconstitucional a lei sem estimativa "prévia" e também a lei sem a indicação de medidas compensatórias. A aprovada separa as duas exigências:
+Este é o texto aprovado pelo Plenário na Proposta de Súmula Vinculante 150:
 
 > "O art. 113 do Ato das Disposições Constitucionais Transitórias aplica-se à União, aos Estados, ao Distrito Federal e aos Municípios, sendo inconstitucional a lei ou ato normativo que crie ou altere despesa obrigatória ou implique renúncia de receita, inclusive por meio da concessão, ampliação ou prorrogação de incentivo ou benefício fiscal, sem estimativa de impacto orçamentário e financeiro apresentada no curso do processo legislativo. Devem ser cumpridas, por igual, as condições fixadas pela Lei de Responsabilidade Fiscal, notadamente a indicação de medidas compensatórias nos casos em que exigidas."
 
-A diferença está nas últimas palavras. A [Lei de Responsabilidade Fiscal](https://quempauta.com.br/glossario/lei-de-responsabilidade-fiscal/) não pede compensação em todos os casos. Para um benefício tributário, por exemplo, ela admite dois caminhos: demonstrar que a perda já estava prevista na receita do orçamento e não afeta as metas fiscais, ou compensá-la com aumento de tributo. Fachin escreveu que considerou oportunas as observações da PGR e do Senado sobre esses regimes distintos.
+## O que mudou no texto
+
+A primeira versão tratava como inconstitucional a lei sem estimativa "prévia" e também a lei sem a indicação de medidas compensatórias. A aprovada separa as duas exigências. A diferença está nas últimas palavras do enunciado. A [Lei de Responsabilidade Fiscal](https://quempauta.com.br/glossario/lei-de-responsabilidade-fiscal/) não pede compensação em todos os casos. Para um benefício tributário, por exemplo, ela admite dois caminhos: demonstrar que a perda já estava prevista na receita do orçamento e não afeta as metas fiscais, ou compensá-la com aumento de tributo. Fachin escreveu que considerou oportunas as observações da PGR e do Senado sobre esses regimes distintos.
 
 ## O que muda na prática
 

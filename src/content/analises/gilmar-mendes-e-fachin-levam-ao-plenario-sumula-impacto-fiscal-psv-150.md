@@ -9,10 +9,11 @@ resumo: >-
   do Distrito Federal ou de município que crie ou altere despesa obrigatória,
   conceda benefício fiscal ou implique renúncia de receita sem estimativa prévia
   de impacto orçamentário e sem a indicação das medidas de compensação.
+tituloSeo: 'PSV 150: a proposta de súmula sobre impacto orçamentário levada ao Plenário'
 editoria: Análise
 poder: Judiciário
 data: '2026-12-11T12:53'
-atualizado: 2026-12-11
+atualizado: 2026-12-22
 fontes:
   - nome: STF, andamento da Proposta de Súmula Vinculante 150
     url: https://portal.stf.jus.br/processos/detalhe.asp?incidente=7624830
@@ -74,3 +75,5 @@ A diferença está em como a regra é cobrada. Com a súmula, a decisão judicia
 Até o fim da sessão, o enunciado é proposta. A aprovação exige pelo menos oito votos, dois terços dos 11 ministros. Pela mesma maioria, o STF pode restringir os efeitos da súmula ou fixar outro momento para ela começar a valer, por segurança jurídica ou excepcional interesse público. Se aprovada, a súmula é publicada no Diário da Justiça e no Diário Oficial da União em até dez dias após a sessão.
 
 Além da CNM, foram admitidos como *amici curiae* a Frente Nacional de Prefeitos, o Senado Federal e a Associação Brasileira de Instituições de Previdência Estaduais e Municipais (Abipem). As posições dessas três entidades não estão em documento público.
+
+**Atualização, 22 de dezembro de 2026:** o STF aprovou a súmula por unanimidade, com mudanças na redação. [Leia o enunciado aprovado e o que mudou](https://quempauta.com.br/avulsos/sumula-do-stf-exige-estimativa-de-impacto-despesa-obrigatoria-renuncia-de-receita/).
