@@ -4,6 +4,7 @@ on:
     paths:
       - 'src/layouts/Base.astro'
       - 'src/pages/glossario/**'
+      - 'src/pages/avulsos/**'
       - 'scripts/*seo.mjs'
       - 'astro.config.mjs'
       - '.github/workflows/seo-verificar.yml'
