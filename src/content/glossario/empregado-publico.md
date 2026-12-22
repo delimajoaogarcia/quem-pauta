@@ -11,6 +11,7 @@ relacionados:
   - "Estabilidade do servidor público"
   - "Teto remuneratório"
   - "Fundação pública"
+  - "Concurso público"
 fontes:
   - nome: "Constituição Federal de 1988"
     url: "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
@@ -39,7 +40,7 @@ rascunho: false
 - **Empregado público:** tem contrato de trabalho pela CLT e direito ao FGTS.
 - **[Servidor](/glossario/servidor-publico/) estatutário:** ocupa cargo criado por lei, segue um estatuto e não tem FGTS.
 
-Os dois entram, em regra, por concurso (art. 37, II).
+Os dois entram, em regra, por [concurso público](/glossario/concurso-publico/) (art. 37, II).
 
 **Empregado público tem FGTS?** Sim: o empregador deposita todo mês 8% da remuneração, como nos demais contratos pela CLT (art. 15 da Lei 8.036/1990).
 

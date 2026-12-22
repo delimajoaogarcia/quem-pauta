@@ -222,7 +222,12 @@ function sentido(id: string, termo: string, antes: string, depois: string, texto
           (/\b(?:pediu|solicitou|requereu|pedido de)\s+(?:o |um )?$/iu.test(antes) ||
            /^(?:,\s+que)?\s+(?:interrompe|retira|leva|tirou|levou)\b/iu.test(depois) && /virtual|presencial/iu.test(frase))) return 'destaque-stf';
       if (notas && !brasil) return;
+      if (parlamento && !judicial && /\bpedidos?\s+de\s+$/iu.test(antes)) return id;
       break;
+    // Só a seleção para cargo ou emprego público no Brasil; fora daqui, a regra é outra.
+    case 'concurso-publico':
+      if (notas && !brasil) return;
+      return /^\s+(?:nacional\s+)?(?:de\s+(?:fotografias?|projetos?|arquitetura|redação|desenhos?|músicas?|literatura|ideias)|literário)(?![A-Za-zÀ-ÿ])/iu.test(depois) ? undefined : id;
     case 'relator':
     case 'plenario':
       if (notas || /^(?:TCU|CNJ|CNMP|Tribunal de Contas|Conselho Nacional)/u.test(texto)) return;

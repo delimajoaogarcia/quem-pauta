@@ -7,6 +7,8 @@ relacionados:
   - "Regulamentação"
   - "Promulgação"
   - "Diário Oficial da União"
+  - "Ato jurídico perfeito"
+  - "Direito adquirido"
 fontes:
   - nome: "Decreto-Lei 4.657/1942 (Lei de Introdução às Normas do Direito Brasileiro)"
     url: "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
@@ -30,4 +32,4 @@ rascunho: false
 
 **Quando a vigência termina?** A vigência termina quando outra lei a [revoga](/glossario/revogacao/), ou no prazo que a própria lei fixou, se for temporária. Quando a lei nova altera só uma parte, o resto da lei antiga continua em vigor. A lei revogada não volta a valer só porque a que a revogou deixou de existir, salvo se houver previsão expressa.
 
-**A lei nova vale para o que já aconteceu?** A lei nova tem efeito imediato, mas respeita o ato jurídico perfeito, o direito adquirido e a coisa julgada (art. 6º da Lei de Introdução).
+**A lei nova vale para o que já aconteceu?** A lei nova tem efeito imediato, mas respeita o [ato jurídico perfeito](/glossario/ato-juridico-perfeito/), o [direito adquirido](/glossario/direito-adquirido/) e a coisa julgada (art. 6º da Lei de Introdução).

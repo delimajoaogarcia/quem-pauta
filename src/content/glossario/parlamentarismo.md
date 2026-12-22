@@ -7,6 +7,7 @@ relacionados:
   - "Moção de censura"
   - "Knesset"
   - "Primeiro-ministro"
+  - "Sistema de governo"
 fontes:
   - nome: "Constituição Federal de 1988"
     url: "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"

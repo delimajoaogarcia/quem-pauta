@@ -10,6 +10,7 @@ relacionados:
   - "Legislatura"
   - "Linha sucessória"
   - "Servidor público"
+  - "Concurso público"
 fontes:
   - nome: "Constituição Federal de 1988"
     url: "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
@@ -50,6 +51,6 @@ rascunho: false
 - **Presidente ou vice:** passados dez dias da data marcada, o cargo é declarado vago, salvo motivo de força maior (art. 78, parágrafo único, da Constituição). Se faltar só o presidente, o vice assume (art. 79).
 - **Deputado federal:** o prazo é de 30 dias, prorrogável por mais 30 a pedido, com ressalva para força maior ou doença comprovadas. Quem não presta o compromisso não é considerado investido no mandato (art. 4º, §§ 6º e 8º, do Regimento da Câmara).
 - **Senador:** o prazo é de 90 dias, prorrogável por mais 30 por motivo justificado. Quem não toma posse nem pede a prorrogação é tratado como se tivesse renunciado, e o primeiro suplente é convocado (art. 4º, §§ 5º e 6º, do Regimento do Senado).
-- **Servidor federal nomeado:** o prazo é de 30 dias a partir da publicação da nomeação, que perde o efeito se a posse não ocorrer (art. 13, §§ 1º e 6º, da Lei 8.112/1990).
+- **Servidor federal nomeado:** depois do [concurso público](/glossario/concurso-publico/) e da nomeação, o prazo é de 30 dias a partir da publicação da nomeação, que perde o efeito se a posse não ocorrer (art. 13, §§ 1º e 6º, da Lei 8.112/1990).
 
 **Um exemplo.** O TSE diplomou Lula e Alckmin em 10 de dezembro de 2026, e a posse está marcada para 5 de janeiro. Já os deputados e senadores eleitos assumem em 1º de fevereiro e vão decidir assuntos que o Congresso anterior deixou, como a [medida provisória do crédito às companhias aéreas](/avulsos/lula-edita-mp-1404-credito-companhias-aereas/).

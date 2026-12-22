@@ -11,6 +11,8 @@ relacionados:
   - "Agente público"
   - "Empregado público"
   - "Estabilidade do servidor público"
+  - "Concurso público"
+  - "Posse"
 fontes:
   - nome: "Constituição Federal de 1988"
     url: "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
@@ -35,7 +37,7 @@ rascunho: false
 
 Os militares seguem regime próprio.
 
-**Como se entra no serviço público?** A entrada é por concurso, tanto para cargo efetivo quanto para emprego público (art. 37, II, da Constituição). As exceções principais são os cargos em comissão, de livre nomeação e exoneração, e a contratação por tempo determinado, nos casos previstos em lei, para atender a necessidade temporária de excepcional interesse público (art. 37, IX).
+**Como se entra no serviço público?** A entrada é por [concurso público](/glossario/concurso-publico/), tanto para cargo efetivo quanto para emprego público (art. 37, II, da Constituição). As exceções principais são os cargos em comissão, de livre nomeação e exoneração, e a contratação por tempo determinado, nos casos previstos em lei, para atender a necessidade temporária de excepcional interesse público (art. 37, IX).
 
 **Quem tem estabilidade?** O servidor concursado de cargo efetivo, depois de três anos de exercício e de aprovação em avaliação especial (art. 41). Ele ainda pode perder o cargo por sentença definitiva, por processo administrativo com ampla defesa, por avaliação periódica de desempenho, na forma de lei complementar, ou para reduzir gasto excessivo com pessoal (art. 169). Veja [estabilidade do servidor público](/glossario/estabilidade-do-servidor-publico/).
 

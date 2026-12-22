@@ -10,6 +10,7 @@ relacionados:
   - "Agente público"
   - "Princípios da administração pública"
   - "Lei de Responsabilidade Fiscal"
+  - "Concurso público"
 fontes:
   - nome: "Constituição Federal de 1988"
     url: "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
@@ -29,7 +30,7 @@ rascunho: false
 
 **Quando o servidor se torna estável?** O [servidor](/glossario/servidor-publico/) se torna estável quando reúne todos estes requisitos (art. 41 da Constituição):
 
-- nomeação para cargo efetivo depois de aprovação em concurso;
+- nomeação para cargo efetivo depois de aprovação em [concurso público](/glossario/concurso-publico/);
 - três anos de efetivo exercício;
 - aprovação em avaliação especial de desempenho, feita por comissão criada para isso.
 
