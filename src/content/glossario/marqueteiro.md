@@ -34,7 +34,7 @@ A palavra vem de "marketing" e é informal, às vezes usada com ironia. "Estrate
 
 **Como o marqueteiro usa as pesquisas?** As pesquisas mostram quem conhece o candidato, o que preocupa o eleitor e quais mensagens funcionam. Levantamentos internos servem para ajustar a estratégia. Já a [pesquisa eleitoral](/glossario/pesquisa-eleitoral/) destinada ao público precisa ser registrada na Justiça Eleitoral até cinco dias antes da divulgação (art. 33 da Lei 9.504/1997).
 
-**Quem responde pela propaganda irregular?** A lei pune o responsável pela divulgação e também o candidato beneficiado, quando se prova que ele sabia dela (arts. 36, § 3º, e 40-B da Lei 9.504/1997). Orientar uma campanha é trabalho lícito, e ser marqueteiro não torna ninguém culpado pelos atos do candidato. Cada um responde pelo que fez:
+**Quem responde pela propaganda irregular?** A responsabilidade depende da infração cometida e da participação de cada pessoa. Na propaganda eleitoral antecipada, por exemplo, a multa atinge o responsável pela divulgação e também o beneficiário, quando se comprova que ele sabia dela antes (art. 36, § 3º, da Lei 9.504/1997). O art. 40-B da mesma lei trata de como provar a autoria ou esse conhecimento prévio. Orientar uma campanha é trabalho lícito, e ser marqueteiro não torna ninguém culpado pelos atos do candidato. Cada um responde pelo que fez:
 
 - **O marqueteiro** pode ser punido pela própria conduta. Quem produz, oferece ou vende vídeo com conteúdo inverídico sobre partidos ou candidatos, por exemplo, está sujeito às penas do art. 323, § 1º, do Código Eleitoral.
 - **O candidato** responde pela veracidade das contas, junto com quem administra as finanças da campanha (art. 21 da Lei 9.504/1997).

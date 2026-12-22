@@ -1,7 +1,7 @@
 ---
 termo: "Devido processo legal"
 area: "Constituição"
-definicao: "Garantia de que o Estado só pode privar alguém de liberdade ou bens mediante procedimento juridicamente adequado."
+definicao: "Garantia constitucional que exige do Estado procedimentos adequados e decisões livres de arbitrariedade ao restringir direitos, especialmente a liberdade e o patrimônio."
 relacionados:
   - "Contraditório"
   - "Ampla defesa"
@@ -14,7 +14,7 @@ fontes:
   - nome: "André Rehbein Sathler e outros, 200 termos para entender a Constituição (Edições Câmara, 2026)"
   - nome: "Lei 9.784/1999 (processo administrativo federal)"
     url: "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm"
-  - nome: "Código de Trânsito Brasileiro, arts. 281 a 285"
+  - nome: "Código de Trânsito Brasileiro, arts. 280 a 285"
     url: "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm"
   - nome: "STJ, Súmula 312 (notificações na multa de trânsito)"
     url: "https://www.stj.jus.br/docs_internet/revista/eletronica/stj-revista-sumulas-2011_25_capSumula312.pdf"
@@ -39,6 +39,6 @@ rascunho: false
 - **[Ampla defesa](/glossario/ampla-defesa/):** usar os meios de prova e os recursos admitidos (art. 5º, LV).
 - **Outras garantias ligadas a ele:** o [juiz natural](/glossario/juiz-natural/) (art. 5º, LIII) e a proibição de provas obtidas por meios ilícitos (art. 5º, LVI).
 
-**Como isso aparece no dia a dia?** O devido processo legal aparece, por exemplo, na multa de trânsito. O órgão deve primeiro notificar o motorista da autuação e abrir prazo de ao menos 30 dias para a defesa prévia. Se rejeitar a defesa ou ela não vier, aplica a multa e envia uma segunda notificação, com prazo para recurso (arts. 281-A e 282 do Código de Trânsito). As duas notificações são obrigatórias, segundo a Súmula 312 do STJ. Em regra, se a primeira não for expedida em 30 dias, o auto deve ser arquivado (art. 281, § 1º, II).
+**Como isso aparece no dia a dia?** O devido processo legal aparece, por exemplo, na multa de trânsito. Primeiro, deve haver a notificação da autuação, com prazo de pelo menos 30 dias para a defesa prévia. Em algumas situações, o próprio auto de infração vale como notificação, como quando o infrator o assina (arts. 280, VI, e 281-A do Código de Trânsito). Se a defesa for rejeitada ou não for apresentada, a autoridade aplica a multa e expede nova notificação, ao proprietário do veículo ou ao infrator, com prazo para recurso (art. 282). As duas notificações são obrigatórias, segundo a Súmula 312 do STJ. Em regra, se a primeira não for expedida em 30 dias, o auto deve ser arquivado (art. 281, § 1º, II).
 
 **Um exemplo na Justiça.** Ao tratar da assistência médica de pensionistas militares, o STJ decidiu que a administração deve verificar de tempos em tempos se a pessoa ainda cumpre os requisitos, [respeitado o devido processo legal](/stare-decisis/stj-informativo-de-jurisprudencia-914/).
