@@ -18,6 +18,9 @@ publicacao: Boletim da Sessão Virtual
 edicao: "23"
 periodo: 26 a 30 de novembro de 2026
 data: 2026-12-21
+atualizado: 2026-12-22
+nota: >-
+  Corrigido em 22 de dezembro de 2026: o intertítulo sobre Bagre (PA) passou a falar em possíveis desvios do Fundeb, porque o caso ainda está em apuração.
 fontes:
   - nome: CNMP, Boletim da Sessão Virtual nº 23
     url: https://cnmp.mp.br/portal/images/CALJ/Boletim_de_Sessao/Edio-n-23.-Ano-2026.-Virtual.pdf
@@ -56,7 +59,7 @@ O Plenário julgou, por unanimidade, um conflito de atribuições (disputa entre
 
 **Processo:** Conflito de Atribuições nº 1.01165/2026-63 · **Relator(a):** Ivana Lucia Franco Cei · **Julgado em:** sessão de 26 a 30/11/2026
 
-### Ministério Público do Pará apura desvios do Fundeb em Bagre
+### Ministério Público do Pará apura possíveis desvios do Fundeb em Bagre
 
 O Plenário decidiu, por unanimidade, que cabe ao Ministério Público do Estado do Pará apurar possíveis desvios de recursos do [Fundeb](https://quempauta.com.br/glossario/fundeb/) (fundo de financiamento da educação básica) e fraudes em [licitação](https://quempauta.com.br/glossario/licitacao/) no município de Bagre. O conflito com o MPF foi julgado improcedente.
 

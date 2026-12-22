@@ -4,13 +4,15 @@ destaque: governo Kast
 resumo: >-
   Com desemprego de 10%, o presidente do Chile, José Antonio Kast, trocou em 18
   de dezembro os ministros do Trabalho, da Economia e da Energia. A própria base
-  cobrava mudanças, e a Câmara manteve um auxílio que o governo rejeita.
+  cobrava mudanças, e uma comissão mista vai discutir um auxílio a desempregados
+  que o governo rejeita.
 imagem: /imagens/textos/qp-2212-emprego-chile.webp
 credito_imagem: "Ilustração: Quem pauta/IA"
 descricao_imagem: "Gravura: Botas de trabalho gastas e capacete de obra."
 editoria: Análise
 regiao: América do Sul
 data: 2026-12-22T09:20
+atualizado: 2026-12-22
 fontes:
   - nome: >-
       Instituto Nacional de Estatísticas do Chile (INE), La tasa de desocupación
@@ -85,7 +87,7 @@ fontes:
 principal: false
 rascunho: false
 ---
-Um ano depois de vencer a eleição com 58% dos votos, o presidente do Chile, José Antonio Kast, enfrenta desemprego de 10% e cobranças dos partidos que o apoiam. Em 18 de dezembro de 2026, ele trocou os ministros do Trabalho, da Economia e da Energia, na quarta mudança de gabinete em nove meses de governo. Três dias depois, a Câmara manteve um auxílio a desempregados que o governo tenta barrar.
+Um ano depois de vencer a eleição com 58% dos votos, o presidente do Chile, José Antonio Kast, enfrenta desemprego de 10% e cobranças dos partidos que o apoiam. Em 18 de dezembro de 2026, ele trocou os ministros do Trabalho, da Economia e da Energia, na quarta mudança de gabinete em nove meses de governo. Três dias depois, a Câmara rejeitou a retirada de um auxílio a desempregados que o governo tenta barrar, e a decisão ficou para uma comissão mista.
 
 ## Quem pautou
 
@@ -116,3 +118,5 @@ Ao trocar a equipe, Kast mandou a Fazenda reservar até 550 bilhões de pesos a 
 O auxílio emergencial está em um projeto de reajuste dos servidores públicos. O Senado o retirou; em 21 de dezembro, a Câmara rejeitou a retirada. A votação empatou em 72 a 72, com uma abstenção, resultado insuficiente para confirmar a mudança do Senado, segundo o La Tercera. Uma [comissão mista](https://quempauta.com.br/glossario/comissao-mista/), com integrantes das duas Casas, vai buscar um acordo. Parte dos governistas que haviam apoiado o auxílio mudou de lado depois do anúncio do governo, segundo a Câmara.
 
 Na pesquisa Cadem divulgada em 20 de dezembro, a aprovação de Kast ficou em 21%, a menor do mandato, e a desaprovação, em 75%. Para 73%, a troca de ministros foi um "ajuste menor".
+
+*Correção em 22 de dezembro de 2026: a abertura e o resumo diziam que a Câmara manteve o auxílio a desempregados. A Câmara rejeitou a retirada do auxílio, que ainda depende de acordo em comissão mista.*
