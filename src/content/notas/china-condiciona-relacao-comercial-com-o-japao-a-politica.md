@@ -5,12 +5,12 @@ resumo: >-
   A China disse em 21 de dezembro a empresários japoneses que a cooperação
   econômica exige uma base política sólida. O comércio entre os dois países
   cresce, apesar da crise sobre Taiwan e das restrições chinesas.
-imagem: "/imagens/textos/qp-2212-china-japao.webp"
+imagem: /imagens/textos/qp-2212-china-japao.webp
 credito_imagem: "Ilustração: Quem pauta/IA"
 descricao_imagem: "Gravura: Navio porta-contêineres entre duas formações rochosas."
 editoria: Análise
 regiao: Ásia e Oceania
-data: '2026-12-22T09:10'
+data: 2026-12-22T09:10
 fontes:
   - nome: >-
       Governo da China (Xinhua), Chinese vice premier meets Kansai economic
@@ -41,31 +41,31 @@ fontes:
       Revision (22 de dezembro de 2026)
     url: https://jen.jiji.com/business/economy/2026122101042/
   - nome: >-
-      Kyodo (via Daily Sports), 関西財界訪中団「重要ステップ」, em japonês (22 de dezembro
-      de 2026)
+      Kyodo (via Daily Sports), 関西財界訪中団「重要ステップ」, em japonês (22 de dezembro de
+      2026)
     url: https://www.daily.co.jp/society/economics/2026/12/22/0021162240.shtml
   - nome: >-
-      Sankei (via Yahoo Japan), 関西財界の代表団が訪中開始 2年ぶり, em japonês (20 de
-      dezembro de 2026)
+      Sankei (via Yahoo Japan), 関西財界の代表団が訪中開始 2年ぶり, em japonês (20 de dezembro
+      de 2026)
     url: https://news.yahoo.co.jp/articles/997c438eeaffd9255daf0f9dd52f67e7129d3bd7
   - nome: >-
-      bne IntelliNews (via Yahoo), Japan crosses Beijing's red line - again - with
-      Taiwan economic pact (22 de dezembro de 2026)
+      bne IntelliNews (via Yahoo), Japan crosses Beijing's red line - again -
+      with Taiwan economic pact (22 de dezembro de 2026)
     url: https://www.yahoo.com/news/world/articles/japan-crosses-beijings-red-line-015124467.html
   - nome: >-
       Reuters (via KFGO), How Japan PM’s Taiwan remarks sparked a year-long rift
       with China (19 de novembro de 2026)
     url: https://kfgo.com/2026/11/19/how-japan-pms-taiwan-remarks-sparked-a-year-long-rift-with-china/
   - nome: >-
-      Reuters (via Yahoo), Japan says China's dual-use export ban 'unacceptable', rare earths in
-      crosshairs (7
-      de janeiro de 2026)
+      Reuters (via Yahoo), Japan says China's dual-use export ban
+      'unacceptable', rare earths in crosshairs (7 de janeiro de 2026)
     url: https://www.yahoo.com/news/articles/japan-says-chinas-dual-export-025952542.html
   - nome: >-
-      Deutsche Welle (via Inquirer), China warns Japan to ‘stop crossing the line’
-      on Taiwan (21 de dezembro de 2026)
+      Deutsche Welle (via Inquirer), China warns Japan to ‘stop crossing the
+      line’ on Taiwan (21 de dezembro de 2026)
     url: https://globalnation.inquirer.net/353381/china-warns-japan-to-stop-crossing-the-line-on-taiwan
-rascunho: true
+principal: false
+rascunho: false
 ---
 O vice-primeiro-ministro da China, He Lifeng, recebeu em Pequim, em 21 de dezembro de 2026, uma delegação de cerca de 80 empresários da região japonesa de Kansai, onde fica Osaka. Disse que ampliar o comércio interessa aos dois lados, mas exige "a sound political foundation" (uma base política sólida), segundo a nota oficial chinesa. A reunião ocorreu 13 meses depois do início da crise entre os dois governos sobre Taiwan, que levou Pequim a restringir turismo, pescado e minerais. Ainda assim, o comércio entre os dois países cresceu em 2026.
 
