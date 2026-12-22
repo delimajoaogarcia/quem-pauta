@@ -64,7 +64,7 @@ fontes:
       Deutsche Welle (via Inquirer), China warns Japan to ‘stop crossing the
       line’ on Taiwan (21 de dezembro de 2026)
     url: https://globalnation.inquirer.net/353381/china-warns-japan-to-stop-crossing-the-line-on-taiwan
-principal: false
+principal: true
 rascunho: false
 ---
 O vice-primeiro-ministro da China, He Lifeng, recebeu em Pequim, em 21 de dezembro de 2026, uma delegação de cerca de 80 empresários da região japonesa de Kansai, onde fica Osaka. Disse que ampliar o comércio interessa aos dois lados, mas exige "a sound political foundation" (uma base política sólida), segundo a nota oficial chinesa. A reunião ocorreu 13 meses depois do início da crise entre os dois governos sobre Taiwan, que levou Pequim a restringir turismo, pescado e minerais. Ainda assim, o comércio entre os dois países cresceu em 2026.
