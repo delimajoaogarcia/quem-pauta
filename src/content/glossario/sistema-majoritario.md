@@ -5,6 +5,7 @@ definicao: "Sistema eleitoral em que vence quem tem mais votos."
 relacionados:
   - "Sistema proporcional"
   - "Primeiro e segundo turno"
+  - "Pleito eleitoral"
 fontes:
   - nome: "Constituição Federal de 1988"
     url: "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"

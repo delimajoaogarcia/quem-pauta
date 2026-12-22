@@ -2,6 +2,8 @@
 termo: "Filiação partidária"
 area: "Eleições"
 definicao: "Vínculo formal de uma pessoa com um partido. Para disputar eleições no Brasil, a filiação precisa atender ao prazo legal e às regras estatutárias aplicáveis."
+relacionados:
+  - "Prévia partidária"
 fontes:
   - nome: "Constituição Federal de 1988"
     url: "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"

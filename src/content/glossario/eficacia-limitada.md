@@ -2,6 +2,9 @@
 termo: "Eficácia limitada"
 area: "Constituição"
 definicao: "Característica da norma constitucional que depende de complementação para produzir plenamente os efeitos pretendidos."
+relacionados:
+  - "Regulamentação"
+  - "Mandado de injunção"
 fontes:
   - nome: "Constituição Federal de 1988"
     url: "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"

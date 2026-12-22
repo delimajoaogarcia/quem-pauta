@@ -5,6 +5,7 @@ definicao: "O chefe do Poder Executivo de um estado ou do Distrito Federal."
 relacionados:
   - "Prefeito"
   - "Primeiro e segundo turno"
+  - "Posse"
 fontes:
   - nome: "Constituição Federal de 1988"
     url: "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"

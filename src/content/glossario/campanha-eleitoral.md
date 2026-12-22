@@ -2,6 +2,9 @@
 termo: "Campanha eleitoral"
 area: "Eleições"
 definicao: "Conjunto de atividades pelas quais candidatos e partidos apresentam propostas e procuram conquistar votos."
+relacionados:
+  - "Pleito eleitoral"
+  - "Marqueteiro"
 fontes:
   - nome: "Constituição Federal de 1988"
     url: "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
