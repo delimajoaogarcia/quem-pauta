@@ -9,7 +9,7 @@ resumo: >-
   do Distrito Federal ou de município que crie ou altere despesa obrigatória,
   conceda benefício fiscal ou implique renúncia de receita sem estimativa prévia
   de impacto orçamentário e sem a indicação das medidas de compensação.
-tituloSeo: 'PSV 150: a proposta de súmula sobre impacto orçamentário levada ao Plenário'
+tituloSeo: 'PSV 150: a proposta original de súmula sobre impacto fiscal'
 editoria: Análise
 poder: Judiciário
 data: '2026-12-11T12:53'

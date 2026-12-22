@@ -52,11 +52,11 @@ content:
       - name: tituloSeo
         label: Título para buscadores
         type: string
-        description: 'Opcional. Sem o nome do site. Muda só o título no Google; o título da página continua o mesmo.'
+        description: 'Opcional. Sem o nome do site. Define o título sugerido aos buscadores e exibido na aba do navegador. A manchete permanece igual.'
       - name: descricaoSeo
         label: Descrição para buscadores
         type: text
-        description: 'Opcional. Trecho sob o título no Google. Vazio, vale o resumo.'
+        description: 'Opcional. Sugere o trecho descritivo dos resultados de busca. Se ficar vazio, será usado o resumo da matéria.'
       - name: imagem
         label: Imagem
         description: Usar gravura temática com hachuras, círculo amarelo e detalhes em azul-petróleo sobre papel claro. Conferir o recorte na capa e na matéria. Para foto documental, verificar licença aberta ou domínio público e autoria.

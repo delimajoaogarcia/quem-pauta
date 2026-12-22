@@ -24,8 +24,8 @@ const analises = defineCollection({
     titulo: z.string(),
     destaque: vazio(z.string().optional()), // trecho do título que ganha a linha de pauta
     resumo: z.string(),
-    tituloSeo: vazio(z.string().optional()), // título só para o Google; vazio, vale o título do texto
-    descricaoSeo: vazio(z.string().optional()), // trecho só para o Google; vazio, vale o resumo
+    tituloSeo: vazio(z.string().optional()), // título sugerido aos buscadores e exibido na aba; vazio, vale a manchete
+    descricaoSeo: vazio(z.string().optional()), // trecho sugerido aos buscadores; vazio, vale o resumo
     imagem: vazio(z.string().optional()), // gravura ou foto documental em /public/imagens; o rascunho sai sem imagem
     descricao_imagem: vazio(z.string().optional()), // texto alternativo, para leitores de tela
     credito_imagem: vazio(z.string().optional()), // ex.: Ilustração: Quem pauta/IA; obrigatório quando há imagem

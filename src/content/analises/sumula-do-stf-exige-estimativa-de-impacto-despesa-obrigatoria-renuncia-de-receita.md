@@ -11,8 +11,8 @@ resumo: >-
   administração quando for publicada.
 tituloSeo: 'Súmula vinculante do STF sobre impacto fiscal (PSV 150): texto completo'
 descricaoSeo: >-
-  Leia o enunciado completo da súmula vinculante do STF que exige estimativa de
-  impacto em leis sobre despesa e renúncia de receita e veja o que mudou no texto.
+  Leia a súmula vinculante do STF sobre estimativa de impacto orçamentário na
+  criação ou alteração de despesa obrigatória e na renúncia de receita.
 imagem: /imagens/textos/qp-2212-impacto-fiscal.webp
 credito_imagem: "Ilustração: Quem pauta/IA"
 descricao_imagem: "Gravura: Ábaco sobre um documento enrolado e amarrado com uma fita."
