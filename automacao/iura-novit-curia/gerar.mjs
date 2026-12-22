@@ -7,17 +7,18 @@
 //                                           (uso manual, para foto documental pedida por João)
 //       FOTO=1 node gerar.mjs               volta a buscar foto no fim da rodada (desligado por padrão)
 //       MODO=verificar node gerar.mjs       só baixa, filtra e lista; não chama a API nem grava nada
+//       MODO=triar node gerar.mjs           vai até a triagem com IA e mostra a escolha; não grava nada
 //
 // Precisa de INLABS_EMAIL e INLABS_SENHA (cadastro gratuito em inlabs.in.gov.br) e, no modo gerar,
 // de ANTHROPIC_API_KEY.
 //
 // Etapas:
-//  1. Filtro por tipo de ato, sem IA: só passam espécies normativas (EC, LC, lei, MP, decreto,
-//     decreto legislativo, resolução do Senado) e atos normativos de agências e órgãos reguladores.
-//  2. Triagem com IA (Fable 5.2): escolhe, para cada espécie que saiu no dia, pelo menos o ato mais relevante,
-//     com o filtro de direito público do Sistema e o destaque nos portais oficiais.
+//  1. Filtro sem IA (filtro.mjs): o ato passa pela forma (tipo de ato) ou pelo conteúdo (tema). Só fica
+//     de fora se reprovar nos dois, ou se for ato individual ou interno.
+//  2. Triagem com IA (Fable 5.2): escolhe até 8 assuntos (atos irmãos contam como um só) e aponta os que
+//     quase entraram, que vão para o comentário do rascunho.
 //  3. Redação com IA (Fable 5.2) dos atos escolhidos. A lista "Também no DOU do dia" é montada pelo código,
-//     com número, ementa e link de todo o resto que passou pela etapa 1. O texto linka a primeira
+//     com número, ementa e link do resto que passou pela etapa 1, até LIMITE_LISTA atos. O texto linka a primeira
 //     ocorrência de cada termo que tem verbete no glossário do site (lista no fim do Sistema), e o
 //     código confere esses links (ver ../glossario.mjs).
 
@@ -27,6 +28,7 @@ import { fileURLToPath } from 'node:url';
 import Anthropic from '@anthropic-ai/sdk';
 import { unzipSync, strFromU8 } from 'fflate';
 import { parse } from 'node-html-parser';
+import { filtrar, ORDEM } from './filtro.mjs';
 import { carregarVerbetes, instrucaoGlossario, ajustarLinksGlossario, termosSemLink, semLinks, ehLinkDoGlossario } from '../glossario.mjs';
 
 const AQUI = path.dirname(fileURLToPath(import.meta.url));
@@ -123,8 +125,9 @@ function lerAtos(arquivos) {
     const identifica = textoPlano(elemento(xml, 'Identifica')) || texto.split('\n')[0];
     // Ementa: campo próprio; senão o parágrafo marcado como ementa; senão a primeira linha que não repete o título
     const inicio = identifica.split(/,| DE /)[0].trim();
-    let ementa = textoPlano(elemento(xml, 'Ementa'))
-      || textoPlano(parse(html).querySelector('p.ementa')?.innerHTML ?? '')
+    const ementaPropria = textoPlano(elemento(xml, 'Ementa'))
+      || textoPlano(parse(html).querySelector('p.ementa')?.innerHTML ?? '');
+    const ementa = ementaPropria
       || texto.split('\n').map((l) => l.trim()).find((l) => l && !l.startsWith(inicio) && !/no uso d[aeo]s? (suas )?(atribui|compet)|com base n[oa]|resolve:?$/i.test(l))?.slice(0, 400) || '';
     atos.push({
       id: atributo(xml, 'idMateria') || atributo(xml, 'id') || nome,
@@ -133,40 +136,10 @@ function lerAtos(arquivos) {
       letra: /-([A-Z]+)$/.exec(atributo(xml, 'editionNumber'))?.[1] ?? '', // edição extra: "238-G" -> G
       pagina: atributo(xml, 'numberPage'),
       link: entidades(atributo(xml, 'pdfPage')) || LEITURA_DO_DIA,
-      identifica, ementa, texto,
+      identifica, ementa, texto, semEmenta: !ementaPropria,
     });
   }
   return atos;
-}
-
-// ---------- etapa 1: filtro por tipo, sem IA ----------
-
-const ESPECIES = [
-  ['Emenda Constitucional', /emenda constitucional/i],
-  ['Lei Complementar', /^lei complementar/i],
-  ['Medida Provisória', /medida provis[óo]ria/i],
-  ['Lei', /^lei\b/i],
-  ['Decreto Legislativo', /decreto legislativo/i],
-  ['Decreto', /^decreto\b/i],
-];
-// Órgãos com poder regulatório cujos atos normativos interessam à seção
-const REGULADORES = /ag[êe]ncia nacional|ANEEL|ANATEL|ANVISA|ANAC\b|ANTT|ANTAQ|ANCINE|ANPD|Ag[êe]ncia Nacional de Minera|Banco Central|Conselho Monet[áa]rio|Comiss[ãa]o de Valores Mobili[áa]rios|Superintend[êe]ncia de Seguros Privados|Previd[êe]ncia Complementar|Receita Federal|Tesouro Nacional|Conselho Administrativo de Defesa Econ[ôo]mica|Tribunal de Contas da Uni[ãa]o|Conselho Nacional de Justi[çc]a|Conselho Nacional do Minist[ée]rio P[úu]blico|Comit[êe] Gestor do Imposto|CONAMA|Conselho Nacional do Meio Ambiente|CONTRAN/i;
-// "Ato conjunto" é a forma das normas da Receita Federal com o Comitê Gestor do IBS
-const TIPOS_NORMATIVOS = /ato conjunto|resolu[çc][ãa]o|instru[çc][ãa]o normativa|portaria normativa|delibera[çc][ãa]o|circular|s[úu]mula/i;
-// Rotina e mero expediente (fora do texto e da lista "Também no DOU do dia"): crédito orçamentário,
-// nomeação, atos individuais como extinção ou expedição de outorga a uma empresa e regime especial
-// numa operadora. O foco são atos normativos, de alcance geral.
-const ROTINA = /cr[ée]dito (suplementar|especial|extraordin)|abre ao or[çc]amento|nomea|exonera|aposenta|declara de utilidade p[úu]blica|desapropria|concede (a medalha|a ordem)|indulto|transforma cargos|plano de gest[ãa]o anual|autoriza[çc][ãa]o de funcionamento|pesquisa cl[íi]nica|recurso administrativo|conhecer o recurso|declara(?:r)? extint[ao]|expedir termo de autoriza|em favor d[ao] empresa|regime especial de dire[çc][ãa]o|liquida[çc][ãa]o extrajudicial|cancela(?:r|mento d[oa])? (?:o )?registro/i;
-// Atos individuais de agências (registros, autorizações) e atos internos
-const ROTINA_TIPO = /RESOLU[ÇC][ÃA]O[- ]RE\b|RESOLU[ÇC][ÃA]O AUTORIZATIVA|RESOLU[ÇC][ÃA]O HOMOLOGAT[ÓO]RIA|RESOLU[ÇC][ÃA]O INTERNA|RESOLU[ÇC][ÃA]O OPERACIONAL|ATO DECLARAT[ÓO]RIO EXECUTIVO|DESPACHO/i;
-
-function especieDe(ato) {
-  const base = `${ato.tipo} ${ato.identifica}`;
-  for (const [nome, re] of ESPECIES) if (re.test(ato.tipo) || re.test(ato.identifica)) return nome;
-  // Resolução do Senado (Atos do Poder Legislativo): "Faço saber que o Senado Federal aprovou"
-  if (/^resolu[çc][ãa]o\b/i.test(ato.identifica) && /Senado Federal aprovou/i.test(ato.texto.slice(0, 600))) return 'Resolução do Senado';
-  if (TIPOS_NORMATIVOS.test(base) && REGULADORES.test(ato.orgao)) return 'Ato de agência ou órgão regulador';
-  return null;
 }
 
 // ---------- destaque nos portais oficiais ----------
@@ -223,9 +196,13 @@ async function chamar(client, sistema, texto, esquema, maxTokens, tentativas = T
 }
 
 const ESQUEMA_TRIAGEM = {
-  type: 'object', additionalProperties: false, required: ['escolhidos'],
+  type: 'object', additionalProperties: false, required: ['escolhidos', 'quase'],
   properties: {
     escolhidos: {
+      type: 'array',
+      items: { type: 'object', additionalProperties: false, required: ['n', 'assunto', 'motivo'], properties: { n: { type: 'integer' }, assunto: { type: 'string' }, motivo: { type: 'string' } } },
+    },
+    quase: {
       type: 'array',
       items: { type: 'object', additionalProperties: false, required: ['n', 'motivo'], properties: { n: { type: 'integer' }, motivo: { type: 'string' } } },
     },
@@ -358,8 +335,9 @@ if (MODO === 'imagem') {
 // lida e as extras esperadas que ainda não dá para ler, mesmo quando outra edição rendeu rascunho.
 let faltam = [];
 let edicaoLida = '';
+let quaseTexto = ''; // títulos dos que quase entraram, para a resposta na issue quando não há rascunho
 const informar = async (resultado) => {
-  if (process.env.GITHUB_OUTPUT) await fs.appendFile(process.env.GITHUB_OUTPUT, `resultado=${resultado}\nedicao=${edicaoLida}\nfaltam=${faltam.join(', ')}\n`);
+  if (process.env.GITHUB_OUTPUT) await fs.appendFile(process.env.GITHUB_OUTPUT, `resultado=${resultado}\nedicao=${edicaoLida}\nfaltam=${faltam.join(', ')}\nquase=${quaseTexto.replace(/\s+/g, ' ')}\n`);
 };
 const encerrar = async (resultado, mensagem) => { await informar(resultado); console.log(mensagem); process.exit(0); };
 
@@ -408,16 +386,26 @@ const temExtra = atos.some((a) => a.secao === 'DO1E');
 const EDICAO = `DOU de ${DATA_BR}, Seção 1${normal ? (temExtra ? `, e ${nomeExtras}` : '') : `, ${nomeExtras}`}`;
 edicaoLida = EDICAO;
 
-const candidatos = atos
-  .map((a) => ({ ...a, especie: especieDe(a) }))
-  .filter((a) => a.especie && /\bn[º°o.]/i.test(a.identifica) && !ROTINA.test(`${a.identifica} ${a.ementa}`) && !ROTINA_TIPO.test(`${a.tipo} ${a.identifica}`));
-console.log(`${EDICAO}: ${atos.length} atos, ${candidatos.length} passaram pelo filtro de tipo.`);
+const analisados = atos.map((a) => ({ ...a, ...filtrar(a) }));
+const posicao = (a) => ORDEM.indexOf(a.especie);
+const candidatos = analisados.filter((a) => a.entra).sort((a, b) => posicao(a) - posicao(b));
+// Passou na forma ou no conteúdo, mas caiu na exclusão: o revisor vê a contagem de todos e o título dos
+// que podem ter caído por engano (tema de direito público ou organização de um órgão regulador)
+const rever = (a) => a.motivo === 'organização interna';
+const excluidos = analisados.filter((a) => !a.entra && a.via);
+const contagem = Object.entries(Object.groupBy(excluidos, (a) => a.motivo)).map(([m, l]) => `${m} (${l.length})`).join(', ');
+const pelaForma = candidatos.filter((a) => a.via === 'forma').length;
+console.log(`${EDICAO}: ${atos.length} atos, ${candidatos.length} passaram pelo filtro (${pelaForma} pela forma, ${candidatos.length - pelaForma} só pelo conteúdo); excluídos: ${contagem || 'nenhum'}.`);
 const porEspecie = Object.groupBy(candidatos, (a) => a.especie);
 for (const [e, l] of Object.entries(porEspecie)) console.log(`   ${e}: ${l.length}`);
-if (MODO !== 'gerar') {
+if (!['gerar', 'triar'].includes(MODO)) {
   const tipos = Object.entries(Object.groupBy(atos, (a) => a.tipo)).map(([t, l]) => [t, l.length]).sort((x, y) => y[1] - x[1]);
   console.log(`   tipos no dia: ${tipos.map(([t, n]) => `${t} (${n})`).join(', ')}`);
-  candidatos.forEach((a) => console.log(`   · [${a.especie}] ${a.identifica} | ${a.ementa.slice(0, 120)}`)); process.exit(0); }
+  candidatos.forEach((a) => console.log(`   · [${a.especie}] ${a.identifica} | ${a.porque}${a.tema ? `, ${a.tema}` : ''} | ${a.ementa.slice(0, 160)}`));
+  excluidos.forEach((a) => console.log(`   - excluído (${a.motivo}; passaria pela via ${a.via}): ${a.identifica} | ${a.ementa.slice(0, 120)}`));
+  process.exit(0);
+}
+quaseTexto = excluidos.filter(rever).slice(0, 5).map((a) => a.identifica).join('; ');
 if (!candidatos.length) { await marcarLidos(); await encerrar('sem_ato', 'Nenhum ato normativo no dia; nenhum rascunho gravado.'); }
 
 const client = new Anthropic();
@@ -428,19 +416,33 @@ const noticias = await manchetes();
 
 // Etapa 2: triagem
 console.log('Triagem…');
-const listaTriagem = candidatos.map((a, i) => `[${i}] (${a.especie}) ${a.identifica} | Órgão: ${a.orgao} | Ementa: ${a.ementa}`).join('\n');
+const listaTriagem = candidatos.map((a, i) => `[${i}] (${a.especie}) ${a.identifica} | Órgão: ${a.orgao} | Ementa: ${a.ementa}${a.trecho ? ` | Trecho dos dispositivos: ${a.trecho}` : ''}`).join('\n');
 const manchetesTexto = noticias.length ? noticias.map((n) => `- ${n.titulo} | ${n.url}`).join('\n') : 'indisponíveis nesta rodada';
-const { escolhidos } = await chamar(client, triagem,
-  `${EDICAO}. Atos que passaram pelo filtro de tipo:\n${listaTriagem}\n\nManchetes recentes nos portais oficiais do governo central:\n${manchetesTexto}`,
-  ESQUEMA_TRIAGEM, 4000, TENTATIVAS_TRIAGEM);
-const selecionados = escolhidos.filter((e) => candidatos[e.n]).map((e) => ({ ...candidatos[e.n], motivo: e.motivo }));
+const { escolhidos, quase } = await chamar(client, triagem,
+  `${EDICAO}. Atos que passaram pelo filtro:\n${listaTriagem}\n\nManchetes recentes nos portais oficiais do governo central:\n${manchetesTexto}`,
+  ESQUEMA_TRIAGEM, 6000, TENTATIVAS_TRIAGEM);
+const LIMITE_ASSUNTOS = 8;
+const assuntos = [...new Set(escolhidos.filter((e) => candidatos[e.n]).map((e) => e.assunto.trim()))].slice(0, LIMITE_ASSUNTOS);
+const vistos = new Set();
+const selecionados = assuntos.flatMap((assunto) => escolhidos.filter((e) => candidatos[e.n] && e.assunto.trim() === assunto && !vistos.has(e.n) && vistos.add(e.n))
+  .map((e) => ({ ...candidatos[e.n], assunto, motivo: e.motivo })));
+const quaseEntraram = [
+  ...quase.filter((e) => candidatos[e.n] && !vistos.has(e.n)).map((e) => ({ ...candidatos[e.n], motivo: e.motivo })),
+  ...excluidos.filter(rever).map((a) => ({ ...a, motivo: `excluído: ${a.motivo}` })),
+].slice(0, 12);
+quaseTexto = quaseEntraram.slice(0, 5).map((a) => a.identifica.replace(/\s+/g, ' ')).join('; ');
+if (MODO === 'triar') {
+  selecionados.forEach((a) => console.log(`   ESCOLHIDO [${a.assunto}] ${a.identifica} | ${a.motivo}`));
+  quaseEntraram.forEach((a) => console.log(`   QUASE ${a.identifica} | ${a.motivo}`));
+  process.exit(0);
+}
 if (!selecionados.length) { await marcarLidos(); await encerrar('sem_ato', 'A triagem não achou ato de direito público relevante; nenhum rascunho gravado.'); }
 console.log(`   escolhidos: ${selecionados.map((a) => a.identifica).join('; ')}`);
 
 // Etapa 3: redação dos atos escolhidos
 console.log('Redação…');
 const LIMITE = 60000; // caracteres por ato (anexos longos ficam de fora)
-const integra = selecionados.map((a, i) => `=== ATO ${i + 1} (${a.especie}) ===\nIdentificação: ${a.identifica}\nÓrgão: ${a.orgao}\nLink oficial: ${a.link}\nMotivo da escolha: ${a.motivo}\n\n${a.texto.slice(0, LIMITE)}${a.texto.length > LIMITE ? '\n[texto cortado: o restante é anexo ou continuação]' : ''}`).join('\n\n');
+const integra = selecionados.map((a, i) => `=== ATO ${i + 1} (${a.especie}) ===\nAssunto: ${a.assunto}\nIdentificação: ${a.identifica}\nÓrgão: ${a.orgao}\nLink oficial: ${a.link}\nMotivo da escolha: ${a.motivo}\n\n${a.texto.slice(0, LIMITE)}${a.texto.length > LIMITE ? '\n[texto cortado: o restante é anexo ou continuação]' : ''}`).join('\n\n');
 const links = new Set([LEITURA_DO_DIA, ...selecionados.map((a) => a.link), ...noticias.map((n) => n.url)]);
 const r = await chamar(client, sistema,
   `${EDICAO}. Leitura do dia: ${LEITURA_DO_DIA}\n\nLinks permitidos:\n${[...links].join('\n')}\n\nManchetes recentes nos portais oficiais:\n${manchetesTexto}\n\n${integra}`,
@@ -457,9 +459,19 @@ const notaGlossario = [
   ...(glossario.tirados.length ? [`Links de glossário tirados: ${glossario.tirados.join('; ')}`] : []),
   ...(semLink.length ? [`Termos com verbete que aparecem sem link (conferir se é o mesmo sentido): ${semLink.map((v) => v.termo).join(', ')}`] : []),
 ].join('\n');
+const umaLinha = (s) => s.replace(/\s+/g, ' ').replace(/-->/g, '—>').trim();
+const notaQuase = [
+  'QUASE ENTRARAM (para o revisor):',
+  ...(quaseEntraram.length ? quaseEntraram.map((a) => `- ${umaLinha(a.identifica)} (${a.orgao.split('/').pop().trim()}): ${umaLinha(a.motivo)} ${a.link}`) : ['nenhum']),
+  `Excluídos como atos individuais ou internos: ${contagem || 'nenhum'}.`,
+].join('\n');
 
-// "Também no DOU do dia": o resto do filtro de tipo, montado pelo código
-const resto = candidatos.filter((a) => !selecionados.includes(a) && !selecionados.some((s) => s.id === a.id));
+// "Também no DOU do dia": o resto do filtro, montado pelo código, na ordem das espécies
+const LIMITE_LISTA = 15;
+const restoTodo = candidatos.filter((a) => !selecionados.includes(a) && !selecionados.some((s) => s.id === a.id));
+const resto = restoTodo.slice(0, LIMITE_LISTA);
+const notaLista = restoTodo.length > resto.length
+  ? `\nFora da lista "Também no DOU do dia", que vai até ${LIMITE_LISTA} atos: ${restoTodo.slice(LIMITE_LISTA).map((a) => umaLinha(a.identifica)).join('; ')}` : '';
 const lista = resto.length
   ? `\n\n## Também no DOU do dia\n\n${resto.map((a) => `- [${a.identifica}](${a.link}) (${a.orgao.split('/').pop().trim()})${a.ementa ? `: ${a.ementa.replace(/\s+/g, ' ')}` : ''}`).join('\n')}`
   : '';
@@ -482,7 +494,7 @@ const md = [
   'rascunho: true',
   '---',
   '',
-  `<!--\n${r.lacunas?.trim() ? `LACUNAS (para o revisor; não aparece no site):\n${r.lacunas.trim().replace(/-->/g, '—>')}\n\n` : ''}${notaGlossario}\n-->\n`,
+  `<!--\n${r.lacunas?.trim() ? `LACUNAS (para o revisor; não aparece no site):\n${r.lacunas.trim().replace(/-->/g, '—>')}\n\n` : ''}${notaQuase}${notaLista}\n\n${notaGlossario}\n-->\n`,
   texto.trim() + lista,
   '',
 ].join('\n');
