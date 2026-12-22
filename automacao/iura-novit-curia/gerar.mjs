@@ -151,7 +151,8 @@ const ESPECIES = [
 ];
 // Órgãos com poder regulatório cujos atos normativos interessam à seção
 const REGULADORES = /ag[êe]ncia nacional|ANEEL|ANATEL|ANVISA|ANAC\b|ANTT|ANTAQ|ANCINE|ANPD|Ag[êe]ncia Nacional de Minera|Banco Central|Conselho Monet[áa]rio|Comiss[ãa]o de Valores Mobili[áa]rios|Superintend[êe]ncia de Seguros Privados|Previd[êe]ncia Complementar|Receita Federal|Tesouro Nacional|Conselho Administrativo de Defesa Econ[ôo]mica|Tribunal de Contas da Uni[ãa]o|Conselho Nacional de Justi[çc]a|Conselho Nacional do Minist[ée]rio P[úu]blico|Comit[êe] Gestor do Imposto|CONAMA|Conselho Nacional do Meio Ambiente|CONTRAN/i;
-const TIPOS_NORMATIVOS = /resolu[çc][ãa]o|instru[çc][ãa]o normativa|portaria normativa|delibera[çc][ãa]o|circular|s[úu]mula/i;
+// "Ato conjunto" é a forma das normas da Receita Federal com o Comitê Gestor do IBS
+const TIPOS_NORMATIVOS = /ato conjunto|resolu[çc][ãa]o|instru[çc][ãa]o normativa|portaria normativa|delibera[çc][ãa]o|circular|s[úu]mula/i;
 // Rotina e mero expediente (fora do texto e da lista "Também no DOU do dia"): crédito orçamentário,
 // nomeação, atos individuais como extinção ou expedição de outorga a uma empresa e regime especial
 // numa operadora. O foco são atos normativos, de alcance geral.
