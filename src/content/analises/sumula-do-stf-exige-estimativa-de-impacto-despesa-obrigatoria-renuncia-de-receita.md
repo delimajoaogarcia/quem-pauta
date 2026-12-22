@@ -2,16 +2,19 @@
 titulo: >-
   Súmula do STF exige estimativa de impacto para despesa obrigatória e renúncia
   de receita
-destaque: estimativa de impacto
+destaque: exige estimativa de impacto
 resumo: >-
   O STF aprovou, por unanimidade, súmula vinculante que considera
   inconstitucional a lei que cria despesa obrigatória sem estimar o impacto no
   orçamento. A regra vale também para renúncia de receita, alcança União,
-  estados, Distrito Federal e municípios e passa a obrigar juízes e
+  Estados, Distrito Federal e Municípios e passa a obrigar juízes e
   administração quando for publicada.
+imagem: /imagens/textos/qp-2212-impacto-fiscal.webp
+credito_imagem: "Ilustração: Quem pauta/IA"
+descricao_imagem: "Gravura: Ábaco sobre um documento enrolado e amarrado com uma fita."
 editoria: Análise
 poder: Judiciário
-data: '2026-12-22T08:30'
+data: 2026-12-22T08:30
 fontes:
   - nome: >-
       STF, andamento e decisão de julgamento da Proposta de Súmula Vinculante
@@ -30,8 +33,8 @@ fontes:
       projetos de lei que aumentam despesas (21/12/2026)
     url: https://noticias.stf.jus.br/postsnoticias/stf-aprova-sumula-vinculante-sobre-impacto-fiscal-de-projetos-de-lei-que-aumentam-despesas/
   - nome: >-
-      STF, andamento e decisão da Ação Direta de Inconstitucionalidade 6303
-      (lei de Roraima sobre IPVA de motos, 11/3/2022)
+      STF, andamento e decisão da Ação Direta de Inconstitucionalidade 6303 (lei
+      de Roraima sobre IPVA de motos, 11/3/2022)
     url: https://portal.stf.jus.br/processos/detalhe.asp?incidente=5842989
   - nome: Constituição Federal (art. 103-A e art. 113 do ADCT)
     url: https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm
@@ -42,10 +45,7 @@ fontes:
       17)
     url: https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp101.htm
 principal: true
-rascunho: true
-imagem: "/imagens/textos/qp-2212-impacto-fiscal.webp"
-credito_imagem: "Ilustração: Quem pauta/IA"
-descricao_imagem: "Gravura: Ábaco sobre um documento enrolado e amarrado com uma fita."
+rascunho: false
 ---
 O Supremo Tribunal Federal (STF) aprovou uma [súmula vinculante](https://quempauta.com.br/glossario/sumula-vinculante/), enunciado que obriga os demais juízes e a administração pública, sobre leis que pesam no orçamento. Pelo texto, é inconstitucional a lei ou o ato normativo que crie ou altere despesa obrigatória, ou implique [renúncia de receita](https://quempauta.com.br/glossario/renuncia-de-receita/), sem que a estimativa do impacto orçamentário e financeiro tenha sido apresentada durante o processo legislativo.
 
