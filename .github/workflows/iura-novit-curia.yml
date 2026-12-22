@@ -9,10 +9,10 @@ on:
   workflow_dispatch:
     inputs:
       modo:
-        description: 'gerar (chama a API e grava o rascunho) ou verificar (só lista os atos que passaram no filtro)'
+        description: 'gerar (chama a API e grava o rascunho) ou verificar (só lista os atos que passaram no filtro) ou triar (mostra também a escolha da IA, sem gravar)'
         default: gerar
         type: choice
-        options: [gerar, verificar, imagem]
+        options: [gerar, verificar, triar, imagem]
       data:
         description: 'dia do DOU, AAAA-MM-DD (vazio = hoje)'
         type: string
@@ -67,7 +67,7 @@ jobs:
         run: node gerar.mjs
       - name: Gravar rascunho no repositório
         id: gravar
-        if: ${{ (inputs.modo || 'gerar') != 'verificar' }}
+        if: ${{ !contains(fromJSON('["verificar", "triar"]'), inputs.modo) }}
         run: |
           git config user.name "Iura Novit Curia (automação)"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -88,6 +88,7 @@ jobs:
           RESULTADO: ${{ steps.gerar.outputs.resultado }}
           EDICAO: ${{ steps.gerar.outputs.edicao }}
           FALTAM: ${{ steps.gerar.outputs.faltam }}
+          QUASE: ${{ steps.gerar.outputs.quase }}
           RASCUNHO: ${{ steps.gravar.outputs.rascunho }}
           RODADA_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
         run: |
@@ -98,7 +99,7 @@ jobs:
           elif [ "$RESULTADO" = indisponivel ]; then
             texto=""
           else
-            texto="${EDICAO:-Edição já lida}: nenhum ato normativo relevante novo, por isso não há rascunho."
+            texto="${EDICAO:-Edição já lida}: nenhum ato normativo relevante novo, por isso não há rascunho.${QUASE:+ Ficaram de fora por pouco: $QUASE.}"
           fi
           # Outra edição pode ter sido lida nesta rodada sem que a extra anunciada já esteja disponível
           if [ -n "$FALTAM" ] && [ "$SITUACAO" = success ]; then
