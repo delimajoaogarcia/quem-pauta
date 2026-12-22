@@ -18,7 +18,11 @@ on:
         type: string
         default: ''
       rodada:
-        description: 'manha ou noite, preenchido pelo Worker (vazio = uso manual)'
+        description: 'preenchido nas rodadas automáticas (vazio = uso manual)'
+        type: string
+        default: ''
+      extras:
+        description: 'letras das extras vistas no INLABS, preenchido pela rotina do aviso'
         type: string
         default: ''
       aviso:
@@ -49,6 +53,7 @@ jobs:
         working-directory: automacao/iura-novit-curia
         run: npm ci
       - name: Ler o DOU e gerar o rascunho
+        id: gerar
         working-directory: automacao/iura-novit-curia
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY_IURA || secrets.ANTHROPIC_API_KEY }}  # chave própria da seção, se existir
@@ -57,6 +62,7 @@ jobs:
           MODO: ${{ inputs.modo || 'gerar' }}
           DATA: ${{ inputs.data }}
           RODADA: ${{ inputs.rodada }}
+          EXTRAS: ${{ inputs.extras }}
           AGENDA: ${{ github.event.schedule }}
         run: node gerar.mjs
       - name: Gravar rascunho no repositório
@@ -78,15 +84,22 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           AVISO: ${{ inputs.aviso }}
-          RESULTADO: ${{ job.status }}
+          SITUACAO: ${{ job.status }}
+          RESULTADO: ${{ steps.gerar.outputs.resultado }}
           RASCUNHO: ${{ steps.gravar.outputs.rascunho }}
           RODADA_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
         run: |
-          if [ "$RESULTADO" != success ]; then
-            texto="O Iura Novit Curia não conseguiu fazer o rascunho desta edição. Detalhes: $RODADA_URL"
-          elif [ -n "$RASCUNHO" ]; then
+          if [ "$SITUACAO" != success ] || [ -z "$RESULTADO" ]; then
+            texto="Falha: o Iura Novit Curia não conseguiu fazer o rascunho. A próxima verificação tenta de novo."
+          elif [ "$RESULTADO" = rascunho ]; then
             texto="Rascunho pronto no Pages CMS: \`$(basename "$RASCUNHO")\`"
+          elif [ "$RESULTADO" = indisponivel ]; then
+            texto="Edição ainda não disponível para leitura no INLABS. A próxima verificação tenta de novo."
           else
-            texto="O Iura Novit Curia não gravou rascunho novo desta edição: não achou ato normativo relevante ainda não lido. Detalhes: $RODADA_URL"
+            texto="Edição lida: nenhum ato normativo relevante novo, por isso não há rascunho."
           fi
-          gh api "repos/$GITHUB_REPOSITORY/issues/$AVISO/comments" -f body="$texto"
+          # Não repete a mesma resposta (e o e-mail) a cada nova tentativa
+          if gh api "repos/$GITHUB_REPOSITORY/issues/$AVISO/comments?per_page=100" --jq '.[].body' | grep -qF "$texto"; then exit 0; fi
+          gh api "repos/$GITHUB_REPOSITORY/issues/$AVISO/comments" -f body="$texto
+
+          Detalhes: $RODADA_URL"
