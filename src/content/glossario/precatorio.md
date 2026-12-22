@@ -6,6 +6,7 @@ relacionados:
   - "Trânsito em julgado"
   - "Lei Orçamentária Anual"
   - "Receita corrente líquida"
+  - "Requisição de Pequeno Valor"
 fontes:
   - nome: "Constituição Federal de 1988"
     url: "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
@@ -21,7 +22,7 @@ fontes:
     url: "https://atos.cnj.jus.br/atos/detalhar/3130"
   - nome: "STF, andamento da ADI 7.873"
     url: "https://portal.stf.jus.br/processos/detalhe.asp?incidente=7366591"
-atualizado: 2026-12-21
+atualizado: 2026-12-22
 rascunho: false
 ---
 
@@ -29,7 +30,7 @@ rascunho: false
 
 **Quem recebe primeiro?** Têm preferência os créditos alimentares, que vêm de salários, aposentadorias, pensões e indenizações por morte ou invalidez. A Emenda Constitucional 136/2025 incluiu expressamente a devolução de tributo cobrado indevidamente sobre salário ou aposentadoria (art. 100, § 1º). Entre os alimentares, passam à frente os de quem tem 60 anos ou mais, doença grave ou deficiência, até o triplo do limite da requisição de pequeno valor. O que exceder esse teto volta à ordem normal. Dentro de cada grupo, vale a ordem de apresentação.
 
-**Qual é a diferença entre precatório e RPV?** A diferença é o valor da dívida: a requisição de pequeno valor (RPV) paga as menores, fora da fila dos precatórios. Contra a União, o limite é de 60 salários mínimos. Estados, Distrito Federal e municípios fixam o seu em lei, que não pode ser menor que o maior benefício do INSS. Sem essa lei, valem 40 salários mínimos para os estados e o Distrito Federal e 30 para os municípios. O prazo para pagar conta da entrega da requisição: dois meses, pelo Código de Processo Civil, ou 60 dias, nos Juizados Especiais Federais.
+**Qual é a diferença entre precatório e RPV?** A diferença é o valor da dívida: a requisição de pequeno valor (RPV) paga as menores, fora da fila dos precatórios. Contra a União, o limite é de 60 salários mínimos. Estados, Distrito Federal e municípios fixam o seu em lei. Veja [os limites, os prazos e a renúncia ao excedente na RPV](/glossario/requisicao-de-pequeno-valor/).
 
 **O que mudou com a Emenda Constitucional 136/2025?** A Emenda 136 antecipou de 2 de abril para 1º de fevereiro a data de apresentação. Também limitou o que estados, Distrito Federal e municípios pagam por ano: de 1% a 5% da [receita corrente líquida](/glossario/receita-corrente-liquida/), conforme o tamanho da dívida em atraso. Quem quiser pode pagar mais, se reservar verba para isso. A Ordem dos Advogados do Brasil contesta a emenda no STF, na ADI 7.873, que em 21 de dezembro de 2026 ainda aguardava julgamento.
 

@@ -10,6 +10,7 @@ relacionados:
   - "Território federal"
   - "Imunidade tributária"
   - "Servidor público"
+  - "Fundação pública"
 fontes:
   - nome: "Constituição Federal de 1988"
     url: "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
@@ -51,7 +52,7 @@ O mesmo serviço pode ter outra forma em outro lugar. A lei de criação é que 
 
 - **Órgão público:** ministério ou secretaria, por exemplo. É parte do próprio governo e não tem personalidade jurídica.
 - **Autarquia:** pessoa jurídica de direito público que exerce atividade típica do Estado.
-- **Fundação pública:** entidade voltada a uma finalidade de interesse social, como pesquisa ou cultura. Pode ser de direito público ou privado, conforme a lei de criação e as atividades (Tema 545 do STF).
+- **[Fundação pública](/glossario/fundacao-publica/):** entidade voltada a uma finalidade de interesse social, como pesquisa ou cultura. Pode ser de direito público ou privado, conforme a lei de criação e as atividades (Tema 545 do STF).
 - **[Empresa estatal](/glossario/empresa-estatal/):** empresa pública ou sociedade de economia mista, de direito privado. Sua criação é autorizada por lei.
 
 **O que é autarquia territorial?** Autarquia territorial é o nome que parte da doutrina dá ao [território federal](/glossario/territorio-federal/), área administrada pela União sem a autonomia de um estado.

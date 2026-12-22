@@ -11,6 +11,7 @@ relacionados:
   - "Distrito Federal"
   - "Soberania"
   - "Cláusula pétrea"
+  - "Confederação"
 fontes:
   - nome: "Constituição Federal de 1988"
     url: "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
@@ -35,7 +36,7 @@ rascunho: false
 
 Em temas como educação e tributos, a União faz as normas gerais, e estados e Distrito Federal as complementam (art. 24). Veja [competência legislativa](/glossario/competencia-legislativa/).
 
-**Qual é a diferença entre federação e confederação?** Na federação, os entes formam um só país e não podem sair. Na confederação, Estados soberanos se associam, mantêm a soberania e podem se retirar.
+**Qual é a diferença entre federação e confederação?** Na federação, os entes formam um só país e não podem sair. Na [confederação](/glossario/confederacao/), Estados soberanos se associam e mantêm a soberania. A saída segue as condições do pacto que os uniu.
 
 **O Brasil pode deixar de ser uma federação?** Por emenda, não: a forma federativa é [cláusula pétrea](/glossario/clausula-petrea/) (art. 60, § 4º, I).
 

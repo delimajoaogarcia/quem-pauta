@@ -48,6 +48,9 @@ const variantes: Record<string, string[]> = {
   'lei-complementar': ['LC'],
   'projeto-de-lei': ['PL'],
   'medida-provisoria': ['MP'],
+  'requisicao-de-pequeno-valor': ['requisição judicial de pequeno valor', 'requisições judiciais de pequeno valor'],
+  'estabilidade-do-servidor-publico': ['estabilidade do servidor', 'estabilidade dos servidores', 'estabilidade no serviço público'],
+  'prescricao-da-improbidade-administrativa': ['prescrição da improbidade', 'prescrição da ação de improbidade', 'prescrição das ações de improbidade'],
 };
 
 // O filtro da lista também reconhece formas alternativas como Bacen.
@@ -258,6 +261,18 @@ function sentido(id: string, termo: string, antes: string, depois: string, texto
       if (!notas && /^\s+(?:PSOL-Rede|PSDB-Cidadania)\b/iu.test(depois)) return 'federacao-partidaria';
       if (/^\s+(?:de|d[ao]s?|nacional|brasileira|internacional|partidária)\b/iu.test(depois)) return;
       if (!/unidades? da |entes? da |estados? da /iu.test(antes)) return;
+      break;
+    // Só a associação de Estados soberanos. Entidades sindicais, empresariais e esportivas ficam de fora.
+    case 'confederacao':
+      return /^\s+(?:de|dos|entre)\s+(?:Estados (?!Unidos)|países)/iu.test(depois) || /\bfederação (?:e|ou) (?:a |uma )?$/iu.test(antes) ||
+        /^\s+(?:e|ou) (?:a |uma )?federação(?![A-Za-zÀ-ÿ])/iu.test(depois) ? id : undefined;
+    // "Sob o escrutínio da imprensa" é exame atento, não votação.
+    case 'escrutinio':
+      return /^\s+(?:secreto|público|aberto|eleitoral|d[aoe]s? (?:votos?|votação|urnas?|eleiç(?:ão|ões)))(?![A-Za-zÀ-ÿ])/iu.test(depois) ||
+        /\b(?:primeiro|segundo|terceiro|novo) $/iu.test(antes) ? id : undefined;
+    // Órgão de mesmo nome em outro país.
+    case 'ministerio-da-fazenda':
+      if (/^\s+d[aeo]s? (?!Brasil\b)[A-ZÀ-Ý]/u.test(depois)) return;
       break;
     case 'ministerio':
       if (/^\s+Públic/iu.test(depois) || !/^\s+(?:d[ao]s?|de)\s+/iu.test(depois)) return;

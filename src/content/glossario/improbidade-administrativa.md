@@ -8,6 +8,8 @@ relacionados:
   - "Direitos políticos"
   - "Servidor público"
   - "Ministério Público"
+  - "Agente público"
+  - "Prescrição da improbidade administrativa"
 fontes:
   - nome: "Constituição Federal de 1988"
     url: "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
@@ -47,7 +49,9 @@ A multa pode dobrar conforme a situação econômica do réu, e o prejuízo, qua
 
 **Toda irregularidade é improbidade?** Não: uma falha de gestão sem dolo pode gerar punição disciplinar ou cobrança pelo tribunal de contas, sem ser improbidade.
 
-**Quem pode propor a ação?** O [Ministério Público](/glossario/ministerio-publico/) e a pessoa jurídica prejudicada, como um município ou uma autarquia, segundo o STF (ADI 7042). Além do agente público, responde o particular que induza ou participe do ato com dolo (art. 3º).
+**Quem pode propor a ação?** O [Ministério Público](/glossario/ministerio-publico/) e a pessoa jurídica prejudicada, como um município ou uma autarquia, segundo o STF (ADI 7042). Além do [agente público](/glossario/agente-publico/), responde o particular que induza ou participe do ato com dolo (art. 3º).
+
+**Até quando a ação pode ser proposta?** Em regra, até oito anos depois do fato (art. 23). Veja [prescrição da improbidade administrativa](/glossario/prescricao-da-improbidade-administrativa/).
 
 **A absolvição criminal encerra a ação?** A absolvição só encerra a ação em alguns casos, segundo o STF: quando a decisão definitiva reconhece que o fato não existiu, que a pessoa não participou dele ou que havia uma causa que exclui a ilicitude, como a legítima defesa.
 
