@@ -1,20 +1,28 @@
 ---
-titulo: "CNMP adapta regra de cotas em concursos do Ministério Público e mais 5 julgados"
-resumo: "O Conselho Nacional do Ministério Público aprovou mudança na sua resolução sobre reserva de vagas em concursos para pessoas pretas, pardas, indígenas e quilombolas. Também aplicou disponibilidade compulsória a um membro do Ministério Público do Piauí e definiu quem investiga casos envolvendo recursos da merenda escolar, do Fundeb e danos ambientais."
+titulo: >-
+  CNMP adapta regra de cotas em concursos do Ministério Público e mais 5
+  julgados
+resumo: >-
+  O Conselho Nacional do Ministério Público aprovou mudança na sua resolução
+  sobre reserva de vagas em concursos para pessoas pretas, pardas, indígenas e
+  quilombolas. Também aplicou disponibilidade compulsória a um membro do
+  Ministério Público do Piauí e definiu quem investiga casos envolvendo recursos
+  da merenda escolar, do Fundeb e danos ambientais.
+imagem: /imagens/textos/qp-sede-cnmp-23.webp
+credito_imagem: "Ilustração: Quem pauta/IA"
+descricao_imagem: >-
+  Gravura: Fachada da sede do Conselho Nacional do Ministério Público em
+  Brasília.
 tribunal: CNMP
-publicacao: "Boletim da Sessão Virtual"
+publicacao: Boletim da Sessão Virtual
 edicao: "23"
-periodo: "26 a 30 de novembro de 2026"
+periodo: 26 a 30 de novembro de 2026
 data: 2026-12-21
 fontes:
-  - nome: "CNMP, Boletim da Sessão Virtual nº 23"
-    url: "https://cnmp.mp.br/portal/images/CALJ/Boletim_de_Sessao/Edio-n-23.-Ano-2026.-Virtual.pdf"
-rascunho: true
-imagem: "/imagens/textos/qp-sede-cnmp-23.webp"
-credito_imagem: "Ilustração: Quem pauta/IA"
-descricao_imagem: "Gravura: Fachada da sede do Conselho Nacional do Ministério Público em Brasília."
+  - nome: CNMP, Boletim da Sessão Virtual nº 23
+    url: https://cnmp.mp.br/portal/images/CALJ/Boletim_de_Sessao/Edio-n-23.-Ano-2026.-Virtual.pdf
+rascunho: false
 ---
-
 <!-- LACUNAS para o revisor (não aparece no site):
 O boletim não indica o ramo do direito de cada julgado; a separação entre direito público e penal/trabalhista foi feita pela leitura das ementas e as contagens (66 processos, 56 de direito público) são aproximadas. O percentual de 30% de vagas aparece só na manchete do portal e não foi usado no texto. O boletim não informa datas individuais de julgamento, apenas o período da sessão. No Conflito de Atribuições nº 1.00901/2026-39 (entre MP de São Paulo e do Rio de Janeiro), o boletim atribui o caso ao Ministério Público do Rio Grande do Norte, possível erro no documento. No PCA nº 1.01181/2026-38 a relatora é Ivana Cei, mas o texto diz 'voto do Relator'. As demais manchetes do portal (Plano Nacional de Educação, Segurança Institucional, perícias em saúde mental) não correspondem a julgados desta edição.
 
