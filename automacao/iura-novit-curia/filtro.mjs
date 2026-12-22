@@ -101,7 +101,7 @@ export function dispositivos(ato) {
   return m ? t.slice(m.index + (/^Art/i.test(m[0]) ? 0 : m[0].length)).trim() : '';
 }
 // "Altera a Portaria MTP nº 1.467, de 2 de junho de 2022." não diz o assunto
-const SO_REFERENCIA = /^\W*(?:altera|revoga|retifica|prorroga|acrescenta|inclui)\b[^.;]{0,60}?\b(?:portaria|resolu[çc][ãa]o|instru[çc][ãa]o normativa|anexo|ato)\b(?:(?!\bque\b|\bpara\b|\bsobre\b|\bdisp[õo]e\b).){0,160}$/i;
+const SO_REFERENCIA = /^\W*(?:altera|revoga|retifica|prorroga|acrescenta|inclui)\b[^.;]{0,60}?\b(?:portaria|resolu[çc][ãa]o|instru[çc][ãa]o normativa|circular|delibera[çc][ãa]o|decreto|anexo|ato)\b(?:(?!\bque\b|\bpara\b|\bsobre\b|\bdisp[õo]e\b).){0,160}$/i;
 const temasEm = (s) => TEMAS.filter(([, re]) => re.test(s)).map(([t]) => t);
 const semPonto = (s) => s.replace(/\s+/g, ' ').trim();
 
@@ -123,7 +123,7 @@ export function conteudo(ato) {
 
 // ---------- decisão ----------
 export function filtrar(ato) {
-  const numerado = /\bn[º°o.]/i.test(ato.identifica);
+  const numerado = /\bn[º°o.]{1,2}[\s-]*\d/i.test(ato.identifica); // com dígito: "NOVA FARMA" não é número
   const especie = especieDe(ato);
   const mat = conteudo(ato);
   const passa = numerado && (especie || mat.resposta === 'sim');
