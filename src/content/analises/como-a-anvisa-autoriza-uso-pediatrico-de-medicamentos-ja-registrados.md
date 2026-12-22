@@ -1,10 +1,13 @@
 ---
 titulo: Como a Anvisa autoriza o uso pediátrico de medicamentos já registrados
-destaque: uso pediátrico
+destaque: Como a Anvisa autoriza
 resumo: >-
   A agência ampliou o uso em crianças de um remédio contra a inflamação renal do
-  lúpus e de outro contra sangramentos da hemofilia. O fabricante apresenta as provas, e
-  a oferta no SUS depende de outra decisão.
+  lúpus e de outro contra sangramentos da hemofilia. O fabricante apresenta as
+  provas, e a oferta no SUS depende de outra decisão.
+imagem: /imagens/textos/qp-2212-anvisa-pediatria.webp
+credito_imagem: "Ilustração: Quem pauta/IA"
+descricao_imagem: "Gravura: Mochila escolar ao lado de uma caneta autoinjetora."
 editoria: Explica
 poder: Executivo
 data: 2026-12-22T09:30
@@ -14,15 +17,14 @@ fontes:
       dezembro de 2026)
     url: https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/anvisa-aprova-ampliacao-de-uso-de-medicamentos-para-pacientes-pediatricos-1
   - nome: >-
-      Anvisa, Resolução-RE nº 4.921, de 17 de dezembro de 2026 (Diário Oficial da
-      União de 21 de dezembro, Seção 1, página 149)
+      Anvisa, Resolução-RE nº 4.921, de 17 de dezembro de 2026 (Diário Oficial
+      da União de 21 de dezembro, Seção 1, página 149)
     url: http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=21/12/2026&jornal=515&pagina=149
   - nome: Anvisa, fundamentos da aprovação do Benlysta (belimumabe)
     url: https://www.gov.br/anvisa/pt-br/assuntos/medicamentos/novos-medicamentos-e-indicacoes/benlysta-r-belimumabe-1
   - nome: Anvisa, fundamentos da aprovação do Alhemo (concizumabe)
     url: https://www.gov.br/anvisa/pt-br/assuntos/medicamentos/novos-medicamentos-e-indicacoes/alhemo-r-concizumabe
-  - nome: >-
-      Anvisa, ampliação de uso de Enflonsia e Ebglyss (14 de dezembro de 2026)
+  - nome: Anvisa, ampliação de uso de Enflonsia e Ebglyss (14 de dezembro de 2026)
     url: https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2026/anvisa-autoriza-ampliacao-de-uso-de-medicamentos-para-pacientes-pediatricos
   - nome: >-
       Anvisa, Resolução da Diretoria Colegiada nº 913, de 19 de setembro de 2024
@@ -36,19 +38,16 @@ fontes:
       Anvisa, Resolução da Diretoria Colegiada nº 1.001, de 11 de dezembro de
       2025 (critérios de prioridade, art. 4º)
     url: https://anvisalegis.datalegis.net/action/ActionDatalegis.php?acao=abrirTextoAto&link=S&tipo=RDC&numeroAto=00001001&seqAto=000&valorAno=2025&orgao=RDC%2FDC%2FANVISA%2FMS&cod_modulo=310&cod_menu=8542
-  - nome: >-
-      Planalto, Lei nº 6.360, de 23 de setembro de 1976 (arts. 12, 16 e 17-A)
+  - nome: Planalto, Lei nº 6.360, de 23 de setembro de 1976 (arts. 12, 16 e 17-A)
     url: https://www.planalto.gov.br/ccivil_03/leis/l6360.htm
   - nome: >-
-      Planalto, Lei nº 8.080, de 19 de setembro de 1990 (arts. 19-Q, 19-R e 19-T)
+      Planalto, Lei nº 8.080, de 19 de setembro de 1990 (arts. 19-Q, 19-R e
+      19-T)
     url: https://www.planalto.gov.br/ccivil_03/leis/l8080.htm
-  - nome: >-
-      Conitec, Relatório de Recomendação nº 1.114, sobre o concizumabe (2026)
+  - nome: Conitec, Relatório de Recomendação nº 1.114, sobre o concizumabe (2026)
     url: https://www.gov.br/conitec/pt-br/midias/relatorios/2026/relatorio-de-recomendacao-no-1-114-concizumabe
-rascunho: true
-imagem: "/imagens/textos/qp-2212-anvisa-pediatria.webp"
-credito_imagem: "Ilustração: Quem pauta/IA"
-descricao_imagem: "Gravura: Mochila escolar ao lado de uma caneta autoinjetora."
+principal: false
+rascunho: false
 ---
 A Agência Nacional de Vigilância Sanitária (Anvisa), [agência reguladora](https://quempauta.com.br/glossario/agencia-reguladora/) do setor, ampliou em 21 de dezembro de 2026 o uso em crianças de dois medicamentos já registrados no país:
 
