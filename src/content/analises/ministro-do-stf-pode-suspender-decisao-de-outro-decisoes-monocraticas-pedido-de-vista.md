@@ -8,9 +8,14 @@ resumo: >-
   pode suspender, sozinho, a decisão de outro. Gilmar Mendes votou por proibir a
   prática como regra. Luiz Fux votou por não examinar a proposta agora e levar o
   tema a uma mudança no regimento do tribunal.
+imagem: /imagens/textos/qp-2212-decisoes-monocraticas.webp
+credito_imagem: "Ilustração: Quem pauta/IA"
+descricao_imagem: >-
+  Gravura: Duas canetas-tinteiro frente a frente, com uma gota de tinta entre as
+  pontas.
 editoria: Análise
 poder: Judiciário
-data: '2026-12-22T08:20'
+data: 2026-12-22T08:20
 fontes:
   - nome: >-
       STF, andamento do Recurso Extraordinário 1057258 (questão de ordem e
@@ -24,7 +29,9 @@ fontes:
       STF, despacho do presidente Edson Fachin que convocou a sessão
       (21/12/2026, PDF)
     url: https://noticias.stf.jus.br/wp-content/uploads/2026/12/RE-1057258-QO.pdf
-  - nome: STF, andamento da Reclamação 95295 (decisão referendada pela Primeira Turma)
+  - nome: >-
+      STF, andamento da Reclamação 95295 (decisão referendada pela Primeira
+      Turma)
     url: https://portal.stf.jus.br/processos/detalhe.asp?incidente=7602614
   - nome: STF, Regimento Interno (arts. 5º, 21 e 134, PDF)
     url: https://www.stf.jus.br/arquivo/cms/legislacaoRegimentoInterno/anexo/RISTF.pdf
@@ -36,10 +43,8 @@ fontes:
       Agência Brasil, Fux manda restabelecer validade de diplomação de Deltan
       Dallagnol (17/12/2026)
     url: https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/fux-manda-restabelecer-validade-de-diplomacao-de-deltan-dallagnol
-rascunho: true
-imagem: "/imagens/textos/qp-2212-decisoes-monocraticas.webp"
-credito_imagem: "Ilustração: Quem pauta/IA"
-descricao_imagem: "Gravura: Duas canetas-tinteiro frente a frente, com uma gota de tinta entre as pontas."
+principal: false
+rascunho: false
 ---
 O Supremo Tribunal Federal (STF) começou a julgar em 21 de dezembro de 2026 se um ministro pode, sozinho, suspender ou derrubar a decisão de outro. No mesmo dia, o ministro André Mendonça fez um [pedido de vista](https://quempauta.com.br/glossario/pedido-de-vista/), que dá mais tempo para examinar o caso, e o julgamento parou. Só dois ministros votaram, em sentidos opostos. Ainda não há resposta do tribunal.
 
@@ -55,7 +60,7 @@ A resposta cabe ao Plenário.
 
 ## A quem interessa
 
-- **Deltan Dallagnol (Novo)**, senador eleito pelo Paraná. Ele e o partido foram admitidos como interessados no processo em que o ministro Luiz Fux suspendeu uma ordem do ministro Flávio Dino e garantiu a [diplomação](https://quempauta.com.br/glossario/diplomacao/) do senador eleito, ato que o habilita a tomar posse. A coligação Paraná para Todos sustenta que a candidatura não podia ter sido aceita e recorreu ao Tribunal Superior Eleitoral (TSE) contra o registro, concedido pela Justiça Eleitoral do Paraná.
+- **Deltan Dallagnol (Novo)**, senador eleito pelo Paraná. Ele e o partido foram admitidos como interessados no processo em que o ministro **Luiz Fux** suspendeu uma ordem do ministro Flávio Dino e garantiu a [diplomação](https://quempauta.com.br/glossario/diplomacao/) do senador eleito, ato que o habilita a tomar posse. A coligação Paraná para Todos sustenta que a candidatura não podia ter sido aceita e recorreu ao Tribunal Superior Eleitoral (TSE) contra o registro, concedido pela Justiça Eleitoral do Paraná.
 
 ## O caso que abriu a discussão
 
