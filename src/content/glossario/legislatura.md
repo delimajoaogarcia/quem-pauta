@@ -5,6 +5,7 @@ definicao: "O período de quatro anos que corresponde ao mandato dos deputados."
 relacionados:
   - "Sessão legislativa"
   - "Mandato"
+  - "Posse"
 fontes:
   - nome: "Constituição Federal de 1988"
     url: "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"

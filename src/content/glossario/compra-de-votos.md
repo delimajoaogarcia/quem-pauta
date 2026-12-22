@@ -2,6 +2,9 @@
 termo: "Compra de votos"
 area: "Eleições"
 definicao: "Oferta, promessa ou entrega de vantagem pessoal a um eleitor com o objetivo de obter seu voto."
+relacionados:
+  - "Crime eleitoral"
+  - "Estelionato eleitoral"
 fontes:
   - nome: "Constituição Federal de 1988"
     url: "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"

@@ -2,6 +2,9 @@
 termo: "Pesquisa eleitoral"
 area: "Eleições"
 definicao: "Levantamento feito com método estatístico para estimar opiniões ou intenções de voto em determinada data."
+relacionados:
+  - "Marqueteiro"
+  - "Marketing eleitoral"
 fontes:
   - nome: "Constituição Federal de 1988"
     url: "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"

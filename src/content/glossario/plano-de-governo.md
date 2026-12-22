@@ -2,6 +2,8 @@
 termo: "Plano de governo"
 area: "Eleições"
 definicao: "Documento em que uma candidatura ao Executivo expõe prioridades e propostas para o mandato."
+relacionados:
+  - "Estelionato eleitoral"
 fontes:
   - nome: "Constituição Federal de 1988"
     url: "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"

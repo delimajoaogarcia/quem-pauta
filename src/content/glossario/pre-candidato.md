@@ -4,6 +4,7 @@ area: "Eleições"
 definicao: "Pessoa que pretende disputar uma eleição e procura apoio para ser escolhida por seu partido."
 relacionados:
   - "Eleição"
+  - "Prévia partidária"
 fontes:
   - nome: "Constituição Federal de 1988"
     url: "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"

@@ -4,6 +4,8 @@ area: "Eleições"
 definicao: "Conduta que a legislação penaliza por lesar a liberdade do voto, a regularidade da disputa ou a administração eleitoral."
 relacionados:
   - "Corrupção"
+  - "Estelionato eleitoral"
+  - "Compra de votos"
 fontes:
   - nome: "Constituição Federal de 1988"
     url: "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
