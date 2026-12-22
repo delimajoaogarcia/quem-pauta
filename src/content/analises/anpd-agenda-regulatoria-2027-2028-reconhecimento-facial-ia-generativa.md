@@ -8,6 +8,9 @@ resumo: >-
   de 21 temas que pretende regular nos próximos dois anos. Seis deles, entre os
   quais supervisão parental e imagens íntimas falsas feitas com inteligência
   artificial, não têm votação final prevista no período.
+imagem: /imagens/textos/qp-anpd-reconhecimento-facial.png
+credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
+descricao_imagem: "Gravura de uma mulher de cabelos cacheados, com pontos e linhas azul-petróleo que mapeiam parte do rosto e um círculo amarelo ao fundo."
 editoria: Análise
 poder: Executivo
 data: '2026-12-23T08:30'
