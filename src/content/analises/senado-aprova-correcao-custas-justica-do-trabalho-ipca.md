@@ -5,7 +5,7 @@ resumo: >-
   O Senado aprovou em 21 de dezembro o projeto que reajusta taxas da Justiça do
   Trabalho sem correção desde 2002 e prevê aumento anual pela inflação. O texto
   vai à sanção e também cria um fundo para financiar esse ramo do Judiciário.
-imagem: "/imagens/textos/qp-2212-custas-trabalhistas.webp"
+imagem: /imagens/textos/qp-2212-custas-trabalhistas.webp
 credito_imagem: "Ilustração: Quem pauta/IA"
 descricao_imagem: "Gravura: Engrenagem ao lado de moedas empilhadas."
 editoria: Análise
@@ -18,15 +18,13 @@ fontes:
     url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3179875
   - nome: Senado Federal, tramitação do PL 1.290/2022
     url: https://www25.senado.leg.br/web/atividade/materias/-/materia/175953
-  - nome: >-
-      Senado Federal, Parecer nº 335/2026, do senador Eduardo Gomes (PDF)
+  - nome: Senado Federal, Parecer nº 335/2026, do senador Eduardo Gomes (PDF)
     url: https://legis.senado.leg.br/sdleg-getter/documento/download/93c92b0c-3fe2-409c-b932-6cb203fdd402
   - nome: >-
       Senado Federal, Ofício nº 270/2026, voto contrário do senador Eduardo
       Girão (PDF)
     url: https://legis.senado.leg.br/sdleg-getter/documento/download/5be000bb-3d5e-473d-a1de-6ed7a30ece50
-  - nome: >-
-      Senado Federal, Requerimento nº 956/2026, de urgência (PDF)
+  - nome: Senado Federal, Requerimento nº 956/2026, de urgência (PDF)
     url: https://legis.senado.leg.br/sdleg-getter/documento/download/35b34422-d114-40fc-a1e2-d749b2b50e19
   - nome: >-
       Câmara dos Deputados, PL 1.290/2022, texto original e justificativa do
@@ -61,7 +59,7 @@ fontes:
       Trabalho (1º de setembro de 2026)
     url: https://www.camara.leg.br/noticias/1301992-camara-aprova-reajuste-anual-de-custas-da-justica-do-trabalho
 principal: false
-rascunho: true
+rascunho: false
 ---
 O Senado aprovou na segunda-feira, 21 de dezembro de 2026, o projeto que reajusta as custas e os emolumentos da [Justiça do Trabalho](https://quempauta.com.br/glossario/justica-do-trabalho/), com valores fixados em 2002. Custas são as [taxas](https://quempauta.com.br/glossario/taxa/) pagas pelo processo; emolumentos são cobrados por serviços como certidões e cópias. Depois do reajuste inicial, a correção será anual, pelo IPCA, índice oficial de inflação calculado pelo IBGE. O texto também cria um fundo para a Justiça do Trabalho e vai à [sanção](https://quempauta.com.br/glossario/sancao/).
 
