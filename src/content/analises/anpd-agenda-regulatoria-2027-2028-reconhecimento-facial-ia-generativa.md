@@ -10,7 +10,7 @@ resumo: >-
   artificial, não têm votação final prevista no período.
 editoria: Análise
 poder: Executivo
-data: '2026-12-22T20:30'
+data: '2026-12-23T08:30'
 fontes:
   - nome: >-
       Diário Oficial da União, Resolução CD/ANPD nº 37, de 21/12/2026, com a
