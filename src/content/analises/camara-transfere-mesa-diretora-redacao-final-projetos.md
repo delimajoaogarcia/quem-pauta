@@ -5,7 +5,7 @@ resumo: >-
   A Mesa Diretora da Câmara vai escrever a versão definitiva dos textos
   aprovados pelos deputados a partir de 1º de fevereiro. Hoje, a tarefa cabe,
   como regra, à Comissão de Constituição e Justiça.
-imagem: "/imagens/textos/qp-2212-redacao-final.webp"
+imagem: /imagens/textos/qp-2212-redacao-final.webp
 credito_imagem: "Ilustração: Quem pauta/IA"
 descricao_imagem: "Gravura: Máquina de escrever com uma folha em branco."
 editoria: Análise
@@ -22,8 +22,7 @@ fontes:
       Câmara dos Deputados, pauta e resultado da sessão do Plenário de 21 de
       dezembro de 2026
     url: https://www.camara.leg.br/evento-legislativo/85802
-  - nome: >-
-      Câmara dos Deputados, Dados Abertos, registro das votações do PRC 63/2026
+  - nome: Câmara dos Deputados, Dados Abertos, registro das votações do PRC 63/2026
     url: https://dadosabertos.camara.leg.br/api/v2/proposicoes/2667396/votacoes
   - nome: >-
       Câmara dos Deputados, REQ 4708/2026, requerimento de urgência para o PRC
@@ -46,7 +45,7 @@ fontes:
       dos projetos (21 de dezembro de 2026)
     url: https://www.camara.leg.br/noticias/1331900-mesa-diretora-da-camara-passara-a-fazer-a-redacao-final-dos-projetos
 principal: true
-rascunho: true
+rascunho: false
 ---
 A Câmara dos Deputados aprovou na segunda-feira, 21 de dezembro de 2026, um [projeto de resolução](https://quempauta.com.br/glossario/projeto-de-resolucao/) que entrega à [Mesa Diretora](https://quempauta.com.br/glossario/mesa-diretora/), o órgão que dirige a Casa, a [redação final](https://quempauta.com.br/glossario/redacao-final/) das propostas aprovadas. Redação final é a versão definitiva do texto, a que segue para o Senado, para a [sanção](https://quempauta.com.br/glossario/sancao/) ou para a [promulgação](https://quempauta.com.br/glossario/promulgacao/). Hoje, a tarefa cabe, como regra, à [Comissão de Constituição e Justiça e de Cidadania](https://quempauta.com.br/glossario/comissao-de-constituicao-e-justica/) (CCJ). A mudança foi promulgada como Resolução nº 42, de 2026, e vale a partir de 1º de fevereiro de 2027.
 
