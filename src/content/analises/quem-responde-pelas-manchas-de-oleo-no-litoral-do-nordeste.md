@@ -81,7 +81,7 @@ Os balanços não coincidem. O jornal A União, do governo paraibano, listou oit
 
 ## Quem paga a conta
 
-O decreto e a Lei do Óleo, de 2000, obrigam o poluidor a reembolsar os gastos públicos com a resposta. Até que ele seja identificado, cada ente cobre as despesas da sua competência. Pela lei da Política Nacional do Meio Ambiente, a obrigação de reparar não depende de prova de culpa: basta ligar o dano à atividade de quem o causou. A Lei de Crimes Ambientais prevê multa administrativa de até R$ 50 milhões e pena de um a cinco anos de reclusão para a poluição por lançamento irregular de óleo. A Lei do Óleo também multa quem deixa de comunicar o incidente.
+O decreto e a Lei do Óleo, de 2000, obrigam o poluidor a reembolsar os gastos públicos com a resposta. Até que ele seja identificado, cada ente cobre as despesas da sua competência. Pela lei da Política Nacional do Meio Ambiente, a obrigação de reparar não depende de prova de culpa: basta ligar o dano à atividade de quem o causou. A responsabilização administrativa é distinta da obrigação de reparar o dano. A Lei de Crimes Ambientais prevê multa administrativa de até R$ 50 milhões. A Lei do Óleo também multa quem deixa de comunicar o incidente.
 
 Tudo depende da origem. A [Polícia Federal](https://quempauta.com.br/glossario/policia-federal/) investiga o caso na Paraíba, e as Capitanias dos Portos dos três estados abriram inquéritos administrativos. Um laboratório da Marinha em Arraial do Cabo (RJ) compara as amostras das praias com as dos petroleiros.
 

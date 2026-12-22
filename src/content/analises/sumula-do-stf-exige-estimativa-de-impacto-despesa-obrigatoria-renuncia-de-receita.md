@@ -1,12 +1,10 @@
 ---
-titulo: >-
-  Súmula do STF exige estimativa de impacto para despesa obrigatória e renúncia
-  de receita
+titulo: Súmula do STF exige estimativa de impacto orçamentário-financeiro para despesas obrigatórias e renúncias de receita
 destaque: estimativa de impacto
 resumo: >-
   O STF aprovou, por unanimidade, súmula vinculante que considera
-  inconstitucional a lei que cria despesa obrigatória sem estimar o impacto no
-  orçamento. A regra vale também para renúncia de receita, alcança União,
+  inconstitucional a lei que cria ou altera despesa obrigatória sem que o impacto
+  orçamentário e financeiro seja estimado durante a tramitação. A regra vale também para renúncia de receita, alcança União,
   estados, Distrito Federal e municípios e passa a obrigar juízes e
   administração quando for publicada.
 editoria: Análise
@@ -75,7 +73,7 @@ A diferença está nas últimas palavras. A [Lei de Responsabilidade Fiscal](htt
 
 A exigência de estimativa não é nova. Ela está na Constituição desde 2016, no [Ato das Disposições Constitucionais Transitórias](https://quempauta.com.br/glossario/ato-das-disposicoes-constitucionais-transitorias/) (ADCT), e o STF já a aplicava a todos os entes. Em 2022, por exemplo, derrubou uma lei de Roraima que isentava de IPVA motos de até 160 cilindradas, aprovada sem o estudo de impacto.
 
-Depois que a súmula for publicada, quem for afetado por decisão judicial ou ato administrativo que a contrarie pode recorrer direto ao STF, por meio de [reclamação](https://quempauta.com.br/glossario/reclamacao/). Contra ato da administração, é preciso antes esgotar as vias administrativas. O efeito vinculante não alcança o Legislativo quando ele faz leis, mas a norma aprovada sem a estimativa pode ser invalidada na Justiça.
+Depois que a súmula for publicada, quem for afetado por decisão judicial ou ato administrativo que a contrarie pode apresentar [reclamação](https://quempauta.com.br/glossario/reclamacao/) diretamente ao STF. Contra ato da administração, é preciso antes esgotar as vias administrativas. O efeito vinculante não alcança o Legislativo quando ele faz leis, mas a norma aprovada sem a estimativa pode ser invalidada na Justiça.
 
 A súmula não proíbe criar despesa nem conceder benefício fiscal. Ela trata da falta da estimativa. Para Flávio Dino, a discussão sobre a estimativa estar certa ou errada não cabe em reclamação e deve ser feita nas instâncias ordinárias. Essa observação está no voto dele, não no enunciado.
 

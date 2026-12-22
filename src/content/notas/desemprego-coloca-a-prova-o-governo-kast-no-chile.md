@@ -4,7 +4,7 @@ destaque: governo Kast
 resumo: >-
   Com desemprego de 10%, o presidente do Chile, José Antonio Kast, trocou em 18
   de dezembro os ministros do Trabalho, da Economia e da Energia. A própria base
-  cobrava mudanças, e a Câmara manteve um auxílio que o governo rejeita.
+  cobrava mudanças, e uma comissão mista vai discutir o auxílio a desempregados que o governo rejeita.
 imagem: ''
 credito_imagem: ''
 descricao_imagem: ''
@@ -82,7 +82,7 @@ fontes:
     url: https://www.biobiochile.cl/noticias/nacional/chile/2026/01/05/tricel-proclama-oficialmente-a-jose-antonio-kast-como-presidente-electo.shtml
 rascunho: true
 ---
-Um ano depois de vencer a eleição com 58% dos votos, o presidente do Chile, José Antonio Kast, enfrenta desemprego de 10% e cobranças dos partidos que o apoiam. Em 18 de dezembro de 2026, ele trocou os ministros do Trabalho, da Economia e da Energia, na quarta mudança de gabinete em nove meses de governo. Três dias depois, a Câmara manteve um auxílio a desempregados que o governo tenta barrar.
+Um ano depois de vencer a eleição com 58% dos votos, o presidente do Chile, José Antonio Kast, enfrenta desemprego de 10% e cobranças dos partidos que o apoiam. Em 18 de dezembro de 2026, ele trocou os ministros do Trabalho, da Economia e da Energia, na quarta mudança de gabinete em nove meses de governo. Três dias depois, a Câmara rejeitou a retirada de um auxílio a desempregados do projeto de reajuste dos servidores. Uma comissão mista vai tentar resolver a divergência com o Senado.
 
 ## Quem pautou
 
