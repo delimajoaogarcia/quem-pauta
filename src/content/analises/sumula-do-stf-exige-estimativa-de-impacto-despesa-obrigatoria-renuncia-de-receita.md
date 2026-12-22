@@ -48,6 +48,11 @@ fontes:
       Lei Complementar 101/2000 (Lei de Responsabilidade Fiscal, arts. 14, 16 e
       17)
     url: https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp101.htm
+  - nome: Emenda Constitucional 143/2026 (art. 164-B da Constituição)
+    url: https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc143.htm
+atualizado: 2026-12-22
+nota: >-
+  Atualizado em 22 de dezembro de 2026: o texto passou a explicar a relação entre a súmula e a Emenda Constitucional 143.
 principal: true
 rascunho: false
 ---
@@ -80,9 +85,13 @@ Este é o texto aprovado pelo Plenário na Proposta de Súmula Vinculante 150:
 
 A primeira versão tratava como inconstitucional a lei sem estimativa "prévia" e também a lei sem a indicação de medidas compensatórias. A aprovada separa as duas exigências. A diferença está nas últimas palavras do enunciado. A [Lei de Responsabilidade Fiscal](https://quempauta.com.br/glossario/lei-de-responsabilidade-fiscal/) não pede compensação em todos os casos. Para um benefício tributário, por exemplo, ela admite dois caminhos: demonstrar que a perda já estava prevista na receita do orçamento e não afeta as metas fiscais, ou compensá-la com aumento de tributo. Fachin escreveu que considerou oportunas as observações da PGR e do Senado sobre esses regimes distintos.
 
+## Qual é a relação com a Emenda Constitucional 143?
+
+A súmula interpreta o art. 113 do [Ato das Disposições Constitucionais Transitórias](https://quempauta.com.br/glossario/ato-das-disposicoes-constitucionais-transitorias/) (ADCT), em vigor desde 2016, e o enunciado não cita a emenda. A [Emenda Constitucional](https://quempauta.com.br/glossario/emenda-constitucional/) 143, de 11 de dezembro de 2026, criou exigências próprias no art. 164-B da Constituição. A proposta que crie ou aumente despesa obrigatória de caráter continuado, ou implique renúncia de receita, precisa trazer a estimativa de impacto para o ano em que começa a valer e os dois seguintes e, em regra, medidas de compensação. Há exceções, como a renúncia já estimada no projeto de lei orçamentária que não afete as [metas fiscais](https://quempauta.com.br/glossario/meta-fiscal/). A norma que descumprir o artigo é nula.
+
 ## O que muda na prática
 
-A exigência de estimativa não é nova. Ela está na Constituição desde 2016, no [Ato das Disposições Constitucionais Transitórias](https://quempauta.com.br/glossario/ato-das-disposicoes-constitucionais-transitorias/) (ADCT), e o STF já a aplicava a todos os entes. Em 2022, por exemplo, derrubou uma lei de Roraima que isentava de IPVA motos de até 160 cilindradas, aprovada sem o estudo de impacto.
+A exigência de estimativa não é nova. Ela está na Constituição desde 2016, no ADCT, e o STF já a aplicava a todos os entes. Em 2022, por exemplo, derrubou uma lei de Roraima que isentava de IPVA motos de até 160 cilindradas, aprovada sem o estudo de impacto.
 
 Depois que a súmula for publicada, quem for afetado por decisão judicial ou ato administrativo que a contrarie pode recorrer direto ao STF, por meio de [reclamação](https://quempauta.com.br/glossario/reclamacao/). Contra ato da administração, é preciso antes esgotar as vias administrativas. O efeito vinculante não alcança o Legislativo quando ele faz leis, mas a norma aprovada sem a estimativa pode ser invalidada na Justiça.
 
