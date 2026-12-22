@@ -7,9 +7,10 @@ resumo: |-
   Prudente! Libera este penhor nos autos! 
 
   Getúlio! Abra a porta dos teus cofres!
-tituloSeo: 'Precatórios: por que aceitar menos para receber antes?'
-descricaoSeo: 'O Estado deve cem e oferece sessenta. João Garcia de Lima ironiza a espera pelo pagamento de precatórios e o deságio de 40% previsto em alguns editais.'
+tituloSeo: 'Por que é tão difícil receber precatórios no Brasil?'
+descricaoSeo: 'Moratórias, fila e acordo com 40% de desconto: em tom de fábula, João Garcia de Lima mostra por que o credor de precatório espera tanto ou aceita menos.'
 imagem: /imagens/e1cb9f16-254f-4c7b-937f-628f9a04e523.webp
+descricao_imagem: 'Busto de mármore com os olhos vendados sobre uma mesa, ao lado de uma ampulheta, livros antigos e um prato de moedas douradas.'
 data: 2026-12-19
 rascunho: false
 ---
