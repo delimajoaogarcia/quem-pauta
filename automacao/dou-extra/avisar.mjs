@@ -1,11 +1,12 @@
 // Aviso de edição extra da Seção 1 do DOU. Lê só a LISTA de arquivos do dia no INLABS (Imprensa
 // Nacional) e, se houver edição extra ainda não avisada, abre uma issue que menciona João: o GitHub
-// manda o e-mail. Não baixa o DOU, não escreve rascunho e não usa IA.
+// manda o e-mail. Em seguida, dispara o Iura Novit Curia para escrever o rascunho dessa edição, e ele
+// responde na mesma issue. Esta rotina não baixa o DOU nem usa IA.
 //
 // O que já foi avisado fica no título das issues, então rodar de novo não repete aviso.
 // Uso: node avisar.mjs            confere ontem e hoje (horário de Brasília)
 //      DATA=2026-12-19 node avisar.mjs   confere só esse dia
-// Precisa de INLABS_EMAIL, INLABS_SENHA, GITHUB_TOKEN (issues: write) e GITHUB_REPOSITORY.
+// Precisa de INLABS_EMAIL, INLABS_SENHA, GITHUB_TOKEN (issues e actions: write) e GITHUB_REPOSITORY.
 
 const { INLABS_EMAIL, INLABS_SENHA, GITHUB_TOKEN, GITHUB_REPOSITORY, DATA } = process.env;
 const AVISAR = 'delimajoaogarcia';
@@ -68,7 +69,8 @@ async function github(caminho, corpo) {
     body: corpo && JSON.stringify(corpo),
   });
   if (!r.ok) throw new Error(`GitHub respondeu ${r.status}: ${await r.text()}`);
-  return r.json();
+  const texto = await r.text(); // o disparo de workflow pode responder sem corpo
+  return texto ? JSON.parse(texto) : null;
 }
 
 const avisar = (title, linhas) => github('issues', { title, body: `@${AVISAR}\n\n${linhas.join('\n')}`, assignees: [AVISAR] });
@@ -99,10 +101,18 @@ for (const { data, letras } of dias) {
   console.log(`${emBR(data)}: extras ${letras.join(', ') || 'nenhuma'}; novas ${novas.join(', ') || 'nenhuma'}`);
   if (!novas.length) continue;
   const [a, m, d] = data.split('-');
-  await avisar(prefixo + novas.join(', '), [
+  const issue = await avisar(prefixo + novas.join(', '), [
     `Edição extra nova na Seção 1: **${novas.join(', ')}**. No dia, até agora: ${letras.join(', ')}.`,
     '',
     `- PDFs no INLABS (pede login): ${INLABS}/index.php?p=${data}`,
     `- Leitura no site do DOU: https://www.in.gov.br/leiturajornal?data=${d}-${m}-${a}&secao=do1e`,
+    '',
+    'O Iura Novit Curia vai ler a edição agora e responde aqui em alguns minutos.',
   ]);
+  // A rodada "noite" lê só o que ainda não foi lido no dia, então as das 19h e 23h50 não repetem o texto.
+  // Se este disparo falhar, elas ficam de reserva.
+  await github('actions/workflows/iura-novit-curia.yml/dispatches', {
+    ref: 'main',
+    inputs: { modo: 'gerar', data, rodada: 'noite', aviso: String(issue.number) },
+  });
 }

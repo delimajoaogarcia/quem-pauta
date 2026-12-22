@@ -1,6 +1,6 @@
 # Aviso de edição extra da Seção 1 do DOU: lê a lista de arquivos do INLABS e abre uma issue, que o
-# GitHub manda por e-mail. Não baixa o DOU nem escreve rascunho (isso é do Iura Novit
-# Curia). Quem dispara é o Worker do Cloudflare; ver automacao/iura-novit-curia/cloudflare-iura.
+# GitHub manda por e-mail. Com extra nova, dispara o Iura Novit Curia, que escreve o rascunho. Quem
+# dispara este aviso é o Worker do Cloudflare; ver automacao/iura-novit-curia/cloudflare-iura.
 name: Aviso de DOU extra
 
 on:
@@ -14,6 +14,7 @@ on:
 permissions:
   contents: read
   issues: write
+  actions: write # dispara o Iura Novit Curia quando há extra nova
 
 concurrency:
   group: dou-extra

@@ -21,9 +21,14 @@ on:
         description: 'manha ou noite, preenchido pelo Worker (vazio = uso manual)'
         type: string
         default: ''
+      aviso:
+        description: 'número da issue do aviso de DOU extra, preenchido pela rotina do aviso'
+        type: string
+        default: ''
 
 permissions:
   contents: write
+  issues: write # responde na issue do aviso de DOU extra
 
 concurrency:
   group: iura-novit-curia
@@ -35,6 +40,8 @@ jobs:
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }} # o mais novo do branch: a rodada pode ter esperado outra terminar
       - uses: actions/setup-node@v4
         with:
           node-version: 22
@@ -53,6 +60,7 @@ jobs:
           AGENDA: ${{ github.event.schedule }}
         run: node gerar.mjs
       - name: Gravar rascunho no repositório
+        id: gravar
         if: ${{ (inputs.modo || 'gerar') != 'verificar' }}
         run: |
           git config user.name "Iura Novit Curia (automação)"
@@ -60,6 +68,25 @@ jobs:
           git add src/content/iura public/imagens/iura 2>/dev/null || git add src/content/iura
           git add automacao/iura-novit-curia/lidos 2>/dev/null || true
           if git diff --cached --quiet; then echo "Nada novo."; exit 0; fi
+          rascunho=$(git diff --cached --name-only -- src/content/iura | head -n 1)
           git commit -m "Iura Novit Curia: rascunho do DOU"
           git pull --rebase origin "${GITHUB_REF_NAME}"
           git push origin "HEAD:${GITHUB_REF_NAME}"
+          echo "rascunho=$rascunho" >> "$GITHUB_OUTPUT"
+      - name: Responder no aviso de DOU extra
+        if: ${{ always() && inputs.aviso != '' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+          AVISO: ${{ inputs.aviso }}
+          RESULTADO: ${{ job.status }}
+          RASCUNHO: ${{ steps.gravar.outputs.rascunho }}
+          RODADA_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          if [ "$RESULTADO" != success ]; then
+            texto="O Iura Novit Curia não conseguiu fazer o rascunho desta edição. Detalhes: $RODADA_URL"
+          elif [ -n "$RASCUNHO" ]; then
+            texto="Rascunho pronto no Pages CMS: \`$(basename "$RASCUNHO")\`"
+          else
+            texto="O Iura Novit Curia não gravou rascunho novo desta edição: não achou ato normativo relevante ainda não lido. Detalhes: $RODADA_URL"
+          fi
+          gh api "repos/$GITHUB_REPOSITORY/issues/$AVISO/comments" -f body="$texto"
