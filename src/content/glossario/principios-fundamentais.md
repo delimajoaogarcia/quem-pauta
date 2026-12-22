@@ -5,6 +5,7 @@ definicao: "Bases da organização política brasileira enunciadas nos arts. 1º
 relacionados:
   - "República"
   - "Relações internacionais"
+  - "Valores sociais do trabalho e da livre iniciativa"
 fontes:
   - nome: "Constituição Federal de 1988"
     url: "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"

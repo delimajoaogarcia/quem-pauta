@@ -5,6 +5,7 @@ definicao: "A divisão da máquina pública entre os órgãos ligados diretament
 relacionados:
   - "Autarquia"
   - "Empresa estatal"
+  - "Administração pública"
 fontes:
   - nome: "Decreto-Lei 200/1967 (organização da administração federal)"
     url: "https://www.planalto.gov.br/ccivil_03/decreto-lei/del0200.htm"

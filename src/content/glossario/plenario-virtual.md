@@ -7,6 +7,7 @@ relacionados:
   - "Destaque (STF)"
   - "Proclamação do resultado"
   - "Sessão virtual"
+  - "Pauta"
 fontes:
   - nome: "Regimento Interno do Supremo Tribunal Federal"
     url: "https://portal.stf.jus.br/arquivo/livraria/RegimentoInternoSTF.pdf"

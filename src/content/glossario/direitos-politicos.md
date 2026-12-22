@@ -7,6 +7,7 @@ relacionados:
   - "Plebiscito"
   - "Referendo"
   - "Iniciativa popular"
+  - "Improbidade administrativa"
 fontes:
   - nome: "Constituição Federal de 1988"
     url: "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
