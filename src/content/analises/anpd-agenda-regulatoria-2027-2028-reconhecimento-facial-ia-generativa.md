@@ -63,7 +63,7 @@ A agenda é um plano de trabalho e não cria obrigações. Cada tema tem metas p
 
 ## Quem pautou
 
-- **Conselho Diretor da ANPD** (tem o poder formal de aprovar a agenda e cada norma): os três diretores que votaram foram a favor: a relatora, Miriam Wimmer e Iagê Miola, diretor-presidente interino. A votação eletrônica foi de 15 a 21 de dezembro.
+- **Conselho Diretor da ANPD** (tem o poder formal de aprovar a agenda e cada norma): os três diretores que votaram foram a favor. São eles Lorena Giuberti Coutinho, Miriam Wimmer e Iagê Miola, diretor-presidente interino. A votação eletrônica foi de 15 a 21 de dezembro.
 - **Superintendência de Regulação**, área técnica da agência: elaborou a proposta e a abriu a contribuições de 1º de setembro a 16 de outubro.
 - **Conselho Nacional de Proteção de Dados Pessoais e da Privacidade**, órgão consultivo (sugere, sem voto): a proposta do conselheiro João Brant, representante do governo, sobre anúncios e impulsionamento pagos não estava na minuta de setembro. A relatora a incluiu e citou também contribuições de fora, como a da FecomercioSP, federação do comércio paulista.
 
