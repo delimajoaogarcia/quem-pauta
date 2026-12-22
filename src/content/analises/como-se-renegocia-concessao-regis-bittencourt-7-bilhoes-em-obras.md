@@ -5,6 +5,11 @@ resumo: >-
   A rodovia entre São Paulo e Curitiba ganhou novo contrato, com prazo de 15
   anos e pedágio de R$ 5,10 para automóveis. As próximas altas da tarifa
   dependem da entrega de obras.
+imagem: /imagens/textos/qp-2212-regis-bittencourt.webp
+credito_imagem: "Ilustração: Quem pauta/IA"
+descricao_imagem: >-
+  Gravura: Caminhão em trecho sinuoso da Régis Bittencourt entre encostas
+  arborizadas.
 editoria: Análise
 poder: Executivo
 data: 2026-12-22T08:30
@@ -26,8 +31,8 @@ fontes:
       dezembro de 2026)
     url: https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-avanca-na-modernizacao-da-regis-bittencourt-com-isencao-de-pedagio-para-motociclistas
   - nome: >-
-      ANTT, transferência do controle da Autopista Régis Bittencourt à EPR (24 de
-      novembro de 2026)
+      ANTT, transferência do controle da Autopista Régis Bittencourt à EPR (24
+      de novembro de 2026)
     url: https://www.gov.br/antt/pt-br/assuntos/ultimas-noticias-antt/antt-avanca-nos-procedimentos-para-transferencia-do-controle-da-autopista-regis-bittencourt-a-epr
   - nome: >-
       TCU, aprovada repactuação do contrato de concessão da Rodovia Régis
@@ -37,11 +42,8 @@ fontes:
       Agência Câmara, audiência sobre a repactuação da BR-116 (19 de maio de
       2026)
     url: https://www.camara.leg.br/noticias/1272018-comissao-debate-falta-de-manutencao-e-seguranca-em-trecho-da-br-116-em-sao-paulo/
-principal: true
-rascunho: true
-imagem: "/imagens/textos/qp-2212-regis-bittencourt.webp"
-credito_imagem: "Ilustração: Quem pauta/IA"
-descricao_imagem: "Gravura: Caminhão em trecho sinuoso da Régis Bittencourt entre encostas arborizadas."
+principal: false
+rascunho: false
 ---
 O contrato da Rodovia Régis Bittencourt, trecho da BR-116 entre São Paulo e Curitiba, foi refeito antes do vencimento, previsto para 2033. A Agência Nacional de Transportes Terrestres (ANTT), [agência reguladora](https://quempauta.com.br/glossario/agencia-reguladora/) do setor, e a EPR Participações S.A. assinaram em 17 de dezembro de 2026 o **termo aditivo** que prevê mais de R$ 7 bilhões em investimentos ao longo de 15 anos. No dia 19, o pedágio dos automóveis passou de R$ 4,30 para R$ 5,10, e as motocicletas ficaram isentas.
 
