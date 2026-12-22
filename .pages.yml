@@ -437,6 +437,14 @@ content:
         description: Aparece nos cartões da página inicial e da seção.
         type: text
         required: true
+      - name: tituloSeo
+        label: Título para buscadores
+        type: string
+        description: 'Opcional. Sem o nome do site. Define o título sugerido aos buscadores e exibido na aba do navegador. A manchete permanece igual.'
+      - name: descricaoSeo
+        label: Descrição para buscadores
+        type: text
+        description: 'Opcional. Sugere o trecho descritivo dos resultados de busca. Se ficar vazio, será usado o resumo da matéria.'
       - name: imagem
         label: Ilustração
         description: Aparece no topo do texto, no quadro da coluna na página inicial e na pré-visualização ao compartilhar. Use JPG ou PNG, de preferência 1600x900.
