@@ -86,17 +86,23 @@ jobs:
           AVISO: ${{ inputs.aviso }}
           SITUACAO: ${{ job.status }}
           RESULTADO: ${{ steps.gerar.outputs.resultado }}
+          EDICAO: ${{ steps.gerar.outputs.edicao }}
+          FALTAM: ${{ steps.gerar.outputs.faltam }}
           RASCUNHO: ${{ steps.gravar.outputs.rascunho }}
           RODADA_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
         run: |
           if [ "$SITUACAO" != success ] || [ -z "$RESULTADO" ]; then
             texto="Falha: o Iura Novit Curia não conseguiu fazer o rascunho. A próxima verificação tenta de novo."
           elif [ "$RESULTADO" = rascunho ]; then
-            texto="Rascunho pronto no Pages CMS: \`$(basename "$RASCUNHO")\`"
+            texto="Rascunho pronto no Pages CMS: \`$(basename "$RASCUNHO")\` ($EDICAO)."
           elif [ "$RESULTADO" = indisponivel ]; then
-            texto="Edição ainda não disponível para leitura no INLABS. A próxima verificação tenta de novo."
+            texto=""
           else
-            texto="Edição lida: nenhum ato normativo relevante novo, por isso não há rascunho."
+            texto="${EDICAO:-Edição já lida}: nenhum ato normativo relevante novo, por isso não há rascunho."
+          fi
+          # Outra edição pode ter sido lida nesta rodada sem que a extra anunciada já esteja disponível
+          if [ -n "$FALTAM" ] && [ "$SITUACAO" = success ]; then
+            texto="${texto:+$texto }Extra $FALTAM ainda não disponível para leitura no INLABS. A próxima verificação tenta de novo."
           fi
           # Não repete a mesma resposta (e o e-mail) a cada nova tentativa
           if gh api "repos/$GITHUB_REPOSITORY/issues/$AVISO/comments?per_page=100" --jq '.[].body' | grep -qF "$texto"; then exit 0; fi

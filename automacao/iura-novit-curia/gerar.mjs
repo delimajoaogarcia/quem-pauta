@@ -353,8 +353,13 @@ if (MODO === 'imagem') {
   process.exit(0);
 }
 
-// Resultado para a resposta na issue do aviso: rascunho, sem_ato ou indisponivel. Sem resultado = falha.
-const informar = async (resultado) => { if (process.env.GITHUB_OUTPUT) await fs.appendFile(process.env.GITHUB_OUTPUT, `resultado=${resultado}\n`); };
+// Para a resposta na issue do aviso: resultado (rascunho, sem_ato ou indisponivel; vazio = falha), a edição
+// lida e as extras esperadas que ainda não dá para ler, mesmo quando outra edição rendeu rascunho.
+let faltam = [];
+let edicaoLida = '';
+const informar = async (resultado) => {
+  if (process.env.GITHUB_OUTPUT) await fs.appendFile(process.env.GITHUB_OUTPUT, `resultado=${resultado}\nedicao=${edicaoLida}\nfaltam=${faltam.join(', ')}\n`);
+};
 const encerrar = async (resultado, mensagem) => { await informar(resultado); console.log(mensagem); process.exit(0); };
 
 // Os atos lidos ficam fora do texto porque a revisão pode cortar ou reescrever o que a rotina listou
@@ -374,6 +379,8 @@ const normal = NORMAL_JA_LIDA ? null : await lerSecao('DO1');
 const extras = await lerSecao('DO1E'); // edição extra da Seção 1
 const todos = [...(normal ?? []), ...(extras ?? [])];
 const letrasLidas = [...new Set([...lidos.extras, ...(extras ?? []).map((a) => a.letra).filter(Boolean)])].sort();
+faltam = EXTRAS_ESPERADAS.filter((l) => !letrasLidas.includes(l));
+if (faltam.length) console.log(`::warning::Extra ${faltam.join(', ')} de ${DATA_BR} ainda não disponível para leitura no INLABS; a próxima rodada tenta de novo.`);
 const marcarLidos = async () => {
   if (MODO !== 'gerar') return;
   const registro = { normal: NORMAL_JA_LIDA || lidos.normal || normal !== null, extras: letrasLidas, atos: [...new Set([...lidos.atos, ...todos.map((a) => a.id)])] };
@@ -391,15 +398,14 @@ const atos = todos.filter((a) => {
 });
 if (!atos.length) {
   if (todos.length) await marcarLidos();
-  const faltam = EXTRAS_ESPERADAS.filter((l) => !letrasLidas.includes(l));
-  if (faltam.length) await encerrar('indisponivel', `::warning::Extra ${faltam.join(', ')} de ${DATA_BR} ainda não disponível para leitura no INLABS; a próxima rodada tenta de novo.`);
-  await encerrar('sem_ato', `Nada novo na Seção 1 em ${DATA_BR}.`);
+  await encerrar(faltam.length ? 'indisponivel' : 'sem_ato', `Nada novo na Seção 1 em ${DATA_BR}.`);
 }
 const arquivoFinal = normal ? arquivoDia : arquivoExtra;
 const letras = [...new Set(atos.map((a) => a.letra).filter(Boolean))].sort();
 const nomeExtras = letras.length > 1 ? `edições extras ${letras.slice(0, -1).join(', ')} e ${letras.at(-1)}` : `edição extra${letras.length ? ` ${letras[0]}` : ''}`;
 const temExtra = atos.some((a) => a.secao === 'DO1E');
 const EDICAO = `DOU de ${DATA_BR}, Seção 1${normal ? (temExtra ? `, e ${nomeExtras}` : '') : `, ${nomeExtras}`}`;
+edicaoLida = EDICAO;
 
 const candidatos = atos
   .map((a) => ({ ...a, especie: especieDe(a) }))
