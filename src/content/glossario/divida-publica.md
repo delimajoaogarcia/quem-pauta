@@ -6,6 +6,8 @@ relacionados:
   - "Tesouro Nacional"
   - "Resultado primário"
   - "Taxa Selic"
+  - "Tesouro Direto"
+  - "Ministério da Fazenda"
 fontes:
   - nome: "Lei Complementar 101/2000 (Lei de Responsabilidade Fiscal)"
     url: "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp101.htm"

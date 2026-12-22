@@ -8,6 +8,9 @@ relacionados:
   - "Teto remuneratório"
   - "Empresa estatal"
   - "Improbidade administrativa"
+  - "Agente público"
+  - "Empregado público"
+  - "Estabilidade do servidor público"
 fontes:
   - nome: "Constituição Federal de 1988"
     url: "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
@@ -26,15 +29,15 @@ rascunho: false
 
 **Qual é a diferença entre servidor, empregado e agente público?** Agente público é a categoria mais ampla, e as outras duas cabem dentro dela:
 
-- **Agente público:** quem exerce função pública, mesmo de forma temporária ou sem salário. Inclui políticos eleitos e mesários, por exemplo.
+- **[Agente público](/glossario/agente-publico/):** quem exerce função pública, mesmo de forma temporária ou sem salário. Inclui políticos eleitos e mesários, por exemplo.
 - **Servidor estatutário:** ocupa cargo público e segue um estatuto, que é uma lei própria. É o sentido estrito de servidor.
-- **Empregado público:** tem contrato pela CLT, como nas [empresas estatais](/glossario/empresa-estatal/).
+- **[Empregado público](/glossario/empregado-publico/):** tem contrato pela CLT, como nas [empresas estatais](/glossario/empresa-estatal/).
 
 Os militares seguem regime próprio.
 
 **Como se entra no serviço público?** A entrada é por concurso, tanto para cargo efetivo quanto para emprego público (art. 37, II, da Constituição). As exceções principais são os cargos em comissão, de livre nomeação e exoneração, e a contratação por tempo determinado, nos casos previstos em lei, para atender a necessidade temporária de excepcional interesse público (art. 37, IX).
 
-**Quem tem estabilidade?** O servidor concursado de cargo efetivo, depois de três anos de exercício e de aprovação em avaliação especial (art. 41). Ele ainda pode perder o cargo por sentença definitiva, por processo administrativo com ampla defesa, por avaliação periódica de desempenho, na forma de lei complementar, ou para reduzir gasto excessivo com pessoal (art. 169).
+**Quem tem estabilidade?** O servidor concursado de cargo efetivo, depois de três anos de exercício e de aprovação em avaliação especial (art. 41). Ele ainda pode perder o cargo por sentença definitiva, por processo administrativo com ampla defesa, por avaliação periódica de desempenho, na forma de lei complementar, ou para reduzir gasto excessivo com pessoal (art. 169). Veja [estabilidade do servidor público](/glossario/estabilidade-do-servidor-publico/).
 
 **E o empregado de estatal?** O empregado de estatal não tem essa estabilidade, mas a dispensa do concursado precisa de motivo registrado em ato formal, segundo decisão do STF de fevereiro de 2024 (Tema 1.022).
 

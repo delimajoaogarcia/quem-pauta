@@ -9,6 +9,7 @@ relacionados:
   - "Medida provisória"
   - "Administração direta e indireta"
   - "Sistema Único de Saúde"
+  - "Ministério da Fazenda"
 fontes:
   - nome: "Constituição Federal de 1988"
     url: "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
@@ -18,7 +19,7 @@ atualizado: 2026-12-21
 rascunho: false
 ---
 
-**O que faz um ministério?** Prepara e executa as políticas da sua área, como saúde, educação ou transportes. Também supervisiona órgãos e entidades ligados a ela. O Ministério da Fazenda, por exemplo, abriga o [Tesouro Nacional](/glossario/tesouro-nacional/).
+**O que faz um ministério?** Prepara e executa as políticas da sua área, como saúde, educação ou transportes. Também supervisiona órgãos e entidades ligados a ela. O [Ministério da Fazenda](/glossario/ministerio-da-fazenda/), por exemplo, abriga o [Tesouro Nacional](/glossario/tesouro-nacional/).
 
 **E o ministro?** Orienta e coordena a pasta, expede instruções para a execução das leis e assina, com o presidente, os decretos da sua área (art. 87 da Constituição). O presidente o escolhe e o demite livremente. A regra geral exige ser brasileiro, ter mais de 21 anos e estar no exercício dos direitos políticos.
 

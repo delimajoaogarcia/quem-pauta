@@ -9,6 +9,8 @@ relacionados:
   - "Banco Central do Brasil"
   - "Orçamento público"
   - "Ministério"
+  - "Ministério da Fazenda"
+  - "Tesouro Direto"
 fontes:
   - nome: "Lei Complementar 101/2000 (Lei de Responsabilidade Fiscal)"
     url: "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp101.htm"
@@ -36,9 +38,9 @@ Ele não cria impostos nem decide sozinho onde gastar: a cobrança de tributos c
 **Qual é a diferença entre Tesouro Nacional, Tesouro Direto, Banco Central e Ministério da Fazenda?** O Tesouro Nacional administra o caixa e a dívida da União, e os outros três têm papéis distintos:
 
 - **Tesouro Nacional:** uma secretaria do Ministério da Fazenda.
-- **Tesouro Direto:** o programa, criado em 2002 em parceria com a B3, pelo qual pessoas físicas compram títulos do Tesouro pela internet. É só um dos canais de venda.
+- **[Tesouro Direto](/glossario/tesouro-direto/):** o programa, criado em 2002 em parceria com a B3, pelo qual pessoas físicas compram títulos do Tesouro pela internet. É só um dos canais de venda.
 - **[Banco Central](/glossario/banco-central/):** a autarquia que cuida da moeda e dos juros básicos. Não é parte do Tesouro nem do ministério.
-- **Ministério da Fazenda:** o órgão que conduz a política econômica. A Receita Federal também faz parte dele.
+- **[Ministério da Fazenda](/glossario/ministerio-da-fazenda/):** o órgão que conduz a política econômica. A Receita Federal também faz parte dele.
 
 **O Banco Central pode emprestar dinheiro ao Tesouro?** Não: a Constituição proíbe que o Banco Central financie o Tesouro, direta ou indiretamente (art. 164, § 1º). Ele guarda o caixa da União (§ 3º) e pode comprar e vender títulos do Tesouro para regular a oferta de moeda ou a taxa de juros (§ 2º), mas não emite títulos da dívida pública (art. 34 da Lei de Responsabilidade Fiscal).
 

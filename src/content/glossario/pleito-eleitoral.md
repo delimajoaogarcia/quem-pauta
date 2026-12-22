@@ -10,6 +10,7 @@ relacionados:
   - "Primeiro e segundo turno"
   - "Campanha eleitoral"
   - "Votos válidos"
+  - "Escrutínio"
 fontes:
   - nome: "Constituição Federal de 1988"
     url: "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
@@ -33,7 +34,7 @@ rascunho: false
 - **Pleito:** a disputa entre candidatos e partidos.
 - **[Eleição](/glossario/eleicao/):** o processo de escolha pelo voto.
 - **Votação:** o momento em que o eleitor vota.
-- **Escrutínio:** a apuração dos votos depois que a votação termina, da qual a contagem é uma das fases. Em expressões como "escrutínio secreto", a palavra indica a própria votação.
+- **[Escrutínio](/glossario/escrutinio/):** a apuração dos votos depois que a votação termina, da qual a contagem é uma das fases. Em expressões como "escrutínio secreto", a palavra indica a própria votação.
 
 **Quais são os pleitos regulares no Brasil?** O país alterna dois tipos, a cada dois anos, no primeiro domingo de outubro (art. 1º da Lei 9.504/1997):
 

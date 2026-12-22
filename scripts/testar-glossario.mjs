@@ -149,6 +149,23 @@ const frases = [
   ['O estoque ou o fluxo diário do cliente chega a US$ 10 mil.', '', 'estoque fluxo'],
   ['O fluxo de pacientes caiu com o déficit do hospital.', '', 'fluxo'],
   ['A Comissão de Constituição e Justiça e de Cidadania', 'comissao-de-constituicao-e-justica', 'cidadania'],
+  ['A Confederação dos Estados do Sahel reúne três países.', 'confederacao', 'federacao'],
+  ['Qual é a diferença entre federação e confederação?', 'confederacao', ''],
+  ['As confederações de Estados soberanos são raras.', 'confederacao', ''],
+  ['A Confederação Nacional da Indústria e a Confederação Nacional de Municípios', '', 'confederacao'],
+  ['A Confederação Brasileira do Desporto Escolar e as confederações patronais', '', 'confederacao'],
+  ['A Confederação de Trabalhadores da Colômbia assinou o acordo.', '', 'confederacao'],
+  ['A Mesa é eleita em escrutínio secreto, e houve segundo escrutínio.', 'escrutinio', ''],
+  ['O contrato ficou sob o escrutínio da imprensa.', '', 'escrutinio'],
+  ['O tribunal pagou precatórios e requisições de pequeno valor (RPV).', 'precatorio requisicao-de-pequeno-valor', ''],
+  ['O projeto muda a estabilidade dos servidores.', 'estabilidade-do-servidor-publico', ''],
+  ['A estabilidade de preços e o Conselho de Estabilidade Tecnológica', '', 'estabilidade-do-servidor-publico'],
+  ['O Ministério da Fazenda anunciou o plano.', 'ministerio-da-fazenda', 'ministerio'],
+  ['O Ministério da Fazenda do Japão divulgou os dados.', '', 'ministerio-da-fazenda'],
+  ['O empregado público e o servidor público são agentes públicos.', 'empregado-publico servidor-publico agente-publico', ''],
+  ['A apuração cita as condutas vedadas a agentes públicos.', 'condutas-vedadas-a-agentes-publicos', 'agente-publico'],
+  ['O STF julgou a prescrição da improbidade administrativa.', 'prescricao-da-improbidade-administrativa', 'improbidade-administrativa'],
+  ['A Fundação Oswaldo Cruz é uma fundação pública.', 'fundacao-publica', ''],
 ];
 for (const [s, sim, nao] of frases) verificar(s, [...verbetesNoTexto(s, lista, 'analises').keys()], sim, nao);
 for (const v of colecao('videos')) {

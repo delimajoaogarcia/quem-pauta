@@ -6,6 +6,8 @@ relacionados:
   - "Administração direta e indireta"
   - "Princípios da administração pública"
   - "Servidor público"
+  - "Agente público"
+  - "Fundação pública"
   - "Autarquia"
   - "Empresa estatal"
   - "Licitação"
@@ -24,7 +26,7 @@ rascunho: false
 **Qual é a diferença entre administração direta e indireta?** A direta é formada pelos órgãos do próprio ente, sem personalidade jurídica separada. A indireta reúne entidades com personalidade jurídica própria, criadas ou autorizadas por lei (art. 37, XIX, da Constituição). No governo federal, a divisão está no art. 4º do Decreto-Lei 200/1967:
 
 - **Direta:** Presidência da República e ministérios.
-- **Indireta:** [autarquias](/glossario/autarquia/), como o INSS e o Ibama; fundações públicas; e [empresas estatais](/glossario/empresa-estatal/), que são as empresas públicas, como a Caixa, e as sociedades de economia mista, como a Petrobras.
+- **Indireta:** [autarquias](/glossario/autarquia/), como o INSS e o Ibama; [fundações públicas](/glossario/fundacao-publica/), como a Fiocruz; e [empresas estatais](/glossario/empresa-estatal/), que são as empresas públicas, como a Caixa, e as sociedades de economia mista, como a Petrobras.
 
 As entidades da indireta federal ficam vinculadas ao ministério da sua área, que supervisiona a atuação delas. Veja [administração direta e indireta](/glossario/administracao-direta-e-indireta/).
 
