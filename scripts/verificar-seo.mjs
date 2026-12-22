@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
 import {readFileSync,readdirSync,existsSync} from 'node:fs';
+import {execFileSync} from 'node:child_process';
 const ler = p => readFileSync('dist/'+p,'utf8');
 const site = 'https://quempauta.com.br';
 const mapa = readdirSync('dist').filter(p=>/^sitemap-\d+\.xml$/.test(p)).map(ler).join('\n');
@@ -47,6 +48,31 @@ for (const pasta of variaveis) for (const e of readdirSync('dist' + pasta, {with
     const i = regras.findIndex(([origem]) => origem === pasta + e.name);
     assert(i >= 0 && i < regras.findIndex(([origem]) => origem === pasta + ':pagina'), `${pasta}${e.name} precisa de regra própria antes de ${pasta}:pagina`);
   }
+// Avulsos: os campos de busca mudam só <title> e meta description; vazios, valem a manchete e o resumo.
+const entidades = {amp:'&',lt:'<',gt:'>',quot:'"',apos:"'"};
+const texto = s => s?.replace(/&#(x?)([\da-f]+);/gi,(_,x,n)=>String.fromCodePoint(parseInt(n,x?16:10))).replace(/&(amp|lt|gt|quot|apos);/g,(_,n)=>entidades[n]);
+let comBusca = 0;
+const avulsos = JSON.parse(execFileSync('python3',['-c',`
+from pathlib import Path
+import json, yaml
+d = {p.stem: yaml.safe_load(p.read_text(encoding="utf-8").split("---", 2)[1]) for p in Path("src/content/analises").glob("*.md")}
+print(json.dumps(d, default=str, ensure_ascii=False))
+`],{encoding:'utf8',maxBuffer:32*1024*1024}));
+for (const [id,d] of Object.entries(avulsos)) {
+  if (d.rascunho) continue;
+  const pagina = `avulsos/${id}/index.html`;
+  const html = ler(pagina);
+  const meta = (tipo,nome) => texto(html.match(new RegExp(`<meta ${tipo}="${nome}" content="([^"]*)"`))?.[1]);
+  const artigo = Array.from(html.matchAll(/<script[^>]*type="application\/ld\+json"[^>]*>(.*?)<\/script>/gs),m=>JSON.parse(m[1])).find(x=>x['@type']==='NewsArticle');
+  assert.equal(texto(html.match(/<title>([^<]*)<\/title>/)[1]),`${d.tituloSeo?.trim() || d.titulo} · Quem pauta`,pagina+' title');
+  assert.equal(meta('name','description'),d.descricaoSeo?.trim() || d.resumo,pagina+' description');
+  assert.equal(meta('property','og:title'),d.titulo,pagina+' og:title');
+  assert.equal(meta('property','og:description'),d.resumo,pagina+' og:description');
+  assert.equal(artigo.headline,d.titulo,pagina+' headline');
+  assert.equal(artigo.description,d.resumo,pagina+' description dos dados estruturados');
+  if (d.tituloSeo || d.descricaoSeo) comBusca++;
+}
+console.log('Avulsos com título ou descrição de busca:',comBusca);
 assert.match(ler('glossario/ministerio/index.html'),/DefinedTerm/);
 assert.match(ler('glossario/index.html'),/DefinedTermSet/);
 assert.match(ler('autor/joao-pedro-carvalho-garcia-de-lima/index.html'),/ProfilePage/);
