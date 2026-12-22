@@ -5,7 +5,7 @@ resumo: >-
   O Senado aprovou em 21 de dezembro o projeto que leva atividades artísticas e
   culturais ao currículo das escolas públicas. A União apoiará os estados e
   municípios que aderirem, na forma de um regulamento.
-imagem: "/imagens/textos/qp-2212-cultura-escolas.webp"
+imagem: /imagens/textos/qp-2212-cultura-escolas.webp
 credito_imagem: "Ilustração: Quem pauta/IA"
 descricao_imagem: "Gravura: Violão apoiado em uma carteira escolar."
 editoria: Explica
@@ -53,7 +53,7 @@ fontes:
       públicas (22 de abril de 2026)
     url: https://www.camara.leg.br/noticias/1265099-camara-aprova-politica-nacional-de-cultura-para-escolas-publicas
 principal: false
-rascunho: true
+rascunho: false
 ---
 O Senado aprovou na segunda-feira, 21 de dezembro de 2026, o projeto que cria a Política Nacional Mais Cultura nas Escolas. O texto integra atividades artísticas e culturais ao currículo das escolas públicas de educação básica, conforme a disponibilidade de orçamento, e vai à [sanção](https://quempauta.com.br/glossario/sancao/). A [União](https://quempauta.com.br/glossario/uniao/) apoiará estados e municípios que aderirem. A forma desse apoio será definida em regulamento.
 
