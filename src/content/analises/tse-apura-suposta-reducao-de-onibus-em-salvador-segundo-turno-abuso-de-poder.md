@@ -8,9 +8,12 @@ resumo: >-
   da frota de ônibus de Salvador no segundo turno. O TSE ainda não examinou se
   houve irregularidade. Segundo o Bahia Notícias, a prefeitura negou motivação
   eleitoral e atribuiu as interrupções à retirada de adesivos de campanha.
+imagem: /imagens/textos/qp-2212-onibus-salvador.webp
+credito_imagem: "Ilustração: Quem pauta/IA"
+descricao_imagem: "Gravura: Ônibus em um ponto de Salvador, com o Elevador Lacerda ao fundo."
 editoria: Análise
 poder: Judiciário
-data: '2026-12-22T08:10'
+data: 2026-12-22T08:10
 fontes:
   - nome: >-
       TSE, Corregedor-geral recebe ação sobre suposta redução de ônibus em
@@ -56,10 +59,8 @@ fontes:
       Bahia Notícias, TSE admite ação contra Bruno Reis e Flávio Bolsonaro por
       frota de ônibus em Salvador (20/12/2026)
     url: https://www.bahianoticias.com.br/noticia/324930-tse-admite-acao-contra-bruno-reis-e-flavio-bolsonaro-por-frota-de-onibus-em-salvador
-rascunho: true
-imagem: "/imagens/textos/qp-2212-onibus-salvador.webp"
-credito_imagem: "Ilustração: Quem pauta/IA"
-descricao_imagem: "Gravura: Ônibus em um ponto de Salvador, com o Elevador Lacerda ao fundo."
+principal: false
+rascunho: false
 ---
 O Tribunal Superior Eleitoral (TSE) vai apurar se houve [abuso de poder político](https://quempauta.com.br/glossario/abuso-de-poder-politico/) na suposta redução da frota de ônibus de Salvador em 25 de outubro de 2026, dia do segundo turno. O corregedor-geral da Justiça Eleitoral, ministro Ricardo Villas Bôas Cueva, recebeu a ação e mandou preservar imagens e registros do transporte.
 
