@@ -11,6 +11,7 @@ relacionados:
   - "Improbidade administrativa"
   - "Condutas vedadas a agentes públicos"
   - "Mesário"
+  - "Concurso público"
 fontes:
   - nome: "Constituição Federal de 1988"
     url: "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
@@ -31,7 +32,7 @@ rascunho: false
 **Quais são os tipos de agente público?** A classificação vem da doutrina e varia de autor para autor. Uma divisão comum é esta:
 
 - **Agentes políticos:** quem ocupa os postos de direção do Estado, como presidente, governadores, prefeitos, ministros e parlamentares. Há divergência sobre incluir juízes e membros do Ministério Público.
-- **Servidores estatutários:** ocupam cargo público e seguem um estatuto. É o sentido estrito de [servidor público](/glossario/servidor-publico/).
+- **Servidores estatutários:** ocupam cargo público, em regra por [concurso público](/glossario/concurso-publico/), e seguem um estatuto. É o sentido estrito de [servidor público](/glossario/servidor-publico/).
 - **[Empregados públicos](/glossario/empregado-publico/):** são contratados pela CLT.
 - **Temporários:** são contratados por tempo determinado, para atender a necessidade temporária de excepcional interesse público, nos casos previstos em lei (art. 37, IX, da Constituição).
 - **Militares:** seguem regime próprio.

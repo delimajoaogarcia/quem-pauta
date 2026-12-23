@@ -5,6 +5,7 @@ definicao: "Modo como se organiza a chefia do Estado, especialmente quanto ao ac
 relacionados:
   - "República"
   - "Monarquia"
+  - "Sistema de governo"
 fontes:
   - nome: "Constituição Federal de 1988"
     url: "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"

@@ -11,6 +11,7 @@ relacionados:
   - "Autarquia"
   - "Empresa estatal"
   - "Licitação"
+  - "Concurso público"
 fontes:
   - nome: "Constituição Federal de 1988"
     url: "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
@@ -32,7 +33,7 @@ As entidades da indireta federal ficam vinculadas ao ministério da sua área, q
 
 **Quais princípios ela deve seguir?** Os princípios são legalidade, impessoalidade, moralidade, publicidade e eficiência, listados no art. 37 da Constituição. Eles valem para a administração direta e a indireta de todos os Poderes e entes. Veja [princípios da administração pública](/glossario/principios-da-administracao-publica/).
 
-**Como ela contrata pessoas e compra?** A regra é o concurso público para cargos e empregos (art. 37, II) e a [licitação](/glossario/licitacao/) para obras, serviços, compras e vendas de bens (art. 37, XXI). Há exceções, como os cargos em comissão, a contratação temporária e os casos de contratação direta previstos em lei.
+**Como ela contrata pessoas e compra?** A regra é o [concurso público](/glossario/concurso-publico/) para cargos e empregos (art. 37, II) e a [licitação](/glossario/licitacao/) para obras, serviços, compras e vendas de bens (art. 37, XXI). Há exceções, como os cargos em comissão, a contratação temporária e os casos de contratação direta previstos em lei.
 
 **Governo e administração pública são a mesma coisa?** No uso comum, governo é quem dirige e define prioridades durante um mandato. A administração é a estrutura permanente que executa essas decisões e continua quando o governo muda.
 

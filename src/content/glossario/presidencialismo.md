@@ -6,6 +6,7 @@ relacionados:
   - "Parlamentarismo"
   - "Chefe de Estado e chefe de governo"
   - "Impeachment"
+  - "Sistema de governo"
 fontes:
   - nome: "Constituição Federal de 1988"
     url: "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
