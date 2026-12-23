@@ -2,12 +2,13 @@
 titulo: Quais dívidas do MEI serão perdoadas automaticamente a partir de janeiro?
 destaque: dívidas do MEI
 resumo: >-
-  Só a contribuição previdenciária mensal vencida até 13 de outubro, com juros,
-  multas e encargos; ICMS e ISS ficam de fora. A baixa começa em 1º de janeiro,
-  e quem continua MEI precisa pagar em dia as guias de janeiro a junho.
-imagem: ""
-credito_imagem: ""
-descricao_imagem: ""
+  A baixa começa em 1º de janeiro de 2027 e alcança a contribuição previdenciária
+  vencida até 13 de outubro de 2026, com juros, multas e encargos. ICMS e ISS
+  ficam de fora. Há condições para manter o benefício e uma regra própria
+  para quem discute o débito na Justiça.
+imagem: /imagens/textos/qp-2312-01-mei.webp
+credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
+descricao_imagem: "Máquina de costura azul-petróleo com carretel de linha e volante lateral."
 editoria: Explica
 poder: Executivo
 data: 2026-12-23T10:00
@@ -63,7 +64,7 @@ Quem executa o perdão são dois órgãos do Ministério da Fazenda. A Receita F
 
 Entra a contribuição previdenciária mensal do MEI, aquela que financia aposentadoria e auxílios do Instituto Nacional do Seguro Social (INSS), com vencimento até 13 de outubro de 2026. O perdão é integral: cobre o valor principal, os juros, as multas e os encargos legais. Vale para dívidas inscritas ou não em dívida ativa, mesmo que estejam parceladas, negociadas, suspensas, garantidas ou em cobrança na Justiça.
 
-Ficam de fora o ICMS, imposto estadual, e o ISS, imposto municipal. O MEI paga os três na mesma guia mensal, o Documento de Arrecadação do Simples Nacional (DAS), mas a lei só trata de créditos da União. Segundo a PGFN, estados e municípios continuam cobrando a parte deles.
+Ficam de fora o ICMS, imposto estadual, e o ISS, imposto municipal. Conforme a atividade do MEI, um ou ambos podem constar da mesma guia da contribuição previdenciária, o Documento de Arrecadação do Simples Nacional (DAS). A remissão alcança apenas a parcela federal. Segundo a PGFN, estados e municípios continuam cobrando a parte deles.
 
 Quem deixou de ser MEI também é alcançado, desde que a dívida tenha surgido enquanto estava regularmente enquadrado. A lei ressalva os casos em que uma mudança cadastral retroage e mostra que a empresa não era MEI na época.
 
@@ -71,19 +72,19 @@ Quem deixou de ser MEI também é alcançado, desde que a dívida tenha surgido 
 
 A lei usa a palavra **remissão**. No Código Tributário Nacional, remissão é uma das formas de extinguir o crédito tributário: a dívida deixa de existir. **Anistia** é outra coisa: alcança só as infrações cometidas antes da lei, ou seja, as penalidades, e o tributo continua devido. No caso do MEI, a lei perdoa o tributo e, junto com ele, juros, multas e encargos.
 
-A Constituição só admite remissão e anistia de contribuições previdenciárias na forma de lei complementar. É por isso que o perdão veio nesse tipo de lei, e o texto diz que ele vale exclusivamente nas condições e nos limites ali fixados.
+O art. 195, § 11, da Constituição exige que a remissão dessas contribuições observe a forma definida em lei complementar. Neste caso, a própria LC 238/2026 fixa as condições e os limites do benefício.
 
 ## As condições para manter o perdão
 
-- **Pagar em dia.** Quem continua MEI precisa manter em dia as contribuições que vencem nos seis meses seguintes ao início dos efeitos da lei. Segundo a PGFN, são as guias de janeiro a junho de 2027, com vencimento entre 20 de fevereiro e 20 de julho. O descumprimento cancela a remissão, e a dívida antiga volta a ser cobrada. A obrigação não vale para quem já deu baixa ou mudou de categoria.
-- **Desistir de ações.** Quem discute a dívida na Justiça precisa comprovar a desistência da ação e a renúncia ao que pediu nela. Nesse caso, a baixa não é automática. A lei afasta a condenação em honorários só por causa dessa extinção.
-- **Sem devolução.** O que já foi pago não é restituído nem compensado.
+- **Pagar em dia.** A PGFN orienta quem continua como MEI a pagar em dia as guias referentes a janeiro a junho de 2027, com vencimentos de fevereiro a julho. Há uma diferença entre essa orientação e a redação da lei. O art. 5º, § 4º, menciona os vencimentos nos seis meses seguintes à entrada em vigor. Pelo art. 10, a lei entrou em vigor em 21 de outubro de 2026, mas as regras da remissão só produzem efeitos em 1º de janeiro de 2027. O descumprimento cancela a remissão, e a dívida antiga volta a ser cobrada. A obrigação não vale para quem já deu baixa ou mudou de categoria.
+- **Desistir de ações.** Para as ações em curso na entrada em vigor da lei, o art. 6º exige requerimento que comprove o protocolo em juízo da desistência e da renúncia às pretensões relativas aos créditos perdoados. A exigência não alcança os demais pedidos. Nesse caso, a baixa não é automática. A lei afasta a condenação em honorários só por causa dessa extinção.
+- **Sem devolução.** A lei não dá direito à restituição, compensação ou ressarcimento de valores pagos ou definitivamente convertidos em renda da União antes de sua entrada em vigor.
 
-A lei também dispensou a remissão das regras da Lei de Responsabilidade Fiscal sobre [renúncia de receita](https://quempauta.com.br/glossario/renuncia-de-receita/), tema de [outro texto do Quem pauta sobre a estimativa de impacto fiscal](https://quempauta.com.br/avulsos/sumula-do-stf-exige-estimativa-de-impacto-despesa-obrigatoria-renuncia-de-receita/).
+O art. 7º dispensa a aplicação dos arts. 14 e 14-A da Lei de Responsabilidade Fiscal à remissão. A dispensa não afasta a exigência constitucional de estimar o impacto da [renúncia de receita](https://quempauta.com.br/glossario/renuncia-de-receita/), tema de [outro texto do Quem pauta sobre a estimativa de impacto fiscal](https://quempauta.com.br/avulsos/sumula-do-stf-exige-estimativa-de-impacto-despesa-obrigatoria-renuncia-de-receita/).
 
 ## Quando a baixa aparece e quantos são alcançados
 
-O processamento começa em 1º de janeiro de 2027, na Receita e na PGFN. A Procuradoria orienta conferir o extrato no portal Regularize a partir de 10 de janeiro, por causa do feriado de Ano Novo e da posse presidencial, em 5 de janeiro. As dívidas não inscritas aparecem no Portal de Serviços da Receita. Até a baixa, a cobrança segue normalmente.
+O processamento começa em 1º de janeiro de 2027, na Receita e na PGFN. A Procuradoria orienta conferir o extrato no portal Regularize a partir de 10 de janeiro, por causa do feriado de Ano Novo e da posse presidencial, em 5 de janeiro. As dívidas não inscritas aparecem no Portal de Serviços da Receita. A PGFN distingue a extinção dos créditos abrangidos, prevista para 1º de janeiro, do processamento da baixa nos sistemas, que começa nessa data.
 
 A PGFN informou que não há taxa nem necessidade de contratar advogado ou contador, e alertou para golpes em seu nome.
 

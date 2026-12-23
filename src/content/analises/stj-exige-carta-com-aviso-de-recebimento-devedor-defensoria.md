@@ -8,9 +8,9 @@ resumo: >-
   deve receber carta com aviso de recebimento para pagar dívida fixada em
   sentença. A comunicação feita só ao defensor não inicia o
   prazo de pagamento voluntário, segundo o tribunal.
-imagem: ""
-credito_imagem: ""
-descricao_imagem: ""
+imagem: /imagens/textos/qp-2312-07-stj-intimacao.webp
+credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
+descricao_imagem: "Envelope fechado ao lado de um carimbo."
 editoria: Análise
 poder: Judiciário
 data: 2026-12-23T10:01
@@ -40,7 +40,7 @@ A Terceira Turma do [Superior Tribunal de Justiça](https://quempauta.com.br/glo
 
 ## O que diz a regra
 
-O Código de Processo Civil (CPC) lista, no artigo 513, as formas de intimar o devedor para cumprir a sentença. Quem tem advogado constituído é intimado pelo Diário da Justiça, na pessoa do advogado. Quem é representado pela Defensoria Pública, ou não tem procurador no processo, é intimado por carta com aviso de recebimento. A exceção é o devedor citado por edital que não se defendeu na primeira fase: ele é intimado também por edital.
+O Código de Processo Civil (CPC) lista, no artigo 513, as formas de intimar o devedor para cumprir a sentença. Em regra, o advogado constituído recebe a intimação pelo Diário da Justiça. Para o devedor assistido pela Defensoria, a regra é a carta com AR. Ela também vale para quem não tem procurador nos autos, ressalvadas as hipóteses de intimação eletrônica e por edital previstas nos incisos III e IV do § 2º.
 
 O TJGO havia aplicado outra regra do mesmo código, a do artigo 186. Por ela, o juiz manda intimar pessoalmente a parte assistida, a pedido da Defensoria, quando o ato depende de providência que só a própria parte pode tomar. Segundo o STJ, a relatora entendeu que essa regra geral não se sobrepõe à regra específica do artigo 513. "Não parece possível substituir a modalidade expressamente estabelecida pela lei por outra que o julgador considere equivalente", afirmou Nancy Andrighi, de acordo com o tribunal.
 
@@ -48,7 +48,7 @@ O TJGO havia aplicado outra regra do mesmo código, a do artigo 186. Por ela, o 
 
 O ponto central da decisão é a diferença entre as duas coisas. O defensor público acompanha o processo e toma conhecimento dos atos. Pagar a dívida, porém, é decisão do próprio devedor. Segundo o STJ, a relatora afirmou que essa manifestação de vontade não pode ser feita pelo defensor no lugar do assistido.
 
-A consequência prática está no prazo. Pelo artigo 523 do CPC, o executado é intimado para pagar o débito em 15 dias. Se não paga nesse prazo, a dívida é acrescida de multa de 10% e de honorários de advogado de 10%, e o juiz expede mandado de penhora e avaliação de bens. Esses efeitos pressupõem que o devedor tenha sido chamado a pagar pela forma que a lei prevê.
+A consequência prática está no prazo. Pelo artigo 523 do CPC, o executado é intimado para pagar o débito em 15 dias úteis. Se não houver pagamento integral no prazo, incidem multa de 10% e honorários de 10% sobre o saldo em aberto. Segue-se a expedição do mandado de penhora e avaliação. Esses efeitos pressupõem que o devedor tenha sido chamado a pagar pela forma que a lei prevê.
 
 A turma também dispensou a prova de prejuízo. Para a relatora, segundo o STJ, o prejuízo está no próprio descumprimento da norma: sem a comunicação na forma da lei, o executado perde a oportunidade de pagar voluntariamente.
 
@@ -56,6 +56,6 @@ A turma também dispensou a prova de prejuízo. Para a relatora, segundo o STJ, 
 
 A decisão é de uma turma, num recurso específico, e resolve o caso julgado. Não foi tomada no rito dos recursos repetitivos, que fixa tese de aplicação obrigatória pelos demais tribunais. Serve como precedente da Terceira Turma para situações semelhantes.
 
-O entendimento trata do devedor representado pela Defensoria Pública na intimação que abre o cumprimento de sentença. Não muda a regra para quem tem advogado particular, que continua a ser intimado pelo Diário da Justiça.
+O entendimento trata do devedor representado pela Defensoria Pública na intimação que abre o cumprimento de sentença. Há ainda uma regra que vale mesmo para quem tem advogado particular. Se o credor pedir o cumprimento mais de um ano depois do trânsito em julgado, o art. 513, § 4º, prevê intimação do próprio devedor por carta com AR.
 
 O CPC também traz uma proteção para o credor. A intimação por carta é considerada feita quando o devedor mudou de endereço sem avisar o juízo: presume-se válida a correspondência enviada ao endereço que consta do processo.

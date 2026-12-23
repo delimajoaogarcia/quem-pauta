@@ -8,9 +8,9 @@ resumo: >-
   Eleitoral, sem ordem judicial, para conferir o limite de doações a campanhas.
   A tese mantém o sigilo e exige procedimento formal, fatos e pessoas
   identificados e só as informações indispensáveis.
-imagem: ""
-credito_imagem: ""
-descricao_imagem: ""
+imagem: /imagens/textos/qp-2312-06-stf-doacoes.webp
+credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
+descricao_imagem: "Urna eletrônica com um cadeado fechado diante da tela."
 editoria: Análise
 poder: Judiciário
 data: 2026-12-23T10:00
@@ -34,7 +34,7 @@ fontes:
 principal: true
 rascunho: true
 ---
-O [Supremo Tribunal Federal](https://quempauta.com.br/glossario/supremo-tribunal-federal/) (STF) decidiu, por maioria, que a Receita Federal pode enviar dados fiscais ao [Ministério Público Eleitoral](https://quempauta.com.br/glossario/ministerio-publico-eleitoral/) sem ordem judicial prévia, para verificar se uma doação a campanha passou do limite legal. O resultado saiu em 17 de dezembro de 2026, depois de sessão virtual encerrada no dia 15. A decisão vale como [tese](https://quempauta.com.br/glossario/tese/) de [repercussão geral](https://quempauta.com.br/glossario/repercussao-geral/) (Tema 1.121, no Recurso Extraordinário 1.296.829): orienta os processos sobre a mesma questão no país.
+O [Supremo Tribunal Federal](https://quempauta.com.br/glossario/supremo-tribunal-federal/) (STF) decidiu, por maioria, que a Receita Federal pode enviar dados fiscais ao [Ministério Público Eleitoral](https://quempauta.com.br/glossario/ministerio-publico-eleitoral/) sem ordem judicial prévia, para verificar se uma doação a campanha passou do limite legal. O andamento registra o julgamento do mérito em 17 de dezembro de 2026 e a juntada da certidão em 22 de dezembro. A decisão vale como [tese](https://quempauta.com.br/glossario/tese/) de [repercussão geral](https://quempauta.com.br/glossario/repercussao-geral/) (Tema 1.121, no Recurso Extraordinário 1.296.829): orienta os processos sobre a mesma questão no país.
 
 A tese não libera o acesso geral a declarações de renda. Ela trata de uma finalidade, a conferência do limite de doação, e condiciona o envio a uma lista de exigências.
 
@@ -54,7 +54,7 @@ A tese não libera o acesso geral a declarações de renda. Ela trata de uma fin
 
 ## O que a Receita pode enviar e para quê
 
-A Lei das Eleições limita as [doações](https://quempauta.com.br/glossario/doacoes-eleitorais/) de pessoas físicas a 10% dos rendimentos brutos do doador no ano anterior à eleição. Quem doa acima disso fica sujeito a multa de até 100% do valor em excesso.
+Como regra, a Lei das Eleições limita as [doações](https://quempauta.com.br/glossario/doacoes-eleitorais/) de pessoas físicas a 10% dos rendimentos brutos do doador no ano anterior à eleição. Quem doa acima disso fica sujeito a multa de até 100% do valor em excesso.
 
 A mesma lei descreve o caminho da conferência. O TSE reúne as doações registradas nas prestações de contas e as envia à Receita até 30 de maio do ano seguinte. A Receita cruza os valores com os rendimentos de cada doador e, se encontrar indício de excesso, comunica o fato ao Ministério Público Eleitoral até 30 de julho. O Ministério Público pode pedir à Justiça Eleitoral a aplicação da multa até o fim daquele ano. Para as doações de 2026, essas etapas caem em 2027.
 
@@ -76,4 +76,4 @@ O sigilo fiscal, portanto, continua. A Constituição protege a intimidade e a v
 
 O acórdão, com os fundamentos da maioria, ainda não foi publicado. Depois da publicação, as partes podem apresentar recursos ao próprio STF, como os embargos de declaração, usados para pedir esclarecimentos.
 
-O Supremo já havia validado, no Tema 990 da repercussão geral, o envio de dados bancários e fiscais da Receita ao Ministério Público para investigações criminais, também sem autorização judicial prévia. O Tema 1.121 leva a discussão ao campo eleitoral, com condições próprias.
+O [Tema 990](https://portal.stf.jus.br/jurisprudenciarepercussao/verAndamentoProcesso.asp?classeProcesso=RE&incidente=5213056&numeroProcesso=1055941&numeroTema=990) tratou de outra finalidade. Para fins penais, o STF admitiu que os órgãos de persecução penal recebam, sem autorização judicial prévia, relatórios da Unidade de Inteligência Financeira e a íntegra do procedimento da Receita que define o lançamento do tributo, sob sigilo. No Tema 1.121, a finalidade é verificar o limite das doações eleitorais.

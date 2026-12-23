@@ -8,9 +8,9 @@ resumo: >-
   tribunais de 2027 a 2032. A norma vale a partir de 1º de janeiro e dá 180 dias
   para os órgãos adaptarem seu planejamento; boa parte do texto são diretrizes
   sem data marcada.
-imagem: ""
-credito_imagem: ""
-descricao_imagem: ""
+imagem: /imagens/textos/qp-2312-08-cnj.webp
+credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
+descricao_imagem: "Estátua da Justiça com balança, ao lado de um servidor de rede e de um cabo."
 editoria: Análise
 poder: Judiciário
 data: 2026-12-23T10:02
@@ -67,7 +67,7 @@ A estratégia se aplica aos órgãos sob controle administrativo e financeiro do
 
 Para advogados e para quem tem processo na Justiça, as mudanças previstas estão na parte sem data. A minuta trata o portal Jus.br como canal central de relacionamento digital da Justiça e manda os tribunais preverem, em seus planos de tecnologia, a convergência gradual dos serviços. Diz que a estratégia "buscará a erradicação da multiplicidade de credenciais de acesso" exigidas do cidadão e do advogado, com a conta GOV.BR como padrão preferencial. Prevê ainda o cruzamento automático de dados para que partes e advogados não precisem apresentar informações que o Estado já guarda.
 
-Nenhum desses pontos tem prazo na minuta. O mesmo vale para os guias e manuais que o CNJ deverá expedir para detalhar a resolução. São facultativos um plano plurianual de tecnologia, um painel nacional de governança digital e uma gratificação para servidores da área, que cada órgão pode criar dentro de suas competências legais e orçamentárias.
+Nenhum desses pontos tem prazo na minuta. O mesmo vale para os guias e manuais que o CNJ deverá expedir para detalhar a resolução. A minuta também prevê um plano plurianual de tecnologia e um painel nacional de governança digital, ambos facultativos. A menção a uma gratificação para servidores da área não cria o benefício. Uma alteração na remuneração depende de lei específica, conforme o art. 37, X, da Constituição.
 
 ## Inteligência artificial
 

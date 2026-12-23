@@ -6,9 +6,9 @@ resumo: >-
   em seu território. O Itamaraty informou em 22 de dezembro que o concederá a
   Daniel Perez, e os Estados Unidos, que restaurarão o visto da embaixadora
   Maria Luiza Viotti.
-imagem: ""
-credito_imagem: ""
-descricao_imagem: ""
+imagem: /imagens/textos/qp-2312-02-agrement.webp
+credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
+descricao_imagem: "Bandeiras de mesa do Brasil e dos Estados Unidos com as hastes cruzadas."
 editoria: Explica
 poder: Executivo
 data: 2026-12-23T10:00
@@ -50,7 +50,7 @@ A palavra é francesa e quer dizer consentimento. A regra está no artigo 4 da C
 
 O agrément é, portanto, um aval prévio à pessoa. Não é a nomeação, que continua sendo ato do país que envia, nem a posse no cargo.
 
-No sentido inverso, o Brasil tem uma etapa a mais para os próprios embaixadores: o nome escolhido pelo presidente precisa ser aprovado pelo Senado, depois de [sabatina](https://quempauta.com.br/glossario/sabatina/), como ocorreu com os [seis indicados analisados em 15 de dezembro](https://quempauta.com.br/avulsos/senado-sabatina-seis-embaixadores-indicados-por-lula-venezuela/). Para embaixadores estrangeiros, o Senado não participa.
+Para chefiar uma missão diplomática permanente do Brasil, o nome escolhido pelo presidente precisa ser aprovado pelo Senado Federal, depois de [sabatina](https://quempauta.com.br/glossario/sabatina/), como ocorreu com os [seis indicados analisados em 15 de dezembro](https://quempauta.com.br/avulsos/senado-sabatina-seis-embaixadores-indicados-por-lula-venezuela/). O Senado brasileiro não participa da escolha de embaixadores estrangeiros.
 
 ## Do anúncio à entrega das credenciais
 
@@ -58,14 +58,14 @@ São quatro momentos distintos.
 
 - **O anúncio.** A nota do Itamaraty diz que o governo "decidiu conceder" o agrément. Ela não informa se a resposta formal já foi entregue ao governo estadunidense nem quando será.
 - **A formalização.** A Convenção não fixa forma nem prazo para a resposta. Depois dela, o país que envia conclui a nomeação. O comunicado do Departamento de Estado ainda chama Perez de embaixador "designado".
-- **O visto.** É a autorização de entrada, regida pela lei de cada país. No Brasil, a Lei de Migração prevê o visto diplomático para autoridades estrangeiras em missão oficial, e a concessão é feita pela rede de embaixadas e consulados brasileiros no exterior. O comunicado estadunidense inclui a emissão desse visto no que foi combinado; a nota brasileira não o menciona.
+- **O visto.** No Brasil, o visto dá ao titular a expectativa de ingresso no território nacional, segundo o art. 6º da Lei de Migração. A lei prevê o visto diplomático para autoridades estrangeiras em missão oficial, e a concessão é feita pela rede de embaixadas e consulados brasileiros no exterior. O comunicado estadunidense inclui a emissão desse visto no que foi combinado; a nota brasileira não o menciona.
 - **As credenciais.** O embaixador só assume as funções quando entrega as credenciais, o documento em que o chefe de Estado do país de origem o apresenta, ou quando comunica a chegada e entrega cópia delas ao ministério das Relações Exteriores, conforme a prática do país que recebe. É o artigo 13 da Convenção. Enquanto o posto de chefe da missão está vago, um encarregado de negócios responde provisoriamente pela embaixada.
 
 O aval também não é definitivo. A qualquer momento, e sem justificar, o país que recebe pode declarar um diplomata *persona non grata*, o que obriga o outro país a retirá-lo ou a encerrar as funções dele.
 
 ## O visto da embaixadora brasileira
 
-O caso de Maria Luiza Viotti é de outra natureza. Ela já chefia a embaixada em Washington, e o que os Estados Unidos revogaram, em agosto, segundo a Agência Brasil, foi o visto diplomático dela. Em 5 de agosto, Lula classificou a medida como impensável, ainda segundo a agência. Agrément e visto são atos diferentes: o primeiro aceita a pessoa como chefe da missão; o segundo autoriza a entrada e a permanência no país. As notas dos dois governos falam apenas em visto e não registram declaração de *persona non grata*.
+O caso de Maria Luiza Viotti é de outra natureza. Ela já chefia a embaixada em Washington, e o que os Estados Unidos revogaram, em agosto, segundo a Agência Brasil, foi o visto diplomático dela. Em 5 de agosto, Lula classificou a medida como impensável, ainda segundo a agência. Agrément e visto são atos diferentes: o primeiro aceita a pessoa como chefe da missão; o segundo diz respeito às condições de entrada no país. As notas dos dois governos falam apenas em visto e não registram declaração de *persona non grata*.
 
 Nenhum dos dois comunicados informa a data em que o visto de Viotti será restaurado.
 

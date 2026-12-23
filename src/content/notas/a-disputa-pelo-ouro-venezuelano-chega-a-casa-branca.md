@@ -75,7 +75,7 @@ São três coisas diferentes, que a disputa costuma misturar.
 
 A Gold Reserve afirma que supostos direitos sobre o projeto passaram do grupo turco Yildirim à venezuelana Eurozuela e, dela, à IRH. Em agosto, segundo a petição, a IRH propôs ficar com 60%, deixando 20% à Eurozuela e 20% à Gold Reserve.
 
-É aí que surge o valor de **US$ 1,2 bilhão**. Conforme a petição, foi aproximadamente quanto a IRH pediu para que a Gold Reserve ficasse com esses 20%, além de dados técnicos da mina. A autora usa a mesma cifra como piso da indenização, a ser calculada no julgamento. O número não é, portanto, uma avaliação do ouro no subsolo.
+É aí que surge o valor de **US$ 1,2 bilhão**. Conforme a petição, foi aproximadamente quanto a IRH pediu para que a Gold Reserve ficasse com esses 20%, além de dados técnicos da mina. O valor citado na negociação não é uma avaliação do ouro no subsolo.
 
 ## Até onde vai Washington
 

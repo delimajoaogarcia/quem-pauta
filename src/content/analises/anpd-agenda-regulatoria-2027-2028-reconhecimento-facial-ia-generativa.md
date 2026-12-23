@@ -76,16 +76,18 @@ A agenda é um plano de trabalho e não cria obrigações. Cada tema tem metas p
 O recorte abaixo traz os dois temas do título, em que as contribuições enviadas à ANPD divergem.
 
 - **Associação Nacional dos Bureaus de Crédito:** defende que a prevenção à fraude, prevista na LGPD, basta para usar biometria facial na concessão de crédito, sem consentimento. O **Instituto de Defesa de Consumidores (Idec)** sustenta que ela só se justifica se for necessária e proporcional, e nunca como único meio de acesso. A área de fiscalização da ANPD apontou que essa hipótese tem sido invocada sem demonstração de risco concreto de fraude.
-- **Meta**, dona do Facebook e do Instagram: pede que a agência reconheça o legítimo interesse, hipótese da LGPD que dispensa o consentimento, como base para treinar IA generativa, a que produz textos e imagens. O **Center for AI and Digital Policy**, que se inscreveu como sociedade civil, recomenda proibir o uso de dados pessoais para treinar sistemas de IA.
+- **Meta**, dona do Facebook e do Instagram: pede que a agência reconheça o legítimo interesse, hipótese da LGPD que pode dispensar o consentimento para dados pessoais não sensíveis, como base para treinar IA generativa, a que produz textos e imagens. O **Center for AI and Digital Policy**, que se inscreveu como sociedade civil, recomenda proibir o uso de dados pessoais para treinar sistemas de IA.
 - **Confederação Nacional das Seguradoras (CNseg):** propôs que a ANPD só tratasse de IA generativa depois da lei sobre o tema. O projeto (PL 2338/2023) aguarda votação no [Plenário](https://quempauta.com.br/glossario/plenario/) da Câmara. A agenda manteve o assunto, com estudo de impacto no segundo semestre de 2027.
 
-## O que vai a voto, e quando
+## Quando as propostas devem chegar ao Conselho Diretor
+
+Os semestres indicam a meta de envio das minutas. A agenda não fixa a data da votação nem garante a aprovação das propostas.
 
 - **1º semestre de 2027:** regulamentos de fiscalização e de cálculo das sanções, processo de elaboração de normas da agência, compartilhamento de dados pelo poder público e anonimização (técnicas para que o dado não identifique a pessoa).
 - **2º semestre de 2027:** direitos dos titulares dos dados, relatório de impacto à proteção de dados e consentimento.
 - **1º semestre de 2028:** reconhecimento facial, transparência das plataformas e design seguro para crianças e adolescentes, que inclui a interação com *chatbots*.
 - **2º semestre de 2028:** IA generativa, dados de saúde, proteção ao crédito e anúncios pagos.
-- **Sem votação prevista:** canal de denúncia de conteúdo ilícito e revisão de decisões automatizadas vão até a consulta à sociedade. Outros quatro temas só têm estudo de impacto marcado, para o segundo semestre de 2028: supervisão parental, conteúdo íntimo gerado por IA, habilitação de entidades de defesa da criança e acesso de pesquisadores e jornalistas a dados das plataformas.
+- **Sem envio previsto ao Conselho no biênio:** canal de denúncia de conteúdo ilícito e revisão de decisões automatizadas vão até a consulta à sociedade. Outros quatro temas só têm estudo de impacto marcado, para o segundo semestre de 2028: supervisão parental, conteúdo íntimo gerado por IA, habilitação de entidades de defesa da criança e acesso de pesquisadores e jornalistas a dados das plataformas.
 
 A falta de norma da agência não suspende o que já está em vigor. O [decreto](https://quempauta.com.br/glossario/decreto/) que proíbe gerar conteúdo íntimo de terceiros com IA vale desde julho, mas deixa para o regulamento o detalhe das salvaguardas que os provedores devem adotar. O ECA Digital, em vigor desde março, já exige ferramentas de supervisão parental.
 
