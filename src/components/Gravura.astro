@@ -8,7 +8,7 @@
 import { existsSync } from 'node:fs';
 interface Props {
   src: string; uso: 'mini' | 'lista' | 'destaque' | 'artigo'; miniNoCelular?: boolean;
-  alt?: string; width?: number | string; height?: number | string; loading?: 'lazy' | 'eager';
+  alt?: string; width?: number | string; height?: number | string; loading?: 'lazy' | 'eager'; fetchpriority?: 'high';
 }
 const { src, uso, miniNoCelular = false, alt = '', ...resto } = Astro.props;
 const gravura = /^\/imagens\/textos\/qp-[a-z0-9-]+\.(jpg|png|webp)$/.test(src);

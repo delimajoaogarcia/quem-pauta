@@ -1,4 +1,5 @@
 ---
+import ImagemObiter from '../components/ImagemObiter.astro';
 import Gravura from '../components/Gravura.astro';
 import Base from '../layouts/Base.astro';
 import Titulo from '../components/Titulo.astro';
@@ -61,8 +62,8 @@ const [novo, ...outros] = videos;
       <section class="qp-secao">
         <header><div><h2>Distribuição de avulsos</h2><p class="qp-secao-desc">{DESCRICOES['/avulsos']}</p><p class="qp-secao-expl">{EXPLICACOES['/avulsos']}</p></div><a href="/avulsos/">Todos os textos</a></header>
         <div class="qp-grade qp-grade-home qp-avulsos-home">
-          {colunas.map(({ destaque }) => (
-            <div class="qp-destaque"><CartaoAnalise item={destaque} destaqueCapa /></div>
+          {colunas.map(({ destaque }, indice) => (
+            <div class="qp-destaque"><CartaoAnalise item={destaque} destaqueCapa primeira={indice === 0} /></div>
           ))}
           {colunas.map(({ destaque, manchetes }, indice) => manchetes.length > 0 && (
             <div class="qp-poder-home" style={`--coluna: ${indice + 1}`} role="group" aria-label={destaque.data.poder}>
@@ -90,7 +91,7 @@ const [novo, ...outros] = videos;
       <aside class="qp-obiter" aria-label="Obiter dictum">
         {obiter[0].data.imagem && (
           <a class="qp-obiter-figura" href={`/obiter-dictum/${obiter[0].id}/`} tabindex="-1" aria-hidden="true">
-            <img src={obiter[0].data.imagem} alt="" width="1600" height="900" loading="lazy" />
+            <ImagemObiter src={obiter[0].data.imagem} loading="lazy" />
           </a>
         )}
         <div class="qp-ensaio">

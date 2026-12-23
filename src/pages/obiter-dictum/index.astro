@@ -1,4 +1,5 @@
 ---
+import ImagemObiter from '../../components/ImagemObiter.astro';
 import Base from '../../layouts/Base.astro';
 import { getCollection } from 'astro:content';
 import { dataBR } from '../../lib';
@@ -15,7 +16,7 @@ const itens = (await getCollection('obiter', (e) => !e.data.rascunho)).sort((a, 
         <li class:list={['qp-obiter-item', { 'qp-obiter-item-com-imagem': item.data.imagem }]}>
           {item.data.imagem && (
             <a class="qp-obiter-miniatura" href={`/obiter-dictum/${item.id}/`} tabindex="-1" aria-hidden="true">
-              <img src={item.data.imagem} alt="" width="1600" height="900" loading="lazy" />
+              <ImagemObiter src={item.data.imagem} loading="lazy" />
             </a>
           )}
           <div>

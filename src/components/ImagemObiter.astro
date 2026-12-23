@@ -1,0 +1,15 @@
+---
+// Ilustração do Obiter dictum, escolhida por João: a imagem é sempre a mesma.
+// Em telas de até 600 px, o navegador baixa uma cópia menor, gerada por scripts/obiter-celular.mjs.
+import { existsSync } from 'node:fs';
+import { versaoCelular } from '../../scripts/obiter-celular.mjs';
+interface Props {
+  src: string; alt?: string; class?: string; loading?: 'lazy' | 'eager'; fetchpriority?: 'high';
+}
+const { src, alt = '', ...resto } = Astro.props;
+const celular = versaoCelular(src);
+---
+<picture class="qp-gravura">
+  {celular && existsSync('public' + celular) && <source media="(max-width: 600px)" type="image/webp" srcset={celular} />}
+  <img src={src} alt={alt} width="1600" height="900" {...resto} />
+</picture>
