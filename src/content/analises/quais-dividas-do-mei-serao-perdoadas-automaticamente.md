@@ -2,9 +2,8 @@
 titulo: Quais dívidas do MEI serão perdoadas automaticamente a partir de janeiro?
 destaque: dívidas do MEI
 resumo: >-
-  A baixa começa em 1º de janeiro de 2027 e alcança a contribuição
-  previdenciária vencida até 13 de outubro de 2026, com juros, multas e
-  encargos. ICMS e ISS ficam de fora. Há condições para manter o benefício e uma
+  A baixa começa em 1º de janeiro e alcança a contribuição previdenciária
+  vencida até 13 de outubro, com juros, multas e encargos. ICMS e ISS ficam de fora. Há condições para manter o benefício e uma
   regra própria para quem discute o débito na Justiça.
 imagem: /imagens/textos/qp-2312-01-mei.webp
 credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
@@ -12,6 +11,11 @@ descricao_imagem: Máquina de costura azul-petróleo com carretel de linha e vol
 editoria: Explica
 poder: Executivo
 data: 2026-12-23T10:00
+atualizado: 2026-12-23T10:45
+nota: >-
+  Atualizado em 23 de dezembro de 2026, às 10h45: saiu a frase que afirmava,
+  sem fonte indicada, que a dispensa da Lei de Responsabilidade Fiscal não
+  afasta a exigência constitucional de estimar o impacto da renúncia.
 fontes:
   - nome: >-
       Lei Complementar nº 238, de 21 de outubro de 2026 (limites do MEI e
@@ -82,7 +86,7 @@ O art. 195, § 11, da Constituição exige que a remissão dessas contribuiçõe
 - **Desistir de ações.** Para as ações em curso na entrada em vigor da lei, o art. 6º exige requerimento que comprove o protocolo em juízo da desistência e da renúncia às pretensões relativas aos créditos perdoados. A exigência não alcança os demais pedidos. Nesse caso, a baixa não é automática. A lei afasta a condenação em honorários só por causa dessa extinção.
 - **Sem devolução.** A lei não dá direito à restituição, compensação ou ressarcimento de valores pagos ou definitivamente convertidos em renda da União antes de sua entrada em vigor.
 
-O art. 7º dispensa a aplicação dos arts. 14 e 14-A da Lei de Responsabilidade Fiscal à remissão. A dispensa não afasta a exigência constitucional de estimar o impacto da [renúncia de receita](https://quempauta.com.br/glossario/renuncia-de-receita/), tema de [outro texto do Quem pauta sobre a estimativa de impacto fiscal](https://quempauta.com.br/avulsos/sumula-do-stf-exige-estimativa-de-impacto-despesa-obrigatoria-renuncia-de-receita/).
+O art. 7º dispensa a remissão da aplicação dos arts. 14 e 14-A da Lei de Responsabilidade Fiscal, que tratam de [renúncia de receita](https://quempauta.com.br/glossario/renuncia-de-receita/). A estimativa de impacto dessas renúncias é tema de [outro texto do Quem pauta sobre a estimativa de impacto fiscal](https://quempauta.com.br/avulsos/sumula-do-stf-exige-estimativa-de-impacto-despesa-obrigatoria-renuncia-de-receita/).
 
 ## Quando a baixa aparece e quantos são alcançados
 
@@ -93,3 +97,5 @@ A PGFN informou que não há taxa nem necessidade de contratar advogado ou conta
 As estimativas oficiais de beneficiários variam. A Agência Câmara falou em quase 3 milhões de MEIs, em 14 de outubro; a PGFN, em cerca de 3,6 milhões, em 4 de novembro, e em 4 milhões, em 22 de dezembro. As dívidas de MEIs na PGFN somam R$ 12,57 bilhões, e quase 86% desse valor, cerca de R$ 11 bilhões, é classificado pelo órgão como de recuperação difícil ou impossível.
 
 Um ponto segue em aberto: o efeito do perdão na contagem de tempo de contribuição para a aposentadoria. Segundo a PGFN, ela e a Receita informarão ao INSS os períodos perdoados, e cabe ao INSS definir as consequências nos benefícios.
+
+*Atualização de 23 de dezembro de 2026, às 10h45: a versão anterior afirmava que a dispensa da Lei de Responsabilidade Fiscal não afasta a exigência constitucional de estimar o impacto da renúncia de receita. A frase foi retirada por não ter fonte indicada no texto.*
