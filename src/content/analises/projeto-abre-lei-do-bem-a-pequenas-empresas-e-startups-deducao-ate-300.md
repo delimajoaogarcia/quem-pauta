@@ -47,11 +47,9 @@ O texto foi apresentado em 9 de junho de 2026 e está na primeira das cinco comi
 - **Mesa da Câmara.** Distribuiu o texto, em 17 de agosto de 2026, a cinco comissões: Integração Nacional e Desenvolvimento Regional; Indústria, Comércio e Serviços; Ciência, Tecnologia e Inovação; Finanças e Tributação; e Constituição e Justiça e de Cidadania.
 - **Quem decide:** as próprias comissões, em [caráter conclusivo](https://quempauta.com.br/glossario/apreciacao-conclusiva/). Nesse rito, o projeto não precisa passar pelo Plenário, a menos que haja recurso. A Comissão de Finanças e Tributação examina também se a proposta cabe no orçamento. Aprovado na Câmara, o texto segue para o Senado.
 
-O projeto está desde 19 de agosto na Comissão de Integração Nacional e Desenvolvimento Regional.
-
 ## Quem usa a lei hoje e quem passaria a usar
 
-Os principais incentivos da Lei do Bem funcionam como abatimento na apuração do lucro real, regime em que a empresa paga Imposto de Renda e Contribuição Social sobre o Lucro Líquido (CSLL) sobre o lucro que de fato apurou, depois de descontar as despesas. A lei também exige que a empresa comprove estar em dia com o fisco.
+Os principais incentivos da Lei do Bem funcionam como abatimento na apuração do lucro real, regime em que a empresa paga Imposto de Renda e Contribuição Social sobre o Lucro Líquido (CSLL) sobre o lucro que de fato apurou, depois de descontar as despesas.
 
 O projeto acrescenta um artigo com a lista de quem poderia usar os incentivos:
 
@@ -62,7 +60,7 @@ O projeto acrescenta um artigo com a lista de quem poderia usar os incentivos:
 - cooperativas agroindustriais, industriais e tecnológicas;
 - consórcios de empresas voltados à inovação e à pesquisa aplicada.
 
-Nos regimes calculados sobre a receita, uma despesa a mais não muda, por si, o imposto a pagar. O projeto não explica como a dedução funcionaria no lucro presumido. Para o Simples, diz que as empresas "poderão converter os incentivos" em crédito financeiro, "na forma do regulamento". Também manda o Executivo criar um regime simplificado de comprovação das atividades de pesquisa para empresas com receita bruta anual inferior a R$ 50 milhões e dá 90 dias para a [regulamentação](https://quempauta.com.br/glossario/regulamentacao/) da lei.
+Nos regimes calculados sobre a receita, uma despesa a mais não muda, por si, o imposto a pagar. O projeto não explica como a dedução funcionaria no lucro presumido. Para o Simples, diz que as empresas "poderão converter os incentivos" em crédito financeiro, "na forma do regulamento". Dá 90 dias para a [regulamentação](https://quempauta.com.br/glossario/regulamentacao/) da lei.
 
 ## Dedução não é desconto no imposto
 
@@ -78,7 +76,7 @@ Deduzir 300% de um gasto não significa receber de volta três vezes o que se ga
 
 O texto não diz se esses percentuais já incluem a dedução normal da despesa, nem se o limite do lucro do período continua valendo. O novo dispositivo recebe o número 19-A, que a lei já usa para a regra dos projetos com instituições científicas, e o projeto não informa se essa regra seria substituída.
 
-Há ainda três previsões gerais: "incentivos adicionais", não especificados, para as regiões Norte, Nordeste e Centro-Oeste; a proibição de reduzir os incentivos por ato abaixo da lei; e a criação de um Programa Nacional de Interiorização da Inovação Tecnológica, para estimular polos regionais, incubadoras e parques tecnológicos.
+O projeto prevê ainda "incentivos adicionais", não especificados, para as regiões Norte, Nordeste e Centro-Oeste e proíbe reduzir os incentivos por ato abaixo da lei.
 
 ## O que o projeto não traz: o custo
 

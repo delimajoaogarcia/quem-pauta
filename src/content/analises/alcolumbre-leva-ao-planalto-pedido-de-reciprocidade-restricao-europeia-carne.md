@@ -56,7 +56,7 @@ O Senado não votou o assunto. O ofício é um pedido de parlamentares, levado a
 
 - **Tereza Cristina (PP-MS)**, senadora, com outros 11 senadores. Assinam o Ofício 366/2026, que solicita à Presidência da República duas coisas: acionar os mecanismos de reequilíbrio do acordo provisório de comércio entre o [Mercosul](https://quempauta.com.br/glossario/mercosul/) e a União Europeia e avaliar a aplicação da Lei de Reciprocidade Econômica (Lei 15.122, de 2025).
 - **Davi Alcolumbre (União-AP)**, presidente do Senado. Encaminhou o ofício à Casa Civil e declarou concordar com ele. Disse ter levado o tema à ministra "a fim de que seja proposta a adoção de contramedidas".
-- **Quem decide:** o Poder Executivo. Pelo decreto que regulamenta a lei, só podem propor contramedidas os ministros que integram o Comitê Interministerial de Negociação e Contramedidas Econômicas e Comerciais e os membros do Comitê-Executivo de Gestão da Câmara de Comércio Exterior (Camex). O comitê interministerial reúne os ministros do Desenvolvimento, Indústria, Comércio e Serviços, que o preside, da Casa Civil, da Fazenda e das Relações Exteriores. Senadores não estão nessa lista. O ofício chega a uma integrante do comitê, mas não abre o processo por si.
+- **Quem decide:** o Poder Executivo. Pelo decreto que regulamenta a lei, só podem propor contramedidas os ministros que integram o Comitê Interministerial de Negociação e Contramedidas Econômicas e Comerciais e os membros do Comitê-Executivo de Gestão da Câmara de Comércio Exterior (Camex). Integram o comitê interministerial os ministros do Desenvolvimento, Indústria, Comércio e Serviços, que o preside, da Casa Civil, da Fazenda e das Relações Exteriores. Senadores não estão nessa lista.
 
 ## A quem interessa
 
@@ -69,13 +69,13 @@ Em 12 de maio de 2026, a União Europeia retirou o Brasil da lista de países au
 
 O Brasil aceitou uma auditoria europeia nas cadeias de aves e de mel, feita de 24 de agosto a 4 de setembro. Segundo o Ministério da Agricultura, a missão concluiu que os controles brasileiros atendem às exigências do bloco. Em novembro, o comitê europeu que decide o tema, o Comitê Permanente de Plantas, Animais, Alimentos e Rações, adiou a votação sobre a volta do Brasil à lista para aves e mel. Em 9 de dezembro, o governo brasileiro informou que o resultado da votação manteve a exclusão. As notas oficiais não indicam data para o fim da restrição.
 
-O governo sustenta que os produtos atingidos tinham cotas e reduções de tarifa no acordo entre o Mercosul e a União Europeia e que a exclusão compromete o equilíbrio das concessões negociadas. A Rádio Senado informou, com base nas estatísticas oficiais de comércio exterior do agronegócio, que a exportação de carne bovina ao bloco somou cerca de US$ 1,05 bilhão em 2025.
+O governo sustenta que os produtos atingidos tinham cotas e reduções de tarifa no acordo entre o Mercosul e a União Europeia e que a exclusão compromete o equilíbrio das concessões negociadas.
 
 ## O que a lei permite e quais são as etapas
 
 A Lei de Reciprocidade Econômica autoriza o Executivo a reagir a medidas unilaterais de país ou bloco que prejudiquem a competitividade brasileira. Uma das hipóteses é a de práticas que violem acordos comerciais ou anulem benefícios que o Brasil tem neles. Se a restrição europeia se enquadra nessa hipótese, quem diz é o Comitê-Executivo de Gestão da Camex.
 
-As contramedidas podem ser a cobrança de um direito comercial sobre importações de bens ou serviços, a suspensão de concessões previstas em acordos e, em caráter excepcional, a suspensão de obrigações de propriedade intelectual. A lei pede que sejam, na medida do possível, proporcionais ao prejuízo causado.
+As contramedidas podem ser a cobrança de um direito comercial sobre importações de bens ou serviços, a suspensão de concessões previstas em acordos e, em caráter excepcional, a suspensão de obrigações de propriedade intelectual.
 
 O caminho ordinário, pelo [decreto](https://quempauta.com.br/glossario/decreto/), tem estas etapas:
 
