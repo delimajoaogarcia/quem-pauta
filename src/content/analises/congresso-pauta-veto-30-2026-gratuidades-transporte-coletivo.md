@@ -100,6 +100,6 @@ A página do veto lista os 20 dispositivos um a um. Para derrubar um deles é pr
 
 ## Atualização: as regras de custeio não voltaram
 
-Em 17 de dezembro de 2026, o Congresso rejeitou sete dos 20 dispositivos, manteve 11 e retirou dois da pauta. Dos cinco sobre gratuidades, só o prazo de cinco anos (art. 42) voltou, por 433 a 33 na Câmara e 68 a 1 no Senado. O Senado manteve o veto aos trechos do artigo 23. Os do artigo 27 saíram da pauta e continuam vetados.
+Em 17 de dezembro de 2026, o Congresso rejeitou sete dos 20 dispositivos, manteve 11 e retirou dois da pauta. Dos cinco sobre gratuidades, só o prazo de cinco anos (art. 42) voltou, por 433 a 33 na Câmara e 68 a 1 no Senado. O Senado manteve o veto aos trechos do artigo 23. Os do artigo 27 saíram da pauta e continuam vetados. Veja também [como ficaram os outros vetos da sessão](https://quempauta.com.br/avulsos/congresso-derruba-vetos-reajustes-judiciario-mpu-senado-tcu/#os-outros-vetos-da-sess%C3%A3o), no avulso sobre os reajustes de servidores.
 
 *Texto de véspera, atualizado em 18 de dezembro de 2026 com o resultado.*

@@ -46,6 +46,8 @@ No mercado de trabalho, o desemprego continua em níveis historicamente baixos. 
 
 No cenário de referência do Copom, a inflação medida pelo IPCA deve fechar **2026 em 5,5%** e **2027 em 5,1%**. Para os 12 meses encerrados em junho de 2028, a projeção é de **3,6%**.
 
+**Desdobramento, 22 de dezembro de 2026:** o Banco Central publicou em 17 de dezembro o relatório trimestral, que mantém essas projeções e corta a do PIB de 2027. [Veja o que mudou nas projeções desde setembro](https://quempauta.com.br/avulsos/banco-central-relatorio-de-politica-monetaria-dezembro-2026/).
+
 ## Até onde vai a autonomia do Banco Central
 
 A lei dá prioridade à estabilidade dos preços. Também encarrega o banco de suavizar as oscilações da atividade econômica, fomentar o pleno emprego e zelar pela estabilidade e pela eficiência do sistema financeiro, preservado o objetivo principal.

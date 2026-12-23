@@ -64,3 +64,5 @@ Sobre a expressão "com vistas a desencorajar a esterilização precoce", sete m
 As fontes lidas não dizem se os votos dados antes do destaque serão mantidos ou refeitos no plenário presencial. Os ministros que já votaram podem mudar de posição até a proclamação do resultado, como o próprio relator fez.
 
 A pauta do dia tem outros casos. Segundo o STF, a última semana inclui a conclusão dos recursos do Tema 533, sobre o Marco Civil da Internet, e uma ação sobre agrotóxicos no Ceará. A sessão seguinte, em 18 de dezembro, é a de encerramento do ano, com julgamento de processos remanescentes. Se a ADI 5911 não for chamada, fica para 2027.
+
+**Desdobramento, 22 de dezembro de 2026:** o julgamento foi remarcado e ocorreu em 17 de dezembro. O STF o suspendeu com cinco votos para afastar os critérios de idade e número de filhos e quatro para mantê-los, à espera do voto de Cármen Lúcia. [Veja como ficou o placar da ADI 5911](https://quempauta.com.br/avulsos/fachin-pauta-adi-5911-stf-5-a-4-laqueadura-falta-carmen-lucia/).

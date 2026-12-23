@@ -103,6 +103,6 @@ O veto é total e tem um só dispositivo: ou cai inteiro, ou fica inteiro. Para 
 
 ## Atualização: o veto caiu
 
-O Congresso rejeitou o Veto 1/2026 na sessão de 17 de dezembro de 2026. Na Câmara, 437 deputados votaram pela derrubada e 29 pela manutenção. No Senado, foram 69 a 2. O projeto segue para promulgação.
+O Congresso rejeitou o Veto 1/2026 na sessão de 17 de dezembro de 2026. Na Câmara, 437 deputados votaram pela derrubada e 29 pela manutenção. No Senado, foram 69 a 2. O projeto segue para promulgação. Veja também [como ficaram os outros vetos da sessão](https://quempauta.com.br/avulsos/congresso-derruba-vetos-reajustes-judiciario-mpu-senado-tcu/#os-outros-vetos-da-sess%C3%A3o), no avulso sobre os reajustes de servidores.
 
 *Texto de véspera, publicado antes da sessão e atualizado em 18 de dezembro de 2026 com o resultado.*

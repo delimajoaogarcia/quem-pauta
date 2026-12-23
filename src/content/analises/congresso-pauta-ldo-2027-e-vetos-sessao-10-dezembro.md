@@ -89,3 +89,5 @@ Entre os 28, quatro são citados aqui por critérios objetivos: dois têm entida
 - **Veto 24/2026**: o único veto total da lista. Recai sobre o projeto que destinava 5% da arrecadação com multas de trânsito ao Fundo Nacional de Segurança Pública.
 
 No Plenário, o texto da CMO ainda pode ser alterado antes de ir à sanção, e cada veto pode ser mantido ou derrubado, no todo ou em parte. Se um veto cair, o trecho barrado volta à lei. A pauta inclui ainda quatro créditos ao Orçamento de 2026, autorizações de gasto adicional que somam cerca de R$ 22 milhões, e dois projetos de resolução sobre comissões mistas permanentes do Congresso.
+
+**Desdobramento, 22 de dezembro de 2026:** a LDO voltou à pauta em 17 de dezembro e foi aprovada na mesma sessão que o Orçamento. [Veja como a LDO de 2027 foi a voto com cinco meses de atraso](https://quempauta.com.br/avulsos/congresso-pauta-ldo-2027-cinco-meses-atrasada-mesma-sessao-da-loa/).

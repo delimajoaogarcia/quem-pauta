@@ -104,3 +104,5 @@ Masri lembrou que o bloco é sobretudo de direita, com figuras como Avigdor Lieb
 ---
 
 *Atualização em 10 de dezembro de 2026, à noite: o texto passou a informar o resultado do voto de confiança (58 a 50) e a posse de Eisenkot como primeiro-ministro, segundo a AP, e o voto dos partidos árabes, segundo o JNS.*
+
+**Desdobramento, 22 de dezembro de 2026:** em 19 de dezembro, Netanyahu pediu protestos até a queda do governo. [Veja o que ele precisa conseguir no Parlamento para derrubar Eisenkot](https://quempauta.com.br/notas-verbais/o-que-netanyahu-precisa-conseguir-no-parlamento-para-derrubar-o-governo-eisenkot/).
