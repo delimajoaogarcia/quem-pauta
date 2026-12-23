@@ -1,7 +1,7 @@
 ---
 titulo: >-
-  Projeto abre a Lei do Bem a pequenas empresas e startups e eleva dedução a
-  até 300%
+  Projeto abre a Lei do Bem a pequenas empresas e startups e eleva dedução a até
+  300%
 destaque: Lei do Bem
 resumo: >-
   Um projeto na Câmara estende a pequenas empresas, startups e cooperativas os
@@ -9,14 +9,14 @@ resumo: >-
   300% reduz a base de cálculo do imposto, não o imposto devido.
 imagem: /imagens/textos/qp-2312-05-lei-do-bem.webp
 credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
-descricao_imagem: "Microscópio binocular com lentes voltadas para uma lâmina."
+descricao_imagem: Microscópio binocular com lentes voltadas para uma lâmina.
 editoria: Explica
 poder: Legislativo
-data: '2026-12-23T10:10'
+data: 2026-12-23T10:10
 fontes:
   - nome: >-
-      Câmara dos Deputados, PL 2.967/2026, texto e justificação do deputado
-      José Medeiros (PDF)
+      Câmara dos Deputados, PL 2.967/2026, texto e justificação do deputado José
+      Medeiros (PDF)
     url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3143597
   - nome: Câmara dos Deputados, tramitação do PL 2.967/2026
     url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2630727
@@ -25,17 +25,17 @@ fontes:
       arts. 17 a 26
     url: https://www2.camara.leg.br/legin/fed/lei/2005/lei-11196-21-novembro-2005-539221-normaatualizada-pl.html
   - nome: >-
-      Lei Complementar nº 123, de 14 de dezembro de 2006 (Simples Nacional,
-      art. 18)
+      Lei Complementar nº 123, de 14 de dezembro de 2006 (Simples Nacional, art.
+      18)
     url: https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp123.htm
   - nome: Lei nº 9.249, de 26 de dezembro de 1995 (art. 15)
     url: https://www.planalto.gov.br/ccivil_03/leis/l9249.htm
   - nome: >-
-      Agência Câmara, Projeto amplia incentivos fiscais para pesquisa e
-      inovação em empresas (22/12/2026)
+      Agência Câmara, Projeto amplia incentivos fiscais para pesquisa e inovação
+      em empresas (22/12/2026)
     url: https://www.camara.leg.br/noticias/1311412-projeto-amplia-incentivos-fiscais-para-pesquisa-e-inovacao-em-empresas
 principal: false
-rascunho: true
+rascunho: false
 ---
 Um projeto em análise na Câmara dos Deputados muda a Lei do Bem, a lei de 2005 que dá incentivos fiscais a empresas que gastam com pesquisa e inovação. O PL 2.967/2026 faz duas coisas: amplia a lista de quem pode usar os incentivos e eleva o percentual de dedução dos gastos, que chegaria a 300% em algumas áreas.
 
