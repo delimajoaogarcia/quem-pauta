@@ -10,7 +10,7 @@ resumo: >-
   sem data marcada.
 imagem: /imagens/textos/qp-2312-08-cnj.webp
 credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
-descricao_imagem: "Estátua da Justiça com balança, ao lado de um servidor de rede e de um cabo."
+descricao_imagem: Estátua da Justiça com balança, ao lado de um servidor de rede e de um cabo.
 editoria: Análise
 poder: Judiciário
 data: 2026-12-23T10:02
@@ -32,7 +32,7 @@ fontes:
   - nome: Planalto, Lei 13.709/2018, Lei Geral de Proteção de Dados
     url: https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm
 principal: false
-rascunho: true
+rascunho: false
 ---
 O [Conselho Nacional de Justiça](https://quempauta.com.br/glossario/conselho-nacional-de-justica/) (CNJ) aprovou a Estratégia Nacional de Governança Digital e Inovação Tecnológica do Poder Judiciário (ENGI-JUD) para o ciclo de 2027 a 2032. A resolução foi aprovada por unanimidade na sessão virtual encerrada em 18 de dezembro de 2026 e entra em vigor em 1º de janeiro de 2027. Ela substitui a estratégia anterior, de 2021, cuja vigência termina em 31 de dezembro.
 
