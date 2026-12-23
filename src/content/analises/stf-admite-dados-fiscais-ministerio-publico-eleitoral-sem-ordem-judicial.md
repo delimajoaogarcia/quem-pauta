@@ -4,9 +4,9 @@ titulo: >-
   judicial
 destaque: STF admite
 resumo: >-
-  O STF decidiu que a Receita Federal pode enviar dados fiscais ao Ministério
-  Público Eleitoral, sem ordem judicial, para conferir o limite de doações a
-  campanhas. A tese mantém o sigilo e exige procedimento formal, fatos e pessoas
+  O STF decidiu que a Receita pode enviar dados fiscais ao Ministério Público
+  Eleitoral, sem ordem judicial, para conferir o limite de doações a campanhas.
+  A tese mantém o sigilo e exige procedimento formal, fatos e pessoas
   identificados e só as informações indispensáveis.
 imagem: ""
 credito_imagem: ""
