@@ -9,6 +9,7 @@ relacionados:
   - "Supremo Tribunal Federal"
   - "Procurador-geral da República"
   - "Agência reguladora"
+  - "Agrément"
 fontes:
   - nome: "Constituição Federal, arts. 47, 52, III e IV, 84, XIV, 101 e 128, § 1º"
     url: "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
@@ -16,7 +17,7 @@ fontes:
     url: "https://www25.senado.leg.br/web/atividade/regimento-interno"
   - nome: "Agência Senado, rejeição de indicação para a OEA (19 de maio de 2015)"
     url: "https://www12.senado.leg.br/noticias/materias/2015/05/19/senado-rejeita-indicacao-de-guilherme-patriota-para-a-oea"
-atualizado: 2026-12-22
+atualizado: 2026-12-23
 rascunho: false
 ---
 
@@ -31,7 +32,7 @@ rascunho: false
 
 A comissão varia com o cargo. A [Comissão de Constituição e Justiça](/glossario/comissao-de-constituicao-e-justica/) ouve, por exemplo, os indicados ao STF e à Procuradoria-Geral da República.
 
-**Quem passa por sabatina?** Passam por ela, entre outros, os indicados a ministro do STF e dos tribunais superiores, a procurador-geral da República e às diretorias do Banco Central e das [agências reguladoras](/glossario/agencia-reguladora/). Chefes de missão diplomática de caráter permanente, como os embaixadores, também precisam de aprovação, mas a Constituição manda ouvi-los em sessão secreta (art. 52, IV).
+**Quem passa por sabatina?** Passam por ela, entre outros, os indicados a ministro do STF e dos tribunais superiores, a procurador-geral da República e às diretorias do Banco Central e das [agências reguladoras](/glossario/agencia-reguladora/). Chefes de missão diplomática de caráter permanente, como os embaixadores, também precisam de aprovação, mas a Constituição manda ouvi-los em sessão secreta (art. 52, IV). O nome ainda depende do [agrément](/glossario/agrement/), o consentimento do país de destino.
 
 **Quantos votos são necessários?** Para o STF e a Procuradoria-Geral da República, é preciso [maioria absoluta](/glossario/maioria-absoluta/), ou seja, 41 dos 81 senadores (arts. 101 e 128, § 1º). Quando não há exigência especial, basta a maioria dos presentes, com pelo menos 41 na sessão (art. 47).
 

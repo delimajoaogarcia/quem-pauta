@@ -51,6 +51,8 @@ const variantes: Record<string, string[]> = {
   'requisicao-de-pequeno-valor': ['requisição judicial de pequeno valor', 'requisições judiciais de pequeno valor'],
   'estabilidade-do-servidor-publico': ['estabilidade do servidor', 'estabilidade dos servidores', 'estabilidade no serviço público'],
   'prescricao-da-improbidade-administrativa': ['prescrição da improbidade', 'prescrição da ação de improbidade', 'prescrição das ações de improbidade'],
+  // A grafia francesa fica no texto; a forma sem acento só serve para reconhecer a palavra.
+  'agrement': ['agrement'],
 };
 
 // O filtro da lista também reconhece formas alternativas como Bacen.

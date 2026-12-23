@@ -10,6 +10,7 @@ relacionados:
   - "Trânsito em julgado"
   - "Ato das Disposições Constitucionais Transitórias"
   - "Orçamento público"
+  - "Cumprimento de sentença"
 fontes:
   - nome: "Constituição Federal, art. 100, §§ 2º, 3º, 4º e 8º, e ADCT, art. 87"
     url: "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"

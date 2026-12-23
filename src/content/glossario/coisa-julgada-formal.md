@@ -9,6 +9,7 @@ relacionados:
   - "Trânsito em julgado"
   - "Ato jurídico perfeito"
   - "Direito adquirido"
+  - "Ação rescisória"
 fontes:
   - nome: "Lei 13.105/2015 (Código de Processo Civil), arts. 321, 485, 486, 502 e 507"
     url: "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm"
