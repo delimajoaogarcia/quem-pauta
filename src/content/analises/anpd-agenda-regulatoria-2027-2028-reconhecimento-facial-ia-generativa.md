@@ -58,6 +58,7 @@ fontes:
     url: https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/D12976.htm
   - nome: Lei 13.848/2019 (Lei das Agências Reguladoras, art. 21)
     url: https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/l13848.htm
+principal: true
 rascunho: true
 ---
 A Agência Nacional de Proteção de Dados (ANPD) publicou no [Diário Oficial da União](https://quempauta.com.br/glossario/diario-oficial-da-uniao/) de 22 de dezembro de 2026 a agenda com os 21 temas que pretende regular em 2027 e 2028. Segundo a diretora Lorena Giuberti Coutinho, relatora do processo, é a primeira que reúne três frentes: a [Lei Geral de Proteção de Dados Pessoais (LGPD)](https://quempauta.com.br/glossario/lei-geral-de-protecao-de-dados/), o ECA Digital, que protege crianças e adolescentes na internet, e o [Marco Civil da Internet](https://quempauta.com.br/glossario/marco-civil-da-internet/).
