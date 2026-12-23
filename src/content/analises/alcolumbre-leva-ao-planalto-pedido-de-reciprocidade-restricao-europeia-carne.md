@@ -9,13 +9,12 @@ resumo: >-
   decisão sobre contramedidas cabe ao Executivo, que não anunciou nenhuma.
 imagem: /imagens/textos/qp-2312-03-carne-ue.webp
 credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
-descricao_imagem: "Contêiner frigorífico com a silhueta de um boi na lateral."
+descricao_imagem: Contêiner frigorífico com a silhueta de um boi na lateral.
 editoria: Análise
 poder: Legislativo
-data: '2026-12-23T10:00'
+data: 2026-12-23T10:00
 fontes:
-  - nome: >-
-      Lei nº 15.122, de 11 de abril de 2025 (Lei de Reciprocidade Econômica)
+  - nome: Lei nº 15.122, de 11 de abril de 2025 (Lei de Reciprocidade Econômica)
     url: https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15122.htm
   - nome: >-
       Decreto nº 12.551, de 14 de julho de 2025, que regulamenta a Lei nº
@@ -46,7 +45,7 @@ fontes:
       (3/9/2026)
     url: https://www12.senado.leg.br/radio/1/noticia/2026/09/03/entra-em-vigor-veto-da-uniao-europeia-a-carne-brasileira
 principal: true
-rascunho: true
+rascunho: false
 ---
 O [presidente do Senado](https://quempauta.com.br/glossario/presidente-do-senado/), Davi Alcolumbre (União-AP), informou em Plenário, em 21 de dezembro de 2026, que encaminhou à ministra-chefe da [Casa Civil](https://quempauta.com.br/glossario/casa-civil/), Miriam Belchior, um ofício da senadora Tereza Cristina (PP-MS) e de outros 11 senadores. O documento trata das restrições da [União Europeia](https://quempauta.com.br/glossario/uniao-europeia/) à entrada de carnes e de mel do Brasil e pede que o governo avalie medidas de reciprocidade comercial.
 
