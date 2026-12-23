@@ -17,7 +17,7 @@ atualizado: 2026-12-23
 rascunho: false
 ---
 
-**O que muda entre o julgamento e a publicação?** Entre o julgamento e a publicação, o resultado já é conhecido, mas o texto oficial da decisão ainda não existe e, em regra, o prazo para recorrer ainda não começou. O acórdão é o julgamento colegiado de um tribunal posto por escrito, datado e assinado (arts. 204 e 205 do Código de Processo Civil).
+**O que muda entre o julgamento e a publicação?** Entre o julgamento e a publicação, o resultado já é conhecido, mas o inteiro teor da decisão pode ainda estar em elaboração ou aguardar publicação. Em regra, o prazo para recorrer ainda não começou. O acórdão é o julgamento colegiado de um tribunal posto por escrito, datado e assinado (arts. 204 e 205 do Código de Processo Civil).
 
 **Quais são as etapas?** O caminho do julgamento ao prazo de recurso tem cinco momentos:
 

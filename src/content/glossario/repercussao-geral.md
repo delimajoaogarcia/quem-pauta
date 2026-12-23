@@ -13,7 +13,8 @@ fontes:
     url: "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm"
   - nome: "Regimento Interno do Supremo Tribunal Federal"
     url: "https://portal.stf.jus.br/arquivo/livraria/RegimentoInternoSTF.pdf"
+atualizado: 2026-12-23
 rascunho: false
 ---
 
-O STF só pode recusar um recurso por falta de repercussão geral com o voto de dois terços dos ministros (art. 102, § 3º, da Constituição). Reconhecida a repercussão geral, a decisão do caso vale para todos os processos iguais, que ficam parados à espera dela.
+O STF só pode recusar um recurso por falta de repercussão geral com o voto de dois terços dos ministros (art. 102, § 3º, da Constituição). Reconhecida a repercussão geral, a tese fixada no julgamento orienta todos os processos sobre a mesma questão. Eles só ficam parados à espera dela se o relator determinar a suspensão nacional (art. 1.035, § 5º, do Código de Processo Civil).

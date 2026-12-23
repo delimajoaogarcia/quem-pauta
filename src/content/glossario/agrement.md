@@ -14,7 +14,7 @@ fontes:
     url: "https://www.planalto.gov.br/ccivil_03/decreto/antigos/d56435.htm"
   - nome: "Constituição Federal, arts. 52, IV, e 84, VII"
     url: "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
-  - nome: "Lei 13.445/2017 (Lei de Migração), arts. 6º, 12 e 16"
+  - nome: "Lei 13.445/2017 (Lei de Migração), arts. 6º, 12, 15 e 16"
     url: "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13445.htm"
   - nome: "Ministério das Relações Exteriores, Nota à Imprensa nº 396 (22 de dezembro de 2026)"
     url: "https://www.gov.br/mre/pt-br/canais_atendimento/imprensa/notas-a-imprensa/telefonema-com-o-secretario-de-estado-marco-rubio"
@@ -28,10 +28,10 @@ No Brasil, a resposta cabe ao Poder Executivo. A Constituição atribui ao [pres
 
 **O país precisa explicar a recusa?** O país que recebe não é obrigado a dar ao outro as razões da recusa (art. 4, parágrafo 2). O artigo também não fixa forma nem prazo para a resposta.
 
-**O embaixador já pode assumir?** O agrément, sozinho, não coloca o embaixador no posto. Ele é um aval prévio ao nome, e depois dele ainda vêm três atos diferentes:
+**O embaixador já pode assumir?** O agrément, sozinho, não coloca o embaixador no posto. Ele é um aval prévio ao nome escolhido. Para entender quando o embaixador assume as funções, é preciso distinguir esse consentimento da nomeação, do visto diplomático, quando exigido, e da apresentação das credenciais:
 
 - **Nomeação.** É ato do país que envia, praticado depois do consentimento.
-- **Visto diplomático.** Trata da entrada da pessoa no território, e não da aceitação dela como chefe de missão. Na lei brasileira, o visto dá ao titular a expectativa de ingresso no país, e o diplomático pode ser concedido a autoridades estrangeiras em missão oficial (Lei de Migração, arts. 6º, 12 e 16).
+- **Visto diplomático.** Trata da entrada da pessoa no território, e não da aceitação dela como chefe de missão. Na lei brasileira, o visto dá ao titular a expectativa de ingresso no país, e o diplomático pode ser concedido a autoridades estrangeiras em missão oficial ou dispensado, na forma da lei e do regulamento (Lei de Migração, arts. 6º, 12, 15 e 16).
 - **Credenciais.** O chefe da missão assume as funções quando entrega as credenciais ou quando comunica a chegada e apresenta cópia delas ao ministério das Relações Exteriores, conforme a prática do país que recebe, aplicada de maneira uniforme (art. 13).
 
 **O aval é definitivo?** O agrément não impede uma rejeição posterior. O país que recebe pode, a qualquer momento e sem justificar, declarar o chefe da missão *persona non grata*, até mesmo antes da chegada dele. O país de origem deve então retirar a pessoa ou encerrar as funções dela (art. 9).

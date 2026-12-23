@@ -30,7 +30,8 @@ rascunho: false
 
 **Quais são as hipóteses?** O art. 966 admite a rescisão quando a decisão:
 
-- foi proferida por juiz que cometeu prevaricação, concussão ou corrupção, por juiz impedido ou por juízo absolutamente incompetente;
+- foi proferida por força de prevaricação, concussão ou corrupção do juiz;
+- foi proferida por juiz impedido ou por juízo absolutamente incompetente;
 - resultou de dolo ou coação da parte vencedora, ou de simulação ou conluio entre as partes para fraudar a lei;
 - ofendeu a coisa julgada;
 - violou manifestamente norma jurídica;
@@ -42,14 +43,14 @@ A simples discordância com o resultado não está na lista. Pela Súmula 343 do
 
 **Que decisões podem ser atacadas?** A rescisória alcança a decisão de mérito transitada em julgado, a que forma [coisa julgada material](/glossario/coisa-julgada-material/). Alcança também a decisão que, sem julgar o mérito, impede nova propositura da ação ou a admissão do recurso correspondente (art. 966, § 2º). Nos demais casos, a decisão que não julga o mérito forma apenas [coisa julgada formal](/glossario/coisa-julgada-formal/) e admite nova ação, sem necessidade de rescisória. Os acordos homologados pelo juiz ficam sujeitos a ação de anulação, e não à rescisória (§ 4º). A lei exclui a rescisória nas causas dos juizados especiais (Lei 9.099/1995, art. 59) e contra a decisão do STF em ação direta de inconstitucionalidade ou declaratória de constitucionalidade (Lei 9.868/1999, art. 26).
 
-**Quem pode propor e quem julga?** Podem propor a ação quem foi parte no processo ou seu sucessor, o terceiro juridicamente interessado, o Ministério Público e quem deveria ter sido ouvido no processo e não foi (art. 967). O julgamento cabe a um tribunal. O STF e o STJ julgam as rescisórias de seus próprios julgados, e os Tribunais Regionais Federais, as de seus julgados e dos juízes federais da região (arts. 102, I, j, 105, I, e, e 108, I, b, da Constituição). O autor deposita 5% do valor da causa, quantia que vira multa se a ação for rejeitada por unanimidade. O poder público, o Ministério Público, a Defensoria Pública e quem tem gratuidade da justiça estão dispensados (art. 968, II e § 1º).
+**Quem pode propor e quem julga?** Podem propor a ação quem foi parte no processo ou seu sucessor, o terceiro juridicamente interessado, o Ministério Público e quem não foi ouvido no processo em que sua intervenção era obrigatória (art. 967). O julgamento cabe a um tribunal. O STF e o STJ julgam as rescisórias de seus próprios julgados, e os Tribunais Regionais Federais, as de seus julgados e dos juízes federais da região (arts. 102, I, j, 105, I, e, e 108, I, b, da Constituição). O autor deposita 5% do valor da causa, até o limite de mil salários mínimos. A quantia se converte em multa, em favor do réu, se a ação for declarada inadmissível ou improcedente por unanimidade de votos (arts. 968, II e § 2º, e 974, parágrafo único). O poder público, o Ministério Público, a Defensoria Pública e quem tem gratuidade da justiça estão dispensados do depósito (art. 968, § 1º).
 
 **Qual é o prazo?** O direito à rescisão se extingue em dois anos, contados do trânsito em julgado da última decisão do processo (art. 975). A lei prevê três exceções:
 
 - **Prova nova.** O prazo conta da descoberta da prova, até o limite de cinco anos do trânsito em julgado (§ 2º).
 - **Simulação ou conluio.** Para o terceiro prejudicado e para o Ministério Público que não interveio no processo, o prazo conta do momento em que tomam ciência da fraude (§ 3º).
-- **Decisão posterior do STF.** Se o Supremo considerar inconstitucional a norma em que a decisão se apoiou, os dois anos contam do trânsito em julgado da decisão do STF (arts. 525, § 15, e 535, § 8º). Em 23 de abril de 2025, em questão de ordem na Ação Rescisória 2.876, o tribunal decidiu que pode definir em cada precedente o alcance dessa rescisória, ou mesmo afastá-la, e que, sem definição expressa, os efeitos retroativos da rescisão não vão além dos cinco anos anteriores à propositura da ação.
+- **Decisão posterior do STF.** Se o Supremo considerar inconstitucional a norma em que a decisão se apoiou, os dois anos contam do trânsito em julgado da decisão do STF (arts. 525, § 15, e 535, § 8º). Em 23 de abril de 2025, em questão de ordem na Ação Rescisória 2.876, o tribunal decidiu, com efeitos apenas para o futuro, que pode definir em cada precedente o alcance dessa rescisória, ou mesmo afastá-la, e que, sem definição expressa, os efeitos retroativos da rescisão não vão além dos cinco anos anteriores à propositura da ação.
 
-**Propor a ação suspende o cumprimento da decisão?** A propositura da rescisória não impede o [cumprimento da decisão](/glossario/cumprimento-de-sentenca/) atacada (art. 969). A cobrança só para se o tribunal conceder tutela provisória, decisão do mesmo gênero da [liminar](/glossario/liminar/).
+**Propor a ação suspende o cumprimento da decisão?** A propositura da rescisória não impede o [cumprimento da decisão](/glossario/cumprimento-de-sentenca/) atacada (art. 969). A cobrança só para se o tribunal conceder tutela provisória, o gênero de decisões explicado em [liminar](/glossario/liminar/).
 
 **O que acontece se o pedido for aceito?** O tribunal desfaz a decisão e, se for o caso, julga a causa de novo (art. 974).

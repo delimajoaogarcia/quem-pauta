@@ -11,8 +11,10 @@ relacionados:
   - "Efeito vinculante"
   - "Arguição de descumprimento de preceito fundamental"
 fontes:
-  - nome: "Constituição Federal, arts. 102, 103 e 125, § 2º"
+  - nome: "Constituição Federal, arts. 32, § 1º, 102, 103 e 125, § 2º"
     url: "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+  - nome: "STF, Súmula 642"
+    url: "https://portal.stf.jus.br/jurisprudencia/sumariosumulas.asp?base=30&sumula=3618"
   - nome: "Lei 9.868/1999 (ADI e ADC)"
     url: "https://www.planalto.gov.br/ccivil_03/leis/l9868.htm"
   - nome: "STF, Associação de consumidores não tem legitimidade para propor ADI contra Estatuto da OAB (ADI 5.055, 9 de outubro de 2017)"
@@ -33,9 +35,9 @@ rascunho: false
 - os partidos políticos com representação no Congresso Nacional;
 - as confederações sindicais e as entidades de classe de âmbito nacional.
 
-Das entidades de classe, o STF exige homogeneidade entre os membros, associados em pelo menos nove estados e pertinência temática, que é a ligação entre os objetivos da entidade e a norma atacada. O tribunal resumiu essas condições ao rejeitar a ADI 5.055, em outubro de 2017.
+O STF separa os legitimados em dois grupos. O presidente da República, as Mesas do Senado e da Câmara, o procurador-geral da República, o Conselho Federal da OAB e os partidos são chamados de legitimados universais e podem questionar qualquer norma. Dos governadores, das Mesas das Assembleias Legislativas e da Câmara Legislativa, das confederações sindicais e das entidades de classe, os legitimados especiais, o tribunal exige pertinência temática, que é a ligação entre os interesses ou objetivos do autor e a norma atacada. Das entidades de classe, exige ainda homogeneidade entre os membros e associados em pelo menos nove estados. O ministro Luiz Fux resumiu essas exigências ao rejeitar a ADI 5.055, em outubro de 2017.
 
-**Contra quais atos?** A ADI discute a lei ou o ato normativo federal ou estadual em tese, sem depender de um caso concreto. A lei municipal não pode ser atacada por ADI no STF. Contra ela, a Constituição prevê a representação de inconstitucionalidade no Tribunal de Justiça, com base na Constituição do estado (art. 125, § 2º), e existe ainda a [arguição de descumprimento de preceito fundamental](/glossario/arguicao-de-descumprimento-de-preceito-fundamental/).
+**Contra quais atos?** A ADI discute a lei ou o ato normativo federal ou estadual em tese, sem depender de um caso concreto. A lei do Distrito Federal pode ser objeto de ADI quando editada no exercício de competência estadual, mas não quando deriva da competência municipal que o Distrito Federal também exerce (art. 32, § 1º; Súmula 642 do STF). A lei municipal não pode ser atacada por ADI no STF. Contra ela, a Constituição prevê a representação de inconstitucionalidade no Tribunal de Justiça, com base na Constituição do estado (art. 125, § 2º), e existe ainda a [arguição de descumprimento de preceito fundamental](/glossario/arguicao-de-descumprimento-de-preceito-fundamental/).
 
 **Como a ação tramita?** Depois de proposta, a ADI não admite desistência (Lei 9.868/1999, art. 5º). O relator pede informações a quem editou a norma (art. 6º), o advogado-geral da União defende o texto atacado, e o procurador-geral da República é ouvido (art. 103, §§ 1º e 3º, da Constituição).
 

@@ -1,7 +1,7 @@
 ---
 termo: "Sabatina"
 area: "Legislativo"
-definicao: "A arguição pública de um indicado a cargo que depende de aprovação do Senado."
+definicao: "Arguição de uma pessoa indicada para cargo cuja nomeação depende de aprovação do Senado Federal."
 relacionados:
   - "Senado Federal"
   - "Comissão de Constituição e Justiça"
