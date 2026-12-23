@@ -186,6 +186,13 @@ const frases = [
   ['A lei não prejudicará a coisa julgada.', '', 'coisa-julgada-formal coisa-julgada-material'],
   ['A lei respeita o ato jurídico perfeito e o direito adquirido.', 'ato-juridico-perfeito direito-adquirido', ''],
   ['O ato foi perfeito, e o jurídico da empresa aprovou.', '', 'ato-juridico-perfeito'],
+  ['O Brasil concedeu o agrément ao novo embaixador.', 'agrement', ''],
+  ['O governo deu o agrement ao embaixador indicado.', 'agrement', ''],
+  ['O credor pediu o cumprimento de sentença.', 'cumprimento-de-sentenca', ''],
+  ['O réu iniciou o cumprimento da pena.', '', 'cumprimento-de-sentenca'],
+  ['A União propôs ação rescisória no tribunal.', 'acao-rescisoria', ''],
+  ['As ações rescisórias têm prazo de dois anos.', 'acao-rescisoria', ''],
+  ['O contrato prevê uma cláusula rescisória.', '', 'acao-rescisoria'],
 ];
 for (const [s, sim, nao] of frases) verificar(s, [...verbetesNoTexto(s, lista, 'analises').keys()], sim, nao);
 for (const v of colecao('videos')) {

@@ -7,6 +7,7 @@ relacionados:
   - "Lei Orçamentária Anual"
   - "Receita corrente líquida"
   - "Requisição de Pequeno Valor"
+  - "Cumprimento de sentença"
 fontes:
   - nome: "Constituição Federal de 1988"
     url: "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"

@@ -9,6 +9,7 @@ relacionados:
   - "Trânsito em julgado"
   - "Ato jurídico perfeito"
   - "Direito adquirido"
+  - "Ação rescisória"
 fontes:
   - nome: "Constituição Federal, art. 5º, XXXVI"
     url: "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
@@ -34,6 +35,6 @@ rascunho: false
 - **Terceiros:** a decisão vale entre as partes e não prejudica quem não participou do processo (art. 506). As ações coletivas têm regras próprias, como as do art. 103 do Código de Defesa do Consumidor.
 - **Questão prejudicial:** é o ponto que o juiz precisa resolver antes de julgar o pedido, como a existência de união estável numa ação sobre pensão. Ela só fica protegida se tiver sido decidida de forma expressa, se dela depender o julgamento, se tiver havido debate prévio e efetivo entre as partes e se o juiz for competente para decidi-la como questão principal (art. 503, § 1º). Ela não fica protegida quando há revelia, isto é, quando o réu não apresenta defesa, nem quando restrições à prova ou ao exame da matéria impedem a análise aprofundada (§§ 1º e 2º).
 
-**A decisão pode ser desfeita?** Pode, mas só em hipóteses previstas em lei. A principal é a ação rescisória, que não é recurso, e sim um novo processo. Ela cabe, por exemplo, quando houve corrupção do juiz, prova falsa ou violação manifesta de norma jurídica (art. 966). O prazo é, em regra, de dois anos, contados do [trânsito em julgado](/glossario/transito-em-julgado/) da última decisão do processo (art. 975).
+**A decisão pode ser desfeita?** Pode, mas só em hipóteses previstas em lei. A principal é a [ação rescisória](/glossario/acao-rescisoria/), que não é recurso, e sim um novo processo. Ela cabe, por exemplo, quando houve corrupção do juiz, prova falsa ou violação manifesta de norma jurídica (art. 966). O prazo é, em regra, de dois anos, contados do [trânsito em julgado](/glossario/transito-em-julgado/) da última decisão do processo (art. 975).
 
 **Uma lei nova pode mudar o que já foi julgado?** A Constituição proíbe que a lei prejudique a coisa julgada, o [ato jurídico perfeito](/glossario/ato-juridico-perfeito/) e o [direito adquirido](/glossario/direito-adquirido/) (art. 5º, XXXVI). A Lei de Introdução às Normas do Direito Brasileiro chama de coisa julgada toda decisão judicial de que já não caiba recurso (art. 6º, § 3º). O Código de Processo Civil é mais específico e exige, para a modalidade material, que a decisão seja de mérito (art. 502).
