@@ -4,13 +4,13 @@ titulo: >-
   Defensoria
 destaque: STJ exige
 resumo: >-
-  Para a Terceira Turma do STJ, o devedor assistido pela Defensoria Pública
-  deve receber carta com aviso de recebimento para pagar dívida fixada em
-  sentença. A comunicação feita só ao defensor não inicia o
-  prazo de pagamento voluntário, segundo o tribunal.
+  Para a Terceira Turma do STJ, o devedor assistido pela Defensoria Pública deve
+  receber carta com aviso de recebimento para pagar dívida fixada em sentença. A
+  comunicação feita só ao defensor não inicia o prazo de pagamento voluntário,
+  segundo o tribunal.
 imagem: /imagens/textos/qp-2312-07-stj-intimacao.webp
 credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
-descricao_imagem: "Envelope fechado ao lado de um carimbo."
+descricao_imagem: Envelope fechado ao lado de um carimbo.
 editoria: Análise
 poder: Judiciário
 data: 2026-12-23T10:01
@@ -22,7 +22,7 @@ fontes:
   - nome: Planalto, Código de Processo Civil (arts. 186, 274, 513 e 523)
     url: https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm
 principal: false
-rascunho: true
+rascunho: false
 ---
 A Terceira Turma do [Superior Tribunal de Justiça](https://quempauta.com.br/glossario/superior-tribunal-de-justica/) (STJ) decidiu que o devedor assistido pela [Defensoria Pública](https://quempauta.com.br/glossario/defensoria-publica/) precisa ser intimado por carta com aviso de recebimento (AR) quando começa o cumprimento de sentença, a fase em que a Justiça cobra o que foi decidido. A intimação feita apenas ao defensor não basta, segundo o tribunal. O julgamento ocorreu em 1º de dezembro de 2026 e foi divulgado pelo STJ no dia 22.
 
