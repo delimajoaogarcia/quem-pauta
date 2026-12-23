@@ -6,9 +6,9 @@ resumo: >-
   controle do projeto Siembra Minera; a IRH contesta as acusações. Segundo a
   Reuters, o secretário de Estado, Marco Rubio, defendeu que o governo Trump
   deixasse a negociação.
-imagem: ""
-credito_imagem: ""
-descricao_imagem: ""
+imagem: /imagens/textos/qp-2312-venezuela.webp
+credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
+descricao_imagem: "Rocha com veio de ouro ao lado de um martelo geológico."
 editoria: Análise
 regiao: América do Sul
 data: 2026-12-23T09:00

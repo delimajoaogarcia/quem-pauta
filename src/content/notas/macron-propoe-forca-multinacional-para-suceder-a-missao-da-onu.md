@@ -5,9 +5,9 @@ resumo: >-
   O presidente da França condiciona a nova missão no Líbano a um pedido das
   autoridades do país. O mandato da Unifil termina em 31 de dezembro, e a
   retirada das tropas pode levar até um ano.
-imagem: ""
-credito_imagem: ""
-descricao_imagem: ""
+imagem: /imagens/textos/qp-2312-libano.webp
+credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
+descricao_imagem: "Capacete azul da ONU sobre sacos de areia, com um cedro ao fundo."
 editoria: Explica
 regiao: Oriente Médio
 data: 2026-12-23T09:00
