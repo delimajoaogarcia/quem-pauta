@@ -16,7 +16,7 @@ const a = item.data;
 const t = TRIBUNAIS.find((x) => x.nome === a.tribunal);
 const { Content } = await render(item);
 ---
-<Base titulo={a.titulo} descricao={a.resumo} imagem={imagemDe('decisis', item.id)} artigo={{ secao: 'Stare decisis', publicado: a.data, atualizado: a.atualizado }}>
+<Base titulo={a.titulo} descricao={a.resumo} tituloBusca={a.tituloSeo} descricaoBusca={a.descricaoSeo} imagem={imagemDe('decisis', item.id)} artigo={{ secao: 'Stare decisis', publicado: a.data, atualizado: a.atualizado }}>
   <div class="qp-com-coluna">
   <article class="qp-artigo">
     <div class="qp-chapeu"><a href="/stare-decisis/"><em>Stare decisis</em></a> · <span class="qp-etiqueta"><a class="qp-poder" href={`/stare-decisis/tribunal/${t?.slug}/`}>{a.tribunal}</a></span></div>

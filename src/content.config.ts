@@ -53,6 +53,8 @@ const notas = defineCollection({
     titulo: z.string(),
     destaque: vazio(z.string().optional()),
     resumo: z.string(),
+    tituloSeo: vazio(z.string().optional()),
+    descricaoSeo: vazio(z.string().optional()),
     imagem: vazio(z.string().optional()), // gravura ou foto documental em /public/imagens; o rascunho sai sem imagem
     descricao_imagem: vazio(z.string().optional()), // texto alternativo, para leitores de tela
     credito_imagem: vazio(z.string().optional()), // ex.: Ilustração: Quem pauta/IA; obrigatório quando há imagem
@@ -78,6 +80,8 @@ const decisis = defineCollection({
   schema: z.object({
     titulo: z.string(),
     resumo: z.string(),
+    tituloSeo: vazio(z.string().optional()),
+    descricaoSeo: vazio(z.string().optional()),
     imagem: vazio(z.string().optional()), // gravura ou foto documental em /public/imagens; o rascunho sai sem imagem
     descricao_imagem: vazio(z.string().optional()), // texto alternativo, para leitores de tela
     credito_imagem: vazio(z.string().optional()), // ex.: Ilustração: Quem pauta/IA; obrigatório quando há imagem
@@ -110,6 +114,8 @@ const iura = defineCollection({
   schema: z.object({
     titulo: z.string(),
     resumo: z.string(),
+    tituloSeo: vazio(z.string().optional()),
+    descricaoSeo: vazio(z.string().optional()),
     imagem: vazio(z.string().optional()), // gravura ou foto documental em /public/imagens; o rascunho sai sem imagem
     descricao_imagem: vazio(z.string().optional()), // texto alternativo, para leitores de tela
     credito_imagem: vazio(z.string().optional()), // ex.: Ilustração: Quem pauta/IA; obrigatório quando há imagem

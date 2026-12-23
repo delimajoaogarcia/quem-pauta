@@ -2,7 +2,7 @@
 // Gravura com as versões clara e noturna escolhidas pelo navegador (elemento picture).
 // O navegador baixa só a versão do tema em uso; antes, o CSS trocava a imagem e o
 // modo escuro baixava as duas (medição de 20/12/2026). Arquivos gerados por scripts/gravuras.mjs.
-// uso: 'mini' (até 336 px), 'lista' e 'destaque' (até 720 px) ou 'artigo' (original na matéria).
+// uso: 'mini' (até 336 px), 'lista' e 'destaque' (até 720 px) ou 'artigo' (na matéria: WebP de até 1440 px, com o original de reserva).
 // miniNoCelular: em telas de até 600 px usa a miniatura (cartões compactos da home).
 // Fotografias, Obiter dictum e imagens sem variantes saem como img comum.
 import { existsSync } from 'node:fs';
@@ -18,6 +18,8 @@ const v = (tipo: string) => `/gravuras/${tipo}-${nome}.webp`;
 const claro = uso === 'artigo' ? src : v(uso);
 const noite = uso === 'artigo' ? v('noite-artigo') : v('noite-' + uso);
 const usar = gravura && existe(claro) && existe(noite);
+// Na matéria, a versão leve em WebP; o original fica como reserva.
+const leve = usar && uso === 'artigo' && existe(v('artigo')) ? v('artigo') : undefined;
 const celular = usar && miniNoCelular && uso !== 'mini' && existe(v('mini')) && existe(v('noite-mini'));
 const ESCURO = '(prefers-color-scheme: dark)', CELULAR = '(max-width: 600px)';
 ---
@@ -25,6 +27,7 @@ const ESCURO = '(prefers-color-scheme: dark)', CELULAR = '(max-width: 600px)';
   <picture class="qp-gravura">
     {celular && <source media={`${CELULAR} and ${ESCURO}`} srcset={v('noite-mini')} />}
     <source media={ESCURO} srcset={noite} />
+    {leve && <source type="image/webp" srcset={leve} />}
     {celular && <source media={CELULAR} srcset={v('mini')} />}
     <img src={claro} alt={alt} {...resto} />
   </picture>

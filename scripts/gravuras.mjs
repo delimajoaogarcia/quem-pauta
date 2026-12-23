@@ -2,7 +2,7 @@ import {protegidas} from './obiter-gravuras.mjs';
 import './fachadas-stf.mjs';
 import {borda,desvio,normalizar,retirarAmarelo} from './papel.mjs';
 import sharp from 'sharp';
-import { mkdir, readdir, writeFile } from 'node:fs/promises';
+import { mkdir, readdir, rm, stat, writeFile } from 'node:fs/promises';
 
 const pasta = 'public/gravuras/';
 const pesos = new Map();
@@ -53,6 +53,24 @@ async function salvar(pixels, width, height, channels, arquivo, mini) {
   resumo.maior = Math.max(resumo.maior, bytes.length);
   pesos.set(tipo, resumo);
   if (mini && bytes.length>25000) console.warn('Miniatura acima de 25 kB',arquivo,bytes.length);
+}
+// Versão clara da matéria: WebP de até 1440 px (o dobro da coluna de texto), no mesmo papel.
+// O original continua no img, para navegadores sem WebP; só vale a versão que ficar mais leve.
+async function salvarArtigo(claro, width, height, name) {
+  const base=sharp(Buffer.from(claro.buffer),{raw:{width,height,channels:3}}).resize({width:1440,withoutEnlargement:true});
+  const arquivo=pasta+'artigo-'+name+'.webp', original=(await stat(dir+name)).size;
+  for (const quality of [82,88,93]) {
+    const bytes=await base.clone().webp({quality,smartSubsample:true,effort:4}).toBuffer();
+    const {data,info}=await sharp(bytes).raw().toBuffer({resolveWithObject:true});
+    const cor=borda(data,info.width,info.height);
+    if (cor && desvio(cor)>2) continue;
+    if (bytes.length>=original) break;
+    await writeFile(arquivo,bytes);
+    const resumo=pesos.get('artigo-') ?? {arquivos:0,total:0,maior:0};
+    pesos.set('artigo-',{arquivos:resumo.arquivos+1,total:resumo.total+bytes.length,maior:Math.max(resumo.maior,bytes.length)});
+    return;
+  }
+  await rm(arquivo,{force:true});
 }
 const clamp = v => Math.min(1, Math.max(0, v));
 function tinta(data, mode, width, cx, cy, radius) {
@@ -110,6 +128,7 @@ for (const name of await readdir(dir)) {
   const artigo='noite-artigo-'+name+'.webp';
   await sharp(tinta(data,'artigo',width),{raw:{width,height,channels:4}})
     .webp({quality:93}).toFile('public/gravuras/'+artigo);
+  await salvarArtigo(claro,width,height,name);
   const [cx,cy,radius]=circulos[name] ?? [(left+right)/2,(top+bottom)/2,Math.max(right-left,bottom-top)/2];
   for (const mode of ['mini','lista','destaque']) {
     const file=mode+'-'+name+'.webp';
