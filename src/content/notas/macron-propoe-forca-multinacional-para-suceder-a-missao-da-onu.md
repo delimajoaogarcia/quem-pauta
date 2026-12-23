@@ -7,7 +7,7 @@ resumo: >-
   retirada das tropas pode levar até um ano.
 imagem: /imagens/textos/qp-2312-libano.webp
 credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
-descricao_imagem: "Capacete azul da ONU sobre sacos de areia, com um cedro ao fundo."
+descricao_imagem: Capacete azul da ONU sobre sacos de areia, com um cedro ao fundo.
 editoria: Explica
 regiao: Oriente Médio
 data: 2026-12-23T09:00
@@ -18,8 +18,7 @@ fontes:
       Presidência da França, Déplacement auprès des forces françaises déployées
       au Liban (21 de dezembro de 2026)
     url: https://www.elysee.fr/emmanuel-macron/2026/12/21/deplacement-aupres-des-forces-francaises-deployees-au-liban
-  - nome: >-
-      Unifil, Security Council extends UNIFIL's mandate: Resolution 2790 (2025)
+  - nome: "Unifil, Security Council extends UNIFIL's mandate: Resolution 2790 (2025)"
     url: https://unifil.unmissions.org/en/news/security-council-extends-unifils-mandate-resolution-2790-2025
   - nome: >-
       ONU (via National Tribune), Adopting Resolution 2844 (2026), Security
@@ -51,7 +50,7 @@ fontes:
       coalition to succeed UNIFIL in Lebanon (26 de junho de 2026)
     url: https://www.nst.com.my/amp/world/world/2026/06/1472990/france-italy-want-set-multinational-coalition-succeed-unifil-lebanon
 principal: false
-rascunho: true
+rascunho: false
 ---
 O presidente da França, Emmanuel Macron, propôs em 21 de dezembro de 2026 uma nova missão multinacional para acompanhar o exército do Líbano depois da saída da Força Interina das Nações Unidas no Líbano (Unifil). No dia seguinte, tratou do apoio ao país com o presidente libanês, Joseph Aoun, no palácio presidencial de Baabda. Ainda não há força criada nem autorizada. O que tem data é o fim do [mandato](https://quempauta.com.br/glossario/mandato-de-missao-de-paz/) da Unifil: 31 de dezembro.
 
