@@ -70,3 +70,5 @@ A Câmara retirou do texto original a liberação de cigarros eletrônicos e um 
 A Emenda Constitucional 143, promulgada em 11 de dezembro de 2026, determina que a União institua uma contribuição sobre serviços digitais de grandes empresas, com alíquota definida depois. O PL 6.155 é a lei que fixa essa alíquota.
 
 O prazo de 15 dias úteis atravessa o [recesso parlamentar](https://quempauta.com.br/glossario/recesso-parlamentar/), que começa em 23 de dezembro. Um eventual veto seria analisado pela [legislatura](https://quempauta.com.br/glossario/legislatura/) que toma posse em 1º de fevereiro de 2027. Até 14 de dezembro de 2026, este texto não encontrou em fonte oficial manifestação do Planalto sobre sancionar ou vetar trechos.
+
+**Desdobramento, 22 de dezembro de 2026:** o projeto virou a Lei 15.588, sancionada sem vetos em 15 de dezembro pelo vice-presidente Geraldo Alckmin, no exercício da Presidência. [Veja o que foi sancionado e quando cada cobrança começa](https://quempauta.com.br/avulsos/alckmin-sanciona-sem-vetos-lei-15588-cide-digital/).

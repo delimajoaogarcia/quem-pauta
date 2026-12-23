@@ -84,3 +84,5 @@ São oito votos pela validade integral (o relator, cinco que o acompanharam e do
 ## O que falta
 
 A proclamação do resultado e a publicação do acórdão. As fontes lidas não dizem quando a lei passa a ser aplicada às execuções penais suspensas em maio nem quanto cada pena será reduzida: essa conta é feita caso a caso, no processo de execução de cada condenado.
+
+**Desdobramento, 22 de dezembro de 2026:** a decisão de julgamento foi registrada em 16 de dezembro e, no dia seguinte, Moraes aplicou a lei às primeiras 37 execuções penais. [Veja como as penas foram recalculadas](https://quempauta.com.br/avulsos/moraes-recalcula-37-penas-lei-da-dosimetria-reducao-minima/).
