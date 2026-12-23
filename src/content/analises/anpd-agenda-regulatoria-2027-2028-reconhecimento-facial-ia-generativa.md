@@ -10,27 +10,26 @@ resumo: >-
   artificial, não têm votação final prevista no período.
 imagem: /imagens/textos/qp-anpd-reconhecimento-facial.png
 credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
-descricao_imagem: "Gravura de uma mulher de cabelos cacheados, com pontos e linhas azul-petróleo que mapeiam parte do rosto e um círculo amarelo ao fundo."
+descricao_imagem: >-
+  Gravura de uma mulher de cabelos cacheados, com pontos e linhas azul-petróleo
+  que mapeiam parte do rosto e um círculo amarelo ao fundo.
 editoria: Análise
 poder: Executivo
-data: '2026-12-23T08:30'
+data: 2026-12-23T08:30
 fontes:
   - nome: >-
       Diário Oficial da União, Resolução CD/ANPD nº 37, de 21/12/2026, com a
       Agenda Regulatória 2027-2028 (Seção 1, 22/12/2026, p. 196 a 199)
     url: http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=22/12/2026&jornal=515&pagina=196
-  - nome: >-
-      ANPD, votos dos três diretores no Circuito Deliberativo nº 44/2026 (PDF)
+  - nome: ANPD, votos dos três diretores no Circuito Deliberativo nº 44/2026 (PDF)
     url: https://www.gov.br/anpd/pt-br/assuntos/deliberacoes-do-conselho-diretor/circuitos-deliberativos-ano-2026/cd-44-2026-votos.pdf/@@display-file/file
   - nome: ANPD, ata do Circuito Deliberativo nº 44/2026 (PDF)
     url: https://www.gov.br/anpd/pt-br/assuntos/deliberacoes-do-conselho-diretor/circuitos-deliberativos-ano-2026/cd-44-2026-ata-1.pdf/@@display-file/file
-  - nome: >-
-      ANPD, minuta da agenda submetida à sociedade em 1º/9/2026 (PDF)
+  - nome: ANPD, minuta da agenda submetida à sociedade em 1º/9/2026 (PDF)
     url: https://www.gov.br/anpd/pt-br/acesso-a-informacao/participacao-social/outras-acoes/ts-04-2026-minuta_agenda-regulatoria_tomada_de_subsidios.pdf/@@display-file/file
   - nome: ANPD, Nota Técnica nº 20/2026, que justifica a proposta (PDF)
     url: https://www.gov.br/anpd/pt-br/acesso-a-informacao/participacao-social/outras-acoes/ts-04-2026-nota-tecnica-no-20-2026.pdf/@@display-file/file
-  - nome: >-
-      ANPD, contribuições recebidas pela plataforma Brasil Participativo (PDF)
+  - nome: ANPD, contribuições recebidas pela plataforma Brasil Participativo (PDF)
     url: https://www.gov.br/anpd/pt-br/acesso-a-informacao/participacao-social/outras-acoes/ts-04-2026-relatorio_contribuicoes_agenda_2027_2028.pdf/@@display-file/file
   - nome: >-
       Conselho Nacional de Proteção de Dados Pessoais e da Privacidade,
@@ -59,7 +58,7 @@ fontes:
   - nome: Lei 13.848/2019 (Lei das Agências Reguladoras, art. 21)
     url: https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/l13848.htm
 principal: true
-rascunho: true
+rascunho: false
 ---
 A Agência Nacional de Proteção de Dados (ANPD) publicou no [Diário Oficial da União](https://quempauta.com.br/glossario/diario-oficial-da-uniao/) de 22 de dezembro de 2026 a agenda com os 21 temas que pretende regular em 2027 e 2028. Segundo a diretora Lorena Giuberti Coutinho, relatora do processo, é a primeira que reúne três frentes: a [Lei Geral de Proteção de Dados Pessoais (LGPD)](https://quempauta.com.br/glossario/lei-geral-de-protecao-de-dados/), o ECA Digital, que protege crianças e adolescentes na internet, e o [Marco Civil da Internet](https://quempauta.com.br/glossario/marco-civil-da-internet/).
 
