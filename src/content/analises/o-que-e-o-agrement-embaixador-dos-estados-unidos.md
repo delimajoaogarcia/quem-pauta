@@ -8,22 +8,22 @@ resumo: >-
   Maria Luiza Viotti.
 imagem: /imagens/textos/qp-2312-02-agrement.webp
 credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
-descricao_imagem: "Bandeiras de mesa do Brasil e dos Estados Unidos com as hastes cruzadas."
+descricao_imagem: Bandeiras de mesa do Brasil e dos Estados Unidos com as hastes cruzadas.
 editoria: Explica
 poder: Executivo
 data: 2026-12-23T10:00
 fontes:
   - nome: >-
-      Ministério das Relações Exteriores, Nota à Imprensa nº 396, telefonema
-      com o secretário de Estado Marco Rubio (22 de dezembro de 2026)
+      Ministério das Relações Exteriores, Nota à Imprensa nº 396, telefonema com
+      o secretário de Estado Marco Rubio (22 de dezembro de 2026)
     url: https://www.gov.br/mre/pt-br/canais_atendimento/imprensa/notas-a-imprensa/telefonema-com-o-secretario-de-estado-marco-rubio
   - nome: >-
       Departamento de Estado dos Estados Unidos, comunicado sobre o telefonema
       entre Marco Rubio e Mauro Vieira (22 de dezembro de 2026, em inglês)
     url: https://www.state.gov/releases/office-of-the-spokesman/2026/12/secretary-rubios-call-with-brazilian-foreign-minister-vieira-2/
   - nome: >-
-      Convenção de Viena sobre Relações Diplomáticas, promulgada pelo Decreto
-      nº 56.435, de 8 de junho de 1965 (arts. 4, 9, 13 e 19)
+      Convenção de Viena sobre Relações Diplomáticas, promulgada pelo Decreto nº
+      56.435, de 8 de junho de 1965 (arts. 4, 9, 13 e 19)
     url: https://www.planalto.gov.br/ccivil_03/decreto/antigos/d56435.htm
   - nome: Constituição Federal, arts. 52, IV, e 84, VII
     url: https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm
@@ -33,9 +33,9 @@ fontes:
       Agência Brasil, Brasil aceita embaixador dos EUA e países fecham acordo
       (22 de dezembro de 2026)
     url: https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/brasil-aceita-embaixador-dos-eua-e-paises-fecham-acordo
-rascunho: true
+principal: false
+rascunho: false
 ---
-
 O ministro das Relações Exteriores, Mauro Vieira, informou em 22 de dezembro de 2026 ao secretário de Estado dos Estados Unidos, Marco Rubio, que o governo brasileiro decidiu conceder o **agrément** a Daniel Perez, indicado para chefiar a embaixada estadunidense em Brasília. No mesmo telefonema, segundo o Itamaraty, Rubio confirmou que o visto diplomático da embaixadora do Brasil em Washington, Maria Luiza Viotti, será restaurado.
 
 ## Quem pautou
