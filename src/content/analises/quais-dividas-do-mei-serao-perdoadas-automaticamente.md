@@ -2,13 +2,13 @@
 titulo: Quais dívidas do MEI serão perdoadas automaticamente a partir de janeiro?
 destaque: dívidas do MEI
 resumo: >-
-  A baixa começa em 1º de janeiro de 2027 e alcança a contribuição previdenciária
-  vencida até 13 de outubro de 2026, com juros, multas e encargos. ICMS e ISS
-  ficam de fora. Há condições para manter o benefício e uma regra própria
-  para quem discute o débito na Justiça.
+  A baixa começa em 1º de janeiro de 2027 e alcança a contribuição
+  previdenciária vencida até 13 de outubro de 2026, com juros, multas e
+  encargos. ICMS e ISS ficam de fora. Há condições para manter o benefício e uma
+  regra própria para quem discute o débito na Justiça.
 imagem: /imagens/textos/qp-2312-01-mei.webp
 credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
-descricao_imagem: "Máquina de costura azul-petróleo com carretel de linha e volante lateral."
+descricao_imagem: Máquina de costura azul-petróleo com carretel de linha e volante lateral.
 editoria: Explica
 poder: Executivo
 data: 2026-12-23T10:00
@@ -41,15 +41,17 @@ fontes:
       microempreendedor individual e inclui perdão de dívidas (14 de outubro de
       2026)
     url: https://www.camara.leg.br/noticias/1311288-camara-aprova-novo-limite-de-enquadramento-para-microempreendedor-individual-e-inclui-perdao-de-dividas
-  - nome: Código Tributário Nacional (Lei nº 5.172, de 1966), arts. 156, 172, 175 e 180
+  - nome: >-
+      Código Tributário Nacional (Lei nº 5.172, de 1966), arts. 156, 172, 175 e
+      180
     url: https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm
   - nome: Constituição Federal, art. 195, § 11
     url: https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm
   - nome: Lei Complementar nº 123, de 2006 (Simples Nacional), art. 18-A
     url: https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp123.htm
-rascunho: true
+principal: true
+rascunho: false
 ---
-
 A partir de 1º de janeiro de 2027, a União começa a cancelar, sem pedido do contribuinte, dívidas de contribuição previdenciária do microempreendedor individual (MEI) vencidas até 13 de outubro de 2026. O perdão está na Lei Complementar nº 238, de 21 de outubro de 2026, e não alcança todos os tributos pagos pelo MEI.
 
 ## Quem pautou
