@@ -27,7 +27,7 @@ fontes:
     url: https://www.planalto.gov.br/ccivil_03/decreto/antigos/d56435.htm
   - nome: Constituição Federal, arts. 52, IV, e 84, VII
     url: https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm
-  - nome: Lei nº 13.445, de 2017 (Lei de Migração), arts. 7º, 15 e 16
+  - nome: Lei nº 13.445, de 2017 (Lei de Migração), arts. 6º, 7º, 15 e 16
     url: https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13445.htm
   - nome: >-
       Agência Brasil, Brasil aceita embaixador dos EUA e países fecham acordo
