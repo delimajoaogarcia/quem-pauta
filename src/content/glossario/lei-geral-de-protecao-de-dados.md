@@ -14,4 +14,4 @@ atualizado: 2026-12-22
 rascunho: false
 ---
 
-A fiscalização cabe à Agência Nacional de Proteção de Dados (ANPD), autarquia de natureza especial vinculada ao Ministério da Justiça e Segurança Pública (art. 55-A). Ela se chamava Autoridade Nacional de Proteção de Dados. A mudança veio com a Medida Provisória 1.317/2025, convertida na Lei 15.352, de 25 de fevereiro de 2026.
+A fiscalização cabe à Agência Nacional de Proteção de Dados (ANPD), autarquia federal de natureza especial (art. 55-A). Antes chamada Autoridade Nacional de Proteção de Dados, ela foi transformada em agência reguladora pela Medida Provisória 1.317/2025, convertida na Lei 15.352, de 25 de fevereiro de 2026.

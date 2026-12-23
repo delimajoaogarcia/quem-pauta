@@ -1,7 +1,7 @@
 ---
 termo: "Tese"
 area: "Judiciário"
-definicao: "O enunciado que resume o entendimento fixado pelo tribunal num caso de repercussão geral ou repetitivo."
+definicao: "Enunciado que sintetiza a resposta de um tribunal a uma questão jurídica. Sua força obrigatória depende do tipo de julgamento em que foi fixado."
 relacionados:
   - "Tema"
   - "Repercussão geral"
@@ -35,4 +35,4 @@ rascunho: false
 
 **O que fazer se a decisão contrariar a tese?** O caminho comum é o recurso. A [reclamação](/glossario/reclamacao/), que leva o caso direto ao tribunal, cabe só nas hipóteses da lei. Para fazer valer a tese de repercussão geral, por exemplo, é preciso antes esgotar os recursos nas instâncias ordinárias (art. 988, § 5º, II).
 
-**Um exemplo.** Em 11 de novembro de 2026, a Segunda Seção do STJ julgou o Tema 1.488, sobre a cobrança de bens financiados com alienação fiduciária. A tese admite [o e-mail como prova do atraso no pagamento](/avulsos/tema-1488-stj-fixa-email-sem-prova-de-leitura-comprova-mora/), se o credor provar que a mensagem foi enviada ao endereço indicado pelo devedor. Como o julgamento foi de recursos repetitivos, os juízes devem aplicá-la aos casos iguais.
+**Um exemplo.** Em 11 de novembro de 2026, a Segunda Seção do STJ julgou o Tema 1.488, sobre a cobrança de bens financiados com alienação fiduciária. A tese admite [o e-mail como prova do atraso no pagamento](/avulsos/tema-1488-stj-fixa-email-sem-prova-de-leitura-comprova-mora/), se o credor demonstrar, com registro técnico verificável, que o sistema de destino aceitou a mensagem enviada ao endereço indicado pelo devedor. Ele não precisa provar que o devedor a leu. Como o caso foi julgado pelo regime da relevância, juízes e tribunais devem seguir a tese (art. 927, III-A).

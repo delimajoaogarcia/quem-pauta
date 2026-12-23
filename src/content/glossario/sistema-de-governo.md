@@ -15,6 +15,8 @@ fontes:
     url: "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
   - nome: "TSE, plebiscito de 1993 sobre forma e sistema de governo"
     url: "https://www.tse.jus.br/comunicacao/noticias/2013/Abril/plebiscito-sobre-forma-e-sistema-de-governo-completa-20-anos"
+  - nome: "Constituição da França, arts. 8º e 20 (Assembleia Nacional, em francês)"
+    url: "https://www.assemblee-nationale.fr/dyn/17/divers/texte_reference/01_constitution.pdf"
   - nome: "Marcelo Leonardo Tavares, O semipresidencialismo francês em xeque, Revista de Informação Legislativa, Senado Federal, 2018"
     url: "https://www12.senado.leg.br/ril/edicoes/55/218/ril_v55_n218_p141.pdf"
   - nome: "André Rehbein Sathler e Malena Rehbein Sathler, 150 termos para entender política (Edições Câmara, 2020)"
@@ -35,7 +37,7 @@ As três escolhas são independentes. A França, por exemplo, também é uma rep
 - **Presidencialismo:** o eleitor escolhe o presidente, que é [chefe de Estado e chefe de governo](/glossario/chefe-de-estado-e-chefe-de-governo/) e tem mandato fixo. Perder o apoio da maioria no Congresso dificulta governar, mas não derruba o presidente.
 - **Parlamentarismo:** o governo é chefiado por um primeiro-ministro e precisa conservar a confiança do Parlamento. Se a perde, pode ser trocado, ou podem ser convocadas eleições, conforme o país. A chefia do Estado costuma ficar com outra pessoa, um presidente ou um monarca.
 
-Há também o semipresidencialismo, que combina elementos dos dois. Na França, o presidente eleito divide o Executivo com um primeiro-ministro, e o governo responde tanto ao presidente quanto ao Parlamento.
+Há também o semipresidencialismo, que combina elementos dos dois. Na França, o presidente eleito divide as funções executivas com um primeiro-ministro, nomeado por ele. O governo responde politicamente perante o Parlamento.
 
 **O impeachment é uma perda de confiança?** O impeachment não é uma perda de confiança política. Ele exige acusação de crime de responsabilidade, autorização de dois terços da Câmara e julgamento pelo Senado (arts. 85 e 86 da Constituição).
 

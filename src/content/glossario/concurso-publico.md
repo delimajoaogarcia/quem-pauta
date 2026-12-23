@@ -50,7 +50,7 @@ rascunho: false
 - **Quebra da ordem:** se a administração nomeia o 13º antes dele, desrespeita a classificação, e ele passa a ter direito (Tema 784).
 - **Vagas novas ou outro concurso:** o fato, sozinho, não garante a nomeação. O candidato precisa provar que foi deixado de lado de forma arbitrária e sem motivo, por atos que mostrem a necessidade inequívoca de nomeá-lo durante a validade (Tema 784).
 
-**Por quanto tempo vale um concurso?** O concurso vale por até dois anos e pode ser prorrogado uma vez, por igual período (art. 37, III). O edital pode fixar menos, e a prorrogação não é automática. Durante o prazo previsto no edital, os aprovados têm prioridade sobre os de um concurso mais novo (art. 37, IV).
+**Por quanto tempo vale um concurso?** O concurso vale por até dois anos e pode ser prorrogado uma vez, por igual período (art. 37, III). O edital pode fixar menos, e a prorrogação não é automática. Durante o prazo previsto no edital, os aprovados têm prioridade sobre os de um concurso mais novo (art. 37, IV). Para os cargos federais regidos pela Lei 8.112/1990, a restrição é maior: não se abre novo concurso enquanto houver aprovado em concurso anterior ainda válido (art. 12, § 2º).
 
 **Quais são as etapas até começar a trabalhar?** No serviço público federal, depois das provas vêm quatro etapas:
 
@@ -61,6 +61,6 @@ rascunho: false
 
 Estados e municípios têm estatutos com prazos próprios. No emprego público, a entrada se dá pela assinatura do contrato de trabalho.
 
-**A nova lei dos concursos já está valendo?** A Lei 14.965/2024, de normas gerais, entra em vigor em 1º de janeiro de 2028, mas o ato que autoriza um concurso pode antecipar sua aplicação (art. 13). Estados, Distrito Federal e municípios podem optar por normas próprias, desde que respeitem os princípios da Constituição e da lei. Ela não é obrigatória, entre outros, nos concursos para juiz e para o Ministério Público (art. 1º, § 3º).
+**A nova lei dos concursos já está valendo?** A Lei 14.965/2024, de normas gerais, entra em vigor em 1º de janeiro de 2028, mas o ato que autoriza um concurso pode antecipar sua aplicação (art. 13). Fora essa antecipação, ela não alcança os concursos autorizados antes de sua entrada em vigor (art. 13, § 1º). Estados, Distrito Federal e municípios podem optar por normas próprias, desde que respeitem os princípios da Constituição e da lei. Ela não é obrigatória, entre outros, nos concursos para juiz e para o Ministério Público (art. 1º, § 3º).
 
 **Um exemplo.** Em dezembro de 2026, o Decreto 13.208 [autorizou a nomeação de 950 aprovados](/avulsos/decreto-13208-autoriza-950-nomeacoes-ibama-354/) que tinham ficado fora das vagas de concursos federais. O decreto não nomeou ninguém. Cada órgão ainda precisa ter vaga no cargo, comprovar que a despesa cabe no Orçamento e publicar o ato de nomeação.

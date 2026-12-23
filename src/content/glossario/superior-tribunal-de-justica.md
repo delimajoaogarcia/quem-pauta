@@ -17,7 +17,7 @@ fontes:
     url: "https://www.stj.jus.br/sites/portalp/Institucional/Atribuicoes"
   - nome: "STJ, Composição"
     url: "https://www.stj.jus.br/sites/portalp/Institucional/Composicao"
-atualizado: 2026-12-21
+atualizado: 2026-12-22
 rascunho: false
 ---
 
@@ -31,4 +31,4 @@ rascunho: false
 
 **Como ele se organiza?** As seis turmas, de cinco ministros cada, julgam a maior parte dos recursos. As três seções reúnem duas turmas cada e são especializadas em direito público, privado e penal. A [Corte Especial](/glossario/corte-especial-do-stj/), com os 15 ministros mais antigos, julga as autoridades e resolve divergências internas.
 
-**Um exemplo.** Em novembro de 2026, o STJ decidiu que [a notificação por e-mail pode comprovar o atraso](/avulsos/tema-1488-stj-fixa-email-sem-prova-de-leitura-comprova-mora/) no pagamento de bem financiado com alienação fiduciária. O credor precisa demonstrar o envio efetivo ao endereço eletrônico indicado pelo próprio devedor, mas não a leitura. As teses foram divulgadas em dezembro.
+**Um exemplo.** Em novembro de 2026, o STJ decidiu que [a notificação por e-mail pode comprovar o atraso](/avulsos/tema-1488-stj-fixa-email-sem-prova-de-leitura-comprova-mora/) no pagamento de bem financiado com alienação fiduciária. O credor precisa demonstrar, com registro técnico verificável, que o sistema de destino aceitou a mensagem enviada ao endereço indicado pelo próprio devedor. Não precisa provar a leitura. As teses foram divulgadas em dezembro.
