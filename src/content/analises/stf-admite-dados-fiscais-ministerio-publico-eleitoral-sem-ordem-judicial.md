@@ -10,7 +10,7 @@ resumo: >-
   identificados e só as informações indispensáveis.
 imagem: /imagens/textos/qp-2312-06-stf-doacoes.webp
 credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
-descricao_imagem: "Urna eletrônica com um cadeado fechado diante da tela."
+descricao_imagem: Urna eletrônica com um cadeado fechado diante da tela.
 editoria: Análise
 poder: Judiciário
 data: 2026-12-23T10:00
@@ -32,7 +32,7 @@ fontes:
   - nome: Planalto, Constituição Federal (art. 5º, X)
     url: https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm
 principal: true
-rascunho: true
+rascunho: false
 ---
 O [Supremo Tribunal Federal](https://quempauta.com.br/glossario/supremo-tribunal-federal/) (STF) decidiu, por maioria, que a Receita Federal pode enviar dados fiscais ao [Ministério Público Eleitoral](https://quempauta.com.br/glossario/ministerio-publico-eleitoral/) sem ordem judicial prévia, para verificar se uma doação a campanha passou do limite legal. O andamento registra o julgamento do mérito em 17 de dezembro de 2026 e a juntada da certidão em 22 de dezembro. A decisão vale como [tese](https://quempauta.com.br/glossario/tese/) de [repercussão geral](https://quempauta.com.br/glossario/repercussao-geral/) (Tema 1.121, no Recurso Extraordinário 1.296.829): orienta os processos sobre a mesma questão no país.
 
