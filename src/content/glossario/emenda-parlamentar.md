@@ -7,12 +7,29 @@ relacionados:
   - "Transferência especial"
   - "Lei Orçamentária Anual"
   - "Empenho"
+  - "Restos a pagar"
+  - "Contingenciamento"
 fontes:
-  - nome: "Constituição Federal de 1988"
+  - nome: "Constituição Federal de 1988, arts. 166, §§ 9º a 20, e 166-A"
     url: "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
-  - nome: "Lei Complementar 210/2024 (emendas parlamentares)"
+  - nome: "Lei Complementar 210/2024 (emendas parlamentares), arts. 2º, 4º, 7º, 8º e 10"
     url: "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp210.htm"
+  - nome: "STF, ADPF 854 (julgada com as ADPFs 850, 851 e 1.014 em 19 de dezembro de 2022), andamento do processo"
+    url: "https://portal.stf.jus.br/processos/detalhe.asp?incidente=6199750"
+atualizado: 2026-12-23
 rascunho: false
 ---
 
-Pode ser individual, de bancada estadual ou de comissão (art. 166 da Constituição). As individuais e as de bancada têm execução obrigatória até um valor mínimo fixado pela Constituição. Em 2022, o STF julgou inconstitucionais as emendas de relator, chamadas de "orçamento secreto". A Lei Complementar 210/2024 e decisões do STF passaram a exigir mais transparência e rastreabilidade.
+**Indicar uma emenda garante que o dinheiro será pago?** A indicação não garante o pagamento. A emenda aprovada vira uma autorização de gasto no orçamento. O pagamento depende de outras etapas, e há hipóteses em que a execução não ocorre. O caminho tem cinco pontos.
+
+- **Autoria.** A emenda ao projeto da [Lei Orçamentária Anual](/glossario/lei-orcamentaria-anual/) pode ser individual, de bancada estadual ou de comissão. As de bancada só podem ir para projetos e ações estruturantes do estado, sem divisão entre os parlamentares (art. 2º da Lei Complementar 210/2024). As de comissão devem atender a ações de interesse nacional ou regional e identificar o objeto com precisão (art. 4º).
+- **Dotação.** Aprovada com o orçamento, a emenda passa a ser uma dotação, isto é, um valor reservado a determinada finalidade. As emendas individuais somam até 2% da receita corrente líquida do ano anterior ao do envio do projeto, e metade vai para a saúde (art. 166, § 9º, da Constituição).
+- **Execução obrigatória.** A Constituição obriga o governo a executar as emendas individuais, até aquele limite, e as de bancada, até 1% da receita corrente líquida (art. 166, §§ 11 e 12). São as [emendas impositivas](/glossario/emenda-impositiva/). As de comissão não têm essa garantia.
+- **Impedimentos.** A obrigação cai quando há impedimento de ordem técnica (art. 166, § 13). A lei lista as hipóteses, como a falta de projeto de engenharia aprovado ou de licença ambiental prévia, quando necessários, e a incompatibilidade do objeto com a ação orçamentária (art. 10 da Lei Complementar 210/2024). O valor obrigatório também pode ser reduzido na mesma proporção do bloqueio das demais despesas discricionárias, quando a meta fiscal estiver em risco (art. 166, § 18).
+- **Empenho e pagamento.** Superadas essas etapas, o órgão executor faz o [empenho](/glossario/empenho/), que reserva o dinheiro, e só depois paga. O que foi empenhado e não pago até o fim do ano fica em [restos a pagar](/glossario/restos-a-pagar/).
+
+**O que muda nas transferências diretas a estados e municípios?** As transferências diretas dispensam convênio, mas têm regras próprias de controle. Na [transferência especial](/glossario/transferencia-especial/), a emenda individual repassa o recurso diretamente ao ente beneficiado, sem convênio (art. 166-A). O autor deve informar o objeto e o valor ao indicar o beneficiário, e o governo que recebe comunica o plano de trabalho ao Legislativo local e aos tribunais de contas em 30 dias (arts. 7º e 8º da Lei Complementar 210/2024).
+
+**O que o Supremo decidiu sobre o tema?** Em 19 de dezembro de 2022, o Supremo Tribunal Federal julgou incompatíveis com a Constituição as práticas do chamado "orçamento secreto", que usavam as emendas do relator-geral para incluir novas despesas no orçamento (ADPFs 850, 851, 854 e 1.014). A Lei Complementar 210/2024 fixou depois as regras de proposição e execução descritas acima.
+
+**Qual é o tamanho das emendas no orçamento?** O Orçamento de 2027, aprovado pelo Congresso em 17 de dezembro de 2026, [destina R$ 57,4 bilhões](/avulsos/congresso-aprova-orcamento-2027-emendas-corte-na-execucao/) às emendas de deputados, senadores, bancadas e comissões.
