@@ -1,6 +1,6 @@
 ---
 titulo: A disputa pelo ouro venezuelano chega à Casa Branca
-destaque: chega à Casa Branca
+destaque: ouro venezuelano
 resumo: >-
   A mineradora Gold Reserve processa no Texas a IRH, dos Emirados Árabes, pelo
   controle do projeto Siembra Minera; a IRH contesta as acusações. Segundo a
@@ -8,7 +8,7 @@ resumo: >-
   deixasse a negociação.
 imagem: /imagens/textos/qp-2312-venezuela.webp
 credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
-descricao_imagem: "Rocha com veio de ouro ao lado de um martelo geológico."
+descricao_imagem: Rocha com veio de ouro ao lado de um martelo geológico.
 editoria: Análise
 regiao: América do Sul
 data: 2026-12-23T09:00
@@ -43,7 +43,7 @@ fontes:
       billion suit over Venezuela mining deal (11 de dezembro de 2026)
     url: https://ca.investing.com/news/stock-market-news/gold-reserve-alleges-us-pressure-in-12-billion-suit-over-venezuela-mining-deal-5010281
 principal: true
-rascunho: true
+rascunho: false
 ---
 A mineradora Gold Reserve, com sede nas Bermudas e maioria de acionistas estadunidenses, entrou na Justiça do Texas em 11 de dezembro de 2026 contra a International Resources Holding (IRH), de Abu Dhabi. Acusa a concorrente de interferir em seus contratos para ficar com o controle da **Siembra Minera**, projeto de ouro no estado venezuelano de Bolívar. A IRH contesta as acusações. O caso dividiu também o governo de Donald Trump: o secretário de Estado, Marco Rubio, defendeu em setembro que a Casa Branca deixasse de intervir, segundo a Reuters.
 
