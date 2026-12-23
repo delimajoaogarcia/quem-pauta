@@ -12,6 +12,7 @@ descricao_imagem: Rocha com veio de ouro ao lado de um martelo geológico.
 editoria: Análise
 regiao: América do Sul
 data: 2026-12-23T09:00
+atualizado: 2026-12-23
 fontes:
   - nome: >-
       Gold Reserve, petição inicial apresentada ao Tribunal Distrital do Condado
@@ -60,7 +61,7 @@ A mineradora Gold Reserve, com sede nas Bermudas e maioria de acionistas estadun
 ## A quem interessa
 
 - **Gold Reserve**: quer indenização e uma ordem judicial que impeça a IRH de seguir com o negócio. Também buscou apoio no governo e de Michael Boulos, genro de Trump, segundo a Reuters, que não obteve resposta dele. A IRH contesta as acusações e, segundo a agência, diz ter fechado um acordo, sem informar com quem, e aguardar licença do Tesouro.
-- **IRH**: quer explorar a área. A empresa pertence ao grupo International Holding Company, presidido pelo xeque Tahnoon bin Zayed Al Nahyan, assessor de segurança nacional dos Emirados. A Gold Reserve afirma na petição que nunca viu os documentos que dariam à concorrente direitos sobre o projeto.
+- **IRH**: quer explorar a área. A empresa pertence ao grupo International Holding Company, presidido pelo xeque Tahnoon bin Zayed Al Nahyan, assessor de segurança nacional dos Emirados. A Gold Reserve afirma na petição que pediu e não recebeu os documentos que dariam à concorrente direitos sobre o projeto.
 - **Governo venezuelano**: abriu a mineração a empresas privadas com uma nova lei, em abril de 2026. A Gold Reserve cobra dele o restante de um acordo de 2016 e, na petição, diz ter recebido cerca de US$ 254 milhões. A chancelaria venezuelana não comentou o caso à Reuters.
 
 ## O que está em disputa
@@ -73,9 +74,9 @@ São três coisas diferentes, que a disputa costuma misturar.
 
 **A participação societária** é a fatia em uma empresa. A Siembra Minera foi criada em 2016 com 55% do Estado venezuelano e 45% da Gold Reserve. A petição sustenta que a empresa mista não foi dissolvida. Ter ações dela, porém, não equivale a ter a concessão.
 
-A Gold Reserve afirma que supostos direitos sobre o projeto passaram do grupo turco Yildirim à venezuelana Eurozuela e, dela, à IRH. Em agosto, segundo a petição, a IRH propôs ficar com 60%, deixando 20% à Eurozuela e 20% à Gold Reserve.
+A Gold Reserve afirma que supostos direitos sobre o projeto passaram do grupo turco Yildirim à venezuelana Eurozuela e, dela, à IRH. Em agosto, segundo a petição, autoridades dos Estados Unidos informaram que a IRH propunha ficar com 60%, deixando 20% à Eurozuela e 20% à Gold Reserve. A própria Gold Reserve apresentou depois uma minuta com essa divisão, como concessão, mas as partes não chegaram a acordo.
 
-É aí que surge o valor de **US$ 1,2 bilhão**. Conforme a petição, foi aproximadamente quanto a IRH pediu para que a Gold Reserve ficasse com esses 20%, além de dados técnicos da mina. O valor citado na negociação não é uma avaliação do ouro no subsolo.
+É aí que surge o valor de **US$ 1,2 bilhão**. Conforme a petição, foi aproximadamente quanto a IRH pediu para que a Gold Reserve ficasse com esses 20%. A IRH também queria os dados técnicos da mina a preço de custo. O valor citado na negociação não é uma avaliação do ouro no subsolo.
 
 ## Até onde vai Washington
 
@@ -84,3 +85,5 @@ Os Estados Unidos podem facilitar ou travar o negócio, mas não conceder a mina
 Rubio argumentou na reunião, segundo duas pessoas ouvidas pela Reuters, que a atuação do governo poderia parecer destinada a beneficiar uma empresa com laços com a família Trump. A agência cita reportagem do *Wall Street Journal* segundo a qual um veículo apoiado por Tahnoon pagou US$ 500 milhões por 49% da World Liberty Financial, empresa de criptoativos da família. A Reuters não confirmou essa informação de forma independente, e Tahnoon não se manifestou.
 
 Wiles, o Tesouro e o porta-voz de Rubio não quiseram comentar, e a Casa Branca não respondeu à agência. A Corporação Financeira de Desenvolvimento dos Estados Unidos (DFC), que a petição também acusa de pressão, disse que a lei a impede de investir na Venezuela e que não tem influência sobre direitos minerários. Desde a reunião, a iniciativa da IRH está parada, segundo a Reuters.
+
+*Correção de 23 de dezembro de 2026: a versão anterior atribuía só à IRH a proposta de divisão 60/20/20. Segundo a petição, a própria Gold Reserve também apresentou uma minuta com essa divisão. O texto passou ainda a informar que a IRH queria os dados da mina a preço de custo e que a Gold Reserve pediu e não recebeu os documentos.*

@@ -3,8 +3,9 @@ titulo: TPI busca financiamento em euros para enfrentar sanções estadunidenses
 destaque: financiamento em euros
 resumo: >-
   O secretário do Tribunal Penal Internacional pede que governos europeus
-  sustentem um mecanismo de pagamentos que não dependa do dólar. A licença dos
-  EUA que autoriza parte das transações vence em 7 de abril de 2027.
+  sustentem um mecanismo de pagamentos que não dependa do dólar. A licença do
+  Tesouro dos Estados Unidos que autoriza parte das transações vence em 7 de
+  abril.
 imagem: /imagens/textos/qp-2312-tpi.webp
 credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
 descricao_imagem: >-
