@@ -13,6 +13,8 @@ relacionados:
 fontes:
   - nome: "Constituição Federal, arts. 32, § 1º, 102, 103 e 125, § 2º"
     url: "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+  - nome: "STF, ADI 5.465, Plenário, relator ministro Nunes Marques, inteiro teor do acórdão, página 14 (legitimados universais e especiais)"
+    url: "https://portal.stf.jus.br/jurisprudencia/obterInteiroTeor.asp?idDocumento=787891005#page=14"
   - nome: "STF, Súmula 642"
     url: "https://portal.stf.jus.br/jurisprudencia/sumariosumulas.asp?base=30&sumula=3618"
   - nome: "Lei 9.868/1999 (ADI e ADC)"
