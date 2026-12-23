@@ -25,6 +25,8 @@ fontes:
       STF, STF discutirá validade de compartilhamento de dados fiscais para
       apurar doações eleitorais (4/1/2021)
     url: https://noticias.stf.jus.br/postsnoticias/stf-discutira-validade-de-compartilhamento-de-dados-fiscais-para-apurar-doacoes-eleitorais/
+  - nome: STF, Tema 990 da repercussão geral (compartilhamento para fins penais)
+    url: https://portal.stf.jus.br/jurisprudenciarepercussao/verAndamentoProcesso.asp?classeProcesso=RE&incidente=5213056&numeroProcesso=1055941&numeroTema=990
   - nome: Planalto, Lei 9.504/1997, Lei das Eleições (arts. 23 e 24-C)
     url: https://www.planalto.gov.br/ccivil_03/leis/l9504.htm
   - nome: Planalto, Código Tributário Nacional (art. 198)
