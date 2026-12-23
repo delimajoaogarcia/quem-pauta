@@ -5,8 +5,20 @@
 - Aplicar o manual de gravuras a cada nova ilustração e revisão visual. Registrar decisões editoriais e visuais aprovadas nas instruções pertinentes, no manual quando aplicável e no histórico, com data e escopo. Distinguir propostas de decisões aprovadas.
 - No modo escuro, usar tinta clara sobre fundo transparente, com detalhes em azul-petróleo e hachuras legíveis, na home, nos arquivos e dentro das matérias. Preservar o papel creme no modo claro e a distribuição dos círculos da versão C.
 - Mostrar a composição inteira, centralizada, sem deformação e com margem. Objetos autônomos, inclusive secundários, devem caber por inteiro. Permitir recortes intencionais de cenas contínuas, como a ponte e o rio em Westminster e o horizonte da Terra sob o satélite. O site deve preservar o enquadramento criado pelo ilustrador.
-- Adotar a gravura do Parlamento britânico como principal referência de qualidade. Observar a profundidade arquitetônica, a precisão das hachuras, os reflexos em petróleo e o equilíbrio entre desenho e círculo amarelo.
+- Consultar as duas referências de excelência abaixo ao compor e revisar cada gravura.
 - Conferir os dois temas no celular e no computador, inclusive miniaturas quadradas. Preservar a escolha manual e exclusiva de João no Obiter Dictum.
+
+## Referências de excelência
+
+### Palácio de Westminster · Arquitetura e paisagem
+
+Observar a profundidade entre a ponte, o rio e o Parlamento, a precisão das hachuras, os reflexos em azul-petróleo e o equilíbrio entre a silhueta do edifício e o círculo amarelo. Conferir se os planos continuam distintos na miniatura.
+
+### [Governança digital do CNJ](../public/imagens/textos/qp-2312-08-cnj.webp) · Temas abstratos e institucionais
+
+Na gravura de 23/12/2026, a Justiça segura a balança com uma mão e apoia o outro braço no servidor. O gesto liga o Judiciário à infraestrutura digital. A curva do cabo em primeiro plano conduz o olhar até o equipamento. As hachuras distinguem as dobras do manto, a grade metálica e o revestimento do cabo. O azul-petróleo realça o cabo e as luzes do servidor.
+
+Ao revisar uma nova composição, cobrir o título e observar a miniatura sem o círculo. Ainda se reconhecem os elementos principais e a relação entre eles? Procurar um gesto, um contato ou uma ação que expresse a ideia da matéria. Escolher símbolos próprios de cada pauta, sem transformar a Justiça, a balança ou o servidor em motivos recorrentes.
 
 ## Produção e conferência
 
@@ -17,6 +29,8 @@
 5. Salvar em `public/imagens/textos/qp-<tema>.<extensão>` com nome em minúsculas sem acentos, números e hífens, em JPG, PNG ou WebP. Usar `object-fit: contain`. Verificar após a compilação os formatos 16:9, 2:1 e 1:1, a descrição acessível e o crédito com indicação de IA quando utilizada.
 
 ## Histórico de decisões
+
+- 23/12/2026 — João aprovou a gravura da governança digital do CNJ como referência de excelência ao lado de Westminster. A decisão orienta a criação e a revisão das próximas gravuras e preserva a paleta, os enquadramentos e a distribuição dos círculos da versão C.
 
 - 18/12/2026 — A tinta clara passou a valer nas miniaturas e nas aberturas para evitar retângulos luminosos no tema escuro. Implementação nos PRs 123 e 124.
 - 18/12/2026 — A balança e a prancheta motivaram a proteção contra cortes automáticos no PR 125. Westminster e a Terra exemplificam enquadramentos intencionais aprovados. A proteção vale para a composição completa.
