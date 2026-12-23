@@ -15,6 +15,8 @@ fontes:
     url: "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/11/2009&jornal=1&pagina=1"
   - nome: "STF, Súmula Vinculante 41 (Diário Oficial da União de 20 de março de 2015)"
     url: "https://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=20/03/2015&jornal=1&pagina=1"
+  - nome: "Lei 10.834/2003 (Taxa de Fiscalização dos Produtos Controlados pelo Exército), art. 1º, parágrafo único"
+    url: "https://www.planalto.gov.br/ccivil_03/leis/2003/l10.834.htm"
   - nome: "André Rehbein Sathler e Malena Rehbein Sathler, 150 termos para entender política (Edições Câmara, 2020)"
 atualizado: 2026-12-23
 rascunho: false

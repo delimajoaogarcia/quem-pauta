@@ -9,7 +9,7 @@ relacionados:
   - "Plenário virtual"
   - "Destaque (STF)"
 fontes:
-  - nome: "Regimento Interno do Supremo Tribunal Federal, art. 21, IV e V, com a redação da Emenda Regimental 58/2022"
+  - nome: "Regimento Interno do Supremo Tribunal Federal, art. 21, IV, V e §§ 5º a 7º, com a redação da Emenda Regimental 58/2022"
     url: "https://portal.stf.jus.br/arquivo/livraria/RegimentoInternoSTF.pdf"
   - nome: "Lei 9.868/1999 (ADI e ADC), art. 10"
     url: "https://www.planalto.gov.br/ccivil_03/leis/l9868.htm"
