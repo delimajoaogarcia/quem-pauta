@@ -1,6 +1,6 @@
 ---
 titulo: >-
-  ANPD prevê levar a voto em 2028 regras para reconhecimento facial e IA
+  ANPD prevê para 2028 propostas de regras para reconhecimento facial e IA
   generativa
 destaque: reconhecimento facial
 resumo: >-
@@ -16,6 +16,11 @@ descricao_imagem: >-
 editoria: Análise
 poder: Executivo
 data: 2026-12-23T08:30
+atualizado: 2026-12-23
+nota: >-
+  Atualizado em 23 de dezembro de 2026: o título deixou de falar em votação em
+  2028, porque a agenda marca o envio das propostas aos diretores da ANPD, e não
+  a data da votação.
 fontes:
   - nome: >-
       Diário Oficial da União, Resolução CD/ANPD nº 37, de 21/12/2026, com a
@@ -95,3 +100,5 @@ A falta de norma da agência não suspende o que já está em vigor. O [decreto]
 - **A meta final:** a minuta de setembro previa a "aprovação" das normas pelo Conselho Diretor. O texto publicado prevê o envio da minuta para deliberação. Segundo a relatora, a palavra anterior podia dar a impressão de compromisso com o resultado, e uma proposta pode até ser reprovada.
 - **Prazos:** a etapa final do reconhecimento facial passou do segundo semestre de 2027 para o primeiro de 2028. O estudo sobre conteúdo íntimo gerado por IA foi do primeiro para o segundo semestre de 2028.
 - **Temas que voltaram:** em agosto, a área técnica previa resolver até o fim de 2026 os cinco temas que agora aparecem no primeiro semestre de 2027. O guia sobre anonimização já está em votação entre os diretores, até 13 de janeiro.
+
+*Correção de 23 de dezembro de 2026: o título anterior informava que a ANPD previa levar as regras a voto em 2028. A agenda fixa o semestre de envio das minutas ao Conselho Diretor, sem marcar a data da votação.*
