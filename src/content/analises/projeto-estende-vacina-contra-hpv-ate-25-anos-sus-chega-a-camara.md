@@ -1,7 +1,5 @@
 ---
-titulo: >-
-  Projeto que estende a vacina contra o HPV até os 25 anos no SUS chega à
-  Câmara
+titulo: Projeto que estende a vacina contra o HPV até os 25 anos no SUS chega à Câmara
 destaque: vacina contra o HPV
 resumo: >-
   A Câmara recebeu em 18 de dezembro o projeto do Senado que põe na lei a
@@ -9,19 +7,18 @@ resumo: >-
   até os 14 anos e é definida pelo Ministério da Saúde.
 imagem: /imagens/textos/qp-2312-04-hpv.webp
 credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
-descricao_imagem: "Frasco de vacina ao lado de uma seringa."
+descricao_imagem: Frasco de vacina ao lado de uma seringa.
 editoria: Análise
 poder: Legislativo
-data: '2026-12-23T10:05'
+data: 2026-12-23T10:05
 fontes:
-  - nome: >-
-      Senado Federal, autógrafo do PL 4.829/2025, texto enviado à Câmara (PDF)
+  - nome: Senado Federal, autógrafo do PL 4.829/2025, texto enviado à Câmara (PDF)
     url: https://legis.senado.leg.br/sdleg-getter/dadosabertos/documento/25d34868-4cdd-4d12-a5e0-5a01ecb3a3a1
   - nome: Senado Federal, tramitação do PL 4.829/2025
     url: https://www25.senado.leg.br/web/atividade/materias/-/materia/170682
   - nome: >-
-      Senado Federal, Parecer nº 101/2026 da Comissão de Assuntos Sociais, com
-      a lista de votação (PDF)
+      Senado Federal, Parecer nº 101/2026 da Comissão de Assuntos Sociais, com a
+      lista de votação (PDF)
     url: https://legis.senado.leg.br/sdleg-getter/dadosabertos/documento/21af4f6f-e267-42bb-86c2-f5e5a505ab6b
   - nome: Câmara dos Deputados, tramitação do PL 4.829/2025
     url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2667571
@@ -48,7 +45,7 @@ fontes:
       Câmara (9/12/2026)
     url: https://www12.senado.leg.br/noticias/materias/2026/12/09/vacinacao-contra-o-hpv-para-idades-de-9-a-25-anos-vai-a-camara
 principal: false
-rascunho: true
+rascunho: false
 ---
 A Câmara dos Deputados recebeu, em 18 de dezembro de 2026, o projeto do Senado que escreve na lei a vacinação gratuita contra o papilomavírus humano (HPV) para pessoas de 9 a 25 anos no [Sistema Único de Saúde](https://quempauta.com.br/glossario/sistema-unico-de-saude/) (SUS). O HPV é um vírus de transmissão sexual associado a cânceres como o do colo do útero.
 
