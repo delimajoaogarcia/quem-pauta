@@ -3,8 +3,8 @@ titulo: TPI busca financiamento em euros para enfrentar sanções estadunidenses
 destaque: financiamento em euros
 resumo: >-
   O secretário do Tribunal Penal Internacional pede que governos europeus
-  sustentem um mecanismo de pagamentos que não dependa do dólar. A licença
-  que mantém as operações da corte vence em 7 de abril.
+  sustentem um mecanismo de pagamentos que não dependa do dólar. A licença dos EUA
+  que autoriza parte das transações vence em 7 de abril de 2027.
 imagem: ""
 credito_imagem: ""
 descricao_imagem: ""
@@ -12,6 +12,8 @@ editoria: Explica
 regiao: Multilateral
 data: 2026-12-23T09:00
 fontes:
+  - nome: TPI, encerramento da 25ª sessão da Assembleia dos Estados Partes e orçamento para 2027
+    url: https://www.icc-cpi.int/news/assembly-states-parties-concludes-its-twenty-fifth-session
   - nome: >-
       Tesouro dos Estados Unidos (OFAC), International Criminal Court-Related
       General License 13 (9 de outubro de 2026)
@@ -69,7 +71,7 @@ O [Tribunal Penal Internacional](https://quempauta.com.br/glossario/tribunal-pen
 
 **Quem impôs as sanções.** Em 9 de outubro de 2026, o governo de Donald Trump incluiu o TPI na lista de sancionados, com base na Ordem Executiva 14203, de fevereiro de 2025. O anúncio foi feito pelo secretário de Estado, Marco Rubio. O Escritório de Controle de Ativos Estrangeiros (OFAC), do Tesouro, administra a lista e as licenças que abrem exceções.
 
-**Quem financia o tribunal.** Os 125 Estados Partes, reunidos em assembleia, aprovam o orçamento e pagam as contribuições. Em dezembro, fixaram 198,2 milhões de euros para 2027.
+**Quem financia o tribunal.** Os Estados Partes, reunidos em assembleia, aprovam o orçamento e pagam as contribuições. Em dezembro, fixaram 198,2 milhões de euros para 2027.
 
 **Quem pediu o mecanismo.** Zavala Giler, responsável pela administração da corte. Ele disse à Reuters que há conversas com Estados e que considera o plano possível.
 
@@ -104,4 +106,4 @@ O prazo mais próximo está na Licença Geral 13 da OFAC. Ela autoriza as transa
 - aluguel, impostos e seguros;
 - serviços comerciais de rotina.
 
-A autorização vale até 0h01 de **7 de abril de 2027** no horário da costa leste dos Estados Unidos, 1h01 em Brasília. Ela não cobre transações com as pessoas sancionadas individualmente. O governo estadunidense afirma que o prazo pode ser ajustado. Se a licença vencer sem renovação ou substituição, essas operações deixam de contar com a autorização, sem que isso, por si só, extinga o tribunal ou a obrigação dos Estados de financiá-lo.
+A autorização vale até 0h01 de **7 de abril de 2027** no horário da costa leste dos Estados Unidos, 1h01 em Brasília. Para transações que envolvam outros alvos das mesmas sanções, é necessária autorização separada. O governo estadunidense afirma que o prazo pode ser ajustado. Se a licença vencer sem renovação ou substituição, essas operações deixam de contar com a autorização, sem que isso, por si só, extinga o tribunal ou a obrigação dos Estados de financiá-lo.

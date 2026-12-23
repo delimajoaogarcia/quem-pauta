@@ -1,5 +1,5 @@
 ---
-titulo: Macron propõe força multinacional para suceder à missão da ONU
+titulo: Macron propõe força multinacional para suceder à missão da ONU no Líbano
 destaque: força multinacional
 resumo: >-
   O presidente da França condiciona a nova missão no Líbano a um pedido das
@@ -12,6 +12,8 @@ editoria: Explica
 regiao: Oriente Médio
 data: 2026-12-23T09:00
 fontes:
+  - nome: Conselho de Segurança da ONU, votação da Resolução 2844 (18/12/2026)
+    url: https://main.un.org/securitycouncil/en/events/2026/12/18/1200/10305th-meeting-middle-east
   - nome: >-
       Presidência da França, Déplacement auprès des forces françaises déployées
       au Liban (21 de dezembro de 2026)

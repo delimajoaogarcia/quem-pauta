@@ -81,9 +81,9 @@ O caminho ordinário, pelo [decreto](https://quempauta.com.br/glossario/decreto/
 
 1. O pedido vai por escrito à Secretaria-Executiva da Camex, com a medida estrangeira, os setores afetados e a estimativa do impacto econômico.
 2. A secretaria faz um relatório em até 30 dias, prorrogáveis por mais 30.
-3. O Comitê-Executivo de Gestão decide, em igual prazo, se o caso se enquadra na lei.
+3. O Comitê-Executivo de Gestão decide, em igual prazo, se o caso se enquadra na lei. Se a resposta for positiva, a Camex pode coordenar um grupo de trabalho para elaborar a proposta de contramedidas.
 4. A proposta de contramedida passa por consulta pública de até 30 dias.
-5. O Conselho Estratégico da Camex delibera em 60 dias, prorrogáveis por mais 60, e pode adiar a adoção conforme as negociações.
+5. O Conselho Estratégico da Camex delibera em até 60 dias a partir do encaminhamento da proposta pelo Comitê-Executivo de Gestão, prazo prorrogável por mais 60 dias, e pode adiar a adoção conforme as negociações.
 
 Em casos excepcionais, o comitê interministerial pode aprovar uma contramedida provisória, por resolução, enquanto o processo ordinário corre. Em qualquer dos caminhos, o Itamaraty notifica o parceiro comercial e conduz consultas diplomáticas para tentar reverter a medida.
 
