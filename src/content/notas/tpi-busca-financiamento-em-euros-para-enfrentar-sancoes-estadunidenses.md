@@ -3,16 +3,20 @@ titulo: TPI busca financiamento em euros para enfrentar sanções estadunidenses
 destaque: financiamento em euros
 resumo: >-
   O secretário do Tribunal Penal Internacional pede que governos europeus
-  sustentem um mecanismo de pagamentos que não dependa do dólar. A licença dos EUA
-  que autoriza parte das transações vence em 7 de abril de 2027.
+  sustentem um mecanismo de pagamentos que não dependa do dólar. A licença dos
+  EUA que autoriza parte das transações vence em 7 de abril de 2027.
 imagem: /imagens/textos/qp-2312-tpi.webp
 credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
-descricao_imagem: "Fachada envidraçada do Tribunal Penal Internacional, em Haia, com um círculo amarelo ao fundo."
+descricao_imagem: >-
+  Fachada envidraçada do Tribunal Penal Internacional, em Haia, com um círculo
+  amarelo ao fundo.
 editoria: Explica
 regiao: Multilateral
 data: 2026-12-23T09:00
 fontes:
-  - nome: TPI, encerramento da 25ª sessão da Assembleia dos Estados Partes e orçamento para 2027
+  - nome: >-
+      TPI, encerramento da 25ª sessão da Assembleia dos Estados Partes e
+      orçamento para 2027
     url: https://www.icc-cpi.int/news/assembly-states-parties-concludes-its-twenty-fifth-session
   - nome: >-
       Tesouro dos Estados Unidos (OFAC), International Criminal Court-Related
@@ -63,7 +67,7 @@ fontes:
       of the ICC
     url: https://www.fidh.org/en/issues/international-justice/international-criminal-court-icc/asp25-states-parties-must-move-from-solidarity-to-action-in-defence
 principal: false
-rascunho: true
+rascunho: false
 ---
 O [Tribunal Penal Internacional](https://quempauta.com.br/glossario/tribunal-penal-internacional/) (TPI), com sede em Haia, nos Países Baixos, quer que governos europeus sustentem um mecanismo central de pagamentos em euros, independente do dólar. A proposta foi apresentada à Reuters pelo secretário da corte, Osvaldo Zavala Giler, em entrevista publicada em 22 de dezembro de 2026. Desde outubro, o tribunal está sob sanções dos Estados Unidos. Ele tem quem pague suas contas, mas pode ficar sem bancos dispostos a movimentar o dinheiro.
 
