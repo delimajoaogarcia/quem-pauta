@@ -4,15 +4,28 @@ destaque: Toffoli homologa acordo
 resumo: >-
   A decisão de Dias Toffoli prorroga os testes da CBS e do IBS até o fim de
   fevereiro e adia também a cobrança do Imposto Seletivo. A medida já produz
-  efeitos e será submetida ao Plenário do STF.
+  efeitos. O referendo no Plenário do STF foi interrompido por um pedido de
+  destaque de Flávio Dino e irá a sessão presencial, ainda sem data.
 imagem: /imagens/textos/qp-2112-calendario-tributario.webp
 credito_imagem: "Ilustração: Quem pauta/IA"
 descricao_imagem: "Calendário de mesa com duas folhas viradas e uma caneta-tinteiro."
 editoria: Análise
 poder: Executivo
 data: 2026-12-21T09:30
-atualizado: 2026-12-21
+atualizado: 2026-12-22
+nota: >-
+  Atualizado em 22 de dezembro: o referendo em sessão virtual foi interrompido
+  por pedido de destaque do ministro Flávio Dino e seguirá para o Plenário
+  presencial, sem data marcada.
 fontes:
+  - nome: >-
+      STF, ADI 8053, decisão de julgamento da sessão virtual extraordinária de
+      21 e 22 de dezembro de 2026 (destaque do ministro Flávio Dino)
+    url: https://portal.stf.jus.br/processos/detalhe.asp?incidente=7761308
+  - nome: >-
+      Agência Brasil, Dino pede destaque, e STF levará reforma tributária ao
+      plenário físico (21 de dezembro de 2026)
+    url: https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/dino-pede-destaque-e-stf-levara-reforma-tributaria-ao-plenario-fisico
   - nome: UOL, homologação do acordo e convocação do referendo (21 de dezembro de 2026)
     url: https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/21/toffoli-homologa-acordo-da-tributaria-e-pede-sessao-virtual-no-recesso.ghtm
   - nome: Folha de S.Paulo, decisão de Toffoli e ressalva ao acordo (21 de dezembro de 2026)
@@ -110,6 +123,10 @@ Para a urgência, invoca a Lei das ADIs, que dispensa a maioria absoluta do Plen
 
 ## O que o Plenário vai decidir
 
-Os ministros vão decidir se confirmam a homologação. Segundo o [UOL](https://noticias.uol.com.br/politica/ultimas-noticias/2026/12/21/toffoli-homologa-acordo-da-tributaria-e-pede-sessao-virtual-no-recesso.ghtm), Fachin convocou [sessão virtual](https://quempauta.com.br/glossario/sessao-virtual/) extraordinária das 18h de 21 de dezembro às 18h de 22 de dezembro, no horário de Brasília. Até o [referendo](https://quempauta.com.br/glossario/referendo-stf/), vale o calendário fixado por Toffoli.
+Os ministros vão decidir se confirmam a homologação. O [referendo](https://quempauta.com.br/glossario/referendo-stf/) começou em [sessão virtual](https://quempauta.com.br/glossario/sessao-virtual/) extraordinária, marcada das 18h de 21 de dezembro às 18h de 22 de dezembro. Toffoli votou por confirmar a decisão e foi acompanhado por Luiz Fux e André Mendonça. Em seguida, o ministro Flávio Dino pediu [destaque](https://quempauta.com.br/glossario/destaque-stf/), e o caso saiu do julgamento eletrônico para ser julgado no Plenário presencial, em data ainda não marcada.
+
+Dino lembrou que o Plenário negara o adiamento três dias antes e apontou três problemas: insegurança jurídica, a ausência do Congresso Nacional no acordo e os limites de acordos nesse tipo de ação. Ele registrou que o destaque não afeta a decisão de Toffoli. Assim, segundo a [Agência Brasil](https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/dino-pede-destaque-e-stf-levara-reforma-tributaria-ao-plenario-fisico), continua valendo o início da cobrança em 1º de março até o Plenário decidir.
 
 *Atualização de 21 de dezembro, à tarde. A versão da manhã informava que o pedido de homologação aguardava decisão. O título, o resumo e o texto foram atualizados após a decisão do relator.*
+
+*Atualização de 22 de dezembro. A versão anterior informava que o referendo seria concluído em sessão virtual até as 18h de 22 de dezembro. O resumo e a última seção foram atualizados depois do pedido de destaque do ministro Flávio Dino, com o registro do julgamento no andamento da ADI 8053.*

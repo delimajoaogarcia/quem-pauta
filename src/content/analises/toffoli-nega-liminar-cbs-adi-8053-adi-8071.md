@@ -13,7 +13,7 @@ descricao_imagem: "Gravura: Recibo de compras e moeda com sinal de porcentagem."
 editoria: Análise
 poder: Judiciário
 data: 2026-12-16T12:10
-atualizado: 2026-12-21
+atualizado: 2026-12-22
 fontes:
   - nome: STF, Plenário mantém a negativa de liminar (18 de dezembro de 2026)
     url: https://noticias.stf.jus.br/postsnoticias/stf-confirma-inicio-da-cobranca-de-cbs-e-ibs-em-janeiro-de-2027/
@@ -59,7 +59,7 @@ fontes:
     url: https://www.planalto.gov.br/ccivil_03/leis/l9868.htm
 rascunho: false
 ---
-**Atualização de 21 de dezembro de 2026.** Em 18 de dezembro, o [Plenário do STF confirmou a negativa de liminar](https://noticias.stf.jus.br/postsnoticias/stf-confirma-inicio-da-cobranca-de-cbs-e-ibs-em-janeiro-de-2027/) relatada abaixo. Em 21 de dezembro, Dias Toffoli homologou, com uma ressalva, um acordo posterior que adia para **1º de março de 2027** a nova etapa da cobrança. A decisão individual já produz efeitos e aguarda referendo do Plenário. [Veja o novo calendário e o que ainda depende de votação](https://quempauta.com.br/avulsos/agu-pede-ao-stf-adiar-para-marco-cobranca-dos-novos-tributos/).
+**Atualização de 21 de dezembro de 2026.** Em 18 de dezembro, o [Plenário do STF confirmou a negativa de liminar](https://noticias.stf.jus.br/postsnoticias/stf-confirma-inicio-da-cobranca-de-cbs-e-ibs-em-janeiro-de-2027/) relatada abaixo. Em 21 de dezembro, Dias Toffoli homologou, com uma ressalva, um acordo posterior que adia para **1º de março de 2027** a nova etapa da cobrança. A decisão individual já produz efeitos. O referendo, iniciado em sessão virtual, foi interrompido em 22 de dezembro por um pedido de destaque do ministro Flávio Dino, depois dos votos de Toffoli, Luiz Fux e André Mendonça pela confirmação, e seguirá para o Plenário presencial, ainda sem data. [Veja o novo calendário e o que ainda depende de votação](https://quempauta.com.br/avulsos/agu-pede-ao-stf-adiar-para-marco-cobranca-dos-novos-tributos/).
 
 *Segue o texto original de 16 de dezembro.*
 
