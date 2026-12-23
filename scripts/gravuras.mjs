@@ -1,5 +1,6 @@
 import {protegidas} from './obiter-gravuras.mjs';
 import './fachadas-stf.mjs';
+import {gerar as obiterCelular} from './obiter-celular.mjs';
 import {borda,desvio,normalizar,retirarAmarelo} from './papel.mjs';
 import sharp from 'sharp';
 import { mkdir, readdir, rm, stat, writeFile } from 'node:fs/promises';
@@ -98,6 +99,7 @@ function tinta(data, mode, width, cx, cy, radius) {
 }
 const dir = 'public/imagens/textos/';
 await mkdir('public/gravuras', {recursive:true});
+await obiterCelular();
 // Centros e raios medidos na edição de referência, em pixels.
 const circulos = {
   'qp-praca-stf-justica.png':[830,264,238],
