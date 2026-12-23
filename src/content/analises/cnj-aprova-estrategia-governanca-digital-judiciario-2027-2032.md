@@ -8,9 +8,9 @@ resumo: >-
   tribunais de 2027 a 2032. A norma vale a partir de 1º de janeiro e dá 180 dias
   para os órgãos adaptarem seu planejamento; boa parte do texto são diretrizes
   sem data marcada.
-imagem: ""
-credito_imagem: ""
-descricao_imagem: ""
+imagem: /imagens/textos/qp-2312-08-cnj.webp
+credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
+descricao_imagem: "Estátua da Justiça com balança, ao lado de um servidor de rede e de um cabo."
 editoria: Análise
 poder: Judiciário
 data: 2026-12-23T10:02

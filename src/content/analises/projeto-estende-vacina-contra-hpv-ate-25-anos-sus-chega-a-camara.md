@@ -7,9 +7,9 @@ resumo: >-
   A Câmara recebeu em 18 de dezembro o projeto do Senado que põe na lei a
   vacinação gratuita contra o HPV dos 9 aos 25 anos. Hoje a faixa de rotina vai
   até os 14 anos e é definida pelo Ministério da Saúde.
-imagem: ''
-credito_imagem: ''
-descricao_imagem: ''
+imagem: /imagens/textos/qp-2312-04-hpv.webp
+credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
+descricao_imagem: "Frasco de vacina ao lado de uma seringa."
 editoria: Análise
 poder: Legislativo
 data: '2026-12-23T10:05'

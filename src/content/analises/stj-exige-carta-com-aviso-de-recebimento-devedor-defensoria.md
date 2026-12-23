@@ -8,9 +8,9 @@ resumo: >-
   deve receber carta com aviso de recebimento para pagar dívida fixada em
   sentença. A comunicação feita só ao defensor não inicia o
   prazo de pagamento voluntário, segundo o tribunal.
-imagem: ""
-credito_imagem: ""
-descricao_imagem: ""
+imagem: /imagens/textos/qp-2312-07-stj-intimacao.webp
+credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
+descricao_imagem: "Envelope fechado ao lado de um carimbo."
 editoria: Análise
 poder: Judiciário
 data: 2026-12-23T10:01

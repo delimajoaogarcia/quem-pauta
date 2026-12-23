@@ -7,9 +7,9 @@ resumo: >-
   Um projeto na Câmara estende a pequenas empresas, startups e cooperativas os
   incentivos fiscais à inovação, hoje ligados ao lucro real. A dedução de até
   300% reduz a base de cálculo do imposto, não o imposto devido.
-imagem: ''
-credito_imagem: ''
-descricao_imagem: ''
+imagem: /imagens/textos/qp-2312-05-lei-do-bem.webp
+credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
+descricao_imagem: "Microscópio binocular com lentes voltadas para uma lâmina."
 editoria: Explica
 poder: Legislativo
 data: '2026-12-23T10:10'

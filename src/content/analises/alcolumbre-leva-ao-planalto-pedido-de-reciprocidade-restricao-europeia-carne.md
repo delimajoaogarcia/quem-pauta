@@ -7,9 +7,9 @@ resumo: >-
   O presidente do Senado enviou à Casa Civil, em 21 de dezembro, ofício de 12
   senadores que pede resposta à restrição europeia a carnes e mel do Brasil. A
   decisão sobre contramedidas cabe ao Executivo, que não anunciou nenhuma.
-imagem: ''
-credito_imagem: ''
-descricao_imagem: ''
+imagem: /imagens/textos/qp-2312-03-carne-ue.webp
+credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
+descricao_imagem: "Contêiner frigorífico com a silhueta de um boi na lateral."
 editoria: Análise
 poder: Legislativo
 data: '2026-12-23T10:00'

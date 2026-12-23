@@ -6,9 +6,9 @@ resumo: >-
   em seu território. O Itamaraty informou em 22 de dezembro que o concederá a
   Daniel Perez, e os Estados Unidos, que restaurarão o visto da embaixadora
   Maria Luiza Viotti.
-imagem: ""
-credito_imagem: ""
-descricao_imagem: ""
+imagem: /imagens/textos/qp-2312-02-agrement.webp
+credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
+descricao_imagem: "Bandeiras de mesa do Brasil e dos Estados Unidos com as hastes cruzadas."
 editoria: Explica
 poder: Executivo
 data: 2026-12-23T10:00

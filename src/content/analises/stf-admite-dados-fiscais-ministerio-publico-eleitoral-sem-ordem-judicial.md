@@ -8,9 +8,9 @@ resumo: >-
   Eleitoral, sem ordem judicial, para conferir o limite de doações a campanhas.
   A tese mantém o sigilo e exige procedimento formal, fatos e pessoas
   identificados e só as informações indispensáveis.
-imagem: ""
-credito_imagem: ""
-descricao_imagem: ""
+imagem: /imagens/textos/qp-2312-06-stf-doacoes.webp
+credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
+descricao_imagem: "Urna eletrônica com um cadeado fechado diante da tela."
 editoria: Análise
 poder: Judiciário
 data: 2026-12-23T10:00

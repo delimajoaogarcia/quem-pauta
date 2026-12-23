@@ -6,9 +6,9 @@ resumo: >-
   vencida até 13 de outubro de 2026, com juros, multas e encargos. ICMS e ISS
   ficam de fora. Há condições para manter o benefício e uma regra própria
   para quem discute o débito na Justiça.
-imagem: ""
-credito_imagem: ""
-descricao_imagem: ""
+imagem: /imagens/textos/qp-2312-01-mei.webp
+credito_imagem: "Ilustração: Quem pauta, com auxílio de IA"
+descricao_imagem: "Máquina de costura azul-petróleo com carretel de linha e volante lateral."
 editoria: Explica
 poder: Executivo
 data: 2026-12-23T10:00
