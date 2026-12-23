@@ -29,6 +29,8 @@ fontes:
     url: https://atos.cnj.jus.br/atos/detalhar/3706
   - nome: CNJ, Resolução 615/2025 (inteligência artificial no Judiciário)
     url: https://atos.cnj.jus.br/atos/detalhar/6001
+  - nome: Planalto, Constituição Federal (art. 37, X)
+    url: https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm
   - nome: Planalto, Lei 13.709/2018, Lei Geral de Proteção de Dados
     url: https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm
 principal: false

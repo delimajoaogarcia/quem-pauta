@@ -19,8 +19,11 @@ fontes:
       STJ, Intimação para cumprimento de sentença de assistido pela Defensoria
       Pública deve ser feita por aviso de recebimento (22/12/2026)
     url: https://www.stj.jus.br/sites/portalp/paginas/comunicacao/noticias/2026/22122026-intimacao-para-cumprimento-de-sentenca-de-assistido-pela-defensoria-publica-deve-ser-feita-por-aviso.aspx
-  - nome: Planalto, Código de Processo Civil (arts. 186, 274, 513 e 523)
+  - nome: Planalto, Código de Processo Civil (arts. 186, 219, 274, 513 e 523)
     url: https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm
+atualizado: 2026-12-23
+nota: >-
+  Atualizado em 23 de dezembro de 2026: o texto passou a indicar que a ressalva do art. 513, § 2º, II, do CPC se refere à intimação por edital.
 principal: false
 rascunho: false
 ---
@@ -40,7 +43,7 @@ A Terceira Turma do [Superior Tribunal de Justiça](https://quempauta.com.br/glo
 
 ## O que diz a regra
 
-O Código de Processo Civil (CPC) lista, no artigo 513, as formas de intimar o devedor para cumprir a sentença. Em regra, o advogado constituído recebe a intimação pelo Diário da Justiça. Para o devedor assistido pela Defensoria, a regra é a carta com AR. Ela também vale para quem não tem procurador nos autos, ressalvadas as hipóteses de intimação eletrônica e por edital previstas nos incisos III e IV do § 2º.
+O Código de Processo Civil (CPC) lista, no artigo 513, as formas de intimar o devedor para cumprir a sentença. Em regra, o advogado constituído recebe a intimação pelo Diário da Justiça. Para o devedor assistido pela Defensoria, a regra é a carta com AR. Ela também vale para quem não tem procurador nos autos, ressalvado o caso de intimação por edital, previsto no inciso IV do § 2º. O inciso III trata, em separado, da intimação por meio eletrônico.
 
 O TJGO havia aplicado outra regra do mesmo código, a do artigo 186. Por ela, o juiz manda intimar pessoalmente a parte assistida, a pedido da Defensoria, quando o ato depende de providência que só a própria parte pode tomar. Segundo o STJ, a relatora entendeu que essa regra geral não se sobrepõe à regra específica do artigo 513. "Não parece possível substituir a modalidade expressamente estabelecida pela lei por outra que o julgador considere equivalente", afirmou Nancy Andrighi, de acordo com o tribunal.
 
