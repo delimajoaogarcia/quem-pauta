@@ -83,6 +83,8 @@ for (const [id,d] of Object.entries(artigos)) {
 console.log('Textos com título ou descrição de busca:',comBusca);
 assert.match(ler('glossario/ministerio/index.html'),/DefinedTerm/);
 assert.match(ler('glossario/index.html'),/DefinedTermSet/);
-assert.match(ler('autor/joao-pedro-carvalho-garcia-de-lima/index.html'),/ProfilePage/);
+// O portal não tem página de autor nem declara fundador nos dados estruturados.
+assert(!existsSync('dist/autor'),'a página de autor saiu do site');
+assert(!ler('index.html').includes('"founder"'),'os dados estruturados não declaram fundador');
 console.log('Verbetes com leituras relacionadas:',comMencoes);
 console.log('Verificação concluída:',urls.length,'URLs');

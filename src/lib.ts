@@ -15,6 +15,10 @@ export const SITE = {
   email: 'contato@quempauta.com.br',
   // O Grande Expediente, boletim semanal no Substack. Vazio = a chamada de assinatura some do site inteiro.
   substack: 'https://quempauta.substack.com/subscribe',
+  // Assinatura da coluna Obiter dictum: aparece na home, na linha "Por" de cada coluna e no autor dos dados estruturados
+  assinaturaColuna: 'João Garcia de Lima',
+  // Nome no bloco Responsável da página Sobre
+  responsavel: 'João Garcia de Lima',
   // Instagram do canal. Vazio = o botão some.
   instagram: 'https://www.instagram.com/quempauta/',
   // Pedido de vista (vídeos): suspenso em dez/2026. Com false, a seção some da home, do menu, do Sobre e das
@@ -125,7 +129,7 @@ export const EXPLICACOES: Record<string, string> = {
   '/avulsos': 'Avulso é a cópia de uma proposta que o Congresso distribui a quem vai votar. Aqui, são os nossos textos sobre o que entrou na pauta e quem a colocou.',
   '/stare-decisis': 'Em latim, “manter o que foi decidido”. Aqui, o que os tribunais e conselhos decidiram, em linguagem objetiva.',
   '/iura-novit-curia': 'Em latim, “o tribunal conhece o direito”. Aqui, as leis, decretos e demais atos novos do Diário Oficial da União.',
-  '/obiter-dictum': 'Em latim, “dito de passagem”: a reflexão que não decide o caso. Aqui, a coluna autoral de João Garcia de Lima, de tom reflexivo.',
+  '/obiter-dictum': 'Em latim, “dito de passagem”: a reflexão que não decide o caso. Aqui, a coluna autoral, de tom reflexivo.',
 };
 
 /** Paginação das listas de seção (revisão de 19/12/2026). */

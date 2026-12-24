@@ -8,7 +8,7 @@ resumo: |-
 
   Getúlio! Abra a porta dos teus cofres!
 tituloSeo: 'Precatórios: será que vou receber em vida?'
-descricaoSeo: 'O Estado deve cem e oferece sessenta. Em tom de fábula, João Garcia de Lima ironiza o risco de morrer na fila dos precatórios sem receber.'
+descricaoSeo: 'O Estado deve cem e oferece sessenta. Em tom de fábula, a coluna ironiza o risco de morrer na fila dos precatórios sem receber.'
 imagem: /imagens/e1cb9f16-254f-4c7b-937f-628f9a04e523.webp
 descricao_imagem: 'Busto de mármore com os olhos vendados sobre uma mesa, ao lado de uma ampulheta, livros antigos e um prato de moedas douradas.'
 data: 2026-12-19
