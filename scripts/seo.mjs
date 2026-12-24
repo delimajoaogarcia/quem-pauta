@@ -116,15 +116,27 @@ for (const [antiga, nova] of Object.entries(aposentadas)) {
   if (rotas.has(antiga)) throw Error('Página aposentada voltou a existir; tire-a da lista: ' + antiga);
   if (!rotas.has(nova)) throw Error('Destino de redirecionamento inexistente: ' + nova);
 }
+// Seções que mudaram de endereço: o antigo leva ao novo com redirecionamento definitivo (301), que passa
+// ao endereço novo o histórico do antigo. Uma página intermediária com "noindex" não faz isso, e o
+// Search Console a lista em "Excluída pela tag noindex".
+const renomeadas = { '/analises/': '/avulsos/', '/videos/': '/vista/' };
+for (const [antiga, nova] of Object.entries(renomeadas)) {
+  if (paginas.some(p => p.startsWith(antiga))) throw Error('O endereço antigo voltou a ter páginas; tire-o da lista: ' + antiga);
+  if (!rotas.has(nova)) throw Error('Destino de redirecionamento inexistente: ' + nova);
+}
 const pastas = [...new Set(paginas.filter(p => p.split('/').length > 3).map(p => p.replace(/[^/]+\/$/, '')))].sort();
 const soltos = pastas.flatMap(pasta => readdirSync(join(raiz, pasta.slice(1)), { withFileTypes: true })
   .filter(e => !e.isDirectory() && e.name !== 'index.html').map(e => pasta + e.name)).sort();
 const fixas = [
-  ...Object.entries(aposentadas).flatMap(([a, n]) => [`${a.slice(0, -1)} ${n} 301`, `${a} ${n} 301`]),
+  ...Object.entries({ ...aposentadas, ...renomeadas }).flatMap(([a, n]) => [`${a.slice(0, -1)} ${n} 301`, `${a} ${n} 301`]),
   ...paginas.filter(p => p.split('/').length === 3).sort().map(p => `${p.slice(0, -1)} ${p} 301`),
   ...soltos.map(arquivo => `${arquivo} ${arquivo} 200`),
 ];
-const variaveis = pastas.map(pasta => `${pasta}:pagina ${pasta}:pagina/ 301`);
+const variaveis = [
+  ...pastas.map(pasta => `${pasta}:pagina ${pasta}:pagina/ 301`),
+  // Cada texto ou vídeo do endereço antigo, com e sem a barra final, vai direto ao endereço novo, num salto só.
+  ...Object.entries(renomeadas).flatMap(([a, n]) => [`${a}:pagina ${n}:pagina/ 301`, `${a}:pagina/ ${n}:pagina/ 301`]),
+];
 // Aviso no registro da compilação (e anotação no GitHub Actions) a 75% e a 90% de cada limite.
 for (const [nome, usadas, limite] of [['fixas', fixas.length, LIMITE_FIXAS], ['com variável', variaveis.length, LIMITE_VARIAVEIS]]) {
   const uso = usadas / limite;

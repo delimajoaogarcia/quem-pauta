@@ -17,7 +17,6 @@ export default defineConfig({
     filter: (url) => !/^\/(videos|analises|busca|vista|404)(\/|$)/.test(new URL(url).pathname),
     serialize: (item) => verbetesAtualizados.has(item.url) ? { ...item, lastmod: `${verbetesAtualizados.get(item.url)}T00:00:00-03:00` } : item,
   })],
-  redirects: {
-    '/videos': '/vista', '/videos/[...slug]': '/vista/[...slug]',
-    '/analises': '/avulsos', '/analises/[...slug]': '/avulsos/[...slug]' },
+  // Os endereços antigos das seções (/analises, /videos) são redirecionados com 301 pelo arquivo _redirects,
+  // escrito em scripts/seo.mjs. Não use "redirects" aqui: no site estático, ele gera páginas com "noindex".
 });

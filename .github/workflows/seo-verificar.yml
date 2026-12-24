@@ -78,6 +78,15 @@ jobs:
             echo "$feed $codigo"
             test "$codigo" = 200
           done
+          # Endereços antigos das seções: redirecionamento definitivo para o novo, num salto só
+          texto="$(grep -oE "$site/avulsos/[^/<]+/" mapa.xml | head -n 1)"
+          test -n "$texto"
+          antigo="${texto/\/avulsos\//\/analises\/}"
+          for par in "$site/analises $site/avulsos/" "$site/analises/ $site/avulsos/" "${antigo%/} $texto" "$antigo $texto" "$site/videos/ $site/vista/"; do
+            resposta="$(curl -sS --max-time 10 -o /dev/null -w '%{http_code} %{redirect_url}' "${par%% *}")"
+            echo "${par%% *} → $resposta"
+            test "$resposta" = "301 ${par##* }"
+          done
           if grep -Eq '/(busca|vista)/</loc>|/tribunal/tse/</loc>' mapa.xml; then exit 1; fi
           curl -fsS "$site/glossario/ministerio/" -o pagina.html
           grep -q 'rel="canonical" href="https://quempauta.com.br/glossario/ministerio/"' pagina.html
