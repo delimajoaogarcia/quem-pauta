@@ -42,12 +42,20 @@ if (existsSync('dist/vista')) for (const v of readdirSync('dist/vista',{withFile
 }
 // Redirecionamentos: todo arquivo solto numa pasta com regra de variável tem regra própria antes dela.
 const regras = ler('_redirects').trim().split('\n').map(l => l.split(' '));
-const variaveis = regras.filter(([origem]) => origem.includes(':')).map(([origem]) => origem.replace(':pagina', ''));
+const variaveis = regras.filter(([origem, destino]) => origem.endsWith(':pagina') && destino === origem + '/').map(([origem]) => origem.replace(':pagina', ''));
 for (const pasta of variaveis) for (const e of readdirSync('dist' + pasta, {withFileTypes:true}))
   if (!e.isDirectory() && e.name !== 'index.html') {
     const i = regras.findIndex(([origem]) => origem === pasta + e.name);
     assert(i >= 0 && i < regras.findIndex(([origem]) => origem === pasta + ':pagina'), `${pasta}${e.name} precisa de regra própria antes de ${pasta}:pagina`);
   }
+// Endereços antigos das seções: redirecionamento definitivo para o novo, sem página intermediária com noindex.
+const regra = (origem, destino) => assert(regras.some(r => r.join(' ') === `${origem} ${destino} 301`), `falta o redirecionamento ${origem} → ${destino}`);
+for (const [antiga, nova] of [['/analises', '/avulsos'], ['/videos', '/vista']]) {
+  assert(!existsSync('dist' + antiga), `${antiga}: o endereço antigo não pode ter páginas, só redirecionamento`);
+  assert(existsSync(`dist${nova}/index.html`), `${nova}: destino do redirecionamento`);
+  regra(antiga, nova + '/'); regra(antiga + '/', nova + '/');
+  regra(antiga + '/:pagina', nova + '/:pagina/'); regra(antiga + '/:pagina/', nova + '/:pagina/');
+}
 // Textos de todas as seções: os campos de busca mudam só <title> e meta description; vazios, valem a manchete e o resumo.
 const entidades = {amp:'&',lt:'<',gt:'>',quot:'"',apos:"'"};
 const texto = s => s?.replace(/&#(x?)([\da-f]+);/gi,(_,x,n)=>String.fromCodePoint(parseInt(n,x?16:10))).replace(/&(amp|lt|gt|quot|apos);/g,(_,n)=>entidades[n]);
