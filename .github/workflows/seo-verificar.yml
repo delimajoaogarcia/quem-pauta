@@ -43,15 +43,33 @@ jobs:
         shell: bash
         run: |
           set -eu
+          repo="${{ github.repository }}"; sha="${{ github.sha }}"
+          estado_de() {
+            gh api "repos/$repo/commits/$1/check-runs?per_page=100" \
+              --jq '[.check_runs[] | select(.name | startswith("Workers Builds")) | (.conclusion // .status)] | first // "ausente"'
+          }
           # A conferência só vale para a versão publicada deste commit; antes, o site ainda mostra a anterior.
           for tentativa in {1..60}; do
-            estado=$(gh api "repos/${{ github.repository }}/commits/${{ github.sha }}/check-runs" \
-              --jq '[.check_runs[] | select(.name | startswith("Workers Builds")) | (.conclusion // .status)] | first // "ausente"')
-            echo "Publicação no Cloudflare: $estado"
+            estado=$(estado_de "$sha")
+            echo "Publicação deste commit no Cloudflare: $estado"
             case "$estado" in
               success) sleep 20; exit 0 ;;
               failure|cancelled|timed_out|action_required) echo "::error::A publicação no Cloudflare terminou em $estado"; exit 1 ;;
             esac
+            # Quando vários merges entram quase juntos, o Cloudflare publica só os mais recentes e este commit
+            # fica sem publicação própria. A publicação de um merge posterior do main já contém este commit.
+            # Só valem os commits da linha principal do main (primeiro pai), que são os publicados em produção.
+            posteriores=$(gh api "repos/$repo/commits?sha=main&per_page=100" --jq '
+              (map({key: .sha, value: (.parents[0].sha // "")}) | from_entries) as $pai
+              | [.[0].sha | recurse($pai[.] // empty)] as $linha
+              | ($linha | index("'"$sha"'")) as $i
+              | if $i then $linha[:$i][] else empty end')
+            for posterior in $posteriores; do
+              if [ "$(estado_de "$posterior")" = success ]; then
+                echo "Publicado junto com o commit posterior $posterior"
+                sleep 20; exit 0
+              fi
+            done
             sleep 15
           done
           echo "::error::A publicação no Cloudflare não terminou em 15 minutos"; exit 1
