@@ -18,7 +18,7 @@ export const SITE = {
   // Assinatura da coluna Obiter dictum: aparece na home, na linha "Por" de cada coluna e no autor dos dados estruturados
   assinaturaColuna: 'João Garcia de Lima',
   // Nome no bloco Responsável da página Sobre
-  responsavel: 'João Garcia de Lima',
+  responsavel: 'Redação do Quem pauta',
   // Instagram do canal. Vazio = o botão some.
   instagram: 'https://www.instagram.com/quempauta/',
   // Pedido de vista (vídeos): suspenso em dez/2026. Com false, a seção some da home, do menu, do Sobre e das
