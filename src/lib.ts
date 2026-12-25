@@ -107,10 +107,6 @@ export function ordenarIura<T extends EdicaoIura>(itens: T[]): T[] {
   ).map(({ item }) => item);
 }
 
-// Glossário: áreas (filtro da página) e endereço de cada verbete a partir do termo
-export const AREAS_GLOSSARIO = ['Legislativo', 'Orçamento', 'Judiciário', 'Executivo', 'Constituição', 'Eleições', 'Ciência política', 'Internacional'] as const;
-export const slugDaArea = (a: string) => a.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/\s+/g, '-');
-
 // Descrição funcional de cada editoria: aparece no menu e nos cabeçalhos de seção da página inicial
 export const DESCRICOES: Record<string, string> = {
   '/avulsos': 'A agenda dos Três Poderes',
@@ -119,7 +115,6 @@ export const DESCRICOES: Record<string, string> = {
   '/notas-verbais': 'Política e instituições pelo mundo',
   '/stare-decisis': 'Informativos de jurisprudência',
   '/iura-novit-curia': 'Atualizações normativas',
-  '/glossario': 'Conceitos para entender o poder',
 };
 
 /** Explicação em português claro para as seções de nome em latim ou jargão (regra da identidade, 17/12/2026). */

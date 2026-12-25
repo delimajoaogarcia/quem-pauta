@@ -4,7 +4,6 @@ import Recomendacoes from '../../components/Recomendacoes.astro';
 import Base from '../../layouts/Base.astro';
 import { imagemDe } from '../../og/secoes';
 import Titulo from '../../components/Titulo.astro';
-import NoGlossario from '../../components/NoGlossario.astro';
 import { getCollection, render } from 'astro:content';
 import { dataBR, TRIBUNAIS } from '../../lib';
 export async function getStaticPaths() {
@@ -36,7 +35,6 @@ const { Content } = await render(item);
         <p class="qp-texto">{a.nota}</p>
       </aside>
     )}
-    <NoGlossario colecao="decisis" id={item.id} />
     {a.fontes.length > 0 && (
       <section class="qp-fontes">
         <div class="qp-chapeu">Fontes</div>

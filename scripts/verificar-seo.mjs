@@ -10,11 +10,9 @@ assert.equal(urls.length,new Set(urls).size);
 assert.match(ler('busca/index.html'), /noindex/);
 assert(!urls.some(u=>/\/(busca|vista|videos|analises)\/|\/tribunal\/tse\//.test(u)));
 const caminhos = new Set(urls.map(u=>new URL(u).pathname));
-let comMencoes = 0;
 for (const u of urls) {
   assert(u.startsWith(site+'/') && u.endsWith('/'),u);
   const html = ler(u.slice(site.length+1)+'index.html');
-  if (u.includes('/glossario/') && html.includes('>Na pauta</h2>')) comMencoes++;
   assert(html.includes('rel="canonical" href="'+u+'"'),u+' canonical');
   assert(html.includes('property="og:url" content="'+u+'"'),u+' og:url');
   assert(!html.includes('content="noindex'),u);
@@ -81,10 +79,13 @@ for (const [id,d] of Object.entries(artigos)) {
   if (d.tituloSeo || d.descricaoSeo) comBusca++;
 }
 console.log('Textos com título ou descrição de busca:',comBusca);
-assert.match(ler('glossario/ministerio/index.html'),/DefinedTerm/);
-assert.match(ler('glossario/index.html'),/DefinedTermSet/);
+// O glossário saiu do site: nenhuma página, entrada do sitemap, regra de redirecionamento ou link para ele.
+assert(!existsSync('dist/glossario'),'o glossário saiu do site');
+assert(!urls.some(u=>u.includes('/glossario')),'o sitemap não lista o glossário');
+assert(!ler('_redirects').includes('/glossario'),'nenhum redirecionamento cita o glossário');
+for (const p of readdirSync('dist',{recursive:true,encoding:'utf8'}).filter(p=>p.endsWith('.html') || p.endsWith('.xml')))
+  assert(!/(?:href=["']|<link>|<loc>)(?:https?:\/\/(?:www\.)?quempauta\.com\.br)?\/glossario(?:[\/"'?#<]|$)/i.test(ler(p)),p+' ainda aponta para o glossário');
 // O portal não tem página de autor nem declara fundador nos dados estruturados.
 assert(!existsSync('dist/autor'),'a página de autor saiu do site');
 assert(!ler('index.html').includes('"founder"'),'os dados estruturados não declaram fundador');
-console.log('Verbetes com leituras relacionadas:',comMencoes);
 console.log('Verificação concluída:',urls.length,'URLs');
