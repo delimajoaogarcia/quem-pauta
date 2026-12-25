@@ -18,7 +18,6 @@ Cada item é um arquivo Markdown. Ao salvar no GitHub, o site se atualiza sozinh
 |---|---|---|
 | Texto (Distribuição de avulsos) | `src/content/analises/` | `titulo`, `destaque` (trecho com a linha de pauta), `resumo`, `editoria`, `data`, `fontes` |
 | Texto (Notas verbais) | `src/content/notas/` | os mesmos de avulsos, com `regiao` no lugar de `poder` |
-| Verbete do glossário | `src/content/glossario/` | `termo`, `sigla`, `area`, `definicao`, `relacionados` (termos de outros verbetes), `fontes`; o texto abaixo do frontmatter é a explicação |
 | Vídeo | `src/content/videos/` | `titulo`, `arquivo` (o .mp4, até 25 MB, em `public/midia/`), `duracao`, `data`, `resumo`, `capa` |
 
 Use `rascunho: true` num texto para ele não aparecer no site. Copie um arquivo existente como modelo.
@@ -41,11 +40,11 @@ O nome do arquivo vira o endereço da página (`/avulsos/nome-do-arquivo`) e é 
 
 Pequenas correções são mais baratas no painel do que numa nova rodada no Console.
 
-### Links para o glossário
+### Glossário
 
-Na primeira ocorrência de um termo que tem verbete publicado no glossário, o texto linka o verbete (`https://quempauta.com.br/glossario/<nome-do-arquivo>/`). Só o primeiro uso de cada termo leva link, e nunca no título, no destaque, no resumo, nos subtítulos, em citações ou nas fontes.
+O glossário saiu do site em dezembro de 2026. Os endereços `/glossario/...` respondem "página não encontrada", sem redirecionamento.
 
-Nas automações (avulsos, *Iura Novit Curia* e *Stare decisis*), `automacao/glossario.mjs` lê `src/content/glossario/`, põe a lista de verbetes no fim do Sistema e confere o resultado: link para verbete que não existe, link repetido e link em subtítulo viram texto simples. O comentário no começo de cada rascunho diz quais verbetes foram linkados e quais termos com verbete ficaram sem link. Verbete novo entra na lista sozinho, na rodada seguinte.
+Os textos gravados antes disso ainda trazem links para verbetes. O arquivo de cada texto fica como está; depois da compilação, `scripts/seo.mjs` transforma esses links em texto simples em todas as páginas. Nas automações (avulsos, *Iura Novit Curia* e *Stare decisis*), `automacao/glossario.mjs` não encontra mais verbetes e tira do rascunho qualquer link de glossário. `scripts/verificar-seo.mjs` confere que nenhuma página, entrada do sitemap ou redirecionamento aponta para o glossário.
 
 ## Identidade
 

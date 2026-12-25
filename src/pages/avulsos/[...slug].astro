@@ -3,7 +3,6 @@ import Gravura from '../../components/Gravura.astro';
 import Base from '../../layouts/Base.astro';
 import { imagemDe } from '../../og/secoes';
 import Titulo from '../../components/Titulo.astro';
-import NoGlossario from '../../components/NoGlossario.astro';
 import Etiqueta from '../../components/Etiqueta.astro';
 import Recomendacoes from '../../components/Recomendacoes.astro';
 import ChamadaBoletim from '../../components/ChamadaBoletim.astro';
@@ -37,7 +36,6 @@ const { Content } = await render(item);
         <p class="qp-texto">{a.nota}</p>
       </aside>
     )}
-    <NoGlossario colecao="analises" id={item.id} />
     {a.fontes.length > 0 && (
       <section class="qp-fontes">
         <div class="qp-chapeu">Fontes</div>

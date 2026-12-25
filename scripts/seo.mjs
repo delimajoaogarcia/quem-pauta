@@ -24,11 +24,14 @@ for (const url of Array.from(mapa.matchAll(/<loc>([^<]+)<\/loc>/g), m => m[1])) 
   if (!url.startsWith(site+'/') || !rotas.has(url.slice(site.length)) || /^\/(busca|vista|videos|analises)\//.test(url.slice(site.length)))
     throw Error('Verifique a URL no sitemap: '+url);
 }
+// O glossário saiu do site, mas os textos gravados antes disso trazem links para verbetes.
+// O arquivo de cada texto fica como está; na página, o link para um verbete vira texto simples.
+const linkDeVerbete = /<a\s[^<>]*?href=(["'])(?:https?:\/\/(?:www\.)?quempauta\.com\.br)?\/glossario(?:[\/?#][^"']*)?\1[^<>]*>([\s\S]*?)<\/a>/gi;
 const artigos = new Map();
 for (const rota of publicas) {
   const path = join(raiz,rota.slice(1),'index.html');
   const html = readFileSync(path,'utf8');
-  const saida = html.replace(/(<a\s[^<>]*?\shref=|<a\s+href=)(["'])([^"']*)\2/gi,
+  const saida = html.replace(linkDeVerbete, '$2').replace(/(<a\s[^<>]*?\shref=|<a\s+href=)(["'])([^"']*)\2/gi,
     (_,prefixo,q,href) => prefixo+q+destino(href)+q);
   if (saida !== html) writeFileSync(path,saida);
   if (html.includes('application/ld+json')) {
@@ -109,9 +112,8 @@ console.log('Notícias no sitemap:', recentes.length);
 // numa regra fixa que os serve como estão; as páginas de primeiro nível (/sobre) têm regra fixa própria.
 const LIMITE_FIXAS = 2000, LIMITE_VARIAVEIS = 100;
 // Páginas que saíram do ar e têm sucessora clara (o Search Console as acusa como 404).
-const aposentadas = {
-  '/glossario/plebiscito-e-referendo/': '/glossario/plebiscito/', // verbete separado em 13/12/2026
-};
+// O glossário saiu do site sem sucessora: os endereços dele respondem "página não encontrada" e não entram aqui.
+const aposentadas = {};
 for (const [antiga, nova] of Object.entries(aposentadas)) {
   if (rotas.has(antiga)) throw Error('Página aposentada voltou a existir; tire-a da lista: ' + antiga);
   if (!rotas.has(nova)) throw Error('Destino de redirecionamento inexistente: ' + nova);
