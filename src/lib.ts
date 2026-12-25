@@ -15,8 +15,6 @@ export const SITE = {
   email: 'contato@quempauta.com.br',
   // O Grande Expediente, boletim semanal no Substack. Vazio = a chamada de assinatura some do site inteiro.
   substack: 'https://quempauta.substack.com/subscribe',
-  // Assinatura da coluna Obiter dictum: aparece na home, na linha "Por" de cada coluna e no autor dos dados estruturados
-  assinaturaColuna: 'João Garcia de Lima',
   // Nome no bloco Responsável da página Sobre
   responsavel: 'Redação do Quem pauta',
   // Instagram do canal. Vazio = o botão some.
