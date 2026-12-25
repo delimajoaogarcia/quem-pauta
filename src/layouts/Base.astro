@@ -2,7 +2,7 @@
 import { SITE, DESCRICOES } from '../lib';
 import { SECOES } from '../og/secoes';
 // artigo: só nas páginas de texto; liga og:type article e os dados estruturados para o Google
-interface Artigo { secao: string; publicado: Date; atualizado?: Date; autor?: 'joao' }
+interface Artigo { secao: string; publicado: Date; atualizado?: Date; autor?: string }
 interface Props { noindex?: boolean; termo?: string; definicao?: string; titulo?: string; descricao?: string; tituloBusca?: string; descricaoBusca?: string; imagem?: string; imagemPropria?: boolean; artigo?: Artigo; buscavel?: boolean; secaoBusca?: string }
 const { titulo, descricao = SITE.descricao, imagem = '/marca/banner-2560x1440.png', imagemPropria = false, artigo, secaoBusca } = Astro.props;
 // buscavel: a página entra no índice da busca (Pagefind). Por padrão, só as páginas de texto.
@@ -22,20 +22,12 @@ const imagemURL = new URL(imagem, Astro.site);
 // Feed da seção atual, além do feed geral
 const secaoFeed = Object.values(SECOES).find((x) => atual.startsWith(`/${x.caminho}`));
 // Dados estruturados (schema.org): o portal em todas as páginas e, nos textos, o artigo
-const perfil = '/autor/joao-pedro-carvalho-garcia-de-lima/';
-const autor = {
-  '@type': 'Person', '@id': new URL(perfil + '#autor', Astro.site).href,
-  name: 'João Pedro Carvalho Garcia de Lima', alternateName: 'João Garcia de Lima',
-  url: new URL(perfil, Astro.site).href, image: new URL('/imagens/sobre/joao-garcia-de-lima.webp', Astro.site).href,
-  sameAs: ['https://www.linkedin.com/in/garciadelima', 'https://www.instagram.com/joao.garciadelima/']
-};
 const portal = {
   '@type': 'NewsMediaOrganization', '@id': `${Astro.site}#portal`, name: SITE.nome, url: `${Astro.site}`,
   slogan: SITE.assinatura, description: SITE.descricao,
   logo: { '@type': 'ImageObject', url: `${new URL('/marca/avatar-800.png', Astro.site)}`, width: 800, height: 800 },
   email: SITE.email, contactPoint: { '@type': 'ContactPoint', contactType: 'editorial', email: SITE.email, availableLanguage: 'pt-BR' },
   publishingPrinciples: `${new URL('/sobre/', Astro.site)}`, correctionsPolicy: `${new URL('/sobre/#correcoes', Astro.site)}`,
-  founder: autor,
   sameAs: [SITE.dailymotion, SITE.youtube].filter(Boolean),
 };
 const rotas = new Map<string, string>(menu.map(([url, nome]) => [url, nome] as [string, string]));
@@ -57,14 +49,13 @@ const entidade = Astro.props.termo
   // DefinedTerm leva a definição editorial do verbete, não a descrição para buscadores
   ? { '@type': 'DefinedTerm', name: Astro.props.termo, description: Astro.props.definicao ?? descricao, url: canonical.href, inDefinedTermSet: conjunto }
   : atual === '/glossario' ? conjunto
-  : canonical.pathname === perfil ? { '@type': 'ProfilePage', url: canonical.href, mainEntity: autor }
   : nomeSecao && raiz === atual && raiz !== '/sobre' ? { '@type': 'CollectionPage', name: nomeSecao, url: canonical.href, description: descricao } : null;
 const ld = artigo ? {
   '@context': 'https://schema.org', '@type': 'NewsArticle',
   headline: titulo, description: descricao, image: [`${imagemURL}`], url: `${canonical}`,
   mainEntityOfPage: `${canonical}`, inLanguage: 'pt-BR', articleSection: artigo.secao, isAccessibleForFree: true,
   datePublished: artigo.publicado.toISOString(), dateModified: (artigo.atualizado ?? artigo.publicado).toISOString(),
-  author: artigo.autor === 'joao' ? portal.founder : { '@type': 'Organization', name: SITE.nome, url: `${Astro.site}` }, publisher: portal,
+  author: artigo.autor ? { '@type': 'Person', name: artigo.autor } : { '@type': 'Organization', name: SITE.nome, url: `${Astro.site}` }, publisher: portal,
 } : { '@context': 'https://schema.org', '@graph': [portal, ...(entidade ? [entidade] : []), { '@type': 'WebSite', name: SITE.nome, url: `${Astro.site}`, inLanguage: 'pt-BR', publisher: { '@id': portal['@id'] } }] };
 ---
 <!doctype html>

@@ -5,11 +5,11 @@ import { getCollection } from 'astro:content';
 import { dataBR } from '../../lib';
 const itens = (await getCollection('obiter', (e) => !e.data.rascunho)).sort((a, b) => b.data.data.valueOf() - a.data.data.valueOf());
 ---
-<Base titulo="Obiter dictum" descricao="Coluna de João Garcia de Lima: textos autorais, de tom reflexivo, sobre política, direito e o país.">
+<Base titulo="Obiter dictum" descricao="Textos autorais, de tom reflexivo, sobre política, direito e o país.">
   <section class="qp-abre">
-    <div class="qp-chapeu">Coluna · <a href="/autor/joao-pedro-carvalho-garcia-de-lima/">João Garcia de Lima</a></div>
+    <div class="qp-chapeu">Coluna</div>
     <h1><em>Obiter <span class="qp-pauta">dictum</span></em></h1>
-    <p class="qp-texto">Os textos autorais de João Garcia de Lima, mais pessoais e menos técnicos que o resto do site.</p>
+    <p class="qp-texto">Textos autorais, mais pessoais e menos técnicos que o resto do site.</p>
   </section>
   {itens.length
     ? <ol class="qp-obiter-lista">{itens.map((item) => (

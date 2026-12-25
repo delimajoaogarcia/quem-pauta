@@ -129,7 +129,7 @@ const iura = defineCollection({
   }).transform((a) => ({ ...a, atualizado: a.atualizado && a.atualizado > a.data ? a.atualizado : undefined })),
 });
 
-// Obiter dictum: coluna de textos autorais de João Garcia de Lima, de tom reflexivo; sem fontes obrigatórias
+// Obiter dictum: coluna de textos autorais, de tom reflexivo; sem fontes obrigatórias
 const obiter = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/obiter' }),
   schema: z.object({
