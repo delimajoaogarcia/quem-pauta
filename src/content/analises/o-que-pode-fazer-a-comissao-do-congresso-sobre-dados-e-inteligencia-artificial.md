@@ -1,14 +1,16 @@
 ---
-titulo: O que pode fazer a nova comissão do Congresso sobre dados e inteligência artificial?
-destaque: nova comissão
+titulo: >-
+  O que pode fazer a nova comissão do Congresso sobre dados e inteligência
+  artificial?
+destaque: nova comissão do Congresso
 resumo: >-
   A comissão mista pode propor e analisar projetos, indicar prioridades e
   fiscalizar políticas federais de dados, inteligência artificial e segurança
-  cibernética. Ela não aplica sanções nem tem poderes de CPI. A
-  instalação depende da indicação dos 22 titulares.
+  cibernética. Ela não aplica sanções nem tem poderes de CPI. A instalação
+  depende da indicação dos 22 titulares.
 imagem: /imagens/textos/qp-2612-comissao-dados.webp
 credito_imagem: "Ilustração: Quem pauta/IA"
-descricao_imagem: "Cadeado sobre um chip de computador."
+descricao_imagem: Cadeado sobre um chip de computador.
 editoria: Explica
 poder: Legislativo
 data: 2026-12-26T18:00
@@ -35,7 +37,8 @@ fontes:
       Lei nº 13.709/2018 (Lei Geral de Proteção de Dados Pessoais, arts. 52,
       55-A e 55-J)
     url: https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm
-rascunho: true
+principal: false
+rascunho: false
 ---
 Se um órgão federal usar inteligência artificial para decidir quem recebe um benefício, uma nova comissão do Congresso poderá pedir explicações sobre os critérios adotados e avaliar os efeitos dessa política. Se houver uso indevido de dados pessoais, quem pode aplicar as sanções da legislação de proteção de dados é a Agência Nacional de Proteção de Dados (ANPD).
 
