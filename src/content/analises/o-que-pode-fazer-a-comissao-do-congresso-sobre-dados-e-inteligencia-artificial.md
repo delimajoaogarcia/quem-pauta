@@ -6,9 +6,9 @@ resumo: >-
   fiscalizar políticas federais de dados, inteligência artificial e segurança
   cibernética. Ela não aplica sanções nem tem poderes de CPI. A
   instalação depende da indicação dos 22 titulares.
-imagem: ""
-credito_imagem: ""
-descricao_imagem: ""
+imagem: /imagens/textos/qp-2612-comissao-dados.webp
+credito_imagem: "Ilustração: Quem pauta/IA"
+descricao_imagem: "Cadeado sobre um chip de computador."
 editoria: Explica
 poder: Legislativo
 data: 2026-12-26T18:00
@@ -37,11 +37,13 @@ fontes:
     url: https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13709.htm
 rascunho: true
 ---
-O Congresso Nacional passou a ter, desde 23 de dezembro, uma comissão permanente de deputados e senadores dedicada a três assuntos: proteção de dados, inteligência artificial e segurança cibernética. A Resolução nº 1, de 2026-CN, criou o colegiado, com a sigla CMCIBER. A comissão existe no papel. Ainda não tem integrantes, presidente nem data de instalação.
+Se um órgão federal usar inteligência artificial para decidir quem recebe um benefício, uma nova comissão do Congresso poderá pedir explicações sobre os critérios adotados e avaliar os efeitos dessa política. Se houver uso indevido de dados pessoais, quem pode aplicar as sanções da legislação de proteção de dados é a Agência Nacional de Proteção de Dados (ANPD).
+
+A Resolução nº 1, de 2026-CN, publicada em 23 de dezembro, criou a Comissão Mista Permanente para Proteção de Dados, Inteligência Artificial e Segurança Cibernética (CMCIBER). Ela reúne deputados e senadores.
 
 ## Quem pautou
 
-**Quem propôs.** O projeto de resolução é de 2024 e tem como primeiro signatário o senador Eduardo Gomes, do Partido Liberal (PL) do Tocantins. Segundo a Agência Senado, 31 senadores e 83 deputados assinaram a proposta.
+**Quem propôs.** O senador Eduardo Gomes (PL-TO) e o deputado Eduardo Bismarck (PDT-CE) foram os primeiros signatários do projeto de resolução de 2024 em suas Casas. Segundo a Agência Senado, 31 senadores e 83 deputados assinaram a proposta.
 
 **Quem pôs em votação e promulgou.** O texto foi incluído na Ordem do Dia e aprovado pela Câmara e pelo Senado na sessão conjunta de 17 de dezembro. O presidente do Congresso, senador Davi Alcolumbre (União-AP), promulgou a resolução no dia 21, e ela foi publicada no Diário Oficial da União no dia 23.
 
@@ -57,13 +59,15 @@ O artigo 2º da resolução lista treze atribuições. Elas se agrupam em três 
 
 O parágrafo único do artigo 2º diz que a comissão atua "independentemente" das comissões permanentes da Câmara e do Senado. Ela não substitui essas comissões nem retira delas os projetos que lá tramitam.
 
-Criar a comissão também não aprova nenhuma regra sobre inteligência artificial. A resolução organiza o trabalho interno do Congresso. Um marco legal para o setor depende de projeto de lei votado nas duas Casas e de sanção presidencial.
+Criar a comissão também não aprova nenhuma regra sobre inteligência artificial. A resolução organiza o trabalho interno do Congresso. Um projeto de lei sobre o setor segue tramitação própria, com votação nas duas Casas e envio à Presidência da República para sanção ou veto.
 
-## O que ela não é
+## Quem pode multar ou investigar
 
-**Não é a ANPD.** A Agência Nacional de Proteção de Dados é uma autarquia do Poder Executivo. Pela Lei Geral de Proteção de Dados Pessoais, cabe a ela fiscalizar o tratamento de dados e aplicar sanções, como advertência e multa de até 2% do faturamento, limitada a R$ 50 milhões por infração, a quem descumprir a lei. A comissão do Congresso fiscaliza políticas públicas, e a resolução prevê que ela atue "em colaboração" com os reguladores e avalie "a eficácia e a segurança jurídica" da regulação. Ela não julga empresas nem aplica multa.
+**A ANPD** fiscaliza o cumprimento da Lei Geral de Proteção de Dados Pessoais e pode aplicar sanções administrativas. No exemplo do benefício, a agência poderia apurar se o órgão usou dados pessoais para uma finalidade incompatível com a que justificou a coleta. A comissão pode discutir o caso em audiência pública e propor uma mudança na lei. A resolução não lhe dá poder para punir o órgão.
 
-**Não é uma CPI.** A comissão parlamentar de inquérito tem, pelo artigo 58, § 3º, da Constituição, poderes de investigação próprios das autoridades judiciais, é criada a pedido de um terço dos parlamentares e apura fato determinado, por prazo certo. A CMCIBER é permanente e não recebeu esses poderes. O artigo 7º da resolução manda aplicar a ela as normas das comissões mistas. Como as demais comissões do Congresso, ela se apoia nos instrumentos do artigo 58, § 2º, da Constituição, entre eles as audiências públicas, a convocação de ministros para prestar informações e o pedido de depoimento de autoridades e cidadãos.
+**Uma comissão parlamentar de inquérito (CPI)** apura fato determinado, por prazo certo, com poderes de investigação próprios das autoridades judiciais. Para uma CPI mista, o requerimento precisa do apoio de um terço dos deputados e de um terço dos senadores.
+
+A CMCIBER é permanente e não recebeu os poderes de uma CPI. Pode, por exemplo, convocar ministros para prestar informações sobre assuntos de sua competência e solicitar depoimentos de autoridades e cidadãos, nos termos do artigo 58, § 2º, da Constituição.
 
 ## Quem escolhe os integrantes e o que falta
 
@@ -74,6 +78,6 @@ A comissão terá onze senadores, onze deputados e o mesmo número de suplentes.
 3. O presidente do Congresso designa os membros. Se os líderes não indicarem, ele designa o próprio líder e, se for o caso, os vice-líderes.
 4. A comissão se reúne sob a presidência do integrante mais idoso, instala-se e elege presidente e vice.
 
-A resolução não fixa data para nenhum desses passos. A legislatura atual termina em 31 de janeiro de 2027, e a próxima começa com as sessões preparatórias de 1º de fevereiro, quando as Casas elegem suas Mesas. Pelo calendário da resolução, as vagas serão fixadas e os membros designados já na nova legislatura.
+A próxima oportunidade prevista para distribuir as vagas é o início da primeira sessão legislativa da próxima legislatura, em fevereiro de 2027. O prazo de dez dias começa com essa distribuição. A resolução deixa em aberto a data da reunião de instalação.
 
 O presidente e o vice da comissão têm mandato de um ano e se alternam entre Senado e Câmara. No primeiro e no terceiro anos da legislatura, a presidência cabe a um senador, e a vice-presidência, a um deputado. O relator é escolhido pelo presidente entre os membros da Casa do vice. Suplentes não podem ocupar esses postos.
