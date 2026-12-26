@@ -1,11 +1,15 @@
 ---
-titulo: Liminar de Dino reduz idade mínima para aposentadoria de policiais civis mulheres em SP
+titulo: >-
+  Liminar de Dino reduz idade mínima para aposentadoria de policiais civis
+  mulheres em SP
 destaque: idade mínima
 resumo: >-
-  A idade mínima cai de 55 para 52 anos na regra geral e chega a 50 em uma das hipóteses de transição. A liminar tem efeito imediato e foi submetida ao Plenário do STF.
+  A idade mínima cai de 55 para 52 anos na regra geral e chega a 50 em uma das
+  hipóteses de transição. A liminar tem efeito imediato e foi submetida ao
+  Plenário do STF.
 imagem: /imagens/textos/qp-2612-policia-civil.webp
 credito_imagem: "Ilustração: Quem pauta/IA"
-descricao_imagem: "Lupa amplia uma impressão digital sobre uma pilha de documentos."
+descricao_imagem: Lupa amplia uma impressão digital sobre uma pilha de documentos.
 editoria: Análise
 poder: Judiciário
 data: 2026-12-26T18:00
@@ -34,7 +38,8 @@ fontes:
     url: https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm
   - nome: Lei nº 9.868/1999 (Lei das ADIs, art. 10, § 3º)
     url: https://www.planalto.gov.br/ccivil_03/leis/l9868.htm
-rascunho: true
+principal: false
+rascunho: false
 ---
 Uma policial civil de São Paulo que já somava 20 anos de contribuição quando entrou em vigor a reforma paulista de 2020 pode se aposentar aos 50 anos, desde que cumpra os demais requisitos. Até a liminar do ministro Flávio Dino, do Supremo Tribunal Federal (STF), a lei exigia 52 anos nessa hipótese.
 
