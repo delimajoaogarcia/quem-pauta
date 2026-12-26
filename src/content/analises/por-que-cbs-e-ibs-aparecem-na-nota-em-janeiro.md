@@ -2,13 +2,10 @@
 titulo: Por que CBS e IBS aparecem na nota em janeiro se a cobrança só começa em março?
 destaque: CBS e IBS
 resumo: >-
-  Em janeiro e fevereiro, as empresas seguem destacando CBS e IBS nos
-  documentos fiscais como teste, sem recolher os dois tributos. A cobrança
-  começa em 1º de março. Até lá, erros no destaque não geram responsabilização
-  para quem cumprir os requisitos do programa de conformidade.
-imagem: ""
-credito_imagem: ""
-descricao_imagem: ""
+  Em janeiro e fevereiro de 2027, o destaque de CBS e IBS na nota fiscal ainda será um teste. Os dois tributos só incidem a partir de março. Há uma exceção ao destaque para empresas do Simples Nacional.
+imagem: /imagens/textos/qp-2612-nota-fiscal.webp
+credito_imagem: "Ilustração: Quem pauta/IA"
+descricao_imagem: "Impressora de cupons fiscais com uma tira de papel."
 editoria: Explica
 poder: Executivo
 data: 2026-12-26T18:00
@@ -23,31 +20,33 @@ fontes:
     url: https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria-do-consumo/orientacoes-da-reforma-tributaria/cronograma
   - nome: Lei nº 5.172/1966 (Código Tributário Nacional, art. 113)
     url: https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm
+  - nome: Agência Brasil, Dino pede destaque, e STF levará reforma tributária ao plenário físico
+    url: https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/dino-pede-destaque-e-stf-levara-reforma-tributaria-ao-plenario-fisico
 rascunho: true
 ---
-Uma empresa que vender em 4 de janeiro de 2027 emitirá a nota com dois tributos novos destacados, a Contribuição sobre Bens e Serviços (CBS) e o Imposto sobre Bens e Serviços (IBS). Nenhum dos dois será recolhido nessa venda. A empresa continuará pagando PIS/Cofins, IPI e IOF-Seguros, pelas regras de hoje, até 28 de fevereiro. A explicação está num comunicado conjunto da Receita Federal e do Comitê Gestor do IBS (CGIBS), publicado em 24 de dezembro.
+Imagine uma loja do regime regular que vende um eletrodoméstico em 4 de janeiro de 2027. Ao emitir a nota fiscal eletrônica da venda, a loja informa os valores da Contribuição sobre Bens e Serviços (CBS) e do Imposto sobre Bens e Serviços (IBS). Quanto terá de recolher pelos dois tributos nessa operação? Nada, nem em janeiro nem em março.
+
+A Receita Federal e o Comitê Gestor do IBS (CGIBS) explicaram a regra em comunicado conjunto de 24 de dezembro. A venda de janeiro serve de teste para o preenchimento da nota. A cobrança que começa em março alcança as operações realizadas a partir de então.
 
 ## Quem pautou
 
 **Quem orientou.** A Receita Federal, que administra a CBS, e o CGIBS, que administra o imposto de estados e municípios, assinam o comunicado. Os dois órgãos dizem que agem "em cumprimento" ao acordo firmado pela União, pelo Comitê e por confederações empresariais nas ações que discutem o início da reforma tributária do consumo no Supremo Tribunal Federal (STF).
 
-**Quem decidiu o adiamento.** O ministro Dias Toffoli, relator, homologou o acordo em 21 de dezembro, com eficácia imediata. O comunicado registra que a decisão foi submetida a referendo do Plenário, isto é, à confirmação pelos demais ministros. [O texto de 21 de dezembro explica o acordo e o referendo](https://quempauta.com.br/avulsos/agu-pede-ao-stf-adiar-para-marco-cobranca-dos-novos-tributos/).
+**Quem decidiu o adiamento.** O ministro Dias Toffoli, relator, homologou o acordo em 21 de dezembro, com eficácia imediata. O ministro Flávio Dino pediu destaque durante a sessão virtual convocada para examinar o acordo. Com isso, o julgamento deve recomeçar no plenário físico. [O texto de 21 de dezembro explica o acordo e o referendo](https://quempauta.com.br/avulsos/agu-pede-ao-stf-adiar-para-marco-cobranca-dos-novos-tributos/).
 
-**O que falta.** A Receita e o Comitê informam que os atos normativos e técnicos já publicados serão ajustados "nos próximos dias". A prorrogação do programa de conformidade, de que depende o tratamento dos erros, é anunciada no futuro: "será prorrogado".
+**O que os órgãos anunciaram.** No comunicado de 24 de dezembro, a Receita e o Comitê anunciaram ajustes nas normas técnicas e a prorrogação do Programa de Conformidade até 28 de fevereiro.
 
 ## Duas obrigações diferentes
 
 A resposta à pergunta do título está numa distinção do Código Tributário Nacional. O artigo 113 separa a **obrigação principal**, que é pagar o tributo ou a penalidade, da **obrigação acessória**, que é fazer ou deixar de fazer algo no interesse da arrecadação e da fiscalização. Emitir nota, preencher campos e entregar declarações são obrigações acessórias.
 
-O acordo adiou a obrigação principal. Segundo o comunicado, a incidência e a cobrança da CBS, do IBS e do Imposto Seletivo começam em 1º de março de 2027, data descrita como "definitiva e improrrogável". A obrigação acessória não foi adiada: o cronograma de emissão dos documentos fiscais "está mantido".
-
-Assim, a nota de janeiro traz os tributos, e a empresa não os paga. O comunicado chama o destaque de "teste", "sem incidência ou recolhimento dos tributos" até 28 de fevereiro.
+O acordo adiou para 1º de março de 2027 o início da incidência e da cobrança da CBS, do IBS e do Imposto Seletivo. O calendário de emissão dos documentos fiscais foi mantido. Por isso, a loja já tem de preencher os campos da nota mesmo sem dever CBS e IBS pela venda de janeiro.
 
 ## O que a empresa informa, o que recolhe e o que aparece na nota
 
 - **O que informa.** A partir de 1º de janeiro, o destaque deve indicar as alíquotas reais, de 10,4% para a CBS e de 0,1% para o IBS, com os redutores aplicáveis. Em 2026, o destaque já era exigido em documentos como a nota fiscal eletrônica (NF-e) e a nota do varejo (NFC-e).
-- **O que recolhe.** PIS/Cofins, IPI e IOF-Seguros, "exatamente" pelo regime atual, com as mesmas escriturações. ICMS e ISS seguem a legislação estadual e municipal. O Imposto Seletivo só será destacado a partir de 1º de março.
-- **O que aparece para o consumidor.** O documento fiscal trará os valores de CBS e IBS calculados sobre a operação. O comunicado não detalha como esse destaque aparece na via entregue ao consumidor. A devolução de tributos às famílias inscritas no Cadastro Único (cashback) só vale para compras feitas a partir de março.
+- **O que recolhe.** Até 28 de fevereiro, PIS/Cofins, IPI e IOF-Seguros seguem as regras atuais de incidência e escrituração. Cada empresa recolhe os tributos aplicáveis às suas operações. ICMS e ISS seguem a legislação estadual e municipal. O Imposto Seletivo só será destacado a partir de 1º de março.
+- **O que aparece para o consumidor.** O documento fiscal trará os valores de CBS e IBS calculados sobre a operação. O comunicado não detalha como esse destaque aparece na via entregue ao consumidor. A devolução de tributos às famílias inscritas no Cadastro Único que atendam aos demais requisitos (cashback) só vale para compras feitas a partir de março.
 - **Quem fica de fora.** As empresas do Simples Nacional que não optaram pelo regime regular da CBS e do IBS não precisam destacar os tributos até 28 de fevereiro.
 
 O crédito de PIS/Cofins apurado em janeiro e fevereiro poderá ser usado no cálculo da CBS devida a partir de março. A Receita informa que ajustará a instrução normativa correspondente.
@@ -60,10 +59,8 @@ O cronograma da Receita, atualizado em 24 de dezembro, lista três datas no per�
 - **15 de fevereiro.** Vence a primeira entrega dos eventos mensais da Declaração de Regimes Específicos (DeRE).
 - **1º de março.** Entram dez itens, como a NFS-e de locações, de condomínios e de plataformas digitais e o bilhete de passagem do transporte aéreo.
 
-## Erro na nota: não há dispensa geral
+## Quando um erro na nota pode gerar multa
 
 O artigo 113 do Código Tributário Nacional também diz que o descumprimento de uma obrigação acessória a converte em obrigação principal quanto à penalidade. Em regra, portanto, errar a nota pode custar multa, ainda que nenhum tributo fosse devido.
 
-O comunicado afasta essa consequência sob condições. Não haverá responsabilização por erros no período de transição, inclusive na indicação das alíquotas reais, "desde que preenchidos os requisitos" do Programa de Conformidade de 2026, regulado pelo Ato Conjunto nº 5, de 12 de agosto. O requisito citado como principal é o "aumento contínuo e progressivo" da emissão de documentos com o destaque correto. A proteção, portanto, depende de a empresa continuar emitindo e corrigindo os documentos.
-
-Há outro prazo com consequência. Quem precisa de cadastro no CNPJ Técnico deve se regularizar até 28 de fevereiro, "evitando penalidades", e as comerciais exportadoras que quiserem a suspensão de CBS e IBS devem estar habilitadas até a mesma data.
+Segundo o comunicado, não haverá responsabilização por erros no período de transição, inclusive na indicação das alíquotas reais, "desde que preenchidos os requisitos" do Programa de Conformidade de 2026, regulado pelo Ato Conjunto nº 5, de 12 de agosto. O requisito citado como principal é o "aumento contínuo e progressivo" da emissão de documentos com o destaque correto.
