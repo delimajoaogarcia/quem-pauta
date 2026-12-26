@@ -1,5 +1,11 @@
 # Quem Pauta | Instruções editoriais
 
+## Sugestões e escolha das pautas · 25/12/2026
+
+Quando João pedir sugestões para a edição diária, o ChatGPT apresenta 12 opções em quatro grupos, seguindo o guia de pauta. São três Avulsos do Executivo, três do Legislativo, três do Judiciário e três propostas de Notas Verbais.
+
+João escolhe uma opção de cada grupo. Só as quatro escolhidas seguem para a redação por Claude, totalizando três Avulsos e uma Nota Verbal. Iura Novit Curia e Stare decisis continuam sem limite de textos.
+
 ## Gravuras — decisões de 18/12/2026
 
 - Aplicar o [manual de gravuras](docs/gravuras.md) a cada nova ilustração e revisão visual. Registrar decisões editoriais e visuais aprovadas nas instruções pertinentes, no manual quando aplicável e no histórico, com data e escopo. Distinguir propostas de decisões aprovadas.
