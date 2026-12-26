@@ -1,11 +1,15 @@
 ---
-titulo: Por que CBS e IBS aparecem na nota em janeiro se a cobrança só começa em março?
+titulo: >-
+  Por que CBS e IBS aparecem na nota em janeiro se a cobrança só começa em
+  março?
 destaque: CBS e IBS
 resumo: >-
-  Em janeiro e fevereiro de 2027, o destaque de CBS e IBS na nota fiscal ainda será um teste. Os dois tributos só incidem a partir de março. Há uma exceção ao destaque para empresas do Simples Nacional.
+  Em janeiro e fevereiro de 2027, o destaque de CBS e IBS na nota fiscal ainda
+  será um teste. Os dois tributos só incidem a partir de março. Há uma exceção
+  ao destaque para empresas do Simples Nacional.
 imagem: /imagens/textos/qp-2612-nota-fiscal.webp
 credito_imagem: "Ilustração: Quem pauta/IA"
-descricao_imagem: "Impressora de cupons fiscais com uma tira de papel."
+descricao_imagem: Impressora de cupons fiscais com uma tira de papel.
 editoria: Explica
 poder: Executivo
 data: 2026-12-26T18:00
@@ -15,14 +19,17 @@ fontes:
       e respostas (24 de dezembro de 2026)
     url: https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-conjunto-receita-federal-do-brasil-2013-rfb-e-comite-gestor-do-ibs-2013-cgibs
   - nome: >-
-      Receita Federal, cronograma dos documentos fiscais eletrônicos
-      (atualizado em 24 de dezembro de 2026)
+      Receita Federal, cronograma dos documentos fiscais eletrônicos (atualizado
+      em 24 de dezembro de 2026)
     url: https://www.gov.br/receitafederal/pt-br/acesso-a-informacao/acoes-e-programas/reforma-tributaria-do-consumo/orientacoes-da-reforma-tributaria/cronograma
   - nome: Lei nº 5.172/1966 (Código Tributário Nacional, art. 113)
     url: https://www.planalto.gov.br/ccivil_03/leis/l5172compilado.htm
-  - nome: Agência Brasil, Dino pede destaque, e STF levará reforma tributária ao plenário físico
+  - nome: >-
+      Agência Brasil, Dino pede destaque, e STF levará reforma tributária ao
+      plenário físico
     url: https://agenciabrasil.ebc.com.br/justica/noticia/2026-12/dino-pede-destaque-e-stf-levara-reforma-tributaria-ao-plenario-fisico
-rascunho: true
+principal: false
+rascunho: false
 ---
 Imagine uma loja do regime regular que vende um eletrodoméstico em 4 de janeiro de 2027. Ao emitir a nota fiscal eletrônica da venda, a loja informa os valores da Contribuição sobre Bens e Serviços (CBS) e do Imposto sobre Bens e Serviços (IBS). Quanto terá de recolher pelos dois tributos nessa operação? Nada, nem em janeiro nem em março.
 
