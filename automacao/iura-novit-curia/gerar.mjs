@@ -29,6 +29,7 @@ import Anthropic from '@anthropic-ai/sdk';
 import { unzipSync, strFromU8 } from 'fflate';
 import { parse } from 'node-html-parser';
 import { filtrar, ORDEM } from './filtro.mjs';
+import { carregarAcervo, atosDoAcervo, anotar } from './acervo.mjs';
 import { carregarVerbetes, instrucaoGlossario, ajustarLinksGlossario, termosSemLink, semLinks, ehLinkDoGlossario } from '../glossario.mjs';
 
 const AQUI = path.dirname(fileURLToPath(import.meta.url));
@@ -357,6 +358,13 @@ const lerSecao = async (secao) => {
 const normal = NORMAL_JA_LIDA ? null : await lerSecao('DO1');
 const extras = await lerSecao('DO1E'); // edição extra da Seção 1
 const todos = [...(normal ?? []), ...(extras ?? [])];
+// Aviso de mudança no acervo de legislação do Rescripsit (acervo.mjs): sem IA, e uma falha aqui não derruba o texto do dia
+try {
+  const achados = atosDoAcervo(todos, await carregarAcervo());
+  for (const a of achados) console.log(`   acervo: ${a.identifica} | ${a.normas.map((n) => `${n.acao} ${n.norma}`).join('; ')}`);
+  console.log(`Acervo de legislação: ${achados.length} ato(s) alteram ou revogam norma acompanhada.`);
+  if (MODO === 'gerar') await anotar(achados, path.join(AQUI, 'lidos', 'acervo', `${DATA}.json`));
+} catch (e) { console.log(`::warning::Aviso do acervo não gravado (${e.message}).`); }
 const letrasLidas = [...new Set([...lidos.extras, ...(extras ?? []).map((a) => a.letra).filter(Boolean)])].sort();
 faltam = EXTRAS_ESPERADAS.filter((l) => !letrasLidas.includes(l));
 if (faltam.length) console.log(`::warning::Extra ${faltam.join(', ')} de ${DATA_BR} ainda não disponível para leitura no INLABS; a próxima rodada tenta de novo.`);
