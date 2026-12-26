@@ -45,6 +45,8 @@ export function referencias(trecho) {
 const VERBOS = /(?<![\p{L}])(altera(?:m|ndo)?|revoga(?:m|ndo)?|acrescenta(?:m|ndo)?|acresce(?:m)?|modifica(?:m)?|insere(?:m)?|inclui(?:r)?|restabelece(?:m)?|prorroga(?:m)?|d[áa] nova reda[çc][ãa]o)(?![\p{L}])/giu;
 const MUDA_REDACAO = /passa(?:m)? a (?:vigorar|ter)|(?:fica(?:m)?|[ée]|s[ãa]o) acrescid|acrescente(?:m)?-se/i;
 const REVOGA = /revoga(?:m)?-se|fica(?:m)? (?:expressamente )?revogad|[ée] revogad|s[ãa]o revogad/i;
+// "...redução prevista no art. 4º da Lei Complementar nº 224" só cita a norma
+const SO_CITA = /(?:previst[ao]s?|de que trata(?:m)?|a que se refere(?:m)?|nos termos|na forma|disposto)\s+(?:n[oa]s?\s+|d[oa]s?\s+)?(?:arts?\.[^;]{0,40}?d[ao]s?\s+)?$/i;
 const QUE_PODEM_ALTERAR = ['Emenda Constitucional', 'Lei Complementar', 'Lei', 'Medida Provisória', 'Decreto Legislativo', 'Decreto'];
 
 export function normasAfetadas(ato, acervo) {
@@ -70,7 +72,7 @@ export function normasAfetadas(ato, acervo) {
   const verbos = [...ementa.matchAll(VERBOS)];
   for (const ref of referencias(ementa).filter(outra)) {
     const verbo = verbos.filter((v) => v.index < ref.indice).at(-1);
-    if (verbo) anotar(ref, /^revoga/i.test(verbo[1]) ? 'revoga' : 'altera');
+    if (verbo && !SO_CITA.test(ementa.slice(0, ref.indice))) anotar(ref, /^revoga/i.test(verbo[1]) ? 'revoga' : 'altera');
   }
 
   let emRevogacao = false;

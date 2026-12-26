@@ -37,6 +37,11 @@ test('emenda altera a Constituição', () => {
   assert.deepEqual(resumo(ato('Emenda Constitucional', 'EMENDA CONSTITUCIONAL Nº 144, DE 2027', 'Altera o art. 37 da Constituição Federal.')), ['altera Constituição Federal de 1988']);
 });
 
+test('LC 242/2026: a ementa cita a LC 224 sem alterá-la', () => {
+  const ementa = 'Altera a Lei Complementar nº 214, de 16 de janeiro de 2025, e exclui incentivos à cultura e ao esporte da redução prevista no art. 4º da Lei Complementar nº 224, de 26 de dezembro de 2025.';
+  assert.deepEqual(resumo(ato('Lei Complementar', 'LEI COMPLEMENTAR Nº 242, DE 18 DE DEZEMBRO DE 2026', ementa)), ['altera Lei Complementar nº 214/2025']);
+});
+
 test('veto derrubado republica norma do acervo', () => {
   assert.deepEqual(resumo(ato('Lei', 'LEI Nº 14.133, DE 1º DE ABRIL DE 2021', 'Lei de Licitações.')), ['nova publicação (veto derrubado ou retificação) Lei nº 14.133/2021']);
 });
