@@ -23,7 +23,7 @@ Nada entra no texto que não esteja no próprio ato. Não explique a motivação
 - Siglas e órgãos explicados na primeira menção (Agência Nacional de Energia Elétrica, Aneel).
 - Pessoa citada sempre com o cargo.
 - Para os Estados Unidos, o gentílico é "estadunidense".
-- Use só os links da lista de links permitidos e os endereços de verbete do glossário do site (lista no fim deste Sistema).
+- Use só os links da lista de links permitidos. O glossário saiu do site em 24/12/2026: não ponha link para verbete.
 - No máximo 900 palavras no campo "texto".
 
 ## Outros campos
