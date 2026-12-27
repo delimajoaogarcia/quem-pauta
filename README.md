@@ -42,9 +42,13 @@ Pequenas correções são mais baratas no painel do que numa nova rodada no Cons
 
 ### Glossário
 
-O glossário saiu do site em dezembro de 2026. Os endereços `/glossario/...` respondem "página não encontrada", sem redirecionamento.
+O glossário saiu do site em dezembro de 2026. Os endereços `/glossario/...` devem responder "página não encontrada" (404 direto), sem redirecionamento para a capa nem para outro portal. Em 27/12/2026, quatro dos cinco endereços testados pelo workflow de SEO devolviam 404, e `/glossario/plebiscito-e-referendo/` ainda devolvia 301 para `/glossario/plebiscito/`. A origem desse desvio está em apuração; a exigência de 404 direto continua valendo.
 
-Os textos gravados antes disso ainda trazem links para verbetes. O arquivo de cada texto fica como está; depois da compilação, `scripts/seo.mjs` transforma esses links em texto simples em todas as páginas. Nas automações (avulsos, *Iura Novit Curia* e *Stare decisis*), `automacao/glossario.mjs` não encontra mais verbetes e tira do rascunho qualquer link de glossário. `scripts/verificar-seo.mjs` confere que nenhuma página, entrada do sitemap ou redirecionamento aponta para o glossário.
+Os textos novos explicam siglas, instituições e termos técnicos na primeira menção, dentro da própria matéria, e não levam link de definição. Os links que ficam são os documentais: as fontes oficiais que sustentam o texto, inclusive glossários oficiais externos quando foram de fato consultados.
+
+Os textos gravados antes disso ainda trazem links para verbetes. O arquivo de cada texto fica como está; depois da compilação, `scripts/seo.mjs` transforma esses links em texto simples em todas as páginas, e `scripts/verificar-seo.mjs` confere que nenhuma página, entrada do sitemap ou redirecionamento aponta para o glossário.
+
+Nas automações (avulsos, *Iura Novit Curia* e *Stare decisis*), `automacao/glossario.mjs` não lê pasta de verbetes nem oferece lista ao modelo, exista ou não a pasta `src/content/glossario/`. Ele só tira do rascunho a marcação de um link para o antigo glossário, conservando as palavras, e separa da lista de fontes a que apontar para lá. O comentário do rascunho só traz aviso quando houve retirada ou quando sobrou algo que o revisor precisa resolver antes de publicar (endereço solto ou frase que remete a um verbete). Testes: `node --test automacao/glossario.test.mjs`.
 
 ## Identidade
 

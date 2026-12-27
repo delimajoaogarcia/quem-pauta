@@ -17,8 +17,8 @@
 //  3. Revisão: segunda chamada, com o Fable 5.2 e sem ferramentas, com as seções 1 a 8 de regras-editoriais.md.
 //     Ajusta título, destaques e resumo e marca o checklist. A conferência das fontes continua
 //     com o revisor humano (ou com o Claude do projeto).
-//     O texto linka a primeira ocorrência de cada termo que tem verbete no glossário do site
-//     (lista no fim do Sistema); o script confere os links de glossário (ver ../glossario.mjs).
+//     O termo técnico é explicado no próprio texto, sem link de definição. Se o rascunho trouxer
+//     link para o antigo glossário do site, o script tira o link e deixa as palavras (ver ../glossario.mjs).
 //  4. Grava src/content/analises/<slug>.md com "rascunho: true". Destaque 2, lacunas, checklist,
 //     custo e a mensagem usada ficam num comentário no começo do texto (não aparece no site).
 
@@ -31,7 +31,7 @@ import {
   DOMINIOS, custo, somarUso, textoFinal, linksVistos, linksLidos, lerResposta, lerPauta,
   dominioOficial, checar, tirarLinksNaoVistos, slug, agoraBrasilia, frontmatter, palavras,
 } from './lib.mjs';
-import { carregarVerbetes, instrucaoGlossario, ajustarLinksGlossario, termosSemLink, semLinks } from '../glossario.mjs';
+import { removerLinksGlossario, separarFontesGlossario, avisosGlossario, semLinks } from '../glossario.mjs';
 
 const AQUI = path.dirname(fileURLToPath(import.meta.url));
 const RAIZ = path.resolve(AQUI, '../..');
@@ -270,13 +270,15 @@ log(`- mensagem: ${mensagem}`);
 if (MODO !== 'gerar') process.exit(0);
 
 console.log('Redação…');
-const verbetes = await carregarVerbetes(RAIZ);
-const sistema = (await fs.readFile(path.join(AQUI, 'sistema.md'), 'utf8')) + instrucaoGlossario(verbetes);
+const sistema = await fs.readFile(path.join(AQUI, 'sistema.md'), 'utf8');
 const { bruto, conteudo } = await conversar({
   etapa: 'redação', modelo: CONFIG.modelo, advisor: CONFIG.advisor, sistema, mensagem,
   ferramentas: ferramentasWeb(4, 8), esforco: 'high', marcador: 'TÍTULO:',
 });
 let r = lerResposta(bruto);
+// Fonte que aponta para o antigo glossário sai da lista documental antes de qualquer checagem
+const fontesLimpas = separarFontesGlossario(r.fontes);
+r = { ...r, fontes: fontesLimpas.fontes };
 const vistos = new Set([...linksVistos(conteudo), ...paginas]);
 const lidos = linksLidos(conteudo);
 let avisos = checar(r);
@@ -285,7 +287,7 @@ let revisao = null;
 if (REVISAR) {
   console.log('Revisão…');
   const regras = await fs.readFile(path.join(AQUI, 'regras-editoriais.md'), 'utf8');
-  const sistemaRevisao = `Você revisa rascunhos da seção "Distribuição de avulsos" do "Quem pauta" com as regras editoriais abaixo. Corrija só o que as regras pedem: forma, título, destaques, resumo, ordem e nome das seções, atribuições, ressalvas, causas presumidas, tamanho. Não acrescente fato, número, nome, data ou link que não esteja no rascunho: você não tem acesso às fontes. Quando uma regra exigir conferência na fonte, marque o item do checklist como não conferido e diga o que conferir. Mantenha o Markdown, os links (inclusive os links para o glossário do site, em quempauta.com.br/glossario/) e os subtítulos em ##. Título, destaques e resumo não levam link.\n\n${regras}`;
+  const sistemaRevisao = `Você revisa rascunhos da seção "Distribuição de avulsos" do "Quem pauta" com as regras editoriais abaixo. Corrija só o que as regras pedem: forma, título, destaques, resumo, ordem e nome das seções, atribuições, ressalvas, causas presumidas, tamanho. Não acrescente fato, número, nome, data ou link que não esteja no rascunho: você não tem acesso às fontes. Quando uma regra exigir conferência na fonte, marque o item do checklist como não conferido e diga o que conferir. Mantenha o Markdown, os subtítulos em ## e os links documentais pertinentes. Se houver link para o antigo glossário do Quem Pauta, preserve as palavras e retire o link. Confira a explicação na primeira menção. Se ela exigir informação ausente do rascunho, marque o item como não conferido e indique o que o revisor precisa apurar. Título, destaques e resumo não levam link.\n\n${regras}`;
   revisao = await chamarJson({
     etapa: 'revisão', modelo: 'claude-fable-5-2', sistema: sistemaRevisao, esforco: 'high',
     mensagem: `Mensagem que gerou o rascunho:\n${mensagem}\n\nPáginas que o rascunho leu de fato:\n${[...lidos].join('\n') || 'nenhuma'}\n\nAvisos da checagem mecânica:\n${avisos.map((a) => `- ${a}`).join('\n') || 'nenhum'}\n\nRascunho:\n${bruto}`,
@@ -305,10 +307,10 @@ if (REVISAR) {
 }
 
 r = { ...r, titulo: semLinks(r.titulo), destaque1: semLinks(r.destaque1), destaque2: semLinks(r.destaque2), resumo: semLinks(r.resumo) };
-const glossario = ajustarLinksGlossario(r.texto, verbetes);
-for (const v of verbetes) vistos.add(v.url); // links de glossário já conferidos acima
-const { texto, removidos } = tirarLinksNaoVistos(glossario.texto, vistos);
-const semLink = termosSemLink(texto, verbetes);
+// Link para o antigo glossário vira texto; depois, só ficam os links que a apuração viu
+const limpo = removerLinksGlossario(r.texto);
+const { texto, removidos } = tirarLinksNaoVistos(limpo.texto, vistos);
+avisos.push(...avisosGlossario({ ...limpo, fontesRetiradas: fontesLimpas.retiradas }));
 if (removidos.length) avisos.push(`links tirados do texto por não terem aparecido na apuração: ${removidos.join(', ')}`);
 // Fontes que o modelo listou sem abrir: o script abre cada uma (sem custo de API) para ver se a
 // página existe. Isso confere o link, não o que o texto diz sobre a fonte.
@@ -340,11 +342,6 @@ const comentario = [
   ...(revisao ? ['', 'MUDANÇAS DA REVISÃO AUTOMÁTICA:', ...(revisao.mudancas.length ? revisao.mudancas.map((m) => `- ${m}`) : ['- nenhuma']),
     '', 'CHECKLIST (seção 8 das regras):', ...revisao.checklist.map((c) => `- [${c.situacao}] ${c.item}${c.nota ? `: ${c.nota}` : ''}`)] : []),
   '',
-  'GLOSSÁRIO:',
-  `- verbetes linkados: ${glossario.linkados.join(', ') || 'nenhum'}`,
-  ...(glossario.tirados.length ? [`- links de glossário tirados: ${glossario.tirados.join('; ')}`] : []),
-  ...(semLink.length ? [`- termos com verbete que aparecem sem link (conferir se é o mesmo sentido): ${semLink.map((v) => v.termo).join(', ')}`] : []),
-  '',
   'LACUNAS:',
   r.lacunas || '- nenhuma',
 ].join('\n').replace(/--/g, '–'); // "--" fecharia o comentário HTML antes da hora
@@ -359,7 +356,6 @@ await fs.mkdir(PASTA_TEXTOS, { recursive: true });
 await fs.writeFile(path.join(PASTA_TEXTOS, `${nome}.md`), md);
 log(`- gravado: src/content/analises/${nome}.md (rascunho)`);
 log(`- título: ${r.titulo}`);
-log(`- glossário: ${glossario.linkados.length} verbetes linkados${glossario.tirados.length ? `, ${glossario.tirados.length} links tirados` : ''}`);
 log(`- custo estimado da rodada: US$ ${usoTotal.toFixed(2)}`);
 if (avisos.length) log(`- avisos: ${avisos.join('; ')}`);
 await resumir();

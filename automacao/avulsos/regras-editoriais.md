@@ -68,7 +68,7 @@ Cópia das seções 1 a 8 de regras-editoriais.md (arquivos do projeto no Claude
 - O resumo é literal, sem metáforas, e compreensível para quem não leu o texto.
 - Atos sem conteúdo público (liminar ou despacho sem teor divulgado) ficam fora do texto e vão para LACUNAS.
 - **Gentílico "estadunidense"** (sobretudo nas Notas verbais): para os Estados Unidos, sempre "estadunidense", nunca "americano", "norte-americano", "dos EUA" ou equivalentes, inclusive ao traduzir "American" ou "North American"; nos compostos também (sino-estadunidense, russo-estadunidense). O nome do país continua "Estados Unidos". Ficam de fora os nomes próprios (OEA, American Airlines, Copa América), o sentido continental (latino-americano, sul-americano, interamericano, e norte-americano quando inclui Canadá e México) e as citações de textos já publicados em português.
-- **Links para o glossário (regra suspensa em 26/12/2026, por decisão de João):** o glossário saiu do site em 24/12/2026. Texto novo não leva link para verbete nem endereço `/glossario/`. Os termos técnicos continuam explicados na primeira menção. Os textos gravados antes disso ficam como estão: o site transforma os links de verbete em texto simples.
+- **Explicação na primeira menção.** Apresente siglas e instituições e explique o termo técnico no sentido em que foi empregado. Prefira uma expressão curta na própria frase. Preserve citações literais. Não crie links de definição nem deixe remissões a verbetes retirados. Mantenha as fontes pertinentes no formato da seção, inclusive glossários oficiais externos quando efetivamente consultados e relevantes.
 - **Tamanho:** no máximo 900 palavras. Contagem antes de publicar, com ordem fixa de cortes: primeiro calendário e rodízios, depois contexto internacional, depois projeções de longo prazo.
 
 ## 7. Campos do frontmatter
@@ -91,7 +91,7 @@ Ao entregar, Claude diz o que passou e o que não passou.
 - [ ] Critério declarado ao destacar itens de uma lista.
 - [ ] Toda lei citada nas fontes; toda fonte lida listada em FONTES, com a primária primeiro.
 - [ ] No máximo 900 palavras.
-- [ ] Nenhum link para o glossário, que saiu do site em 24/12/2026 (seção 6).
+- [ ] O leitor entende as siglas, as instituições e os termos técnicos na primeira menção, sem precisar abrir outra página? Foram preservadas as fontes e eliminadas as remissões ao glossário retirado?
 - [ ] Quem ocupa hoje cada cargo; identificação de toda pessoa nomeada.
 - [ ] Resultado registrado de sessões virtuais.
 - [ ] Números-chave conferidos na fonte primária; o que só tem fonte secundária apontado a João.

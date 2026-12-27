@@ -26,7 +26,8 @@ for (const url of Array.from(mapa.matchAll(/<loc>([^<]+)<\/loc>/g), m => m[1])) 
 }
 // O glossário saiu do site, mas os textos gravados antes disso trazem links para verbetes.
 // O arquivo de cada texto fica como está; na página, o link para um verbete vira texto simples.
-const linkDeVerbete = /<a\s[^<>]*?href=(["'])(?:https?:\/\/(?:www\.)?quempauta\.com\.br)?\/glossario(?:[\/?#][^"']*)?\1[^<>]*>([\s\S]*?)<\/a>/gi;
+// Os mesmos destinos de automacao/glossario.mjs: caminho da raiz, endereço absoluto ou sem protocolo, com ou sem www.
+const linkDeVerbete = /<a\s[^<>]*?href=(["'])(?:(?:https?:)?\/\/(?:www\.)?quempauta\.com\.br)?\/glossario(?:[\/?#][^"']*)?\1[^<>]*>([\s\S]*?)<\/a>/gi;
 const artigos = new Map();
 for (const rota of publicas) {
   const path = join(raiz,rota.slice(1),'index.html');

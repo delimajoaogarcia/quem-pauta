@@ -84,7 +84,7 @@ assert(!existsSync('dist/glossario'),'o glossário saiu do site');
 assert(!urls.some(u=>u.includes('/glossario')),'o sitemap não lista o glossário');
 assert(!ler('_redirects').includes('/glossario'),'nenhum redirecionamento cita o glossário');
 for (const p of readdirSync('dist',{recursive:true,encoding:'utf8'}).filter(p=>p.endsWith('.html') || p.endsWith('.xml')))
-  assert(!/(?:href=["']|<link>|<loc>)(?:https?:\/\/(?:www\.)?quempauta\.com\.br)?\/glossario(?:[\/"'?#<]|$)/i.test(ler(p)),p+' ainda aponta para o glossário');
+  assert(!/(?:href=["']|<link>|<loc>)(?:(?:https?:)?\/\/(?:www\.)?quempauta\.com\.br)?\/glossario(?:[\/"'?#<]|$)/i.test(ler(p)),p+' ainda aponta para o glossário');
 // O portal não tem página de autor nem declara fundador nos dados estruturados.
 assert(!existsSync('dist/autor'),'a página de autor saiu do site');
 assert(!ler('index.html').includes('"founder"'),'os dados estruturados não declaram fundador');

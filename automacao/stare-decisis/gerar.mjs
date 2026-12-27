@@ -17,7 +17,7 @@ import Anthropic from '@anthropic-ai/sdk';
 import { parse } from 'node-html-parser';
 import { extractText, getDocumentProxy } from 'unpdf';
 import { ilustrar } from './imagem.mjs';
-import { carregarVerbetes, instrucaoGlossario, ajustarLinksGlossario, termosSemLink, semLinks, ehLinkDoGlossario } from '../glossario.mjs';
+import { removerLinksGlossario, avisosGlossario, semLinks } from '../glossario.mjs';
 
 const AQUI = path.dirname(fileURLToPath(import.meta.url));
 const RAIZ = path.resolve(AQUI, '../..');
@@ -325,9 +325,9 @@ async function chamarJson(sistema, texto, esquema, maxTokens) {
 }
 
 // Remove links que não estão no documento oficial (o modelo não pode inventar endereço).
-// Links de glossário passam, depois de conferidos em ajustarLinksGlossario (../glossario.mjs).
+// Link para o antigo glossário do site sai antes, em removerLinksGlossario (../glossario.mjs).
 function limparLinks(texto, permitidos) {
-  return texto.replace(/\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/g, (m, rotulo, url) => (permitidos.has(url) || ehLinkDoGlossario(url) ? m : rotulo));
+  return texto.replace(/\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/g, (m, rotulo, url) => (permitidos.has(url) ? m : rotulo));
 }
 
 const yaml = (v) => JSON.stringify(v ?? ''); // string JSON é YAML válido
@@ -341,16 +341,16 @@ async function gravarRascunho(edicao, r, doc) {
   try { await fs.access(arquivo); console.log(`   já existe ${nome}.md, não sobrescrevo`); return null; } catch {}
   const fontes = [{ nome: `${edicao.tribunal}, ${r.publicacao || edicao.publicacao}${num ? ` nº ${num}` : ''}`, url: edicao.pagina }];
   if (edicao.url !== edicao.pagina) fontes.push({ nome: 'Documento da edição (PDF)', url: edicao.url });
-  const glossario = ajustarLinksGlossario(r.texto, verbetes);
-  const texto = limparLinks(glossario.texto, permitidos).trim();
-  const semLink = termosSemLink(texto, verbetes);
-  console.log(`   glossário: ${glossario.linkados.length} verbetes linkados${glossario.tirados.length ? `, ${glossario.tirados.length} links tirados` : ''}`);
-  const notaGlossario = [
-    `GLOSSÁRIO: verbetes linkados: ${glossario.linkados.join(', ') || 'nenhum'}`,
-    ...(glossario.tirados.length ? [`Links de glossário tirados: ${glossario.tirados.join('; ')}`] : []),
-    ...(semLink.length ? [`Termos com verbete que aparecem sem link (conferir se é o mesmo sentido): ${semLink.map((v) => v.termo).join(', ')}`] : []),
-  ].join('\n');
-  const lacunas = `\n<!-- ${r.lacunas?.trim() ? `LACUNAS para o revisor (não aparece no site):\n${r.lacunas.replace(/-->/g, '—>')}\n\n` : 'Para o revisor (não aparece no site):\n'}${notaGlossario}\n-->\n`;
+  // Vale também para lote antigo coletado agora: a resposta pode ter sido escrita com o Sistema anterior
+  const limpo = removerLinksGlossario(r.texto);
+  const texto = limparLinks(limpo.texto, permitidos).trim();
+  const avisosLinks = avisosGlossario(limpo);
+  if (avisosLinks.length) console.log(`   antigo glossário: ${avisosLinks.join(' | ')}`);
+  const notas = [
+    ...(r.lacunas?.trim() ? [`LACUNAS para o revisor (não aparece no site):\n${r.lacunas.trim()}`] : []),
+    ...(avisosLinks.length ? [`LINKS DO ANTIGO GLOSSÁRIO (para o revisor; não aparece no site):\n${avisosLinks.map((a) => `- ${a}`).join('\n')}`] : []),
+  ];
+  const lacunas = notas.length ? `\n<!-- ${notas.join('\n\n').replace(/-->/g, '—>')}\n-->\n` : '';
   const md = `---
 titulo: ${yaml(semLinks(r.titulo))}
 resumo: ${yaml(semLinks(r.resumo))}
@@ -375,8 +375,7 @@ ${texto}
 // ---------- rodada ----------
 
 const estado = JSON.parse(await fs.readFile(ARQ_ESTADO, 'utf8').catch(() => '{}'));
-const verbetes = await carregarVerbetes(RAIZ);
-const sistema = (await fs.readFile(path.join(AQUI, 'sistema.md'), 'utf8')) + instrucaoGlossario(verbetes);
+const sistema = await fs.readFile(path.join(AQUI, 'sistema.md'), 'utf8');
 const client = MODO === 'gerar' || MODO === 'imagem' ? new Anthropic() : null;
 let falhas = 0;
 const salvarEstado = async () => { if (MODO === 'gerar') await fs.writeFile(ARQ_ESTADO, JSON.stringify(estado, null, 2) + '\n'); };
