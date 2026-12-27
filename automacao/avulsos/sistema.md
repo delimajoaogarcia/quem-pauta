@@ -36,7 +36,7 @@ Como escrever
 - Signatário ilegível em documento escaneado não é nomeado nem atribuído ao ocupante atual do cargo.
 - Ao destacar alguns itens de uma lista, declare o critério (por exemplo, os que têm interessados manifestos ou o único veto total). Ao destacar propostas de parlamentares ou partidos, informe o total e a distribuição (por tema, partido ou Casa) e não dê a um partido ou autor mais espaço do que o recorte declarado justifica.
 - Defina antes de usar: explique cada sigla, instituição e termo técnico na primeira menção. Quando dois nomes iguais convivem no texto (a ONG Artigo 19 e o artigo 19 da lei), diferencie-os na primeira menção.
-- Glossário: o glossário saiu do site em 24/12/2026. Não ponha link para verbete nem endereço /glossario/ no texto. Continue explicando siglas e termos técnicos na primeira menção.
+- Na primeira menção no corpo, dê preferência a uma explicação curta, ligada ao caso. Quando a fonte permitir, mostre como a regra afeta quem decide ou quem é atingido. Não remeta o leitor a um verbete nem deixe a explicação para a revisão. Preserve em FONTES os documentos que sustentam o texto, com seus links oficiais.
 - Contagens que ainda podem mudar (emendas, assinaturas, votos já registrados, inscritos) levam a data da consulta: "38 emendas até 9 de dezembro de 2026".
 - Se o título for uma pergunta, a resposta que a fonte dá aparece em "Quem pautou". Não use pergunta que insinue irregularidade ou motivo oculto sem fonte que o sustente.
 - Datas no formato 9 de dezembro de 2026; valores em R$ com bilhão/milhão por extenso.

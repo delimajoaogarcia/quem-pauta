@@ -18,9 +18,9 @@
 //  2. Triagem com IA (Fable 5.2): escolhe até 8 assuntos (atos irmãos contam como um só) e aponta os que
 //     quase entraram, que vão para o comentário do rascunho.
 //  3. Redação com IA (Fable 5.2) dos atos escolhidos. A lista "Também no DOU do dia" é montada pelo código,
-//     com número, ementa e link do resto que passou pela etapa 1, até LIMITE_LISTA atos. O texto linka a primeira
-//     ocorrência de cada termo que tem verbete no glossário do site (lista no fim do Sistema), e o
-//     código confere esses links (ver ../glossario.mjs).
+//     com número, ementa e link do resto que passou pela etapa 1, até LIMITE_LISTA atos. O termo técnico é
+//     explicado no próprio texto, sem link de definição; link para o antigo glossário do site vira
+//     texto (ver ../glossario.mjs).
 
 import fs from 'node:fs/promises';
 import path from 'node:path';
@@ -30,7 +30,7 @@ import { unzipSync, strFromU8 } from 'fflate';
 import { parse } from 'node-html-parser';
 import { filtrar, ORDEM } from './filtro.mjs';
 import { carregarAcervo, atosDoAcervo, anotar } from './acervo.mjs';
-import { carregarVerbetes, instrucaoGlossario, ajustarLinksGlossario, termosSemLink, semLinks, ehLinkDoGlossario } from '../glossario.mjs';
+import { removerLinksGlossario, avisosGlossario, semLinks } from '../glossario.mjs';
 
 const AQUI = path.dirname(fileURLToPath(import.meta.url));
 const RAIZ = path.resolve(AQUI, '../..');
@@ -418,8 +418,7 @@ if (!candidatos.length) { await marcarLidos(); await encerrar('sem_ato', 'Nenhum
 
 const client = new Anthropic();
 const triagem = await fs.readFile(path.join(AQUI, 'triagem.md'), 'utf8');
-const verbetes = await carregarVerbetes(RAIZ);
-const sistema = (await fs.readFile(path.join(AQUI, 'sistema.md'), 'utf8')) + instrucaoGlossario(verbetes);
+const sistema = await fs.readFile(path.join(AQUI, 'sistema.md'), 'utf8');
 const noticias = await manchetes();
 
 // Etapa 2: triagem
@@ -456,17 +455,13 @@ const r = await chamar(client, sistema,
   `${EDICAO}. Leitura do dia: ${LEITURA_DO_DIA}\n\nLinks permitidos:\n${[...links].join('\n')}\n\nManchetes recentes nos portais oficiais:\n${manchetesTexto}\n\n${integra}`,
   ESQUEMA_TEXTO, 16000);
 
-// Links de glossário conferidos (verbete existe, só o primeiro uso, fora de subtítulos);
-// os demais links fora da lista permitida saem do texto (fica só o texto do link)
-const glossario = ajustarLinksGlossario(r.texto, verbetes);
-const texto = glossario.texto.replace(/\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/g, (m, t, u) => (links.has(u) || ehLinkDoGlossario(u) ? m : t));
-const semLink = termosSemLink(texto, verbetes);
-console.log(`   glossário: ${glossario.linkados.length} verbetes linkados${glossario.tirados.length ? `, ${glossario.tirados.length} links tirados` : ''}`);
-const notaGlossario = [
-  `GLOSSÁRIO: verbetes linkados: ${glossario.linkados.join(', ') || 'nenhum'}`,
-  ...(glossario.tirados.length ? [`Links de glossário tirados: ${glossario.tirados.join('; ')}`] : []),
-  ...(semLink.length ? [`Termos com verbete que aparecem sem link (conferir se é o mesmo sentido): ${semLink.map((v) => v.termo).join(', ')}`] : []),
-].join('\n');
+// Link para o antigo glossário vira texto; os demais links fora da lista permitida também saem
+// (fica só o texto do link)
+const limpo = removerLinksGlossario(r.texto);
+const texto = limpo.texto.replace(/\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/g, (m, t, u) => (links.has(u) ? m : t));
+const avisosLinks = avisosGlossario(limpo);
+if (avisosLinks.length) console.log(`   antigo glossário: ${avisosLinks.join(' | ')}`);
+const notaLinks = avisosLinks.length ? `\n\nLINKS DO ANTIGO GLOSSÁRIO (para o revisor):\n${avisosLinks.map((a) => `- ${a.replace(/-->/g, '—>')}`).join('\n')}` : '';
 const umaLinha = (s) => s.replace(/\s+/g, ' ').replace(/-->/g, '—>').trim();
 const notaQuase = [
   'QUASE ENTRARAM (para o revisor):',
@@ -502,7 +497,7 @@ const md = [
   'rascunho: true',
   '---',
   '',
-  `<!--\n${r.lacunas?.trim() ? `LACUNAS (para o revisor; não aparece no site):\n${r.lacunas.trim().replace(/-->/g, '—>')}\n\n` : ''}${notaQuase}${notaLista}\n\n${notaGlossario}\n-->\n`,
+  `<!--\n${r.lacunas?.trim() ? `LACUNAS (para o revisor; não aparece no site):\n${r.lacunas.trim().replace(/-->/g, '—>')}\n\n` : ''}${notaQuase}${notaLista}${notaLinks}\n-->\n`,
   texto.trim() + lista,
   '',
 ].join('\n');

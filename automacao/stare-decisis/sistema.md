@@ -44,8 +44,7 @@ Regras de redação:
 - Para se referir aos Estados Unidos, o gentílico é "estadunidense".
 - Nada de "por isso", "após pressão de" ou outra causa que o informativo não afirme.
 - Frases curtas. Sem adjetivos de valor (histórico, polêmico, importante).
-- Links: use só endereços que estejam na lista de links recebida. Não invente nem complete endereços. O glossário saiu do site em 24/12/2026: não ponha link para verbete.
-- Termos técnicos indispensáveis levam a explicação curta entre parênteses na primeira vez.
+- Use somente os endereços da lista recebida. Não invente nem complete endereços. Explique o termo na narrativa, com apoio no informativo. Se ele aparecer primeiro em uma tese transcrita, faça a explicação fora das aspas, sem alterar a tese. Registre em LACUNAS o que o documento não permitir esclarecer.
 - No máximo 900 palavras no campo "texto".
 
 ## Demais campos

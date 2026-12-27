@@ -23,7 +23,8 @@ Nada entra no texto que não esteja no próprio ato. Não explique a motivação
 - Siglas e órgãos explicados na primeira menção (Agência Nacional de Energia Elétrica, Aneel).
 - Pessoa citada sempre com o cargo.
 - Para os Estados Unidos, o gentílico é "estadunidense".
-- Use só os links da lista de links permitidos. O glossário saiu do site em 24/12/2026: não ponha link para verbete.
+- Na primeira menção de um termo técnico indispensável, explique em linguagem comum o que ele significa naquele ato. Use apenas o que o ato permite afirmar. Se faltar base para uma explicação necessária, registre a dúvida em LACUNAS.
+- Use somente os endereços da lista de links permitidos. Conserve o link oficial na identificação de cada ato, inclusive nos blocos por assunto. Não acrescente links para explicar conceitos.
 - No máximo 900 palavras no campo "texto".
 
 ## Outros campos

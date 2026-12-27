@@ -1,108 +1,102 @@
-// Links para o glossário do site, comum às automações (avulsos, Iura Novit Curia, Stare decisis).
+// Compatibilidade com o antigo glossário do site, comum às automações (avulsos, Iura Novit Curia,
+// Stare decisis).
 //
-// Regra (regras-editoriais.md, seção 6): na primeira ocorrência de um termo que tem verbete
-// publicado no glossário, o texto linka o verbete. Só o primeiro uso de cada termo; nada de link
-// no título, no destaque, no resumo, nos subtítulos, em citações ou na lista de fontes.
-//
-// O modelo recebe a lista de verbetes no Sistema e linka. O código confere depois: link para
-// verbete que não existe (ou ainda é rascunho) vira texto, link repetido para o mesmo verbete
-// vira texto, link em subtítulo ou citação vira texto, e todo link de verbete fica no endereço
-// canônico https://quempauta.com.br/glossario/<slug>/. Sem dependências: só node:fs e node:path.
-
-import fs from 'node:fs/promises';
-import path from 'node:path';
-
-export const SITE = 'https://quempauta.com.br';
-export const urlVerbete = (slug) => `${SITE}/glossario/${slug}/`;
-
-const tirarAspas = (s) => s.trim().replace(/^["']|["']$/g, '').trim();
-const campo = (md, nome) => {
-  const m = new RegExp(`^${nome}:[ \\t]*(.*)$`, 'm').exec(md);
-  return m ? tirarAspas(m[1]) : '';
-};
-
-// Verbetes publicados (rascunho: true fica de fora), em ordem alfabética do termo
-export async function carregarVerbetes(raiz) {
-  const pasta = path.join(raiz, 'src/content/glossario');
-  const nomes = (await fs.readdir(pasta).catch(() => [])).filter((n) => n.endsWith('.md'));
-  const verbetes = [];
-  for (const n of nomes) {
-    const md = await fs.readFile(path.join(pasta, n), 'utf8');
-    const front = md.split(/^---\s*$/m)[1] ?? '';
-    if (/^rascunho:\s*true\b/m.test(front)) continue;
-    const termo = campo(front, 'termo');
-    if (!termo) continue;
-    const slug = n.replace(/\.md$/, '');
-    verbetes.push({ slug, termo, sigla: campo(front, 'sigla'), area: campo(front, 'area'), url: urlVerbete(slug) });
-  }
-  return verbetes.sort((a, b) => a.termo.localeCompare(b.termo, 'pt'));
-}
-
-// Bloco que vai no fim do Sistema de cada automação (fica no cache junto com o Sistema)
-export function instrucaoGlossario(verbetes) {
-  if (!verbetes.length) return '';
-  return `
-
-## Links para o glossário do site
-
-O site tem um glossário com os verbetes abaixo. Na primeira vez que o texto usar um desses termos (ou a sigla dele) no mesmo sentido do verbete, transforme essa ocorrência num link Markdown para o endereço do verbete, exatamente como está na lista: [medida provisória](${urlVerbete('medida-provisoria')}).
-- Só a primeira ocorrência de cada termo leva link; as seguintes ficam sem link.
-- Não ponha link no título, no destaque, no resumo, nos subtítulos (linhas que começam com #), dentro de citações entre aspas nem na lista de fontes.
-- Linke só quando o sentido for o do verbete: "pauta" como pauta de votação ou de julgamento, "destaque" como destaque de votação, "tema" como tema de repercussão geral. Na dúvida, não linke.
-- Use só endereços desta lista. Termo sem verbete fica sem link; não invente endereço de glossário.
-- Esses links não substituem a explicação na primeira menção: continue explicando siglas e termos técnicos no próprio texto.
-
-Verbetes (termo, sigla entre parênteses quando houver, endereço):
-${verbetes.map((v) => `- ${v.termo}${v.sigla ? ` (${v.sigla})` : ''}: ${v.url}`).join('\n')}`;
-}
-
-// Endereço de glossário em qualquer forma (absoluto, relativo, com ou sem barra) → slug
-const RE_GLOSSARIO = /^(?:https?:\/\/(?:www\.)?quempauta\.com\.br)?\/glossario\/([a-z0-9-]+)\/?(?:[?#].*)?$/i;
-export const slugDoGlossario = (url) => RE_GLOSSARIO.exec(url)?.[1]?.toLowerCase() ?? null;
-export const ehLinkDoGlossario = (url) => slugDoGlossario(url) !== null;
-
-// Confere os links de glossário do texto. Devolve o texto ajustado e o que mudou.
-export function ajustarLinksGlossario(md, verbetes) {
-  const existentes = new Set(verbetes.map((v) => v.slug));
-  const usados = new Set();
-  const linkados = [];
-  const tirados = [];
-  const linhas = md.split('\n').map((linha) => {
-    const titulo = /^\s{0,3}#{1,6}\s/.test(linha);
-    const citacao = /^\s{0,3}>/.test(linha);
-    return linha.replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, (m, rotulo, url) => {
-      const slug = slugDoGlossario(url);
-      if (slug === null) return m;
-      if (!existentes.has(slug)) { tirados.push(`${rotulo} → ${url} (verbete não existe)`); return rotulo; }
-      if (titulo || citacao) { tirados.push(`${rotulo} → ${slug} (link em ${titulo ? 'subtítulo' : 'citação'})`); return rotulo; }
-      if (usados.has(slug)) { tirados.push(`${rotulo} → ${slug} (repetido; só o primeiro uso leva link)`); return rotulo; }
-      usados.add(slug);
-      linkados.push(slug);
-      return `[${rotulo}](${urlVerbete(slug)})`;
-    });
-  });
-  return { texto: linhas.join('\n'), linkados, tirados };
-}
+// O glossário saiu do site em 24/12/2026. Os rascunhos novos explicam o termo no próprio texto e
+// não levam link de definição. Este módulo não lê pasta de verbetes, não gera endereço e não
+// oferece lista ao modelo: só tira do rascunho a marcação de um link antigo, preservando as
+// palavras, e avisa o revisor quando não consegue fazer isso com segurança.
+// Sem dependências.
 
 // Tira links (qualquer um) de campos curtos que não podem ter link: título, destaque, resumo
 export const semLinks = (s) => (s ?? '').replace(/\[([^\]]+)\]\([^)\s]+\)/g, '$1');
 
-// Termos com verbete que aparecem no texto e ficaram sem link (só para o revisor conferir).
-// Procura o termo por extenso (sem diferença de maiúsculas) e a sigla (com maiúsculas exatas),
-// fora de subtítulos e fora de links (sigla usada por dois verbetes, como MP, fica de fora). Pode apontar usos em outro sentido: é aviso, não regra.
-export function termosSemLink(md, verbetes) {
-  const linkados = new Set([...md.matchAll(/\]\(([^)\s]+)\)/g)].map((m) => slugDoGlossario(m[1])).filter(Boolean));
-  const corpo = md.split('\n').filter((l) => !/^\s{0,3}#{1,6}\s/.test(l)).join('\n')
-    .replace(/\[([^\]]+)\]\([^)\s]+\)/g, ' ');
-  const esc = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-  const borda = (s, flags) => new RegExp(`(?<![\\p{L}\\p{N}])${esc(s)}(?![\\p{L}\\p{N}])`, flags);
-  const contagemSigla = {};
-  for (const v of verbetes) if (v.sigla) contagemSigla[v.sigla] = (contagemSigla[v.sigla] ?? 0) + 1;
-  const achados = [];
-  for (const v of verbetes) {
-    if (linkados.has(v.slug)) continue;
-    const termo = v.termo.replace(/\s*\(.*\)\s*$/, '');
-    if (borda(termo, 'iu').test(corpo) || (v.sigla && v.sigla.length > 1 && contagemSigla[v.sigla] === 1 && borda(v.sigla, 'u').test(corpo))) achados.push(v);
+const HOSTS = new Set(['quempauta.com.br', 'www.quempauta.com.br']);
+
+// O destino é o antigo glossário do Quem pauta? Decide pelo host e pelo caminho, nunca pela
+// palavra "glossário": caminho da raiz do próprio site (/glossario...), endereço absoluto, sem
+// protocolo (//quempauta.com.br/...) ou sem barras (quempauta.com.br/...), com ou sem www,
+// consulta e fragmento. Glossários de outros domínios (Congresso, tribunais) não entram.
+export function ehEnderecoDoGlossario(destino) {
+  let d = String(destino ?? '').trim().replace(/^<([\s\S]*)>$/, '$1').trim();
+  let caminho;
+  if (/^\/(?!\/)/.test(d)) caminho = d;
+  else {
+    const m = /^(?:(?:https?:)?\/\/)?([^\/?#\s]+)([^?#]*)/i.exec(d);
+    if (!m || !HOSTS.has(m[1].toLowerCase().replace(/:\d+$/, ''))) return false;
+    caminho = m[2] || '/';
   }
-  return achados;
+  caminho = caminho.split(/[?#]/)[0].toLowerCase();
+  return caminho === '/glossario' || caminho.startsWith('/glossario/');
+}
+
+// Destino de link Markdown: <...> ou sequência sem espaço (aceita um nível de parênteses),
+// seguido de título opcional entre aspas ou parênteses
+const DESTINO = String.raw`\(\s*(<[^>\n]*>|[^\s()]*(?:\([^\s()]*\)[^\s()]*)*)(?:\s+(?:"[^"\n]*"|'[^'\n]*'|\([^)\n]*\)))?\s*\)`;
+const ROTULO = String.raw`((?:[^\[\]\\]|\\.|\[[^\[\]]*\])+)`;
+const RE_INLINE = new RegExp(String.raw`(?<!!)\[${ROTULO}\]${DESTINO}`, 'g');
+const RE_DEFINICAO = /^[ ]{0,3}\[([^\]\n]+)\]:[ \t]*(<[^>\n]*>|\S+)(?:[ \t]+(?:"[^"\n]*"|'[^'\n]*'|\([^)\n]*\)))?[ \t]*$/gm;
+const RE_HTML = /<a\s[^<>]*?href\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s"'<>]+))[^<>]*>([\s\S]*?)<\/a>/gi;
+const RE_SOLTO = /<?((?:(?:https?:)?\/\/)?(?:www\.)?quempauta\.com\.br\/glossario(?![\p{L}\p{N}-])[^\s<>)\]"']*)>?/giu;
+const RE_REMISSAO = /[^.!?\n]*\b(?:vej[ao]|ver|consulte|confira|leia|saiba mais)\b[^.!?\n]{0,60}\bgloss[áa]rio\b[^.!?\n]*[.!?]?/giu;
+
+const umaLinha = (s) => s.replace(/\s+/g, ' ').trim();
+
+// Tira do texto os links para o antigo glossário, conservando o rótulo (com a formatação dele).
+// Trata link Markdown comum, com título, com destino entre <>, link por referência e <a> em HTML.
+// Não mexe em imagens, ênfases, trechos de código nem links de outros endereços.
+// Devolve o texto, a quantidade de remoções e as pendências que o revisor precisa resolver antes
+// de publicar (endereço solto, remissão a verbete). Rodar duas vezes dá o mesmo resultado.
+export function removerLinksGlossario(md) {
+  let remocoes = 0;
+  const pendencias = [];
+  // Código fica de fora: blocos cercados e trechos entre crases
+  const guardados = [];
+  const guardar = (m) => `\u0000${guardados.push(m) - 1}\u0000`;
+  let texto = String(md ?? '')
+    .replace(/^([ ]{0,3})(`{3,}|~{3,})[^\n]*\n[\s\S]*?(?:^[ ]{0,3}\2[`~]*[ \t]*$|(?![\s\S]))/gm, guardar)
+    .replace(/(`+)[^`\n](?:[^\n]*?[^`\n])?\1(?!`)/g, guardar);
+
+  // Links por referência: a definição que aponta para o glossário sai, e os usos viram texto
+  const refs = new Set();
+  texto = texto.replace(RE_DEFINICAO, (m, id, destino) => {
+    if (!ehEnderecoDoGlossario(destino)) return m;
+    refs.add(id.trim().toLowerCase().replace(/\s+/g, ' '));
+    return '\u0001';
+  }).replace(/\u0001\n?/g, '');
+  if (refs.size) {
+    const ehRef = (id) => refs.has(id.trim().toLowerCase().replace(/\s+/g, ' '));
+    texto = texto
+      .replace(new RegExp(String.raw`(?<!!)\[${ROTULO}\]\[([^\]\n]*)\]`, 'g'), (m, rotulo, id) => (ehRef(id || rotulo) ? (remocoes++, rotulo) : m))
+      .replace(new RegExp(String.raw`(?<!!)\[${ROTULO}\](?![\[(:])`, 'g'), (m, rotulo) => (ehRef(rotulo) ? (remocoes++, rotulo) : m));
+  }
+  // Repete enquanto houver o que tirar, para o caso de link dentro de rótulo
+  for (let antes; antes !== texto;) {
+    antes = texto;
+    texto = texto.replace(RE_INLINE, (m, rotulo, destino) => (ehEnderecoDoGlossario(destino) ? (remocoes++, rotulo) : m));
+    texto = texto.replace(RE_HTML, (m, a, b, c, conteudo) => (ehEnderecoDoGlossario(a ?? b ?? c ?? '') ? (remocoes++, conteudo) : m));
+  }
+  // O que sobrou não tem palavras a preservar ou não pôde ser tratado com segurança: fica no
+  // texto e vai para o revisor
+  for (const m of texto.matchAll(RE_SOLTO)) pendencias.push(`endereço do antigo glossário ainda no texto: ${m[1]}`);
+  for (const m of texto.matchAll(/(?:href\s*=\s*["']?|\]\(\s*<?|\]:[ \t]*<?)(\/glossario(?![\p{L}\p{N}-])[^\s<>)"']*)/giu)) pendencias.push(`endereço do antigo glossário ainda no texto: ${m[1]}`);
+  for (const m of texto.matchAll(RE_REMISSAO)) pendencias.push(`remissão a glossário, rever a frase: "${umaLinha(m[0])}"`);
+  texto = texto.replace(/\u0000(\d+)\u0000/g, (_, i) => guardados[+i]);
+  return { texto, remocoes, pendencias: [...new Set(pendencias)] };
+}
+
+// Separa da lista documental as fontes que apontam para o antigo glossário
+export function separarFontesGlossario(fontes) {
+  const ficam = [];
+  const retiradas = [];
+  for (const f of fontes ?? []) (ehEnderecoDoGlossario(f?.url) ? retiradas : ficam).push(f);
+  return { fontes: ficam, retiradas };
+}
+
+// Linhas para o comentário do rascunho. Só há aviso quando houve intervenção ou dúvida.
+export function avisosGlossario({ remocoes = 0, pendencias = [], fontesRetiradas = [] } = {}) {
+  const linhas = [];
+  if (remocoes) linhas.push(`${remocoes} link(s) para o antigo glossário retirado(s) do texto; as palavras ficaram. Confira se o termo está explicado na primeira menção.`);
+  for (const f of fontesRetiradas) linhas.push(`fonte retirada da lista por apontar para o antigo glossário: ${f.nome ? `${f.nome} ` : ''}${f.url}. Se alguma afirmação ficou sem fonte, confira antes de publicar; não foi posta fonte substituta.`);
+  for (const p of pendencias) linhas.push(`NÃO PUBLICAR sem resolver: ${p}`);
+  return linhas;
 }
