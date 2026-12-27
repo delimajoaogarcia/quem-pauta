@@ -1,0 +1,1 @@
+{ "name": "@anthropic-ai/sdk", "version": "0.0.0-ensaio", "type": "module", "main": "index.mjs", "exports": "./index.mjs" }
