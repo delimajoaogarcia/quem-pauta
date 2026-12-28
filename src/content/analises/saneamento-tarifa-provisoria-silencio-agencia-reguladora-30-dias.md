@@ -1,14 +1,13 @@
 ---
-titulo: >-
-  Câmara aprova projeto que permite tarifa provisória de água e esgoto
+titulo: Câmara aprova projeto que permite tarifa provisória de água e esgoto
 destaque: tarifa provisória
 resumo: >-
-  Pelo projeto, a agência tem 30 dias para dar resposta conclusiva. Se ela
-  não responder, a empresa ainda terá de avisar o usuário com 30 dias de
+  Pelo projeto, a agência tem 30 dias para dar resposta conclusiva. Se ela não
+  responder, a empresa ainda terá de avisar o usuário com 30 dias de
   antecedência para cobrar a tarifa maior.
-imagem: ""
-credito_imagem: ""
-descricao_imagem: ""
+imagem: /imagens/Torneira antiga sobre pilhas de moedas-3.png
+credito_imagem: "Ilustração: Quem pauta/IA"
+descricao_imagem: Torneira antiga sobre pilha de moedas.
 editoria: Análise
 poder: Legislativo
 data: 2026-12-28T10:00
@@ -18,9 +17,9 @@ fontes:
       dezembro de 2026)
     url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2331573
   - nome: >-
-      Câmara dos Deputados, parecer preliminar de Plenário nº 3 ao PL
-      1922/2022, com o substitutivo do relator, deputado Helder Salomão (16 de
-      dezembro de 2026)
+      Câmara dos Deputados, parecer preliminar de Plenário nº 3 ao PL 1922/2022,
+      com o substitutivo do relator, deputado Helder Salomão (16 de dezembro de
+      2026)
     url: https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=3218272
   - nome: >-
       Agência Câmara de Notícias, Câmara aprova regras sobre cobrança de tarifa
@@ -28,15 +27,17 @@ fontes:
       de dezembro de 2026)
     url: https://www.camara.leg.br/noticias/1330649-camara-aprova-regras-sobre-cobranca-de-tarifa-para-recompor-equilibrio-financeiro-de-concessionarias-de-saneamento
   - nome: >-
-      Planalto, Lei nº 11.445, de 5 de janeiro de 2007, Lei de Saneamento
-      Básico (arts. 21 a 23 e 37 a 39)
+      Planalto, Lei nº 11.445, de 5 de janeiro de 2007, Lei de Saneamento Básico
+      (arts. 21 a 23 e 37 a 39)
     url: https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2007/lei/l11445compilado.htm
-  - nome: Planalto, Lei nº 14.898, de 13 de junho de 2024 (Tarifa Social de Água e Esgoto)
+  - nome: >-
+      Planalto, Lei nº 14.898, de 13 de junho de 2024 (Tarifa Social de Água e
+      Esgoto)
     url: https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/l14898.htm
   - nome: Constituição Federal (art. 65)
     url: https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm
 principal: false
-rascunho: true
+rascunho: false
 ---
 Se uma concessionária de água e esgoto pedir aumento de tarifa e a agência reguladora ficar em silêncio por 30 dias, a conta pode subir no dia seguinte? Pelo projeto aprovado pela Câmara dos Deputados em 16 de dezembro de 2026, a resposta depende de outro prazo. O usuário precisa ser avisado da cobrança com pelo menos 30 dias de antecedência.
 
