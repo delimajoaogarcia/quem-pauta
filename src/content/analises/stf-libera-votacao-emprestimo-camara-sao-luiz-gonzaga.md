@@ -69,7 +69,7 @@ Liberada a pauta, a Câmara votou. Segundo a Rádio Missioneira e a Rádio São 
 
 ## O que o presidente do STF pode suspender
 
-A suspensão de segurança não é um recurso que reexamina quem tem razão no processo. A Lei do Mandado de Segurança permite que o presidente do tribunal competente para julgar o recurso suspenda uma liminar ou sentença, a pedido de pessoa jurídica de direito público interessada ou do Ministério Público, "para evitar grave lesão à ordem, à saúde, à segurança e à economia públicas". O que se avalia é o efeito da decisão. A lei admite apenas um exame sumário da questão de fundo, sem antecipar o julgamento do mérito.
+A suspensão de segurança não é um recurso que reexamina quem tem razão no processo. A Lei do Mandado de Segurança permite que o presidente do tribunal competente para julgar o recurso suspenda uma liminar ou sentença, a pedido de pessoa jurídica de direito público interessada ou do Ministério Público, "para evitar grave lesão à ordem, à saúde, à segurança e à economia públicas". O que se avalia é o efeito da decisão. Fachin registrou que a lei admite um exame sumário da questão de fundo, para medir a plausibilidade do pedido, sem antecipar o julgamento do mérito.
 
 Fachin entendeu que manter a ordem do TJ-RS trazia risco de grave lesão à ordem pública, "em sua dimensão jurídico-institucional", por condicionar uma atribuição típica do Legislativo municipal a exigências que, em princípio, cabe à própria Câmara avaliar. A proximidade da última sessão do ano agravava o risco.
 
