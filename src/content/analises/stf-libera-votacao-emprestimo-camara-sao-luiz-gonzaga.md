@@ -6,9 +6,9 @@ resumo: >-
   O presidente do STF, Edson Fachin, suspendeu a decisão que impedia a Câmara
   de São Luiz Gonzaga (RS) de votar um projeto de empréstimo. Os vereadores
   aprovaram o texto em 23 de dezembro, segundo a imprensa local.
-imagem: ""
-credito_imagem: ""
-descricao_imagem: ""
+imagem: /imagens/textos/qp-2812-votacao.webp
+credito_imagem: "Ilustração: Quem pauta/IA"
+descricao_imagem: Microfone de plenário ao lado de uma caneta e das folhas de um projeto de lei.
 editoria: Análise
 poder: Judiciário
 data: 2026-12-28T10:00

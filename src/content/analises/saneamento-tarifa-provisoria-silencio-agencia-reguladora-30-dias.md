@@ -6,9 +6,9 @@ resumo: >-
   Pelo projeto, a agência tem 30 dias para dar resposta conclusiva. Se ela
   não responder, a empresa ainda terá de avisar o usuário com 30 dias de
   antecedência para cobrar a tarifa maior.
-imagem: ""
-credito_imagem: ""
-descricao_imagem: ""
+imagem: /imagens/textos/qp-2812-tarifa-agua.webp
+credito_imagem: "Ilustração: Quem pauta/IA"
+descricao_imagem: Uma gota de água pende da torneira sobre três pilhas de moedas.
 editoria: Análise
 poder: Legislativo
 data: 2026-12-28T10:00

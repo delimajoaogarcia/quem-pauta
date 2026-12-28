@@ -5,9 +5,9 @@ resumo: >-
   A pedido do Brasil, a OMC vai examinar duas tarifas adicionais dos Estados
   Unidos. A abertura do painel não suspende a cobrança. Se houver recurso,
   o processo pode ficar parado.
-imagem: ""
-credito_imagem: ""
-descricao_imagem: ""
+imagem: /imagens/textos/qp-2812-omc.webp
+credito_imagem: "Ilustração: Quem pauta/IA"
+descricao_imagem: Navio cargueiro com contêineres azul-petróleo corta as ondas.
 editoria: Análise
 regiao: Multilateral
 data: 2026-12-28T10:00

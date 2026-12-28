@@ -5,9 +5,9 @@ destaque: 60% da Aldir Blanc
 resumo: >-
   O Ministério da Cultura verifica quanto os municípios e o Distrito Federal
   pagaram com recursos da Aldir Blanc. O empenho, sozinho, não conta para os 60%.
-imagem: ""
-credito_imagem: ""
-descricao_imagem: ""
+imagem: /imagens/textos/qp-2812-aldir-blanc.webp
+credito_imagem: "Ilustração: Quem pauta/IA"
+descricao_imagem: Sanfona aberta, com fole azul-petróleo, teclado e fileiras de botões.
 editoria: Explica
 poder: Executivo
 data: 2026-12-28T10:00
