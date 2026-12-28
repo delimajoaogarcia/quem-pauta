@@ -26,9 +26,9 @@ export const OUTRO_ORGAO = 'Portaria ou ato de outro órgão';
 export const ORDEM = ['Emenda Constitucional', 'Lei Complementar', 'Lei', 'Medida Provisória', 'Decreto Legislativo', 'Resolução do Senado', 'Decreto', AGENCIA, OUTRO_ORGAO];
 
 // Órgãos com poder regulatório cujos atos normativos interessam à seção
-const REGULADORES = /ag[êe]ncia nacional|ANEEL|ANATEL|ANVISA|ANAC\b|ANTT|ANTAQ|ANCINE|ANPD|Ag[êe]ncia Nacional de Minera|Banco Central|Conselho Monet[áa]rio|Comiss[ãa]o de Valores Mobili[áa]rios|Superintend[êe]ncia de Seguros Privados|Previd[êe]ncia Complementar|Receita Federal|Tesouro Nacional|Conselho Administrativo de Defesa Econ[ôo]mica|Tribunal de Contas da Uni[ãa]o|Conselho Nacional de Justi[çc]a|Conselho Nacional do Minist[ée]rio P[úu]blico|Comit[êe] Gestor do Imposto|CONAMA|Conselho Nacional do Meio Ambiente|CONTRAN/i;
+const REGULADORES = /ag[êe]ncia nacional|ANEEL|ANATEL|ANVISA|ANAC\b|ANTT|ANTAQ|ANCINE|ANPD|Ag[êe]ncia Nacional de Minera|Banco Central|Conselho Monet[áa]rio|Comiss[ãa]o de Valores Mobili[áa]rios|Superintend[êe]ncia de Seguros Privados|Previd[êe]ncia Complementar|Receita Federal|Tesouro Nacional|Conselho Administrativo de Defesa Econ[ôo]mica|Tribunal de Contas da Uni[ãa]o|Conselho Nacional de Justi[çc]a|Conselho Nacional do Minist[ée]rio P[úu]blico|Comit[êe] Gestor do Imposto|CONAMA|Conselho Nacional do Meio Ambiente|CONTRAN|Advocacia-Geral da Uni[ãa]o|Procuradoria-Geral (?:Federal|da Uni[ãa]o|da Fazenda Nacional)/i;
 // "Ato conjunto" é a forma das normas da Receita Federal com o Comitê Gestor do IBS
-const TIPOS_NORMATIVOS = /ato (?:t[ée]cnico )?conjunto|resolu[çc][ãa]o|instru[çc][ãa]o normativa|portaria normativa|delibera[çc][ãa]o|circular|s[úu]mula/i;
+const TIPOS_NORMATIVOS = /ato (?:t[ée]cnico )?conjunto|resolu[çc][ãa]o|instru[çc][ãa]o normativa|portaria normativa|delibera[çc][ãa]o|circular|s[úu]mula|orienta[çc][ãa]o normativa|solu[çc][ãa]o de (?:consulta|diverg[êe]ncia)/i;
 
 export function especieDe(ato) {
   const titulo = ato.identifica.trim();
@@ -56,10 +56,16 @@ const ABRE_COMO_NORMA = /^\W*(?:altera|disp[õo]e|disciplina|estabelece|regulame
 // Conselhos regionais de fiscalização profissional: alcance de um estado e de uma só categoria
 const CONSELHO_REGIONAL = /\bCR(?:M|EF|EMERJ|EMESP|ESS|EA|C|A|F|O|P|N|Q|TR|BM|MV|ECI|EFITO)\d*(?:[-/ ][A-Z]{2}\b|\d)|\bCREMERJ\b|\bCREMESP\b|conselho regional/i;
 
+// Solução de consulta da Receita Federal: só a da Cosit entra. As das divisões regionais (Disit) seguem
+// entendimento que a Cosit já publicou.
+const CONSULTA = /solu[çc][ãa]o de (?:consulta|diverg[êe]ncia)/i;
+const COSIT = /Coordena[çc][ãa]o-Geral de Tributa[çc][ãa]o/i;
+
 function exclusao(ato, especie) {
   if (NUNCA_EXCLUIR.includes(especie)) return null;
   const titulo = `${ato.tipo} ${ato.identifica}`;
   if (TIPO_INDIVIDUAL.test(titulo)) return 'tipo de ato individual ou interno';
+  if (CONSULTA.test(titulo) && !COSIT.test(ato.orgao)) return 'consulta respondida por divisão regional';
   if (/fiscaliza[çc][ãa]o do exerc[íi]cio das profiss/i.test(ato.orgao) && CONSELHO_REGIONAL.test(`${titulo} ${ato.orgao} ${ato.ementa}`)) return 'conselho regional';
   for (const [motivo, re] of EXCLUSOES) if (re.test(ato.ementa)) return motivo;
   if (!ABRE_COMO_NORMA.test(ato.ementa) && DECISAO_DE_CASO.test(ato.ementa)) return 'ato sobre uma empresa ou pessoa';
@@ -87,11 +93,12 @@ export const NORMAS_ACOMPANHADAS = [
   ['PIS e Cofins', /Instru[çc][ãa]o Normativa RFB n\S* ?2\.?121/i],
   ['contribuições previdenciárias', /Instru[çc][ãa]o Normativa RFB n\S* ?2\.?110/i],
   ['benefícios do INSS', /Instru[çc][ãa]o Normativa PRES\/INSS n\S* ?128\b/i],
+  ['orientações normativas da AGU', /Orienta[çc][ãa]o Normativa n\S* ?\d/i],
   ['convênios e contratos de repasse', /Portaria Conjunta MGI\/MF\/CGU n\S* ?33\b/i],
 ];
 
 // O ato cria, altera ou revoga regra (e não só decide um caso)
-const REGRA = /\baltera|\bdisp[õo]e\b|\bdispor\b|regulament|estabelece|\binstitu[ií]|disciplina|\bdefine|\bfixa\b|\brevoga|\baprova (?:a|o|as|os) (?:norma|regulament|resolu|instru|manua|diretriz|crit[ée]rio|tabela)|crit[ée]rios|procedimentos (?:para|relativos)|prorroga (?:o|os) prazo/i;
+const REGRA = /\baltera|\bdisp[õo]e\b|\bdispor\b|regulament|estabelece|\binstitu[ií]|disciplina|\bdefine|\bfixa\b|\brevoga|\baprova (?:a|o|as|os) (?:norma|regulament|resolu|instru|manua|diretriz|crit[ée]rio|tabela)|crit[ée]rios|procedimentos (?:para|relativos)|prorroga (?:o|os) prazo|decis[ãa]o de(?:, [^,]{0,80},)? (?:n[ãa]o )?(?:incorporar|excluir)/i;
 const REGRA_NO_CORPO = /passa(?:m)? a vigorar|esta (?:portaria|resolu[çc][ãa]o|instru[çc][ãa]o normativa|norma) (?:estabelece|disp[õo]e|regulamenta|disciplina|define|institui|altera)|ficam? (?:estabelecid|institu[íi]d|definid|aprovad|alterad|revogad)[ao]s? (?:a|o|as|os) (?:crit|proced|norma|regra|diretriz|prazo|programa|limite|art)/i;
 
 // Os dispositivos do ato, sem o preâmbulo, que cita leis de outros assuntos ("no uso das atribuições...").
@@ -107,7 +114,7 @@ const semPonto = (s) => s.replace(/\s+/g, ' ').trim();
 
 export function conteudo(ato) {
   const ementa = semPonto(ato.ementa);
-  const norma = NORMAS_ACOMPANHADAS.find(([, re]) => /^\W*(?:altera|revoga|acrescenta)/i.test(ementa) && re.test(ementa));
+  const norma = NORMAS_ACOMPANHADAS.find(([, re]) => /^\W*(?:art\. ?1[º°o]\s*)?(?:altera|revoga|acrescenta)/i.test(ementa) && re.test(ementa));
   if (norma) return { resposta: 'sim', tema: norma[0], porque: 'altera norma acompanhada' };
   const naoSei = ato.semEmenta || !ementa || SO_REFERENCIA.test(ementa);
   if (!naoSei) {
@@ -133,5 +140,8 @@ export function filtrar(ato) {
   if (fora) return { entra: false, motivo: fora, via, especie, tema: mat.tema };
   // Trecho para a triagem quando a ementa não diz o assunto
   const precisa = ato.semEmenta || SO_REFERENCIA.test(semPonto(ato.ementa));
-  return { entra: true, via, especie: especie ?? OUTRO_ORGAO, tema: mat.tema, porque: especie ? 'tipo de ato' : mat.porque, trecho: precisa ? dispositivos(ato).slice(0, 900) : '' };
+  // Solução de consulta ("Assunto: Simples Nacional") e orientação normativa ("Enunciado:") não têm artigos
+  const soRotulo = /^\W*(?:assunto|enunciado)\s*:/i.test(ato.ementa);
+  const trecho = soRotulo ? semPonto(ato.texto).slice(0, 900) : precisa ? dispositivos(ato).slice(0, 900) : '';
+  return { entra: true, via, especie: especie ?? OUTRO_ORGAO, tema: mat.tema, porque: especie ? 'tipo de ato' : mat.porque, trecho };
 }
