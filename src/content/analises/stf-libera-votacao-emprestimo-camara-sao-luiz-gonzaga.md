@@ -25,7 +25,7 @@ fontes:
     url: https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=1120
   - nome: >-
       Planalto, Lei nº 12.016, de 7 de agosto de 2009, Lei do Mandado de
-      Segurança (art. 15)
+      Segurança (art. 15, caput e § 4º)
     url: https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2009/lei/l12016.htm
   - nome: >-
       Planalto, Lei Complementar nº 101, de 4 de maio de 2000, Lei de
@@ -48,7 +48,7 @@ fontes:
 principal: false
 rascunho: true
 ---
-Um juiz pode impedir que uma câmara de vereadores vote um projeto porque o presidente da Casa não o devolveu a uma comissão? No caso de São Luiz Gonzaga, município do Rio Grande do Sul, o presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, respondeu que, em princípio, não. Ele suspendeu a decisão do Tribunal de Justiça do Rio Grande do Sul (TJ-RS) que barrava a votação de o Projeto de Lei 125/2026, que autoriza a prefeitura a tomar até R$ 30 milhões emprestados no Banco do Brasil, com garantia da União, para investir em infraestrutura urbana.
+Um juiz pode impedir que uma câmara de vereadores vote um projeto porque o presidente da Casa não o devolveu a uma comissão? No caso de São Luiz Gonzaga, município do Rio Grande do Sul, o presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, respondeu que, em princípio, não. Ele suspendeu a decisão do Tribunal de Justiça do Rio Grande do Sul (TJ-RS) que barrava a votação do Projeto de Lei 125/2026, que autoriza a prefeitura a tomar até R$ 30 milhões emprestados no Banco do Brasil, com garantia da União, para investir em infraestrutura urbana.
 
 Liberada a pauta, a Câmara votou. Segundo a Rádio Missioneira e a Rádio São Luiz, o projeto foi aprovado em 23 de dezembro de 2026, por nove votos a três.
 
@@ -56,22 +56,22 @@ Liberada a pauta, a Câmara votou. Segundo a Rádio Missioneira e a Rádio São 
 
 **Quem pôs o projeto em votação.** O presidente da Câmara Municipal, Cléber Ivar Matos da Silva, negou o pedido para retirar o projeto de pauta e devolvê-lo à Comissão de Administração, Finanças e Orçamento para complementar a documentação.
 
-**Quem levou o caso à Justiça.** O vereador Rodrigo Veleda Martins, identificado pela Rádio São Luiz, impetrou mandado de segurança contra o ato do presidente. Obteve uma liminar que impedia a votação. Em 15 de dezembro, o juízo de primeira instância negou o pedido na sentença e revogou a liminar.
+**Quem levou o caso à Justiça.** O vereador Rodrigo Veleda Martins impetrou mandado de segurança contra o ato do presidente. Obteve uma liminar que impedia a votação. Em 15 de dezembro, o juízo de primeira instância negou o pedido na sentença e revogou a liminar.
 
 **Por que a votação voltou a ser suspensa.** O vereador apelou. Em 18 de dezembro, uma desembargadora do TJ-RS restabeleceu a proibição enquanto o tribunal examinava o recurso.
 
-**Quem liberou.** A Câmara Municipal e seu presidente pediram à Presidência do STF a suspensão de segurança (SS 5760). Em 22 de dezembro, Fachin suspendeu os efeitos da decisão do TJ-RS até nova deliberação. A última sessão ordinária do ano estava marcada para o dia seguinte.
+**Quem liberou.** A Câmara Municipal e seu presidente pediram à Presidência do STF a suspensão de segurança (SS 5760). Em 22 de dezembro, Fachin suspendeu os efeitos da decisão do TJ-RS até nova deliberação. A última sessão ordinária do ano havia sido antecipada para o dia seguinte.
 
 ## A quem interessa
 
-- **Vereador.** Veleda pediu mais informações antes da votação. A decisão do TJ-RS procurava assegurar que a Câmara pudesse avaliar os limites de endividamento e a forma de pagamento do empréstimo. O próprio setor de contabilidade da Casa levantou dúvidas sobre os limites fiscais no Estudo Motivado 39/2026, citado por Fachin.
-- **Câmara e seu presidente.** Sustentaram que cabia aos vereadores decidir se já tinham elementos para votar. Para Fachin, as dúvidas contábeis eram relevantes, mas, por si sós, não justificavam impedir a deliberação.
+- **Vereador.** Veleda pediu mais informações antes da votação. Segundo o relato de Fachin, a decisão do TJ-RS procurava assegurar que a Câmara pudesse avaliar os limites de endividamento e a forma de pagamento do empréstimo. O próprio setor de contabilidade da Casa levantou dúvidas sobre os limites fiscais no Estudo Motivado 39/2026, citado por Fachin.
+- **Câmara e seu presidente.** Sustentaram que a ordem do TJ-RS causava grave lesão à ordem e à economia públicas, por interferir nas atribuições do Legislativo municipal, e que impediria a votação nas sessões ordinárias que restavam no ano. Para Fachin, as dúvidas contábeis eram relevantes, mas, por si sós, não justificavam impedir a deliberação.
 
 ## O que o presidente do STF pode suspender
 
-A suspensão de segurança não é um recurso que reexamina quem tem razão no processo. A Lei do Mandado de Segurança permite que o presidente do tribunal competente para julgar o recurso suspenda uma liminar ou sentença, a pedido de pessoa jurídica de direito público interessada ou do Ministério Público, "para evitar grave lesão à ordem, à saúde, à segurança e à economia públicas". O que se avalia é o efeito da decisão, e não o mérito da ação.
+A suspensão de segurança não é um recurso que reexamina quem tem razão no processo. A Lei do Mandado de Segurança permite que o presidente do tribunal competente para julgar o recurso suspenda uma liminar ou sentença, a pedido de pessoa jurídica de direito público interessada ou do Ministério Público, "para evitar grave lesão à ordem, à saúde, à segurança e à economia públicas". O que se avalia é o efeito da decisão. Fachin registrou que a lei admite um exame sumário da questão de fundo, para medir a plausibilidade do pedido, sem antecipar o julgamento do mérito.
 
-Segundo o relato do STF, Fachin entendeu que manter a ordem do TJ-RS representava risco de grave lesão à ordem pública, por interferir na autonomia do Legislativo municipal.
+Fachin entendeu que manter a ordem do TJ-RS trazia risco de grave lesão à ordem pública, "em sua dimensão jurídico-institucional", por condicionar uma atribuição típica do Legislativo municipal a exigências que, em princípio, cabe à própria Câmara avaliar. A proximidade da última sessão do ano agravava o risco.
 
 ## O limite da intervenção judicial
 
@@ -87,4 +87,4 @@ O art. 32 da Lei de Responsabilidade Fiscal exige autorização prévia e expres
 
 Para contratar a operação, a prefeitura tem de apresentar pareceres técnicos e jurídicos que demonstrem a relação entre custo e benefício e o interesse econômico e social do empréstimo. Cabe ao Ministério da Fazenda verificar se a operação respeita os limites e as condições de endividamento, inclusive os fixados pelo Senado.
 
-A decisão de Fachin deixou em aberto o mérito da ação do vereador. Liberar a votação não equivale a declarar regular toda a tramitação do projeto.
+A decisão de Fachin deixou em aberto o mérito da ação do vereador. Nas palavras dele, a liminar "não implica reconhecimento definitivo da regularidade do processo legislativo". Fachin mandou intimar o vereador para prestar informações, se quiser, e depois ouvir a Procuradoria-Geral da República.
