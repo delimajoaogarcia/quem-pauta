@@ -1,13 +1,13 @@
 ---
-titulo: >-
-  MinC verifica em 30 de dezembro se municípios aplicaram 60% da Aldir Blanc
+titulo: MinC verifica em 30 de dezembro se municípios aplicaram 60% da Aldir Blanc
 destaque: 60% da Aldir Blanc
 resumo: >-
   O Ministério da Cultura verifica quanto os municípios e o Distrito Federal
-  pagaram com recursos da Aldir Blanc. O empenho, sozinho, não conta para os 60%.
-imagem: ""
-credito_imagem: ""
-descricao_imagem: ""
+  pagaram com recursos da Aldir Blanc. O empenho, sozinho, não conta para os
+  60%.
+imagem: /imagens/Sanfona brasileira sobre disco amarelo-2.png
+credito_imagem: "Ilustração: Quem pauta/IA"
+descricao_imagem: Sanfona brasileira sobre disco amarelo.
 editoria: Explica
 poder: Executivo
 data: 2026-12-28T10:00
@@ -27,8 +27,8 @@ fontes:
     url: https://www.gov.br/cultura/pt-br/assuntos/noticias/ministerio-da-cultura-altera-prazo-para-afericao-dos-recursos-da-politica-nacional-aldir-blanc-para-30-de-dezembro-de-2026
   - nome: >-
       Ministério da Cultura, MinC atualiza regras para aferição e monitoramento
-      da Política Nacional Aldir Blanc, sobre a Portaria MinC nº 319/2026 (25
-      de setembro de 2026)
+      da Política Nacional Aldir Blanc, sobre a Portaria MinC nº 319/2026 (25 de
+      setembro de 2026)
     url: https://www.gov.br/cultura/pt-br/assuntos/noticias/minc-atualiza-regras-para-afericao-e-monitoramento-da-politica-nacional-aldir-blanc
   - nome: Planalto, Lei nº 14.399, de 8 de julho de 2022 (art. 6º, § 4º)
     url: https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2022/lei/L14399.htm
@@ -37,7 +37,7 @@ fontes:
       9º)
     url: https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/decreto/d11740.htm
 principal: false
-rascunho: true
+rascunho: false
 ---
 Um município recebeu R$ 100 mil da Política Nacional Aldir Blanc para financiar ações culturais. Até 30 de dezembro, pagou R$ 55 mil em prêmios e empenhou mais R$ 10 mil para pagar em janeiro. Quanto executou para efeito do novo repasse federal?
 
