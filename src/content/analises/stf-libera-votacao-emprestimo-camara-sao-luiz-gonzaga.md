@@ -1,6 +1,6 @@
 ---
 titulo: >-
-  STF libera votação barrada pela Justiça, e Câmara gaúcha aprova empréstimo
+  STF libera votação e Câmara gaúcha aprova projeto que autoriza empréstimo
 destaque: STF libera votação
 resumo: >-
   O presidente do STF, Edson Fachin, suspendeu a decisão que impedia a Câmara
@@ -13,6 +13,8 @@ editoria: Análise
 poder: Judiciário
 data: 2026-12-28T10:00
 fontes:
+  - nome: STF, decisão liminar na SS 5760, ministro Edson Fachin (22 de dezembro de 2026)
+    url: https://portal.stf.jus.br/processos/downloadPeca.asp?ext=.pdf&id=15393331994
   - nome: >-
       STF, STF libera votação de projeto que autoriza empréstimo de até R$ 30
       milhões em município gaúcho (SS 5760)
@@ -46,24 +48,24 @@ fontes:
 principal: false
 rascunho: true
 ---
-Um juiz pode impedir que uma câmara de vereadores vote um projeto porque o presidente da Casa não o devolveu a uma comissão? No caso de São Luiz Gonzaga, município do Rio Grande do Sul, o presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, respondeu que, em princípio, não. Ele suspendeu a decisão do Tribunal de Justiça do Rio Grande do Sul (TJ-RS) que barrava a votação de um projeto de lei que autoriza a prefeitura a tomar até R$ 30 milhões emprestados no Banco do Brasil, com garantia da União.
+Um juiz pode impedir que uma câmara de vereadores vote um projeto porque o presidente da Casa não o devolveu a uma comissão? No caso de São Luiz Gonzaga, município do Rio Grande do Sul, o presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, respondeu que, em princípio, não. Ele suspendeu a decisão do Tribunal de Justiça do Rio Grande do Sul (TJ-RS) que barrava a votação de o Projeto de Lei 125/2026, que autoriza a prefeitura a tomar até R$ 30 milhões emprestados no Banco do Brasil, com garantia da União, para investir em infraestrutura urbana.
 
 Liberada a pauta, a Câmara votou. Segundo a Rádio Missioneira e a Rádio São Luiz, o projeto foi aprovado em 23 de dezembro de 2026, por nove votos a três.
 
 ## Quem pautou
 
-**Quem pôs o projeto em votação.** O presidente da Câmara Municipal, vereador Cléber Ivar, manteve o projeto na pauta sem devolvê-lo à Comissão de Administração, Finanças e Orçamento, segundo o relato do STF. Depois da decisão de Fachin, ele incluiu o texto na sessão de 23 de dezembro, segundo a Rádio Missioneira.
+**Quem pôs o projeto em votação.** O presidente da Câmara Municipal, Cléber Ivar Matos da Silva, negou o pedido para retirar o projeto de pauta e devolvê-lo à Comissão de Administração, Finanças e Orçamento para complementar a documentação.
 
-**Quem levou o caso à Justiça.** Um vereador contestou a decisão do presidente da Câmara por meio de mandado de segurança, a ação usada contra ato de autoridade que viole direito comprovado de plano. Segundo a Rádio São Luiz, o autor é o vereador Rodrigo Veleda (PT). O pedido foi negado na primeira instância e, em 18 de dezembro, uma desembargadora do TJ-RS suspendeu a votação ao analisar o recurso.
+**Quem levou o caso à Justiça.** O vereador Rodrigo Veleda Martins, identificado pela Rádio São Luiz, impetrou mandado de segurança contra o ato do presidente. Obteve uma liminar que impedia a votação. Em 15 de dezembro, o juízo de primeira instância negou o pedido na sentença e revogou a liminar.
 
-**Quem liberou.** A Câmara Municipal pediu ao STF a suspensão dessa decisão. Fachin concedeu a liminar na Suspensão de Segurança (SS) 5760.
+**Por que a votação voltou a ser suspensa.** O vereador apelou. Em 18 de dezembro, uma desembargadora do TJ-RS restabeleceu a proibição enquanto o tribunal examinava o recurso.
 
-**Quem decide a seguir.** O projeto aprovado volta ao Executivo municipal, segundo declaração de Cléber Ivar à Rádio Missioneira. A contratação do empréstimo é ato da prefeitura e depende de verificações que não passam pela Câmara.
+**Quem liberou.** A Câmara Municipal e seu presidente pediram à Presidência do STF a suspensão de segurança (SS 5760). Em 22 de dezembro, Fachin suspendeu os efeitos da decisão do TJ-RS até nova deliberação. A última sessão ordinária do ano estava marcada para o dia seguinte.
 
 ## A quem interessa
 
-- **Câmara Municipal.** Pediu ao STF que afastasse a ordem do TJ-RS. Fachin acolheu o argumento de que a decisão interferia na autonomia do Legislativo municipal. A desembargadora do TJ-RS, ao suspender a votação, havia acolhido provisoriamente o pedido do vereador que apontava falha no trâmite.
-- **Rodrigo Veleda.** Segundo a Rádio São Luiz, o vereador pediu que o projeto voltasse à comissão para novos esclarecimentos, questionou a capacidade do município de assumir nova dívida e votou contra. O presidente da Câmara defendeu a proposta e a manteve em pauta, segundo a mesma emissora.
+- **Vereador.** Veleda pediu mais informações antes da votação. A decisão do TJ-RS procurava assegurar que a Câmara pudesse avaliar os limites de endividamento e a forma de pagamento do empréstimo. O próprio setor de contabilidade da Casa levantou dúvidas sobre os limites fiscais no Estudo Motivado 39/2026, citado por Fachin.
+- **Câmara e seu presidente.** Sustentaram que cabia aos vereadores decidir se já tinham elementos para votar. Para Fachin, as dúvidas contábeis eram relevantes, mas, por si sós, não justificavam impedir a deliberação.
 
 ## O que o presidente do STF pode suspender
 
@@ -73,14 +75,16 @@ Segundo o relato do STF, Fachin entendeu que manter a ordem do TJ-RS representav
 
 ## O limite da intervenção judicial
 
-O fundamento central é uma tese que o STF fixou em 2021, no Tema 1.120 da repercussão geral, mecanismo pelo qual o tribunal decide uma questão e a solução orienta os demais casos iguais. Pela tese, em respeito à separação dos Poderes, quando não há desrespeito a normas constitucionais, o Judiciário não pode controlar a interpretação que uma Casa Legislativa dá a normas "meramente regimentais". É matéria *interna corporis*, isto é, assunto interno do próprio Legislativo.
+Fachin aplicou o Tema 1.120 da repercussão geral, decidido pelo STF em 2021. Pela tese, em respeito à separação dos Poderes, quando não há desrespeito a normas constitucionais, o Judiciário não pode controlar a interpretação que uma Casa Legislativa dá a normas "meramente regimentais". É matéria *interna corporis*, isto é, assunto interno do próprio Legislativo.
 
-A regra tem uma porta de entrada para o juiz e ela está na própria tese. Se a condução do processo legislativo violar a Constituição, o controle judicial é possível. Decidir se um projeto precisa ou não voltar a uma comissão é, em regra, leitura do regimento. Fachin acrescentou, segundo o STF, que a Lei Orgânica do município, a norma que organiza o governo local, não estabelece, em princípio, exigências de procedimento que justificassem impedir a votação.
+Se houver violação de uma norma constitucional do processo legislativo, o juiz pode intervir. Neste caso, a Lei Orgânica municipal dá à Câmara competência para deliberar sobre empréstimos. Na leitura preliminar de Fachin, os artigos 35, IV, e 36, XII, não fazem da nova passagem pela comissão uma condição para a votação.
 
 ## O que a decisão não resolve
 
 A liminar tratou só de liberar a votação. Fachin registrou que a aprovação do projeto não implica contratação automática do empréstimo, que continua condicionada aos requisitos legais, em especial os da Lei de Responsabilidade Fiscal.
 
-Essa lei exige autorização prévia e expressa em lei para a operação de crédito, que é o que o projeto dá. Exige também que o Ministério da Fazenda verifique o cumprimento dos limites e das condições de endividamento de cada ente, entre eles os fixados pelo Senado. A prefeitura tem de formalizar o pedido com pareceres técnicos e jurídicos que demonstrem a relação custo-benefício e o interesse econômico e social da operação.
+O art. 32 da Lei de Responsabilidade Fiscal exige autorização prévia e expressa na lei orçamentária, em créditos adicionais ou em lei específica. São Luiz Gonzaga escolheu a terceira via. Segundo o presidente da Câmara informou à Rádio Missioneira, o projeto aprovado seguiu para o Executivo.
 
-O mandado de segurança continua no TJ-RS. A suspensão concedida por Fachin afasta os efeitos da decisão que barrava a votação, sem julgar se o trâmite na Câmara foi regular.
+Para contratar a operação, a prefeitura tem de apresentar pareceres técnicos e jurídicos que demonstrem a relação entre custo e benefício e o interesse econômico e social do empréstimo. Cabe ao Ministério da Fazenda verificar se a operação respeita os limites e as condições de endividamento, inclusive os fixados pelo Senado.
+
+A decisão de Fachin deixou em aberto o mérito da ação do vereador. Liberar a votação não equivale a declarar regular toda a tramitação do projeto.
