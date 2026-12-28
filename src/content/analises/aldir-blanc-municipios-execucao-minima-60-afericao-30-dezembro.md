@@ -1,12 +1,10 @@
 ---
 titulo: >-
-  Município precisa gastar 60% da Aldir Blanc até 30 de dezembro para receber
-  nova parcela
+  MinC verifica em 30 de dezembro se municípios aplicaram 60% da Aldir Blanc
 destaque: 60% da Aldir Blanc
 resumo: >-
-  O Ministério da Cultura confere em 30 de dezembro se cada município gastou ao
-  menos 60% do dinheiro federal já recebido. Valor apenas empenhado não conta, e
-  o resultado sai em janeiro.
+  O Ministério da Cultura verifica quanto os municípios e o Distrito Federal
+  pagaram com recursos da Aldir Blanc. O empenho, sozinho, não conta para os 60%.
 imagem: ""
 credito_imagem: ""
 descricao_imagem: ""
@@ -41,15 +39,17 @@ fontes:
 principal: false
 rascunho: true
 ---
-Em 30 de dezembro de 2026, o Ministério da Cultura (MinC) verifica se cada município e o Distrito Federal gastaram pelo menos 60% do dinheiro que já receberam da Política Nacional Aldir Blanc de Fomento à Cultura, o programa de transferência de recursos federais para a cultura de estados e municípios. Quem ficar abaixo desse percentual não recebe a parcela seguinte, prevista para 2027.
+Um município recebeu R$ 100 mil da Política Nacional Aldir Blanc para financiar ações culturais. Até 30 de dezembro, pagou R$ 55 mil em prêmios e empenhou mais R$ 10 mil para pagar em janeiro. Quanto executou para efeito do novo repasse federal?
 
-Na véspera do Natal, o ministério publicou uma orientação aos gestores sobre o que entra na conta. O ponto central: dinheiro reservado no orçamento, mas ainda não pago, não vale como gasto.
+Nesse exemplo, 55%. Faltam R$ 5 mil em pagamentos válidos para atingir o mínimo de 60%. O empenho reserva dinheiro no orçamento, mas o Ministério da Cultura (MinC) verifica quanto saiu da conta para financiar as ações do programa.
+
+Em 30 de dezembro de 2026, o MinC faz essa conta para os municípios e o Distrito Federal. Quem estiver sujeito à exigência e ficar abaixo do mínimo não se habilita à parcela seguinte, prevista para 2027.
 
 ## Quem pautou
 
-**Quem fixou a regra.** A exigência dos 60% está na Lei 14.399, de 2022, em parágrafo com redação dada por lei de 2025. Para receber os recursos a cada ano, estados, Distrito Federal e municípios têm de comprovar duas coisas: que destinam dinheiro próprio à cultura e que executaram no mínimo 60% do que a União repassou antes. O Decreto 11.740, de 2023, editado pelo presidente da República, repete os dois requisitos e define o modo de medir.
+**Quem fixou a regra.** A exigência dos 60% está na Lei 14.399, de 2022, no art. 6º, § 4º, com redação dada pela Lei 15.132/2025. Para receber os recursos a cada ano, estados, Distrito Federal e municípios têm de comprovar duas coisas: que destinam dinheiro próprio à cultura e que executaram no mínimo 60% do que a União repassou antes. O Decreto 11.740, de 2023, editado pelo presidente da República, repete os dois requisitos e define o modo de medir.
 
-**Quem mede e decide.** O MinC faz a aferição, isto é, a conferência anual da execução. A data dos municípios era 14 de dezembro e passou para 30 de dezembro por decisão do ministério, anunciada em 18 de novembro. A orientação de 24 de dezembro foi apresentada pelo secretário de Fomento e Incentivo à Cultura, Thiago Rocha Leandro, e pela diretora de Fomento Federativo, Laís Valente. O Comitê Gestor da Aldir Blanc, do próprio ministério, pode impedir de forma cautelar o repasse a quem tiver pendências de prestação de informações.
+**Quem mede e decide.** O MinC faz a aferição, isto é, a conferência anual da execução. A data dos municípios era 14 de dezembro e passou para 30 de dezembro por decisão do ministério, anunciada em 18 de novembro. O Comitê Gestor da Aldir Blanc, do próprio ministério, pode impedir de forma cautelar o repasse a quem tiver pendências de prestação de informações.
 
 ## A quem interessa
 
@@ -58,7 +58,7 @@ Na véspera do Natal, o ministério publicou uma orientação aos gestores sobre
 
 ## O que conta como gasto
 
-O decreto manda considerar o saldo existente na conta do programa na data da aferição, que ocorre uma vez por ano. O dinheiro da Aldir Blanc fica em conta bancária específica, e o que se mede é quanto saiu dela para as finalidades da política.
+O decreto manda considerar o saldo existente na conta do programa na data da aferição, que ocorre uma vez por ano. Segundo o MinC, a verificação acompanha as saídas da conta específica do Ciclo 2.
 
 Pela orientação do MinC, ficam fora do cálculo:
 
@@ -74,16 +74,16 @@ Um edital lançado em dezembro, portanto, não basta. Se o prêmio ou o contrato
 
 O preenchimento da CultBR, plataforma em que os governos registram editais e resultados, não será considerado nessa data. Segundo o MinC, instabilidades do sistema ou cadastro incompleto não comprometem o resultado da avaliação financeira. O registro continua obrigatório.
 
-Há uma segunda exigência, com prazo diferente. O Comunicado MinC 10/2026, publicado em 21 de dezembro, trata de quem não entregou o Relatório de Gestão do Ciclo 1, a prestação de informações sobre a primeira rodada de recursos, ou não respondeu a notificações da pasta. Essas pendências podem ser regularizadas até a data do pagamento da próxima parcela. Segundo o ministério, todos os estados já entregaram os relatórios; os casos de omissão estão entre os municípios.
+Há uma segunda exigência, com prazo diferente. Segundo o ministério, o Comunicado MinC 10/2026, publicado em 21 de dezembro, trata de quem não entregou o Relatório de Gestão do Ciclo 1, a prestação de informações sobre a primeira rodada de recursos, ou não respondeu a notificações da pasta. Essas pendências podem ser regularizadas até a data do pagamento da próxima parcela. Segundo o ministério, todos os estados já entregaram os relatórios; os casos de omissão estão entre os municípios.
 
-São, portanto, dois filtros. Um município pode cumprir os 60% e ainda assim ter o repasse impedido por falta de relatório. E a falta de relatório no dia 30 não significa, por si só, perda da parcela.
+Um município pode cumprir os 60% e ainda assim ter o repasse impedido por falta de relatório. E a falta de relatório no dia 30 não significa, por si só, perda da parcela.
 
 ## O que acontece com quem não atingir os 60%
 
-O resultado da aferição será divulgado em janeiro de 2027. Segundo a notícia do MinC sobre a portaria de setembro, o ministério classifica cada ente como habilitado, não habilitado ou em diligência, situação em que o ente é chamado a explicar movimentações da conta. Quem não passar pode recorrer em 20 dias, contados da divulgação. O mesmo prazo vale para os entes em diligência apresentarem justificativas e documentos.
+O MinC divulgará o resultado em janeiro de 2027. Segundo a pasta, a portaria de setembro classifica cada ente como habilitado, não habilitado ou em diligência, situação em que o ente é chamado a explicar movimentações da conta. Quem não passar pode recorrer em 20 dias, contados da divulgação. O mesmo prazo vale para os entes em diligência apresentarem justificativas e documentos.
 
-Ficar abaixo do percentual não exclui o município do programa. O decreto prevê que o ente que não cumprir os requisitos pode pedir e receber recursos na aferição seguinte, desde que então os cumpra. A exigência dos 60% também não se aplica no primeiro ano de adesão.
+Ficar abaixo do percentual não exclui o município do programa. O decreto prevê que o ente que não cumprir os requisitos pode pedir e receber recursos na aferição seguinte, se cumprir os requisitos nessa nova verificação. A exigência dos 60% também não se aplica no primeiro ano de adesão.
 
 Para os municípios sem fundo de cultura, há outra regra em vigor desde 16 de dezembro: [a parcela apurada até 2026 continua a ser paga](https://quempauta.com.br/avulsos/alckmin-decreto-13207-aldir-blanc-fundo-de-cultura/), e a exigência do fundo vale para o que for aferido de 2027 em diante.
 
-O calendário de pagamentos de 2027 ainda não foi divulgado. O percentual mínimo exigido de cada município pode ser consultado no Painel de Dados da Aldir Blanc, mantido pelo ministério.
+O valor mínimo exigido de cada município pode ser consultado no Painel de Dados da Aldir Blanc, mantido pelo ministério.
