@@ -3,11 +3,11 @@ titulo: OMC cria painel para examinar tarifas estadunidenses sobre produtos do B
 destaque: OMC cria painel
 resumo: >-
   A pedido do Brasil, a OMC vai examinar duas tarifas adicionais dos Estados
-  Unidos. A abertura do painel não suspende a cobrança. Se houver recurso,
-  o processo pode ficar parado.
-imagem: ""
-credito_imagem: ""
-descricao_imagem: ""
+  Unidos. A abertura do painel não suspende a cobrança. Se houver recurso, o
+  processo pode ficar parado.
+imagem: /imagens/Navio cargueiro diante do disco amarelo-4.png
+credito_imagem: "Ilustração: Quem pauta/IA"
+descricao_imagem: Navio cargueiro.
 editoria: Análise
 regiao: Multilateral
 data: 2026-12-28T10:00
@@ -39,7 +39,7 @@ fontes:
       brasileiro (25 de novembro de 2026)
     url: https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/11/nota-a-imprensa-sobre-as-tarifas-dos-estados-unidos-para-aeronaves-e-acucar-brasileiro
 principal: false
-rascunho: true
+rascunho: false
 ---
 A Organização Mundial do Comércio (OMC) criou em 17 de dezembro de 2026 um painel, o grupo de especialistas que julga uma disputa em primeira instância, para examinar duas tarifas adicionais que os Estados Unidos aplicam a produtos do Brasil. O Brasil pediu a abertura do painel. Os Estados Unidos haviam barrado a primeira tentativa em 24 de novembro e, pelas regras da organização, não podiam impedir sozinhos a segunda.
 
