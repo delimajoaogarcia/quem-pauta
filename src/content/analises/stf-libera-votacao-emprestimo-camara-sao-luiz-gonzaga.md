@@ -1,19 +1,20 @@
 ---
-titulo: >-
-  STF libera votação e Câmara gaúcha aprova projeto que autoriza empréstimo
+titulo: STF libera votação e Câmara gaúcha aprova projeto que autoriza empréstimo
 destaque: STF libera votação
 resumo: >-
-  O presidente do STF, Edson Fachin, suspendeu a decisão que impedia a Câmara
-  de São Luiz Gonzaga (RS) de votar um projeto de empréstimo. Os vereadores
+  O presidente do STF, Edson Fachin, suspendeu a decisão que impedia a Câmara de
+  São Luiz Gonzaga (RS) de votar um projeto de empréstimo. Os vereadores
   aprovaram o texto em 23 de dezembro, segundo a imprensa local.
-imagem: ""
-credito_imagem: ""
-descricao_imagem: ""
+imagem: /imagens/Microfone legislativo sobre papéis-1.png
+credito_imagem: "Ilustração: Quem pauta/IA"
+descricao_imagem: Microfone parlamentar e papéis sob uma caneta.
 editoria: Análise
 poder: Judiciário
 data: 2026-12-28T10:00
 fontes:
-  - nome: STF, decisão liminar na SS 5760, ministro Edson Fachin (22 de dezembro de 2026)
+  - nome: >-
+      STF, decisão liminar na SS 5760, ministro Edson Fachin (22 de dezembro de
+      2026)
     url: https://portal.stf.jus.br/processos/downloadPeca.asp?ext=.pdf&id=15393331994
   - nome: >-
       STF, STF libera votação de projeto que autoriza empréstimo de até R$ 30
@@ -32,13 +33,13 @@ fontes:
       Responsabilidade Fiscal (art. 32)
     url: https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp101.htm
   - nome: >-
-      Rádio Missioneira, Câmara aprova projeto que prevê financiamento de até
-      R$ 30 milhões para a Prefeitura de São Luiz Gonzaga
+      Rádio Missioneira, Câmara aprova projeto que prevê financiamento de até R$
+      30 milhões para a Prefeitura de São Luiz Gonzaga
     url: https://www.radiomissioneira.com/camara-aprova-projeto-que-preve-financiamento-de-ate-r-30-milhoes-para-a-prefeitura-de-sao-luiz-gonzaga/
   - nome: >-
-      Rádio São Luiz, Câmara de São Luiz Gonzaga aprova projeto de
-      financiamento de até R$ 30 milhões e elege Mesa Diretora para 2027 (24 de
-      dezembro de 2026)
+      Rádio São Luiz, Câmara de São Luiz Gonzaga aprova projeto de financiamento
+      de até R$ 30 milhões e elege Mesa Diretora para 2027 (24 de dezembro de
+      2026)
     url: https://radiosaoluiz.com/2026/12/24/camara-de-sao-luiz-gonzaga-aprova-projeto-de-financiamento-de-ate-r-30-milhoes-e-elege-mesa-diretora-para-2027/
   - nome: >-
       Rádio São Luiz, Justiça volta a suspender votação de projeto que autoriza
@@ -46,7 +47,7 @@ fontes:
       dezembro de 2026)
     url: https://radiosaoluiz.com/2026/12/19/justica-volta-a-suspender-votacao-de-financiamento-de-r-30-milhoes-previsto-pelo-executivo-de-sao-luiz-gonzaga/
 principal: false
-rascunho: true
+rascunho: false
 ---
 Um juiz pode impedir que uma câmara de vereadores vote um projeto porque o presidente da Casa não o devolveu a uma comissão? No caso de São Luiz Gonzaga, município do Rio Grande do Sul, o presidente do Supremo Tribunal Federal (STF), ministro Edson Fachin, respondeu que, em princípio, não. Ele suspendeu a decisão do Tribunal de Justiça do Rio Grande do Sul (TJ-RS) que barrava a votação do Projeto de Lei 125/2026, que autoriza a prefeitura a tomar até R$ 30 milhões emprestados no Banco do Brasil, com garantia da União, para investir em infraestrutura urbana.
 
