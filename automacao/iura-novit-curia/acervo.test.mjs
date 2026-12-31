@@ -6,7 +6,10 @@ import os from 'node:os';
 import path from 'node:path';
 import { carregarAcervo, referencias, normasAfetadas, atosDoAcervo, anotar } from './acervo.mjs';
 
-const acervo = await carregarAcervo();
+// As leis saíram da lista (ficaram com a resenha do Planalto), mas a leitura das citações é a mesma e segue testada
+const acervo = new Map(['lei:8112:1990', 'lei:14133:2021', 'lei:8429:1992', 'lei:9784:1999', 'lei:12527:2011', 'decreto.lei:200:1967', 'lei.complementar:101:2000', 'lei.complementar:214:2025', 'lei.complementar:224:2025', 'constituicao:1988:1988']
+  .map((n) => { const [t, x, a] = n.split(':'); return [`${t}:${x}`, a]; }));
+const orgaos = await carregarAcervo();
 const ato = (tipo, identifica, ementa, texto = '') => ({ id: identifica, tipo, identifica, orgao: 'Atos do Poder Legislativo', ementa, texto: `${identifica}\n${ementa}\n${texto}`, link: '' });
 const resumo = (a) => normasAfetadas(a, acervo).map((n) => `${n.acao} ${n.norma}`).sort();
 
@@ -60,4 +63,27 @@ test('registro do dia junta rodadas sem duplicar', async () => {
   await anotar(achados, arquivo);
   await anotar(achados, arquivo);
   assert.equal(JSON.parse(await fs.readFile(arquivo, 'utf8')).length, 1);
+});
+
+const deOrgao = (orgao, tipo, identifica, ementa, texto = '') => normasAfetadas({ ...ato(tipo, identifica, ementa, texto), orgao }, orgaos).map((n) => `${n.acao} ${n.norma}`).sort();
+const BC = 'Ministério da Fazenda/Banco Central do Brasil';
+
+test('CMN e Banco Central, com e sem sigla', () => {
+  assert.deepEqual(deOrgao(BC, 'Resolução', 'RESOLUÇÃO CMN Nº 5.400, DE 2027', 'Altera a Resolução CMN nº 4.966, de 25 de novembro de 2021, e a Resolução nº 4.557, de 23 de fevereiro de 2017.'),
+    ['altera Resolução CMN nº 4.557/2017', 'altera Resolução CMN nº 4.966/2021']);
+  assert.deepEqual(deOrgao(BC, 'Resolução', 'RESOLUÇÃO BCB Nº 600, DE 2027', 'Altera a Circular nº 3.978, de 23 de janeiro de 2020, e a Resolução BCB nº 1, de 12 de agosto de 2020.'),
+    ['altera Circular BCB nº 3.978/2020', 'altera Resolução BCB nº 1/2020']);
+  assert.deepEqual(deOrgao(BC, 'Resolução Conjunta', 'RESOLUÇÃO CONJUNTA Nº 20, DE 2027', 'Altera a Resolução Conjunta nº 1, de 4 de maio de 2020.'), ['altera Resolução Conjunta nº 1/2020']);
+});
+
+test('CVM, agências e normas regulamentadoras', () => {
+  assert.deepEqual(deOrgao('Ministério da Fazenda/Comissão de Valores Mobiliários', 'Resolução', 'RESOLUÇÃO CVM Nº 260, DE 2027', 'Dispõe sobre fundos.', 'Art. 1º A Resolução CVM nº 175, de 23 de dezembro de 2022, passa a vigorar com as seguintes alterações:'), ['altera Resolução CVM nº 175/2022']);
+  assert.deepEqual(deOrgao('Ministério de Portos e Aeroportos/Agência Nacional de Aviação Civil', 'Resolução', 'RESOLUÇÃO Nº 800, DE 2027', 'Altera a Resolução nº 400, de 13 de dezembro de 2016.'), ['altera Resolução Anac nº 400/2016']);
+  assert.deepEqual(deOrgao('Ministério do Trabalho e Emprego/Gabinete do Ministro', 'Portaria', 'PORTARIA MTE Nº 10, DE 2027', 'Altera a Norma Regulamentadora nº 05 - Comissão Interna de Prevenção de Acidentes.'), ['altera Norma Regulamentadora nº 5']);
+});
+
+test('resolução de outro órgão com o mesmo número e norma só citada ficam de fora', () => {
+  assert.deepEqual(deOrgao('Ministério da Saúde/Agência Nacional de Vigilância Sanitária', 'Resolução', 'RESOLUÇÃO Nº 9, DE 2027', 'Altera a Resolução nº 400, de 13 de dezembro de 2016.'), []);
+  assert.deepEqual(deOrgao(BC, 'Resolução', 'RESOLUÇÃO BCB Nº 601, DE 2027', 'Divulga o modelo de que trata a Resolução CMN nº 4.966, de 2021.'), []);
+  assert.deepEqual(deOrgao('Atos do Poder Legislativo', 'Lei', 'LEI Nº 16.000, DE 2027', 'Altera a Lei nº 8.112, de 1990.'), []);
 });
